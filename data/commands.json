@@ -1259,6 +1259,25 @@
         }
       ]
     },
+    "https://github.com/cathrynlavery/diagram-design": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add cathrynlavery/diagram-design",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add cathrynlavery/diagram-design",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install diagram-design@diagram-design",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/msitarzewski/agency-agents": {
       "commands": [
         {

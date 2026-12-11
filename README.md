@@ -517,6 +517,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin install last30days`
   - npx: `npx skills add mvanhorn/last30days-skill -g`
 - [Archify](https://github.com/tt-a1i/archify) - Agent skill that turns a description or a codebase into validated interactive HTML diagrams, one-page explainers and PR walkthroughs. `OSS`
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) - Agent skill that draws 54 diagram types as self-contained HTML and SVG files in an editorial style that can match your brand. `OSS`
+  - npx: `npx skills add cathrynlavery/diagram-design`
+  - Claude Code: `/plugin marketplace add cathrynlavery/diagram-design`
+  - Claude Code: `/plugin install diagram-design@diagram-design`
 
 ### Claude Code Plugins, Subagents & Hooks
 

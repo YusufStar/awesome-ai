@@ -2452,5 +2452,52 @@
       "github": "https://github.com/tt-a1i/archify"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/cathrynlavery/diagram-design": {
+    "summary": "Diagram Design is an Agent Skill by Cathryn Lavery that makes a coding agent draw diagrams as one self-contained HTML and SVG file. It covers 54 diagram types, from architecture, sequence and flowcharts to quadrants, treemaps and exploded axonometric views, each with minimal light, minimal dark and full-editorial variants. Its style guide favors one accent color, hairline strokes, no shadows and a 4px grid. An onboarding step reads a website's palette and fonts and saves them as a profile so later diagrams match that brand. Plugin installs add commands to import draw.io, Mermaid, Excalidraw or PlantUML files and to export PNG or SVG.",
+    "pricing": "Free and open source.",
+    "requirements": "A skill-capable agent. PNG export needs Python with Playwright and Chromium.",
+    "maker": "Cathryn Lavery (LittleMight)",
+    "license": "MIT",
+    "highlights": [
+      "54 diagram types in three visual variants",
+      "Single HTML file with no build step or external images",
+      "Brand onboarding from a website's colors and fonts",
+      "Import from draw.io, Mermaid, Excalidraw and PlantUML",
+      "PNG and SVG export",
+      "Read-only doctor command for install problems"
+    ],
+    "useCases": [
+      "Architecture and sequence diagrams for docs",
+      "Diagrams for blog posts in a site's own style",
+      "Converting Mermaid or PlantUML drafts into designed figures",
+      "Quadrants and charts for planning documents"
+    ],
+    "gettingStarted": [
+      "Run the npx command on this page for any Agent Skills host, or the two plugin commands in Claude Code to get updates and slash commands.",
+      "Ask the agent for a diagram in plain words; it picks the type and writes one HTML file.",
+      "Optionally onboard the skill to your website so diagrams use your palette and fonts.",
+      "Enable auto-update for the marketplace in Claude Code, since third-party marketplaces do not auto-update by default."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Factory Droid",
+      "Qoder",
+      "Pi",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Output quality depends on the model, and the same prompt can lay out differently on each run.",
+      "The result is HTML and SVG, not an editable diagram source that diffs cleanly in a pull request.",
+      "The npx install adds the skill only, without the export, import and profile commands."
+    ],
+    "links": {
+      "website": "https://diagramdesign.dev",
+      "github": "https://github.com/cathrynlavery/diagram-design"
+    },
+    "checked": "2026-12-12"
   }
 }
