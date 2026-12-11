@@ -1164,6 +1164,25 @@
         }
       ]
     },
+    "https://github.com/emilkowalski/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills@latest add emilkowalski/skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add emilkowalski/skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install emil@emilkowalski",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/msitarzewski/agency-agents": {
       "commands": [
         {

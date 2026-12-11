@@ -496,6 +496,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - K-Dense's collection of 177 Agent Skills for scientific libraries, databases and research workflows. `OSS`
   - npx: `npx skills add K-Dense-AI/scientific-agent-skills`
   - GitHub CLI: `gh skill install K-Dense-AI/scientific-agent-skills --agent claude-code`
+- [Emil Kowalski Skills](https://github.com/emilkowalski/skills) - Emil Kowalski's design engineering skills for building, reviewing and improving UI animations and interfaces. `OSS`
+  - npx: `npx skills@latest add emilkowalski/skills`
+  - Claude Code: `/plugin marketplace add emilkowalski/skills`
+  - Claude Code: `/plugin install emil@emilkowalski`
 
 ### Claude Code Plugins, Subagents & Hooks
 

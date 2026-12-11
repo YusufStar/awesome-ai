@@ -2143,5 +2143,45 @@
       "github": "https://github.com/K-Dense-AI/scientific-agent-skills"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/emilkowalski/skills": {
+    "summary": "Emil Kowalski Skills is a collection of Agent Skills for designers and engineers by Emil Kowalski, a design engineer who has worked at Vercel and Linear and created the Sonner toast library. The skills list the small mistakes agents tend to make in interfaces, such as the wrong easing curve for an enter animation, and explain how to fix them. They cover building animations from scratch, strict animation reviews, finding or removing animation opportunities, choreography, performance, gestures, React Native and Expo motion, and Apple's interface principles. Other skills stress-test UIs with worst-case data, fix layout shift, help pick UI libraries and record design corrections into a DESIGN.md file.",
+    "pricing": "Free and open source.",
+    "requirements": "An agent that supports Agent Skills, such as Claude Code.",
+    "maker": "Emil Kowalski",
+    "license": "MIT",
+    "highlights": [
+      "Main design engineering skill focused on animation",
+      "Animation review, audit and performance skills",
+      "Gesture and React Native motion guidance",
+      "UI stress-testing with worst-case data",
+      "Learn-taste skill that turns your corrections into rules"
+    ],
+    "useCases": [
+      "Building an animation with the right curve and duration",
+      "Reviewing an app's motion for dropped frames and jank",
+      "Making a web app feel native on phones",
+      "Choosing a trusted UI library instead of hand-rolled components"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page with the skills CLI, or add the marketplace and install the plugin in Claude Code.",
+      "Plugin skills are namespaced, so call them with the emil prefix, for example the animate skill.",
+      "Use the ask-emil skill if you are not sure which skill fits your task.",
+      "Each skill's page on the project website shows when to use it and prompts to try."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "limitations": [
+      "The skills reflect one designer's opinions and focus mostly on animation and web UI.",
+      "They give guidance to the agent and do not include design assets or components."
+    ],
+    "links": {
+      "website": "https://aiforui.dev/skills",
+      "github": "https://github.com/emilkowalski/skills"
+    },
+    "checked": "2026-12-12"
   }
 }
