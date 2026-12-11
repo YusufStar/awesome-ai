@@ -4,7 +4,7 @@ import { allClients, installLinks } from "./mcp-clients";
 // or edit the fallbacks below.
 export const site = {
   name: "Awesome AI",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://awesome-ai.pages.dev").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://awesome-ai-tr.pages.dev").replace(/\/$/, ""),
   repo: process.env.NEXT_PUBLIC_GITHUB_REPO ?? "YusufStar/awesome-ai",
   tagline: "AI tools, MCP servers, agent skills and open models, sorted by category.",
   description:
