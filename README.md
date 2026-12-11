@@ -341,6 +341,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Semgrep Guardian](https://docs.semgrep.dev/semgrep-guardian/overview) - Semgrep's official MCP server, hooks and skills that security-scan code written by coding agents. `Freemium`
   - Claude Code: `claude plugin install semgrep@claude-plugins-official`
   - Docker: `docker run -i --rm semgrep/semgrep semgrep mcp -t stdio`
+- [Next.js DevTools MCP](https://github.com/vercel/next-devtools-mcp) - Vercel's official server that connects coding agents to running Next.js 16+ dev servers for live errors, routes and logs. `OSS`
+  - Claude Code: `claude mcp add next-devtools npx next-devtools-mcp@latest`
+  - Codex: `codex mcp add next-devtools -- npx next-devtools-mcp@latest`
+  - npx: `npx add-mcp next-devtools-mcp@latest`
 
 ### Databases & Data
 

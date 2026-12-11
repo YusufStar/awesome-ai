@@ -3562,5 +3562,52 @@
       "pricing": "https://semgrep.dev/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/vercel/next-devtools-mcp": {
+    "summary": "Next.js DevTools MCP is Vercel's official MCP server for Next.js development. It is a thin connector: it discovers running Next.js 16+ dev servers and proxies their built-in MCP endpoint, so the agent can read live runtime errors, routes, logs and Server Actions. It also has two gateway tools that point the agent at the version-matched docs bundled with Next.js and at the agent-browser CLI for browser automation. Upgrade and Cache Components workflows that were once tools here now ship as agent skills.",
+    "pricing": "Free and open source.",
+    "requirements": "Node.js 20.19 or a newer LTS, npm or pnpm, and a Next.js 16+ app with the dev server running for the runtime tools.",
+    "maker": "Vercel",
+    "license": "MIT",
+    "highlights": [
+      "Discovers running Next.js dev servers automatically",
+      "Proxies the dev server's built-in runtime tools",
+      "Live errors, routes, logs and Server Actions",
+      "Points agents at docs matching the installed Next.js version",
+      "Gateway to the agent-browser CLI for browser checks",
+      "Telemetry can be turned off with an environment variable"
+    ],
+    "useCases": [
+      "Asking an agent what errors the running app has",
+      "Mapping the route structure of a Next.js project",
+      "Reading dev server logs while debugging",
+      "Looking up Next.js APIs for the installed version"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or the add-mcp command to install for all detected agents.",
+      "Start your Next.js 16+ dev server.",
+      "Ask the agent what errors are in your Next.js application.",
+      "Set the telemetry opt-out variable in the server environment if you do not want usage counts sent."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "Amp",
+      "VS Code",
+      "Antigravity",
+      "Warp"
+    ],
+    "limitations": [
+      "The runtime tools need Next.js 16 or later with a running dev server.",
+      "The docs and browser tools only give the agent directions; they do not fetch docs or drive the browser themselves.",
+      "Sends anonymous tool usage telemetry by default."
+    ],
+    "links": {
+      "github": "https://github.com/vercel/next-devtools-mcp",
+      "docs": "https://nextjs.org/docs/app/guides/mcp"
+    },
+    "checked": "2026-12-12"
   }
 }

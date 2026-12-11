@@ -612,6 +612,25 @@
         }
       ]
     },
+    "https://github.com/vercel/next-devtools-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add next-devtools npx next-devtools-mcp@latest",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add next-devtools -- npx next-devtools-mcp@latest",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx add-mcp next-devtools-mcp@latest",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
