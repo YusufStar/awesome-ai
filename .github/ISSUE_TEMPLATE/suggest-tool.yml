@@ -1,0 +1,41 @@
+name: Suggest a tool
+description: Suggest a tool, model or resource for the list
+labels: [suggestion]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official link
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Which section?
+      placeholder: e.g. Image Generation > Open Models
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do, and who would use it?
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options: [OSS, Free, Freemium, Paid]
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It is not already on the list.
+          required: true
+        - label: It has been updated in the last 12 months.
+        - label: I am affiliated with this tool.

@@ -1,0 +1,735 @@
+{
+  "https://deepmind.google/models/veo/": {
+    "summary": "Veo is Google DeepMind's video generation model. Veo 3.1, which Google presents as its leading video model, generates sound effects, ambient noise and dialogue together with the picture at 1080p or 4K. It can be guided by reference images, a style image or first and last frames, and can extend scenes, outpaint, and add or remove objects. DeepMind lists it in the Gemini app, Flow, Google Vids and Google AI Studio. In the Gemini API, however, the Veo 3.1 preview models were shut down on 22 October 2026 in favour of Gemini Omni Flash.",
+    "requirements": "A Google account. Access and limits depend on your Google AI plan and region.",
+    "maker": "Google DeepMind",
+    "highlights": [
+      "Native audio: sound effects, ambient noise and dialogue",
+      "1080p and 4K output",
+      "Reference images, style reference and first/last frame control",
+      "Scene extension, outpainting, add object and remove object",
+      "Videos carry a SynthID watermark",
+      "Veo 3.1 preview left the Gemini API on 22 October 2026"
+    ],
+    "useCases": [
+      "Generating short clips with synchronised sound from a prompt",
+      "Keeping a character consistent across shots with reference images",
+      "Creating a transition between two still frames",
+      "Previsualising scenes and storyboards"
+    ],
+    "gettingStarted": [
+      "Open the Gemini app or Google Flow and sign in with a Google account.",
+      "Describe the shot, including the sounds or dialogue you want.",
+      "Add reference images or a first and last frame to control the result.",
+      "Extend the clip or edit objects in Flow."
+    ],
+    "worksWith": [
+      "Gemini app",
+      "Google Flow",
+      "Google Vids",
+      "Google AI Studio",
+      "Runway",
+      "Krea"
+    ],
+    "limitations": [
+      "The Gemini API no longer serves the Veo 3.1 preview models; Google points developers to Gemini Omni Flash or the GA Veo models on the Gemini Enterprise Agent Platform.",
+      "Google's AI plan page lists Gemini Omni Flash, not Veo, as the video model in Flow.",
+      "DeepMind notes that natural speech, especially short segments, is still in development."
+    ],
+    "links": {
+      "website": "https://deepmind.google/models/veo/",
+      "docs": "https://aistudio.google.com/docs/video"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://runway.com": {
+    "summary": "Runway is an AI media company whose cloud-based creative suite generates and edits video, images and audio. Its own models include Gen-4.5 for video generation, Aleph 2.0 for editing existing footage, Act-Two for motion capture and the GWM-1 world model, and paid plans also include models from other labs. Around these sit an agent, App Studio for building no-code creative apps, Runway Ads and Workflows. Developers get the same models through the Runway Dev API, with plugins for coding agents. Runway also publishes Praxis-1, an open-weight robotics model.",
+    "pricing": "Free gives 125 one-time credits. Standard costs $15 a month, or $12 a month billed annually, with 625 credits a month. API credits cost $0.01 each.",
+    "requirements": "A browser or the iOS or Android app, and a Runway account. API use needs an API key and purchased credits.",
+    "maker": "Runway AI, Inc.",
+    "highlights": [
+      "Gen-4.5 video, Aleph 2.0 editing, Act-Two motion capture",
+      "Web app plus iOS and Android apps",
+      "Free plan: 125 one-time credits",
+      "Standard: $15 a month for 625 credits, no watermarks",
+      "API credits cost $0.01 each; Gen-4.5 uses 12 per second",
+      "Dev plugins for Claude Code, Codex and Cursor"
+    ],
+    "useCases": [
+      "Generating video clips from text or a starting image",
+      "Changing existing footage with natural-language edits",
+      "Transferring an actor's performance onto a character",
+      "Calling many video and image models through one API"
+    ],
+    "gettingStarted": [
+      "Sign up on the Runway website; the Free plan includes 125 one-time credits.",
+      "Open a video or image tool, choose a model and enter a prompt.",
+      "Refine the result with edits, upscaling or the agent.",
+      "For the API, create a key in the developer portal, buy credits and follow the docs."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "ChatGPT",
+      "Node.js SDK",
+      "Python SDK"
+    ],
+    "limitations": [
+      "The Free plan's credits are one-time and cover only a selection of models.",
+      "Top-up credits and Runway MCP start at the Pro plan.",
+      "Unused credits roll over only on Max, and only for one month."
+    ],
+    "links": {
+      "website": "https://runway.com",
+      "pricing": "https://runway.com/pricing",
+      "docs": "https://docs.dev.runwayml.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://kling.ai": {
+    "summary": "Kling AI is a video and image generator from Kuaishou. Its Kling 4.0 video model produces clips with audio and native 4K output, and Kling Image 4.0 generates images at up to native 8K. The Creative Studio adds Motion Control, AI Avatar and editing tools, and a canvas workspace combines an agent with node-based editing for longer projects. Developers and agents can drive the service through an API platform, a CLI or MCP. The earlier Kling 3.0 video and image models remain documented alongside 4.0, and other platforms such as Runway and Krea host Kling models too.",
+    "requirements": "A browser and a Kling AI account. API use needs credentials from the Kling API platform.",
+    "maker": "Kuaishou",
+    "highlights": [
+      "Kling 4.0 video with audio and native 4K",
+      "Kling Image 4.0 with native 8K output",
+      "Motion Control and AI Avatar tools",
+      "Canvas workspace with an agent and node editing",
+      "API platform plus MCP and CLI access for agents"
+    ],
+    "useCases": [
+      "Generating video clips with sound from text or images",
+      "Transferring motion from a reference onto a character",
+      "Planning and assembling a multi-shot project on the canvas",
+      "Running batch generation from an agent through MCP or the CLI"
+    ],
+    "gettingStarted": [
+      "Create an account on the Kling AI website.",
+      "Open Creative Studio and choose video or image generation.",
+      "Select Kling 4.0, enter a prompt or upload a reference, and generate.",
+      "Move to the canvas when you want to chain shots or work with the agent."
+    ],
+    "worksWith": [
+      "Runway",
+      "Krea",
+      "Ideogram",
+      "Adobe Firefly"
+    ],
+    "limitations": [
+      "The membership, API pricing and API documentation pages need a browser with JavaScript, so prices and limits were not confirmed here.",
+      "The homepage does not say which mobile platforms its download link covers."
+    ],
+    "links": {
+      "website": "https://kling.ai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://lumalabs.ai": {
+    "summary": "Luma is a creative platform from Luma AI in which an agent researches, generates and refines video, images, audio and text in one workspace while keeping a brand's look consistent. Its own models are Ray3.2 for video, with up to 16 keyframes per clip, native HDR and 20-second clips at 1080p, and Uni-1 for images that follow style and character references. Plans also include third-party image and video models. Developers can call Ray3.2 and Uni-1.1 through a pay-per-use API or connect Luma to an AI assistant over MCP.",
+    "pricing": "Plus costs $30 a month ($25 a month billed yearly) with 10,000 credits; Pro is $90 and Ultra is $300 a month. The pricing page lists no free plan, and the API is billed per use in credits.",
+    "requirements": "A web browser and a Luma account. API use needs a key from the Luma developer dashboard.",
+    "maker": "Luma AI",
+    "highlights": [
+      "Ray3.2 video: up to 16 keyframes per clip, 20-second clips at 1080p",
+      "Native HDR generation with 16-bit EXR export for grading",
+      "Uni-1.1 image model: text-to-image and editing through one endpoint",
+      "Luma Skills save a creative workflow once and rerun it",
+      "API, embeddable agent and MCP connector for Claude and ChatGPT",
+      "Pricing page lists no free plan; Plus is the entry tier"
+    ],
+    "useCases": [
+      "Producing ad variations and product shots that stay on brand",
+      "Building storyboards and mockups for a campaign",
+      "Directing video shots with keyframes, camera paths and reframing",
+      "Adding image and video generation to an app through the API"
+    ],
+    "gettingStarted": [
+      "Open the Luma web app from the site and create an account.",
+      "Choose a plan, since generation is paid for with monthly credits.",
+      "Describe the asset you need to the agent and attach style or character references.",
+      "Refine the result with Ray3.2 controls such as keyframes or Reframe.",
+      "For code access, create an API key in the developer dashboard and test a request in the playground."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "limitations": [
+      "No free plan is listed on the pricing page.",
+      "Team and Enterprise prices are available only through sales.",
+      "The API page prices generations in credits without stating the dollar value of a credit."
+    ],
+    "links": {
+      "website": "https://lumalabs.ai",
+      "pricing": "https://lumalabs.ai/pricing",
+      "docs": "https://docs.agents.lumalabs.ai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://pika.art": {
+    "summary": "Pika is a web and iOS creative suite for video, images and audio. It runs its own models, Pika 2.5, the open-weight Pika H3 Flex and Pika Audio, next to third-party models such as Seedance 2.5, Kling 4.0, Veo 3.1 and Wan 3.0, all paid for from one credit balance. Around the models sit task tools: Pikaffects, keyframe video with Pikaframes, lip sync with Pikaformance, talking-head video, captions, music and sound effects. A separate prepaid API and an MCP server let code and AI assistants call the same models.",
+    "pricing": "The Free plan costs $0, has no watermark and can be topped up with credit packs. Starter costs $10 a month ($8 a month billed annually) for 600 credits and a commercial license; Creator is $35 and Fancy starts at $95 a month.",
+    "requirements": "A web browser or iPhone and a Pika account. The API needs an API key and a prepaid balance.",
+    "maker": "Pika",
+    "highlights": [
+      "Own models: Pika 2.5, Pika H3 Flex (open weights) and Pika Audio",
+      "Hosts Seedance 2.5, Kling 4.0, Veo 3.1, Wan 3.0 and MiniMax H3",
+      "H3 Flex: 3 to 15 second clips at 24 fps with stereo audio",
+      "Free plan exports without a watermark",
+      "MCP server with setup guides for Claude, Claude Code, Codex and ChatGPT",
+      "Pika API Club: prepaid access to 100+ models with one key"
+    ],
+    "useCases": [
+      "Turning a photo or prompt into a short video clip",
+      "Making a photo talk or sing with lip sync",
+      "Comparing several video models on one credit balance",
+      "Generating clips from an AI assistant through the MCP server"
+    ],
+    "gettingStarted": [
+      "Create a Pika account on the web or in the iPhone app.",
+      "Pick a model or a tool such as Pikaffects or Pikaframes.",
+      "Upload a photo or write a prompt, then generate and review the clip.",
+      "Buy a plan or a credit pack when you need more generations.",
+      "To use it from an assistant, follow the MCP setup page for your client."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Codex",
+      "ChatGPT",
+      "ComfyUI"
+    ],
+    "limitations": [
+      "The site lists an iPhone app but no Android app.",
+      "The API has no free tier for generation.",
+      "The open H3 Flex weights generate at 480p and 768p only; upscaling to 1080p and above is hosted by Pika."
+    ],
+    "links": {
+      "website": "https://pika.art",
+      "pricing": "https://pika.art/pricing",
+      "docs": "https://dev.pika.art"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5": {
+    "summary": "Seedance 2.5 is a video model from ByteDance Seed that generates picture and sound together. Announced on 31 July 2026, it doubles the single-pass length of Seedance 2.0 to 30 seconds and accepts up to 30 images, 10 video clips and 10 audio clips as references in one request. It also edits existing footage, with timestamp-level changes, green-screen background swaps and camera-perspective changes. You use it inside ByteDance apps such as Jimeng AI and Doubao instead of downloading it, and suites such as CapCut and Pika host it too.",
+    "pricing": "ByteDance's announcement gives no prices. Cost depends on the app or API provider you use it through.",
+    "requirements": "An account on a hosting app such as Jimeng AI or Doubao. Nothing runs locally.",
+    "maker": "ByteDance Seed",
+    "highlights": [
+      "Up to 30 seconds of audio and video per generation",
+      "References per pass: up to 30 images, 10 videos and 10 audio clips",
+      "Clay-render (untextured 3D) references steer composition and camera",
+      "Green-screen, camera-perspective and reference-based editing",
+      "Clips can be extended in further rounds for longer videos",
+      "In Jimeng AI and Doubao Pro; also hosted by CapCut and Pika"
+    ],
+    "useCases": [
+      "Generating a multi-shot scene with dialogue and sound in one pass",
+      "Keeping characters and products consistent from reference images",
+      "Replacing a background or changing the camera angle in existing footage",
+      "Creating synthetic video for training and simulation"
+    ],
+    "gettingStarted": [
+      "Pick an app that hosts the model, such as Jimeng AI or Doubao Pro, and sign in.",
+      "Open Video Generation and select Seedance 2.5 as the model.",
+      "Write a prompt and attach reference images, clips or audio.",
+      "Generate, then extend the clip or make timestamp-level edits to refine it."
+    ],
+    "worksWith": [
+      "Jimeng AI",
+      "Doubao",
+      "BytePlus ModelArk",
+      "CapCut",
+      "Pika"
+    ],
+    "limitations": [
+      "The launch post said API access through BytePlus ModelArk was coming soon and gave no price.",
+      "ByteDance says complex motion physics and scenes with several interacting subjects can still be unstable.",
+      "The announcement does not state the output resolution."
+    ],
+    "links": {
+      "website": "https://seed.bytedance.com/en/seedance2_5"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://hailuoai.video": {
+    "summary": "Hailuo AI is the web platform from MiniMax for generating video and images. It runs the MiniMax H3 family: H3 for text-to-video, image-to-video and reference-guided video through an Omni Reference input, and H3 Image for animation and game art with native 4K output. A Hailuo Agent, a tools section and ready-made templates for effects such as dance, skydive or pet videos sit next to manual generation. The site also links to MiniMax's separate audio and design products, so one account family covers several media types.",
+    "requirements": "A web browser and a Hailuo AI account.",
+    "maker": "MiniMax",
+    "highlights": [
+      "Runs the MiniMax H3 video model and H3 Image",
+      "Omni Reference input for reference-guided video",
+      "H3 Image: native 4K output, aimed at animation and game art",
+      "Hailuo Agent plus photo-to-video template effects",
+      "Browser-based, with a subscription for more usage"
+    ],
+    "useCases": [
+      "Generating short video clips from text or a still image",
+      "Creating animation and game art images at 4K",
+      "Applying ready-made effects templates to personal photos",
+      "Producing ad, pet or meme clips from templates"
+    ],
+    "gettingStarted": [
+      "Open the site and sign in.",
+      "Choose Create Video or Create Image, or start from a template.",
+      "Write a prompt and add a reference image if you want the result to follow it.",
+      "Generate, then find the result under your assets."
+    ],
+    "limitations": [
+      "The Hailuo site itself mentions no API or developer documentation."
+    ],
+    "links": {
+      "website": "https://hailuoai.video"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Wan-Video/Wan2.2": {
+    "summary": "Wan 2.2 is an open video generation model family from Alibaba's Wan team. The 14B text-to-video and image-to-video models use a mixture-of-experts design, with separate experts for different denoising stages, and output 480p or 720p. A smaller 5B model takes both text and image input and produces 720p at 24 fps on a 24 GB card such as an RTX 4090. The family also includes a speech-to-video model and Animate, which animates or replaces a character. Code and weights are Apache-2.0, unlike hosted-only video services.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "An NVIDIA GPU: 24 GB VRAM for TI2V-5B with offloading, about 80 GB for single-GPU runs of the 14B models. Python with PyTorch 2.4.0 or later.",
+    "maker": "Alibaba (Wan team)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Five models: T2V-A14B, I2V-A14B, TI2V-5B, S2V-14B and Animate-14B",
+      "TI2V-5B: 720p at 24 fps on a 24 GB GPU such as an RTX 4090",
+      "14B models call for an 80 GB GPU in single-GPU runs",
+      "Official ComfyUI and Diffusers integrations",
+      "Multi-GPU inference with FSDP and DeepSpeed Ulysses",
+      "Apache-2.0 license"
+    ],
+    "useCases": [
+      "Generating video locally from text or a still image",
+      "Driving a talking or singing character from an audio track",
+      "Animating or replacing a character in a clip",
+      "Building custom video workflows in ComfyUI"
+    ],
+    "gettingStarted": [
+      "Clone the repository from GitHub and install its requirements with PyTorch 2.4.0 or later.",
+      "Download the weights for the model you want from Hugging Face or ModelScope.",
+      "Run the generation script with a text prompt, starting with TI2V-5B if you have a 24 GB card.",
+      "Alternatively, load the model through the ComfyUI or Diffusers integration."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Diffusers",
+      "LightX2V",
+      "DiffSynth-Studio",
+      "FastVideo",
+      "CosyVoice"
+    ],
+    "limitations": [
+      "The 14B models need datacenter-class memory unless you use offloading or a community-optimised build.",
+      "The README's news stops in November 2025, and later Wan versions such as Wan 3.0 are not part of this repository."
+    ],
+    "links": {
+      "github": "https://github.com/Wan-Video/Wan2.2",
+      "website": "https://wan.video",
+      "huggingface": "https://huggingface.co/Wan-AI/",
+      "paper": "https://arxiv.org/abs/2503.20314"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Lightricks/LTX-2": {
+    "summary": "LTX-2 is Lightricks' open foundation model that generates video and matching audio in one pass. This repository holds the inference pipelines, which now default to the LTX-2.5 weights and keep LTX-2.3 as a legacy option, plus a trainer for LoRA, IC-LoRA and full fine-tuning. Pipelines range from a fast distilled mode to a slower production path that reaches UHD 4K, and also cover audio-to-video, retakes of a time region, HDR conversion and dubbing. The code is Apache-2.0, while the weights use a community license that is free below $10M in annual revenue.",
+    "pricing": "The code is free under Apache-2.0. The LTX-2.5 weights are free for commercial use below $10M in annual revenue; larger companies need a paid Commercial Use Agreement.",
+    "requirements": "A CUDA GPU and about 66 GiB of disk for the model files; the model card lists Python 3.12 or later and PyTorch 2.7. FP8 quantisation and CPU offload are the suggested options for limited VRAM.",
+    "maker": "Lightricks",
+    "license": "Apache-2.0 (code); LTX-2.x Community License (LTX-2.5 weights)",
+    "highlights": [
+      "LTX-2.5 is the recommended model; LTX-2.3 still runs as legacy",
+      "Pipelines for text/image-to-video, audio-to-video, retake, HDR and dubbing",
+      "Production pipeline outputs up to UHD 4K (3840x2176)",
+      "Model downloads take roughly 66 GiB of disk",
+      "ltx-trainer covers LoRA, IC-LoRA and full fine-tuning",
+      "Weights free under $10M annual revenue; paid agreement above"
+    ],
+    "useCases": [
+      "Generating video with synchronised audio on your own GPU",
+      "Training a LoRA for a specific style, subject or control signal",
+      "Regenerating one time region of an existing clip",
+      "Converting SDR video to HDR for grading"
+    ],
+    "gettingStarted": [
+      "Clone the repository and install its dependencies with the uv package manager, as the README describes.",
+      "Log in to Hugging Face with a read token and accept the model terms.",
+      "Download the LTX-2.5 model files, which need about 66 GiB of disk.",
+      "Run the distilled pipeline with a text prompt for a first clip.",
+      "Move to the production pipeline or the trainer once the basic run works."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Diffusers",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "No minimum VRAM figure is published; low-memory use relies on FP8 quantisation and offloading.",
+      "The weights are gated on Hugging Face and carry a separate license from the Apache-2.0 code.",
+      "Some attention speed-ups only apply to specific NVIDIA datacenter GPUs."
+    ],
+    "links": {
+      "github": "https://github.com/Lightricks/LTX-2",
+      "website": "https://ltx.io",
+      "huggingface": "https://huggingface.co/Lightricks/LTX-2.5",
+      "paper": "https://arxiv.org/abs/2601.03233",
+      "demo": "https://console.ltx.io/playground"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5": {
+    "summary": "HunyuanVideo-1.5 is a text-to-video and image-to-video model from Tencent Hunyuan. At 8.3 billion parameters it is light enough for consumer GPUs: with model offloading it runs in 14 GB of GPU memory. Base models generate at 480p and 720p, and a few-step super-resolution network upscales the result to 1080p. Step-distilled and CFG-distilled variants cut generation time, and training code with a LoRA script is included. The weights use Tencent's own community license, which does not apply in the EU, the UK or South Korea.",
+    "pricing": "Free to download and use under the Tencent Hunyuan Community License Agreement, outside the excluded territories.",
+    "requirements": "Linux, Python 3.10 or later and an NVIDIA GPU with CUDA. At least 14 GB of GPU memory with model offloading enabled.",
+    "maker": "Tencent Hunyuan",
+    "license": "Tencent Hunyuan Community License Agreement",
+    "highlights": [
+      "8.3B parameters; minimum 14 GB GPU memory with offloading",
+      "480p and 720p base models plus super-resolution to 1080p",
+      "Step-distilled 480p image-to-video model runs in 8 or 12 steps",
+      "Official Diffusers and ComfyUI support",
+      "Training code and a LoRA tuning script are included",
+      "License excludes the EU, UK and South Korea"
+    ],
+    "useCases": [
+      "Generating short clips from text on a consumer NVIDIA card",
+      "Animating a still image into video",
+      "Fine-tuning a LoRA for a style or subject",
+      "Running video generation inside ComfyUI workflows"
+    ],
+    "gettingStarted": [
+      "Clone the repository on a Linux machine with an NVIDIA GPU and Python 3.10 or later.",
+      "Install the listed requirements and, optionally, the attention libraries the README names.",
+      "Download the model checkpoints by following the checkpoints guide.",
+      "Run the generation script with a text prompt or an input image, keeping offloading on if VRAM is tight.",
+      "Alternatively, use the Diffusers pipeline or the ComfyUI integration."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "LightX2V",
+      "Wan2GP"
+    ],
+    "limitations": [
+      "The license does not apply in the European Union, the United Kingdom or South Korea.",
+      "Services with more than 100 million monthly active users must request a separate license from Tencent.",
+      "The license forbids using the model or its outputs to improve other AI models."
+    ],
+    "links": {
+      "github": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+      "website": "https://hunyuan.tencent.com/video/zh?tabIndex=0",
+      "huggingface": "https://huggingface.co/tencent/HunyuanVideo-1.5",
+      "paper": "https://arxiv.org/pdf/2511.18870"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.heygen.com": {
+    "summary": "HeyGen is an AI video platform for presenter-style videos made with avatars, cloned voices and translation instead of a camera. Its Avatar 6 model keeps one consistent identity across videos, a Video Agent builds an edited video from a text prompt, and the translator dubs footage with lip sync into 175+ languages and dialects. It also turns text, images, audio, slides and PDFs into video. Developer APIs, a command-line tool and an MCP server expose generation, translation and lip sync to code and AI assistants.",
+    "pricing": "The Free plan gives 3 watermarked videos a month of up to 1 minute each. Creator costs $29 a month with 600 credits and 1080p export; Pro starts at $49 and Business at $149 a month plus $20 per seat.",
+    "requirements": "A web browser and a HeyGen account. API and MCP use need an API key.",
+    "maker": "HeyGen",
+    "highlights": [
+      "Own models: Avatar 6, Video 1 and Voice 1",
+      "Translation with lip sync in 175+ languages and dialects",
+      "Free plan: 3 watermarked videos a month, up to 1 minute each",
+      "Text, image, audio and PPT/PDF to video",
+      "APIs for Video Agent, generation, translation and lip sync",
+      "MCP server for Claude, Cursor and other MCP clients"
+    ],
+    "useCases": [
+      "Making training and explainer videos with an avatar presenter",
+      "Dubbing an existing video into other languages with lip sync",
+      "Turning a slide deck or PDF into a narrated video",
+      "Generating personalised videos at volume through the API"
+    ],
+    "gettingStarted": [
+      "Sign up for the free plan, which needs no credit card.",
+      "Pick a ready-made presenter or create a custom video avatar.",
+      "Write or paste a script in AI Studio, or describe the video to Video Agent.",
+      "Generate the video and download it or translate it into other languages.",
+      "For automation, create an API key and follow the quick start in the developer docs."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "Free videos carry a watermark and are capped at 1 minute.",
+      "The Business plan adds a per-seat fee on top of its base price.",
+      "API prices are shown in the developer app, not on the main pricing page."
+    ],
+    "links": {
+      "website": "https://www.heygen.com",
+      "pricing": "https://www.heygen.com/pricing",
+      "docs": "https://developers.heygen.com/docs/quick-start"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.synthesia.io": {
+    "summary": "Synthesia is a business video platform that turns documents, slide decks, links or prompts into videos presented by AI avatars. Companies use it mainly for training and internal communications in 140+ languages, with one-click translation and AI dubbing that keeps the original speaker's voice. Its Sessions products add real-time avatars for roleplay practice and survey interviews. Compared with creator-focused avatar tools, it leans toward enterprise needs: approval workflows, brand kits, SCORM export, SSO and a set of security certifications. APIs cover video creation, dubbing and interactive avatars.",
+    "pricing": "The free Basic plan includes 500 credits a month, about 10 minutes of video, with a watermark. Starter costs $19 a month ($14 a month billed yearly) and Pro costs $89 a month ($59 billed yearly); Team and Enterprise sit above.",
+    "requirements": "A web browser and a Synthesia account. Personal avatars and voice clones require a live, on-camera consent recording.",
+    "maker": "Synthesia",
+    "highlights": [
+      "Videos in 140+ languages with one-click translation",
+      "AI dubbing keeps the speaker's voice, with optional lip sync",
+      "Free Basic plan: 500 credits a month, about 10 minutes of video",
+      "Roleplay and Survey Sessions with real-time avatars",
+      "SOC 2 Type II, ISO 27001, ISO 27701 and ISO 42001 certified",
+      "Connectors for creating videos from ChatGPT and Claude via MCP"
+    ],
+    "useCases": [
+      "Producing training and onboarding videos without filming",
+      "Translating and dubbing existing videos for other markets",
+      "Running practice conversations with an avatar that gives feedback",
+      "Generating videos from templates through the API"
+    ],
+    "gettingStarted": [
+      "Sign up for the free Basic plan, which needs no credit card.",
+      "Start a video from a document, slide deck, link or prompt.",
+      "Choose a stock avatar and edit the script and scenes.",
+      "Generate the video, then share it by link, embed it or export it as SCORM.",
+      "Use 1-Click Translation to produce other language versions."
+    ],
+    "worksWith": [
+      "ChatGPT",
+      "Claude",
+      "Claude Code",
+      "Cursor",
+      "Zapier",
+      "LiveKit"
+    ],
+    "limitations": [
+      "Videos on the free plan carry a Synthesia watermark.",
+      "The free plan offers 9 avatars, against 125 or more on paid plans.",
+      "API availability differs by plan and by API."
+    ],
+    "links": {
+      "website": "https://www.synthesia.io",
+      "pricing": "https://www.synthesia.io/pricing",
+      "docs": "https://developers.synthesia.io/docs/introduction"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/KlingAIResearch/LivePortrait": {
+    "summary": "LivePortrait is an open-source portrait animation model from Kuaishou's Kling AI research team. It takes a still portrait or a source video and transfers head motion and expression from a driving video, a driving image or a saved motion template, with stitching and retargeting controls for eyes, lips and face regions. A separate Animals mode handles cats and dogs. It runs locally through scripts or a Gradio interface, and a one-click Windows installer is available. The code is MIT, but the bundled InsightFace detection models are for non-commercial research only.",
+    "pricing": "Free and open source under the MIT license; the bundled InsightFace models are limited to non-commercial research.",
+    "requirements": "Windows or Linux with an NVIDIA GPU for full support; Apple Silicon Macs run Humans mode only. Needs Git, conda, FFmpeg and Python 3.10.",
+    "maker": "Kuaishou Technology (Kling AI Research)",
+    "license": "MIT",
+    "highlights": [
+      "Humans mode plus an Animals mode for cats and dogs",
+      "Driven by video, image or reusable motion template files",
+      "Source can be a still image or a video (video-to-video editing)",
+      "One-click Windows installer and a Gradio interface",
+      "Apple Silicon runs Humans mode only, at reduced speed",
+      "MIT code; bundled InsightFace models are non-commercial"
+    ],
+    "useCases": [
+      "Animating a still portrait with a recorded facial performance",
+      "Retargeting expressions onto an existing video",
+      "Adjusting eye and lip movement on a portrait",
+      "Animating photos of cats and dogs"
+    ],
+    "gettingStarted": [
+      "On Windows, download the one-click installer package and unpack it.",
+      "On Linux or macOS, clone the repository, create a Python 3.10 conda environment and install the requirements with FFmpeg present.",
+      "Download the pretrained weights from Hugging Face.",
+      "Start the Gradio app, upload a source portrait and a driving video, and generate.",
+      "For Animals mode, build the X-Pose operator first on a Linux or Windows machine with an NVIDIA GPU."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "FaceFusion",
+      "Gradio",
+      "Replicate",
+      "FAL"
+    ],
+    "limitations": [
+      "For commercial use you must remove and replace the InsightFace detection models.",
+      "Animals mode is only tested on Linux and Windows with an NVIDIA GPU.",
+      "The README warns of unknown issues on newer CUDA versions and suggests CUDA 11.8."
+    ],
+    "links": {
+      "github": "https://github.com/KlingAIResearch/LivePortrait",
+      "website": "https://liveportrait.github.io",
+      "paper": "https://arxiv.org/pdf/2407.03168",
+      "demo": "https://huggingface.co/spaces/KlingTeam/LivePortrait"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/MeiGen-AI/InfiniteTalk": {
+    "summary": "InfiniteTalk is an open audio-driven video model from MeiGen-AI for dubbing existing footage or animating a single image. Given a video and a new audio track, it re-syncs the lips and also adjusts head movement, body posture and facial expression to match, and a streaming mode produces videos of unlimited length. It builds on the Wan2.1 14B image-to-video model and outputs 480p or 720p. Compared with mouth-only lip-sync tools, it regenerates the whole performance, which makes it heavier to run.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "An NVIDIA GPU with CUDA, Python 3.10, PyTorch 2.4.1 and FFmpeg. The README gives no VRAM figure but offers a low-VRAM flag and an FP8 quantised model.",
+    "maker": "MeiGen-AI",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Video-to-video dubbing and image-to-video from one audio track",
+      "Streaming mode for long videos; clip mode for short chunks",
+      "480p and 720p output, built on Wan2.1-I2V-14B",
+      "Separate checkpoint for multi-person animation",
+      "Speed-ups: lightx2v (4 steps), FusionX (8 steps) and TeaCache",
+      "Gradio demo and a ComfyUI branch"
+    ],
+    "useCases": [
+      "Dubbing a video into another language with matching body motion",
+      "Turning a portrait and a voice track into a talking video",
+      "Generating long talking-head or singing clips",
+      "Animating several speakers in one scene"
+    ],
+    "gettingStarted": [
+      "Clone the repository and create a Python 3.10 conda environment with the PyTorch and xformers versions the README lists.",
+      "Install the requirements and FFmpeg.",
+      "Download the Wan2.1 base model, the wav2vec2 audio encoder and the InfiniteTalk weights from Hugging Face.",
+      "Run the generation script or the Gradio app with an input image or video and an audio file.",
+      "Add an acceleration LoRA or the low-VRAM option if generation is too slow or runs out of memory."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Wan2GP",
+      "Gradio",
+      "Wan2.1"
+    ],
+    "limitations": [
+      "In image-to-video mode, colour shift becomes noticeable after about one minute.",
+      "Video-to-video follows the original camera movement only approximately.",
+      "The team's newer avatar work is released separately as LongCat-Video-Avatar."
+    ],
+    "links": {
+      "github": "https://github.com/MeiGen-AI/InfiniteTalk",
+      "website": "https://meigen-ai.github.io/InfiniteTalk/",
+      "huggingface": "https://huggingface.co/MeiGen-AI/InfiniteTalk",
+      "paper": "https://arxiv.org/abs/2508.14033"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.descript.com": {
+    "summary": "Descript is a video and audio editor built around the transcript. It transcribes a recording automatically, and deleting or rearranging the text cuts the footage to match, so editing feels closer to working in a document than on a timeline. Podcasters and video teams pair this with Underlord, an AI assistant that turns a raw recording into a tight cut, plus Studio Sound noise removal, AI voices, eye-contact correction, captions and translation. It also records screens and remote guests. An API and an MCP server allow editing from code or an AI assistant.",
+    "pricing": "The Free plan includes 1 media hour a month, 100 one-time AI credits and 720p watermarked export. Hobbyist costs $24 a month ($16 a month billed annually); Creator is $35 and Business is $65 a month.",
+    "requirements": "macOS 14 (Sonoma) or Windows 11 or newer for the desktop app, and a Descript account.",
+    "maker": "Descript",
+    "highlights": [
+      "Edit video and audio by editing the transcript",
+      "Underlord AI assistant produces a first cut from raw footage",
+      "Studio Sound removes background noise in one click",
+      "Screen recording and remote recording with Rooms",
+      "Desktop app for macOS 14 and Windows 11, plus a web app",
+      "API and Video Editing MCP for assistants and scripts"
+    ],
+    "useCases": [
+      "Editing podcasts and interviews by cutting text",
+      "Removing filler words and retakes from talking-head video",
+      "Turning long recordings into captioned social clips",
+      "Translating a video into other languages"
+    ],
+    "gettingStarted": [
+      "Create a free account, which needs no credit card.",
+      "Download the desktop app for Mac or Windows, or open the web app.",
+      "Record or import a file and wait for the transcript.",
+      "Delete or move text to edit, then ask Underlord to tighten the cut.",
+      "Export the result or publish it as a web link."
+    ],
+    "limitations": [
+      "Free exports are capped at 720p and carry a watermark.",
+      "The Free plan's 100 AI credits are a one-time grant, not monthly.",
+      "Creator and Business are priced per person."
+    ],
+    "links": {
+      "website": "https://www.descript.com",
+      "pricing": "https://www.descript.com/pricing",
+      "docs": "https://help.descript.com/",
+      "download": "https://www.descript.com/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.capcut.com": {
+    "summary": "CapCut is ByteDance's video and photo editor for the web, desktop, tablet and phone. Next to timeline editing it offers auto captions with translation, one-click background removal, a large template library and text to speech in 40+ languages. Its AI generators host video models such as Seedance 2.5, Veo 3.1 and Sora 2 and image models such as Seedream 5.5 and GPT Image 2. EditPilot, its assistant, turns a written description of the video and mood into timeline edits: arranging clips, setting the pace and adding captions.",
+    "pricing": "The Free plan covers templates and basic editing tools. Pro and Ultra subscriptions add monthly AI credits (1,200 on Pro) and 1 TB of storage; prices vary by region and are confirmed after sign-in.",
+    "requirements": "A browser, or the CapCut desktop or mobile app, and a CapCut account.",
+    "maker": "ByteDance",
+    "highlights": [
+      "Web, desktop, tablet (CapCut Pad) and mobile apps",
+      "Auto captions that can be translated and styled",
+      "Video models include Seedance 2.5, Veo 3.1 and Sora 2",
+      "Image models include Seedream 5.5, GPT Image 2 and Nano Banana Pro",
+      "EditPilot turns written direction into timeline edits",
+      "Text to speech in 40+ languages"
+    ],
+    "useCases": [
+      "Editing short-form videos for social platforms",
+      "Adding translated captions to a video automatically",
+      "Generating clips or images with hosted AI models inside the editor",
+      "Starting from a template for a quick promo or trend video"
+    ],
+    "gettingStarted": [
+      "Open CapCut Online in a browser, or download the desktop or mobile app.",
+      "Sign in and start a new project or pick a template.",
+      "Import your clips and arrange them on the timeline, or describe the edit to EditPilot.",
+      "Add auto captions, voiceover or AI-generated footage as needed.",
+      "Export the finished video."
+    ],
+    "worksWith": [
+      "ChatGPT",
+      "Seedance 2.5",
+      "Veo 3.1",
+      "Sora 2",
+      "Seedream 5.5",
+      "GPT Image 2"
+    ],
+    "limitations": [
+      "The pricing page says displayed prices are for reference and the final price appears only after sign-in.",
+      "AI generation draws on monthly credits, and model costs differ.",
+      "The public pricing page does not spell out the free plan's export or watermark terms."
+    ],
+    "links": {
+      "website": "https://www.capcut.com",
+      "pricing": "https://www.capcut.com/pricing",
+      "docs": "https://www.capcut.com/help",
+      "download": "https://www.capcut.com/download-guidance"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://captions.ai": {
+    "summary": "Captions is an AI video editor for talking-to-camera content on a phone or in a browser. Its AI Edit applies a chosen style to a whole video at once: it cuts scenes, trims pauses and filler words and overlays B-roll, then adds styled captions and subtitles translated into 100+ languages. It can also generate avatars or a digital twin of the user, correct eye contact and remove background noise. The company behind it, NOCAP, Inc., now presents itself as Mirage, and its Mirage Studio product has been merged into Captions.",
+    "pricing": "The Free plan has basic tools such as trimming and transitions, one caption template and no AI credits. Max costs $29.99 a month with 500 credits; Frontier plans start at $69.99 a month.",
+    "requirements": "An iPhone, an Android phone or a web browser, and a Captions account.",
+    "maker": "Mirage (NOCAP, Inc., doing business as Captions)",
+    "highlights": [
+      "AI Edit cuts scenes and adds B-roll across a whole video",
+      "Subtitles translated into 100+ languages",
+      "100+ caption styles on paid plans",
+      "AI avatars and a digital twin of the user",
+      "Eye-contact correction and background noise removal",
+      "iOS, Android and web"
+    ],
+    "useCases": [
+      "Polishing talking-head videos for social media",
+      "Adding styled or translated captions to a clip",
+      "Creating avatar videos without filming each time",
+      "Removing pauses and filler words from a recording"
+    ],
+    "gettingStarted": [
+      "Sign up on the web or install the app from the App Store or Google Play.",
+      "Record or upload a talking video.",
+      "Choose an AI Edit style and let it cut the video and add captions.",
+      "Adjust captions, B-roll or music, or type an edit request in the chat prompt.",
+      "Export the video."
+    ],
+    "limitations": [
+      "The Free plan includes no AI usage credits.",
+      "Listed prices are for iOS plans in US dollars and may differ elsewhere.",
+      "Legal and company pages now sit under the Mirage name, which can confuse the branding."
+    ],
+    "links": {
+      "website": "https://captions.ai",
+      "pricing": "https://captions.ai/pricing",
+      "docs": "https://captions.ai/help"
+    },
+    "checked": "2026-12-10"
+  }
+}

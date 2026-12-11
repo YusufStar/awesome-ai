@@ -1,0 +1,46 @@
+name: Setup commands
+
+# Setup commands on the list are run by people and by AI agents, so they get their own gate:
+# every command is linted, and only maintainers may change the approval file
+# (data/commands.json). See scripts/commands.mjs and MAINTAINING.md.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  commands:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Only maintainers change the approval file
+        if: github.event_name == 'pull_request'
+        env:
+          ASSOCIATION: ${{ github.event.pull_request.author_association }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          case "$ASSOCIATION" in OWNER|MEMBER|COLLABORATOR) exit 0 ;; esac
+          changed=$(git diff --name-only "$BASE"...HEAD -- data/commands.json scripts .github site/functions)
+          if [ -n "$changed" ]; then
+            echo "::error::This pull request changes files only maintainers may change:"
+            echo "$changed"
+            echo "To propose a setup command, add it under the entry in README.md and link the official docs it comes from. A maintainer checks it and approves it."
+            exit 1
+          fi
+
+      - name: Linter tests
+        run: node --test scripts/commands.test.mjs
+
+      - name: Lint setup commands and detail text
+        run: node scripts/commands.mjs check

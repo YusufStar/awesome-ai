@@ -1,0 +1,1539 @@
+{
+  "https://www.midjourney.com": {
+    "summary": "Midjourney is a paid image generation service from the independent lab Midjourney, Inc., used through its website and Discord. A text prompt returns a set of images that you can vary, upscale or edit, and stills can be animated into short video clips. It is known for a stylised, painterly look and for style and personalisation controls. The main model line is V8, with separate Niji models tuned for anime and illustration. There is no free tier: access needs one of four subscription plans.",
+    "requirements": "A paid Midjourney subscription. It runs in the browser or in Discord, so there is nothing to install.",
+    "maker": "Midjourney, Inc.",
+    "highlights": [
+      "V8 model line, with V8.2 as the default model",
+      "Niji models for anime and illustration styles",
+      "Animates still images into short video clips",
+      "Four subscription plans: Basic, Standard, Pro and Mega",
+      "Used on the website or through Discord"
+    ],
+    "useCases": [
+      "Creating concept art and mood boards",
+      "Exploring visual styles for a brand or game",
+      "Producing anime-style illustrations with Niji",
+      "Animating a finished still into a short clip"
+    ],
+    "gettingStarted": [
+      "Create an account on the Midjourney website and pick a subscription plan.",
+      "Type a prompt in the create bar and wait for the first set of images.",
+      "Choose a result to vary, upscale or edit.",
+      "Switch the model version in settings if you want Niji or an older version."
+    ],
+    "limitations": [
+      "Midjourney's site and docs block automated access, so the details here were checked against search results and press reports, not the official pages.",
+      "Niji V8 was reported in late November 2026, but official documentation for it could not be confirmed.",
+      "No free tier is listed."
+    ],
+    "links": {
+      "website": "https://www.midjourney.com"
+    }
+  },
+  "https://openai.com/index/introducing-images-2-6/": {
+    "summary": "ChatGPT Images is OpenAI's image generation and editing feature, built into ChatGPT and Codex and offered to developers as the GPT Image models. Images 2.6, announced on 4 November 2026, renders about 50% faster than the previous version, adds animated GIF output and SVG export, and keeps characters, products and brand details consistent across edits. The API has two models: GPT-Image-2.6 Flare for speed and Sunburst for higher quality and edit precision. Because it sits inside a chat assistant, edits are made by conversation or by marking up the image.",
+    "pricing": "Included in ChatGPT on all tiers; the announcement does not state per-plan limits. In the API both 2.6 models cost $8 per million image input tokens and $30 per million image output tokens, with batch requests at half price.",
+    "requirements": "A ChatGPT account for the apps. The API needs an OpenAI API key and may require API Organization Verification.",
+    "maker": "OpenAI",
+    "highlights": [
+      "Two API models: GPT-Image-2.6 Flare (fast) and Sunburst (quality)",
+      "Flare can return an image in about six seconds at low quality",
+      "Animated GIF output and SVG export",
+      "Markup-guided edits: draw on an overlay to show what to change",
+      "Complexity setting (low, medium, high) with no separate fee",
+      "Available on every ChatGPT tier, on web, desktop and mobile"
+    ],
+    "useCases": [
+      "Generating posters, product imagery and other layouts with text",
+      "Editing a photo while keeping a character or product consistent",
+      "Animating a mascot or product shot into a looping GIF",
+      "Exporting logos and icons as SVG for web or print"
+    ],
+    "gettingStarted": [
+      "Open ChatGPT and describe the image you want.",
+      "Refine the result in the same conversation, or mark the area you want changed.",
+      "Ask for a GIF or an SVG export when you need animation or vector output.",
+      "For the API, create an API key and pick Flare or Sunburst in the image generation guide."
+    ],
+    "worksWith": [
+      "ChatGPT",
+      "Codex",
+      "OpenAI Image API",
+      "OpenAI Responses API",
+      "Figma Weave",
+      "Picsart",
+      "Higgsfield",
+      "OpenArt"
+    ],
+    "limitations": [
+      "Masking is prompt-based, so the model may not follow a mask's exact shape.",
+      "Markup applies to the first input image only and cannot be combined with a mask.",
+      "The pricing page lists token rates only, so the cost of one image depends on size and quality."
+    ],
+    "links": {
+      "website": "https://openai.com/index/introducing-images-2-6/",
+      "docs": "https://developers.openai.com/api/docs/guides/image-generation",
+      "pricing": "https://developers.openai.com/api/docs/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://deepmind.google/models/nano-banana/": {
+    "summary": "Nano Banana is Google DeepMind's family of Gemini image models for generating and editing images by conversation. Nano Banana 3, the flagship, outputs up to 8K and adds transparency, layer decomposition and layered SVG output. Nano Banana 2.1 targets visual design with mask editing and subject consistency, and Nano Banana 2 Lite is the fastest and cheapest. Because the models are built on Gemini, they take uploaded images plus plain-language instructions and apply real-world reasoning. They run in the Gemini app, Google Pics, Google AI Studio and the Gemini API.",
+    "pricing": "The Gemini API lists no free tier for these models. Nano Banana 3 costs $0.0336 per 1K image, $0.0504 at 2K, $0.113 at 4K and $0.3402 at 8K, with batch requests at half price.",
+    "requirements": "A Google account for the Gemini app or AI Studio. API use needs a Gemini API key on a paid tier.",
+    "maker": "Google DeepMind",
+    "highlights": [
+      "Three current models: Nano Banana 3, 2.1 and 2 Lite",
+      "Nano Banana 3 outputs 1K, 2K, 4K and 8K; 2.1 goes up to 4K",
+      "Up to 14 reference images can be mixed into one result",
+      "Nano Banana 3 adds native transparency, layers and layered SVG",
+      "Every generated image carries a SynthID watermark",
+      "Nano Banana 3 reached the Gemini API on 8 December 2026"
+    ],
+    "useCases": [
+      "Editing a photo by describing the change in plain language",
+      "Combining several reference images into one composition",
+      "Producing design assets with transparent backgrounds or layers",
+      "Generating large batches of images cheaply through the API"
+    ],
+    "gettingStarted": [
+      "Open the Gemini app or Google AI Studio and sign in with a Google account.",
+      "Choose a Nano Banana model and describe the image, or upload one to edit.",
+      "Keep the conversation going to refine the result step by step.",
+      "For programmatic use, create a Gemini API key on a paid tier and follow the image generation guide."
+    ],
+    "worksWith": [
+      "Gemini app",
+      "Google AI Studio",
+      "Gemini API",
+      "Google Pics"
+    ],
+    "limitations": [
+      "Nano Banana 2 Lite is not optimised for multiple reference images or multi-turn editing.",
+      "Transparency, layer decomposition and layered SVG are limited to Nano Banana 3.",
+      "Google's docs call Nano Banana 2 the previous generation and point new projects to Nano Banana 3."
+    ],
+    "links": {
+      "website": "https://deepmind.google/models/nano-banana/",
+      "docs": "https://aistudio.google.com/docs/image-generation",
+      "pricing": "https://aistudio.google.com/docs/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://ideogram.ai": {
+    "summary": "Ideogram is an image generation and editing platform from Ideogram, Inc., built around legible text inside images, which makes it a common choice for posters, logos, packaging and ads. Its newest model is Ideogram 4.6, alongside Ideogram Vector for SVG output and tools for precise edits, background and object removal, upscaling and mockups. It also hosts third-party video models such as Seedance and Kling. Unlike most hosted generators, it publishes open weights for some models, though under a non-commercial license. New accounts no longer receive free credits.",
+    "pricing": "Pay-as-you-go credits cost 1 cent each and are bought in amounts from $10. Plus costs $20 a month, or $16 a month billed annually, with 2,400 priority credits and unlimited relaxed-queue use.",
+    "requirements": "A browser or iPhone and an Ideogram account with credits or a subscription. API use needs an API key.",
+    "maker": "Ideogram, Inc.",
+    "highlights": [
+      "Ideogram 4.6 is the newest model; 4.6 Dev ships as open weights",
+      "Ideogram Vector and Image to SVG produce vector output",
+      "Upscaler enlarges images 2x, 4x or 8x",
+      "Web app, iPhone app, API, MCP, CLI and an Illustrator plugin",
+      "Accounts created since 26 November 2026 start with no free credits",
+      "Subscriptions include unlimited use of the relaxed queue"
+    ],
+    "useCases": [
+      "Designing posters, packaging and signage with readable text",
+      "Generating logo concepts and exporting them as SVG",
+      "Resizing and recolouring ad creatives in batches",
+      "Editing a precise region of an existing image"
+    ],
+    "gettingStarted": [
+      "Create an account on the Ideogram website.",
+      "Buy pay-as-you-go credits or choose a subscription, since new accounts have no free credits.",
+      "Enter a prompt that spells out the exact text you want in the image.",
+      "Use Precise Edit, the upscaler or the mockup generator to finish the result."
+    ],
+    "worksWith": [
+      "ChatGPT",
+      "Adobe Illustrator",
+      "Diffusers"
+    ],
+    "limitations": [
+      "New accounts get no free credits, and subscription plans have no free trial.",
+      "The open Ideogram 4 weights use a non-commercial license and are gated on Hugging Face.",
+      "The API documentation covers Ideogram 4.5 and 4.0, not 4.6."
+    ],
+    "links": {
+      "website": "https://ideogram.ai",
+      "pricing": "https://ideogram.ai/pricing",
+      "docs": "https://developer.ideogram.ai/ideogram-api/api-overview",
+      "github": "https://github.com/ideogram-oss/ideogram-4"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.recraft.ai": {
+    "summary": "Recraft is a design-focused image generator that produces editable vector graphics as well as raster images, which most generators cannot do. Designers and marketing teams use Recraft Studio for logos, icons, ads, characters and stock-style images, and can build custom styles from their own reference images without training a model. The current model is Recraft V4.1, with V4.1 Flash V2 as the fast option at about 1.1 seconds per image. The same models are available through an API that also works with the OpenAI Python library.",
+    "pricing": "A Free plan exists, but its images are public, owned by Recraft and not licensed for commercial use. Paid Basic, Pro and Teams plans add ownership, privacy and commercial rights, with 20% off for annual billing. The API costs $0.035 per V4.1 image.",
+    "requirements": "A browser or the iOS or Android app, and a Recraft account. API use needs an API token and a positive API unit balance.",
+    "maker": "Recraft",
+    "highlights": [
+      "Outputs editable SVG vectors as well as raster images",
+      "Recraft V4.1 is the default model; V4.1 Flash V2 is the fast one",
+      "Custom styles from your own images, with no training step",
+      "Vectorizer, mockup generator, upscaler, background remover, eraser",
+      "Web studio, iOS and Android apps, API and MCP",
+      "API: $0.035 per V4.1 image, $0.007 per V4.1 Flash V2 image"
+    ],
+    "useCases": [
+      "Generating logos and icon sets as editable vectors",
+      "Keeping a consistent brand style across many images",
+      "Converting raster artwork to SVG",
+      "Placing designs on product mockups"
+    ],
+    "gettingStarted": [
+      "Open Recraft Studio in a browser and sign up.",
+      "Pick raster or vector output and enter a prompt.",
+      "Upload reference images to create a custom style if you need a consistent look.",
+      "Export the result, or move to a paid plan for private images and commercial rights."
+    ],
+    "worksWith": [
+      "OpenAI Python library"
+    ],
+    "limitations": [
+      "Free-plan images are public, owned by Recraft and cannot be used commercially.",
+      "Subscription credits reset each billing cycle and do not roll over.",
+      "Image links returned by the API are temporary, with files kept for about 24 hours."
+    ],
+    "links": {
+      "website": "https://www.recraft.ai",
+      "pricing": "https://www.recraft.ai/pricing",
+      "docs": "https://www.recraft.ai/docs/api-reference/getting-started"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://firefly.adobe.com": {
+    "summary": "Adobe Firefly is Adobe's creative AI studio for generating and editing images, video and audio from one web and mobile app. It combines Adobe's own Firefly models, such as Firefly Image 5, with more than 30 models from partners including Google, OpenAI, Runway, Kling AI, Luma AI and ElevenLabs. Results can be taken into Photoshop, Illustrator, Premiere, Lightroom and Adobe Express. Adobe states that output from its own Firefly models is safe for commercial use, and files carry Content Credentials that show how they were made.",
+    "pricing": "The Free plan gives a limited number of daily generations. Standard costs US$9.99 a month with 2,000 generative credits, and Pro costs US$19.99 a month with 4,000.",
+    "requirements": "An Adobe account. Runs in a desktop or mobile browser, or in the iOS and Android apps.",
+    "maker": "Adobe",
+    "highlights": [
+      "30+ models in one place, from Adobe and partners",
+      "Firefly Boards: mood boards and storyboards on an infinite canvas",
+      "Audio tools: speech, music, sound effects, translation and dubbing",
+      "Outputs include Content Credentials",
+      "Web app plus native iOS and Android apps",
+      "Standard plan includes 2,000 generative credits a month"
+    ],
+    "useCases": [
+      "Generating images that are cleared for commercial work",
+      "Building mood boards and storyboards with a team",
+      "Creating short video clips and sound effects for an edit",
+      "Comparing several image and video models on one prompt"
+    ],
+    "gettingStarted": [
+      "Open the Firefly web app and sign in with an Adobe account.",
+      "Choose image, video or audio generation and pick a model.",
+      "Enter a prompt and use the free daily generations to test it.",
+      "Send the result to Photoshop, Premiere or Adobe Express to keep editing."
+    ],
+    "worksWith": [
+      "Photoshop",
+      "Illustrator",
+      "Premiere",
+      "Lightroom",
+      "Adobe Express"
+    ],
+    "limitations": [
+      "The Free plan has limited access to partner models and one concurrent generation.",
+      "The commercial-safety statement is made for Adobe's own Firefly models.",
+      "Unlimited-generation offers on Pro and Pro Plus apply for the first year only."
+    ],
+    "links": {
+      "website": "https://firefly.adobe.com",
+      "pricing": "https://www.adobe.com/products/firefly/plans.html"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.krea.ai": {
+    "summary": "Krea is a web-based creative suite for generating, editing and enhancing images and video. It combines its own models, Krea 2 for image generation and Krea 3 for editing, with hosted third-party models such as Nano Banana, Seedance and Kling. It is best known for a realtime canvas that generates as you draw or adjust. An agent, a node editor, an enhancer and upscaler, and LoRA training complete the suite, and an API and MCP server expose the same models to developers and to assistants such as Claude and ChatGPT.",
+    "pricing": "Free gives 100 compute units a day with no commercial license. Basic costs $9 a month with 5,000 units, and Pro costs $35 a month with 20,000.",
+    "requirements": "A browser and a Krea account. API use needs a workspace API token and credits.",
+    "maker": "Krea",
+    "highlights": [
+      "Own models: Krea 2 (Large, Medium, Turbo) and Krea 3 for edits",
+      "Realtime creation on a live canvas",
+      "Enhancer upscales up to 22K on paid plans",
+      "LoRA training, a node editor and Krea Agent",
+      "Plugins for After Effects, Premiere Pro and Blender",
+      "API catalogue lists 135 image, video, 3D and audio models"
+    ],
+    "useCases": [
+      "Sketching ideas on a canvas that renders in real time",
+      "Upscaling and enhancing images or video",
+      "Training a LoRA on your own style or product",
+      "Trying many hosted image and video models under one subscription"
+    ],
+    "gettingStarted": [
+      "Sign up on the Krea website; the Free plan needs no credit card.",
+      "Open the image tool or the realtime canvas and enter a prompt.",
+      "Use the Enhancer to upscale a result you like.",
+      "Upgrade to a paid plan when you need video models, LoRA training or a commercial license."
+    ],
+    "worksWith": [
+      "After Effects",
+      "Premiere Pro",
+      "Blender",
+      "Claude",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "The Free plan excludes most image, video and 3D models, LoRA training and the commercial license.",
+      "Top-up compute units are valid for 90 days.",
+      "The pricing page contradicts itself on what the Free plan includes, so check the FAQ there."
+    ],
+    "links": {
+      "website": "https://www.krea.ai",
+      "pricing": "https://www.krea.ai/pricing",
+      "docs": "https://www.krea.ai/app/api"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://bfl.ai": {
+    "summary": "Black Forest Labs is the lab behind the FLUX family of image and video models. Its hosted FLUX API serves FLUX 3.1 Image and FLUX 3.1 Video, the earlier FLUX 3 and FLUX.2 models, and editing tools such as outpainting, erase and virtual try-on, while FLUX Studio is the web app for the same models. Billing is pay as you go, with no subscriptions or seat fees. Unlike most hosted services, the company also publishes open weights, such as FLUX 3 Image Klein, and sells licenses for self-hosting and fine-tuning.",
+    "pricing": "Pay as you go. FLUX 3.1 Image costs $0.015 to $0.28 per image depending on resolution and tier, and FLUX 3.1 Video costs $0.10 to $0.44 per second.",
+    "requirements": "A BFL account and API key for the API, or a browser for FLUX Studio.",
+    "maker": "Black Forest Labs",
+    "highlights": [
+      "FLUX 3.1 Image: from $0.015 per 1K image on the Fast tier",
+      "FLUX 3.1 Video: from $0.10 per second at HD on the Fast tier",
+      "Video clips are limited to 20 seconds",
+      "Image tools: outpainting, erase, deblur and virtual try-on",
+      "Pay as you go, with no subscriptions or seat fees",
+      "Open weights and self-hosting licenses are available"
+    ],
+    "useCases": [
+      "Adding image generation and editing to a product through an API",
+      "Generating short video clips from text, images or references",
+      "Trying FLUX models in the browser with FLUX Studio",
+      "Licensing weights to fine-tune and self-host"
+    ],
+    "gettingStarted": [
+      "Create an account on the BFL dashboard and generate an API key.",
+      "Follow the quick start in the docs to send a first image request.",
+      "Poll the returned URL until the result is ready, then download it.",
+      "Use FLUX Studio instead if you want to generate in the browser."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Diffusers",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The pricing page lists no free tier or subscription.",
+      "Open-weight models carry BFL's own licenses, and running one in a product needs a commercial license.",
+      "Prices for open-weights licenses are not published; they are bought through sales."
+    ],
+    "links": {
+      "website": "https://bfl.ai",
+      "docs": "https://docs.bfl.ai",
+      "pricing": "https://bfl.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://grok.com/imagine": {
+    "summary": "Grok Imagine is xAI's image and video generator. It is part of the Grok assistant, not a separate product, and is also offered to developers as the Imagine API. The image model generates and edits pictures from text and can combine up to five source images in one edit. The video model makes clips of up to 15 seconds from text, a starting image or reference images, and can extend or edit existing video. Reference-to-video accepts voice references as well as images, which is uncommon among video generators.",
+    "pricing": "Grok plans run from Free with limited usage to Plus at $8, Premium at $30, Super at $100 and Ultra at $200 a month. The Imagine API costs $0.04 per image with the 2.0 image model and $0.08 per second with the 1.5 video model.",
+    "requirements": "A Grok account for the apps. API use needs an xAI API key.",
+    "maker": "xAI",
+    "highlights": [
+      "Image model returns up to 10 images per request",
+      "Edits can combine up to 5 source images",
+      "Video clips of up to 15 seconds from text, an image or references",
+      "Reference-to-video takes up to 14 images and 3 voice references",
+      "Video extension and prompt-based video editing",
+      "API: $0.04 per image and $0.08 per second of video (1.5 model)"
+    ],
+    "useCases": [
+      "Generating images inside a Grok conversation",
+      "Animating a still image into a short clip",
+      "Extending or editing an existing video with a text prompt",
+      "Adding image and video generation to an app through the Imagine API"
+    ],
+    "gettingStarted": [
+      "Open Grok on the web or in the app and go to Imagine.",
+      "Describe the image or video you want, or upload an image to animate.",
+      "Refine the result with follow-up prompts.",
+      "For the API, create an xAI API key and follow the image and video generation guides."
+    ],
+    "worksWith": [
+      "Grok",
+      "xAI API",
+      "Runway API"
+    ],
+    "limitations": [
+      "The consumer Imagine page could not be read on the check date, so in-app limits are not listed here.",
+      "The subscription pricing page does not say how much Imagine usage each plan includes.",
+      "The API guides do not list supported resolutions or aspect ratios."
+    ],
+    "links": {
+      "website": "https://grok.com/imagine",
+      "docs": "https://docs.grok.com/docs/guides/image-generation",
+      "pricing": "https://docs.grok.com/developers/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/black-forest-labs/flux2": {
+    "summary": "This is the official inference code from Black Forest Labs for running the FLUX.2 open-weight image models on your own hardware. It covers FLUX.2 [dev], a 32B flow matching transformer, and the smaller FLUX.2 [klein] 4B and 9B models in distilled and base versions. Every model handles text-to-image plus single- and multi-reference editing. The code is Apache-2.0, but only the klein 4B weights share that license: klein 9B and [dev] use the FLUX Non-Commercial License. BFL has since released the FLUX 3 family, so this is the previous generation.",
+    "pricing": "Free to download. The code and klein 4B weights are Apache-2.0, while klein 9B and [dev] weights are under the FLUX Non-Commercial License.",
+    "requirements": "Python 3.12 and an NVIDIA GPU with CUDA. Klein 4B fits in about 8 GB of VRAM, while [dev] needs an H100-class GPU or an RTX 4090 with a quantized build and a remote text encoder.",
+    "maker": "Black Forest Labs",
+    "license": "Apache-2.0 (code and klein 4B weights); FLUX Non-Commercial License (klein 9B and dev weights)",
+    "highlights": [
+      "[dev] is a 32B model; klein comes in 4B and 9B sizes",
+      "All models do text-to-image and multi-reference editing",
+      "Klein 4B fits in about 8 GB VRAM (RTX 3090/4070 and up)",
+      "[dev] needs an H100-class GPU unless quantized",
+      "Distilled klein models run in 4 steps, base models in 50",
+      "Klein 4B is Apache-2.0; klein 9B and [dev] are non-commercial"
+    ],
+    "useCases": [
+      "Running FLUX.2 image generation locally",
+      "Editing images with one or several reference images",
+      "Fine-tuning or training LoRAs on the klein base models",
+      "Testing a quantized [dev] build on a consumer GPU"
+    ],
+    "gettingStarted": [
+      "Clone the repository and install it into a Python 3.12 virtual environment.",
+      "Accept the license on Hugging Face for any gated weights you plan to use.",
+      "Start the interactive command-line tool and choose a model.",
+      "Enter a prompt, or pass one or more images to edit; weights download on first use."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Klein 9B and [dev] weights cannot be used commercially without a separate license.",
+      "BFL now presents FLUX 3 as its latest family, with FLUX.2 still supported.",
+      "The repository has no tagged releases; its latest news item is from January 2026."
+    ],
+    "links": {
+      "github": "https://github.com/black-forest-labs/flux2",
+      "huggingface": "https://huggingface.co/black-forest-labs/FLUX.2-dev",
+      "website": "https://bfl.ai",
+      "docs": "https://docs.bfl.ai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://bfl.ai/models/flux-3-image-klein": {
+    "summary": "FLUX 3 Image Klein is a 5.6B-parameter open-weight image model from Black Forest Labs, described as a compact version of FLUX 3 Image built for editing. One set of weights handles instruction-based editing, text-to-image and composition from up to ten reference images, with bounding boxes to control layout. It ships as a distilled model for 16-step generation and an undistilled Base model for fine-tuning and LoRA training. The weights are gated under the FLUX Kommunity License, which allows non-commercial use and commercial output generation only by smaller companies.",
+    "pricing": "Weights are free to download under the FLUX Kommunity License. Through the BFL API it costs $0.008 per 768x768 image, $0.009 at 1K and $0.036 at 4K.",
+    "requirements": "A CUDA GPU: the model card measures 25 to 31 GB of peak memory at 1024x1024 depending on precision, and the docs say it fits cards down to an RTX 3090. A Hugging Face account is needed for the gated weights.",
+    "maker": "Black Forest Labs",
+    "license": "FLUX Kommunity License v1.0 (weights); Apache-2.0 (reference code)",
+    "highlights": [
+      "5.6B parameters, output up to 4K",
+      "Distilled: 16 steps. Base: 50 steps at guidance 3.5",
+      "Combines up to 10 reference images",
+      "Bounding boxes on a 0 to 1000 grid guide layout and edits",
+      "Docs say it fits consumer GPUs down to an RTX 3090",
+      "BFL API price: $0.009 per 1K image"
+    ],
+    "useCases": [
+      "Editing images from a written instruction",
+      "Composing a scene from several reference images",
+      "Placing objects precisely with bounding-box prompts",
+      "Training a LoRA on the Base model"
+    ],
+    "gettingStarted": [
+      "Accept the license on the Hugging Face model page to unlock the gated weights.",
+      "Install Diffusers with the setup command on this page.",
+      "Load the distilled model with the modular pipeline shown on the model card and run it at 16 steps.",
+      "Run the prompt upsampler too, which BFL recommends for every prompt.",
+      "Use the ComfyUI weights instead if you prefer a node workflow or have a smaller GPU."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "AI Toolkit",
+      "BFL API",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Commercial output generation is limited to users under US$5M in annual revenue; other commercial use needs a license from BFL.",
+      "The recommended prompt upsampler is a separate 9B model that needs its own GPU memory.",
+      "It is open-weight, not open source: the weights are gated and use BFL's own license."
+    ],
+    "links": {
+      "website": "https://bfl.ai/models/flux-3-image-klein",
+      "docs": "https://docs.bfl.ai/flux_3/flux3_image_klein",
+      "huggingface": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
+      "github": "https://github.com/black-forest-labs/flux-3-image-klein",
+      "pricing": "https://bfl.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/QwenLM/Qwen-Image": {
+    "summary": "Qwen-Image is the open image model family from Alibaba's Qwen team. The original is a 20B MMDiT foundation model known for rendering complex text, especially Chinese, inside images. This repository documents the releases built on it: Qwen-Image-2512 for text-to-image, Qwen-Image-Edit-2511 for instruction-based editing with multiple input images, and Qwen-Image-Layered. The weights are Apache-2.0 and run through Diffusers or ComfyUI, with community projects for acceleration and low-memory inference. Newer Qwen-Image-2.0 and 2.1 models exist, but the README does not offer them under the same open terms.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python with PyTorch and a recent Diffusers build, plus a CUDA GPU for practical speeds. The README states no minimum VRAM for the standard pipelines.",
+    "maker": "Alibaba (Qwen team)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "20B MMDiT image foundation model",
+      "Renders long English and Chinese text inside images",
+      "Qwen-Image-2512: more realistic people and finer textures",
+      "Native ComfyUI support and Diffusers pipelines",
+      "DiffSynth-Studio offloading allows inference within 4 GB VRAM",
+      "Apache-2.0 license"
+    ],
+    "useCases": [
+      "Generating posters and graphics with accurate bilingual text",
+      "Editing images by instruction with Qwen-Image-Edit-2511",
+      "Splitting an image into layers with Qwen-Image-Layered",
+      "Serving image generation from your own GPUs"
+    ],
+    "gettingStarted": [
+      "Install Diffusers with the setup command on this page.",
+      "Pick a model from the README, such as Qwen-Image-2512 for text-to-image.",
+      "Load the matching pipeline from the README example; the weights download from Hugging Face on first run.",
+      "Use ComfyUI instead if you prefer a node workflow."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "DiffSynth-Studio",
+      "vLLM-Omni",
+      "SGLang-Diffusion",
+      "ModelScope",
+      "Qwen Chat"
+    ],
+    "limitations": [
+      "Qwen-Image-2.0 was announced in February 2026 without a weights link in the README.",
+      "Qwen-Image-2.1 is on Hugging Face under the Qwen Research License, not Apache-2.0.",
+      "The 20B model is large, and the README gives no hardware guidance beyond the code examples."
+    ],
+    "links": {
+      "github": "https://github.com/QwenLM/Qwen-Image",
+      "huggingface": "https://huggingface.co/Qwen/Qwen-Image",
+      "paper": "https://arxiv.org/abs/2508.02324"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Tongyi-MAI/Z-Image": {
+    "summary": "Z-Image is a 6B-parameter image generation model family from Alibaba's Tongyi-MAI lab, built on a single-stream diffusion transformer. Z-Image-Turbo, the distilled variant, generates in 8 steps and fits in 16 GB of VRAM, with accurate English and Chinese text. The base Z-Image model, released in January 2026, is undistilled and aimed at fine-tuning and more varied styles. Both are Apache-2.0 and run through Diffusers. Its small size next to 20B and 32B rivals is the main draw. Omni-Base and Edit variants are announced but not yet released.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python with PyTorch and Diffusers and a CUDA GPU; Turbo fits in 16 GB of VRAM. The README says the community stable-diffusion.cpp port runs it on as little as 4 GB.",
+    "maker": "Alibaba (Tongyi-MAI)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "6B parameters across the family",
+      "Turbo: 8 function evaluations, no classifier-free guidance",
+      "Turbo fits within 16 GB VRAM",
+      "Base Z-Image released 27 January 2026, 28 to 50 steps",
+      "English and Chinese text rendering",
+      "Apache-2.0"
+    ],
+    "useCases": [
+      "Generating photorealistic images quickly on a consumer GPU",
+      "Fine-tuning or training LoRAs on the base model",
+      "Rendering bilingual text in posters and graphics",
+      "Serving a small, fast image model in production"
+    ],
+    "gettingStarted": [
+      "Install Diffusers with the setup command on this page.",
+      "Choose Z-Image-Turbo for speed or Z-Image for fine-tuning and style range.",
+      "Load the Z-Image pipeline as shown in the README; weights download from Hugging Face on first run.",
+      "For Turbo, set guidance to 0; for the base model, use guidance of 3 to 5 and 28 to 50 steps."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "stable-diffusion.cpp",
+      "DiffSynth-Studio",
+      "vLLM-Omni",
+      "SGLang-Diffusion",
+      "ModelScope"
+    ],
+    "limitations": [
+      "Z-Image-Omni-Base and Z-Image-Edit are still listed as to be released.",
+      "Turbo trades variety for speed: the project's own table rates its diversity as low."
+    ],
+    "links": {
+      "github": "https://github.com/Tongyi-MAI/Z-Image",
+      "website": "https://tongyi-mai.github.io/Z-Image-blog/",
+      "huggingface": "https://huggingface.co/Tongyi-MAI/Z-Image",
+      "paper": "https://arxiv.org/abs/2511.22699"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0": {
+    "summary": "HunyuanImage-3.0 is Tencent's open multimodal image model. Instead of the usual diffusion transformer it uses a unified autoregressive framework, with 80 billion parameters spread across 64 experts and 13 billion active per token. The base checkpoint does text-to-image. The Instruct checkpoints, released in January 2026, add reasoning-based prompt rewriting, image editing and fusion of up to three reference images, and a distilled version samples in 8 steps. It is far heavier than other open image models: the base model alone needs at least three 80 GB GPUs.",
+    "pricing": "Free to download under the Tencent Hunyuan Community License, which is royalty-free inside its permitted territory.",
+    "requirements": "Python 3.12, CUDA 12.8 and PyTorch 2.8, with at least three 80 GB GPUs for the base model and eight for the Instruct checkpoints.",
+    "maker": "Tencent Hunyuan",
+    "license": "Tencent Hunyuan Community License Agreement",
+    "highlights": [
+      "80B parameters in total, 13B active per token",
+      "Base model needs at least 3 x 80 GB VRAM",
+      "Instruct checkpoints need at least 8 x 80 GB VRAM",
+      "Instruct-Distil samples in 8 steps",
+      "Instruct models fuse up to 3 reference images",
+      "License does not apply in the EU, UK or South Korea"
+    ],
+    "useCases": [
+      "Researching autoregressive image generation at scale",
+      "Generating images from long, complex prompts with built-in rewriting",
+      "Editing images by instruction on multi-GPU servers"
+    ],
+    "gettingStarted": [
+      "Check that you have enough 80 GB GPUs for the checkpoint you want.",
+      "Clone the repository and install its dependencies with Python 3.12 and CUDA 12.8.",
+      "Download a checkpoint from Hugging Face: base, Instruct or Instruct-Distil.",
+      "Run the text-to-image example from the README, then try the Instruct model for edits."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "vLLM",
+      "FlashInfer"
+    ],
+    "limitations": [
+      "The license excludes the European Union, the United Kingdom and South Korea.",
+      "Services with more than 100 million monthly active users need separate permission from Tencent.",
+      "Outputs may not be used to improve other AI models, and the hardware needs rule out consumer GPUs."
+    ],
+    "links": {
+      "github": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+      "huggingface": "https://huggingface.co/tencent/HunyuanImage-3.0",
+      "paper": "https://arxiv.org/abs/2509.23951"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/black-forest-labs/FLUX.2-dev": {
+    "summary": "FLUX.2 [dev] is a 32-billion-parameter rectified flow transformer from Black Forest Labs that generates, edits and combines images from text instructions. It supports character, object and style references without extra training, which helps keep assets consistent across a series of images. The weights are open but gated: you accept the FLUX Non-Commercial License and usage policy on Hugging Face before downloading. The full model needs datacenter-class memory, but a 4-bit quantized build with a remote text encoder runs on an RTX 4090. It works in both ComfyUI and Diffusers.",
+    "pricing": "Free to download for non-commercial use under the FLUX Non-Commercial License. Commercial use of the weights needs a license from Black Forest Labs.",
+    "requirements": "A Hugging Face account to accept the license. An RTX 4090 or 5090 for the 4-bit quantized build, or an H100-class GPU for the full model.",
+    "maker": "Black Forest Labs",
+    "license": "FLUX Non-Commercial License",
+    "highlights": [
+      "32B parameters",
+      "Text-to-image, single-reference and multi-reference editing",
+      "Character, object and style references with no fine-tuning",
+      "Gated weights under the FLUX Non-Commercial License",
+      "4-bit quantized build runs on an RTX 4090",
+      "Available in ComfyUI and Diffusers"
+    ],
+    "useCases": [
+      "Keeping a character or product consistent across many images",
+      "Combining several reference images into one scene",
+      "Evaluating FLUX.2 quality locally before paying for an API",
+      "Researching large flow-matching image models"
+    ],
+    "gettingStarted": [
+      "Sign in to Hugging Face and accept the license on the model page.",
+      "Install a recent Diffusers build, or update ComfyUI.",
+      "Load the 4-bit quantized pipeline from the model card if you have a 24 GB consumer GPU.",
+      "Run a text prompt, then pass reference images to try editing."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI"
+    ],
+    "limitations": [
+      "The weights are non-commercial; the card says outputs may be used commercially, so read the license text itself.",
+      "The license requires content filters, or manual review in their place, when you run the model.",
+      "BFL now presents FLUX 3 as its latest family."
+    ],
+    "links": {
+      "huggingface": "https://huggingface.co/black-forest-labs/FLUX.2-dev",
+      "github": "https://github.com/black-forest-labs/flux2",
+      "website": "https://bfl.ai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B": {
+    "summary": "FLUX.2 [klein] 4B is the smallest model in Black Forest Labs' FLUX.2 [klein] family: a 4-billion-parameter rectified flow transformer that handles text-to-image and multi-reference editing in one architecture. It is step-distilled to four inference steps, which brings end-to-end generation under a second on suitable hardware. The model card puts its needs at about 13 GB of VRAM, within reach of cards such as the RTX 3090 or 4070. Unlike the 9B klein models and FLUX.2 [dev], it is released under Apache-2.0, so commercial use is allowed.",
+    "pricing": "Free to download under the Apache-2.0 license. The hosted BFL API charges $0.014 for the first megapixel and $0.001 for each additional one.",
+    "requirements": "An NVIDIA RTX 3090, 4070 or better with about 13 GB of VRAM, plus Python, PyTorch and Diffusers.",
+    "maker": "Black Forest Labs",
+    "license": "Apache-2.0",
+    "highlights": [
+      "4B parameters, distilled to 4 inference steps",
+      "Runs in about 13 GB VRAM according to the model card",
+      "Text-to-image and multi-reference editing in one model",
+      "Apache-2.0, unlike klein 9B and [dev]",
+      "Works in ComfyUI and Diffusers",
+      "BFL API price: $0.014 for the first megapixel"
+    ],
+    "useCases": [
+      "Generating images interactively on a consumer GPU",
+      "Editing with several reference images in one pass",
+      "Building a commercial product on an Apache-2.0 image model",
+      "Prototyping before moving to a larger FLUX model"
+    ],
+    "gettingStarted": [
+      "Install Diffusers with the setup command on this page.",
+      "Load the klein pipeline shown on the model card; the weights download on first run.",
+      "Generate at 1024x1024 with 4 steps and a guidance scale of 1.0.",
+      "Turn on model CPU offload if you are short on VRAM."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "BFL API"
+    ],
+    "limitations": [
+      "Text rendered in images may be inaccurate or distorted.",
+      "Prompt following depends heavily on prompting style.",
+      "The GitHub README cites about 8 GB of VRAM while the model card says 13 GB."
+    ],
+    "links": {
+      "huggingface": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+      "github": "https://github.com/black-forest-labs/flux2",
+      "website": "https://bfl.ai",
+      "pricing": "https://bfl.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/Qwen/Qwen-Image-Edit-2511": {
+    "summary": "Qwen-Image-Edit-2511 is an instruction-based image editing model from Alibaba's Qwen team and an enhanced version of Qwen-Image-Edit-2509. You give it one or more images and a text instruction, and it changes poses, outfits, scenes or objects while keeping the subject recognisable. The update reduces image drift, improves consistency for single characters and group photos, and builds popular community LoRA abilities, such as lighting and viewpoint control, into the base model. It has 20B parameters, is licensed under Apache-2.0 and runs through Diffusers.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python, PyTorch and a recent Diffusers build with a CUDA GPU. The card states no VRAM figure; quantized community versions are listed on the Hub.",
+    "maker": "Alibaba (Qwen team)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "20B parameters, Apache-2.0",
+      "Less image drift and better character consistency than 2509",
+      "Improved consistency in multi-person group photos",
+      "Community LoRA abilities such as lighting are built in",
+      "Stronger geometric reasoning and industrial design output",
+      "224 adapters and 33 quantizations listed on the Hub"
+    ],
+    "useCases": [
+      "Changing a character's pose or outfit while keeping identity",
+      "Combining people or objects from several photos into one image",
+      "Relighting or changing the viewpoint of a product shot",
+      "Producing design variations from a reference"
+    ],
+    "gettingStarted": [
+      "Install Diffusers with the setup command on this page.",
+      "Load the edit pipeline named on the model card in bfloat16 on a CUDA GPU.",
+      "Pass one or more input images with a text instruction; the card example uses 40 steps.",
+      "Try the hosted Space or Qwen Chat first if you want to test without a GPU."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "Qwen Chat",
+      "ModelScope"
+    ],
+    "limitations": [
+      "The model card gives no hardware requirements for this 20B model.",
+      "The card does not state a maximum number of input images.",
+      "The newer Qwen-Image-2.1 combines generation and editing but uses the Qwen Research License."
+    ],
+    "links": {
+      "huggingface": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "github": "https://github.com/QwenLM/Qwen-Image"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo": {
+    "summary": "Z-Image-Turbo is the distilled, few-step member of the 6B Z-Image family from Alibaba's Tongyi-MAI lab. It generates an image in 8 function evaluations, reaches sub-second latency on enterprise H800 GPUs and fits within 16 GB of VRAM on consumer cards. It is aimed at photorealistic output and renders both English and Chinese text. Its speed and Apache-2.0 license have made it a popular base for community work: the Hub lists hundreds of adapters built on it. The trade-off is lower output diversity than the undistilled base model.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "A GPU with 16 GB of VRAM, plus Python, PyTorch and Diffusers. The card recommends bfloat16 and offers CPU offloading for smaller cards.",
+    "maker": "Alibaba (Tongyi-MAI)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "8 function evaluations per image, with guidance set to 0",
+      "Fits within 16 GB VRAM",
+      "Sub-second latency on H800 GPUs",
+      "English and Chinese text rendering",
+      "898 adapters and 112 quantizations listed on the Hub",
+      "Apache-2.0"
+    ],
+    "useCases": [
+      "Generating photorealistic images in a few seconds locally",
+      "Applying community LoRAs for specific styles",
+      "Iterating on prompts quickly before a final render",
+      "Rendering short English or Chinese text in an image"
+    ],
+    "gettingStarted": [
+      "Install Diffusers with the pip setup command on this page.",
+      "Download the weights with the second setup command, or let the pipeline fetch them on first run.",
+      "Load the Z-Image pipeline in bfloat16 and generate at 1024x1024 with 9 steps and guidance 0.",
+      "Add a LoRA from the Hub if you want a specific style."
+    ],
+    "worksWith": [
+      "Diffusers",
+      "ComfyUI",
+      "ModelScope",
+      "AI Toolkit"
+    ],
+    "limitations": [
+      "The project's own model table rates Turbo's output diversity as low.",
+      "Classifier-free guidance is not supported, so guidance must stay at 0.",
+      "It is not meant for fine-tuning; the base Z-Image model fills that role."
+    ],
+    "links": {
+      "huggingface": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+      "github": "https://github.com/Tongyi-MAI/Z-Image",
+      "website": "https://tongyi-mai.github.io/Z-Image-blog/",
+      "paper": "https://arxiv.org/abs/2511.22699"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/tarn59/pixel_art_style_lora_z_image_turbo": {
+    "summary": "This is a community LoRA by the Hugging Face user tarn59 that steers the Z-Image-Turbo base model toward a clean pixel-art look. You load it on top of Z-Image-Turbo like any other LoRA and add the trigger phrase \"Pixel art style.\" to the prompt. It is released under Apache-2.0 and loads through Diffusers. The output is pixel-styled, not grid-exact, so sprites meant for a game still need to be snapped to a true pixel grid and palette afterward. The model card shows example images but gives no recommended strength.",
+    "pricing": "Free under the Apache-2.0 license.",
+    "requirements": "A working Z-Image-Turbo setup, which fits in 16 GB of VRAM. The card's example targets CUDA and suggests MPS on Apple devices.",
+    "maker": "tarn59",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Base model: Tongyi-MAI/Z-Image-Turbo",
+      "Trigger phrase: \"Pixel art style.\"",
+      "Apache-2.0",
+      "About 21,600 downloads last month; used in 18 Spaces",
+      "Available through the fal inference provider"
+    ],
+    "useCases": [
+      "Drafting pixel-art sprites and icons for a game",
+      "Generating pixel-style backgrounds and tiles",
+      "Exploring pixel-art looks before hand-finishing"
+    ],
+    "gettingStarted": [
+      "Set up Z-Image-Turbo first, in Diffusers or a UI that supports Z-Image LoRAs.",
+      "Download the LoRA file from the Files and versions tab of the model page.",
+      "Load it onto the base model and include the trigger phrase in your prompt.",
+      "Downscale and snap the result to a pixel grid before using it as a sprite."
+    ],
+    "worksWith": [
+      "Z-Image-Turbo",
+      "Diffusers",
+      "fal"
+    ],
+    "limitations": [
+      "Output is not aligned to a true pixel grid, so it needs grid snapping afterward.",
+      "The card gives no recommended LoRA strength and no example prompts."
+    ],
+    "links": {
+      "huggingface": "https://huggingface.co/tarn59/pixel_art_style_lora_z_image_turbo"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Comfy-Org/ComfyUI": {
+    "summary": "ComfyUI is an open-source node-graph engine and interface from Comfy Org for running generative models on your own machine. You connect nodes into a workflow to generate images, video, audio, 3D and text, then save or share the whole graph. It supports most current open models, from Stable Diffusion and FLUX to Wan and LTX video, and manages memory so large models can run on small GPUs. Compared with form-based UIs it gives full control over every step. A desktop app, a paid cloud and partner nodes for closed models are optional.",
+    "pricing": "Free and open source under the GPL-3.0 license. The optional Comfy Cloud has a Free plan with 5 runs, and paid plans start with Standard at $20 a month.",
+    "requirements": "Windows, Linux or macOS with Python 3.12 to 3.14 recommended and PyTorch 2.7 or later. A GPU is strongly advised; the README claims a floor of 4 GB VRAM and 8 GB RAM.",
+    "maker": "Comfy Org",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Runs on Windows, Linux and macOS",
+      "Claims large models run with as little as 4 GB VRAM and 8 GB RAM",
+      "Supports Nvidia, AMD, Intel Arc and Apple Silicon GPUs",
+      "Local API for driving workflows from other applications",
+      "Partner nodes reach closed models and can be switched off",
+      "GPL-3.0, with frequent releases (v0.48.0 on 9 December)"
+    ],
+    "useCases": [
+      "Building repeatable image and video generation workflows",
+      "Running new open models soon after release",
+      "Automating generation through the local API",
+      "Sharing a full pipeline with a team as one workflow file"
+    ],
+    "gettingStarted": [
+      "Install Comfy Desktop, or use one of the setup commands on this page for a manual install.",
+      "Start ComfyUI and open a template workflow.",
+      "Download the model files the template asks for.",
+      "Queue the workflow, then change prompts and node settings to explore."
+    ],
+    "worksWith": [
+      "FLUX",
+      "Qwen Image",
+      "Z-Image",
+      "Wan 2.2",
+      "LTX-Video",
+      "Hunyuan3D",
+      "Comfy Cloud",
+      "Comfy MCP"
+    ],
+    "limitations": [
+      "The node graph has a steeper learning curve than form-based interfaces.",
+      "Partner nodes for closed models are paid and need network access.",
+      "Python 3.15 works but can break dependencies and custom nodes."
+    ],
+    "links": {
+      "github": "https://github.com/Comfy-Org/ComfyUI",
+      "docs": "https://docs.comfy.org",
+      "pricing": "https://www.comfy.org/cloud/pricing",
+      "changelog": "https://github.com/Comfy-Org/ComfyUI/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/invoke-ai/InvokeAI": {
+    "summary": "Invoke is a free, open-source creative application that runs on your own hardware. Its layered canvas covers inpainting, outpainting, regional prompts and control layers, with pressure-sensitive brushes and PSD export, and node workflows can be run from a simple form. It supports local image and video models and can also call hosted providers billed to your own account. The hosted Invoke.ai platform shut down after its founding team joined Adobe, and the open-source project continues under long-time core maintainers. Invoke 7 is the current release.",
+    "pricing": "Free and open source under the Apache-2.0 license. Hosted providers such as OpenAI or Google Gemini are billed to your own account with them.",
+    "requirements": "Windows, Linux or an Apple Silicon Mac on macOS 14 or later. GPU memory depends on the model: 4 GB for SD 1.5, 8 GB for SDXL, FLUX.2 and Z-Image, 16 GB for Qwen-Image-2.1 and 24 GB for Ideogram 4.",
+    "maker": "Invoke open-source project (maintainers Lincoln Stein and Blessedcoolant)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Layered canvas with 16 blend modes and PSD export",
+      "Invoke Launcher installs and updates on Windows, macOS and Linux",
+      "NVIDIA, AMD, Intel Arc and Apple Silicon support",
+      "Runs FLUX.2, Z-Image and SDXL from 8 GB VRAM; SD 1.5 from 4 GB",
+      "Video models include Wan 2.2 and LTX-2",
+      "Apache-2.0; Invoke 7 is the current release"
+    ],
+    "useCases": [
+      "Painting and inpainting on a layered canvas",
+      "Extending artwork with outpainting and regional prompts",
+      "Building reusable node workflows for a studio",
+      "Organising generated images with boards and search"
+    ],
+    "gettingStarted": [
+      "Download the Invoke Launcher for your system from the Invoke website, or use the Docker setup command on this page.",
+      "Let the launcher install Invoke, then start it.",
+      "Install a starter model that fits your GPU memory.",
+      "Open the canvas, enter a prompt and generate."
+    ],
+    "worksWith": [
+      "FLUX",
+      "Z-Image",
+      "Qwen Image",
+      "SDXL",
+      "Wan 2.2",
+      "LTX-2",
+      "OpenAI",
+      "Google Gemini"
+    ],
+    "limitations": [
+      "The hosted Invoke.ai service has shut down; only the self-hosted app remains.",
+      "Video generation is labelled experimental for some models.",
+      "The largest supported models need 16 to 24 GB of VRAM."
+    ],
+    "links": {
+      "github": "https://github.com/invoke-ai/InvokeAI",
+      "website": "https://invoke.ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Acly/krita-ai-diffusion": {
+    "summary": "Krita AI Diffusion is an open-source plugin by Acly that brings image generation into the Krita painting application. Illustrators use it to inpaint selections, refine existing artwork, assign prompts to regions defined by layers and get live feedback while painting, guided by sketches, line art, depth maps or reference images. It differs from standalone generators by working inside a full paint program with layers and selections. Generation runs on a local ComfyUI server that the plugin can install for you, or on the Interstice cloud service if you have no suitable GPU.",
+    "pricing": "The plugin is free and open source under the GPL-3.0 license. The optional Interstice cloud service is separate, and the README does not state its price.",
+    "requirements": "Krita 5.2.0 or newer on Windows, Linux or macOS. For local generation an NVIDIA GPU with 6 GB or more VRAM is recommended; AMD, Intel, Apple Silicon (macOS 14+) and CPU are supported.",
+    "maker": "Acly",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Inpainting, live painting, regions, upscaling and edit models",
+      "Supports Flux 2, Z-Image, SD 1.5, SDXL and Illustrious",
+      "ControlNet and IP-Adapter guidance",
+      "Can install and manage a local ComfyUI server itself",
+      "Needs Krita 5.2.0 or newer",
+      "Local use recommends an NVIDIA GPU with at least 6 GB VRAM"
+    ],
+    "useCases": [
+      "Filling or replacing a selected area of a painting",
+      "Turning a rough sketch into finished artwork",
+      "Giving each region of a composition its own prompt",
+      "Upscaling finished illustrations"
+    ],
+    "gettingStarted": [
+      "Install Krita 5.2.0 or newer.",
+      "Download the plugin ZIP from the latest GitHub release and import it through Krita's Python plugin importer.",
+      "Restart Krita and enable the AI Image Generation docker.",
+      "Click Configure in the docker to install a local server or connect to an existing one.",
+      "Make a selection, type a prompt and generate."
+    ],
+    "worksWith": [
+      "Krita",
+      "ComfyUI",
+      "Flux 2",
+      "Z-Image",
+      "SDXL",
+      "Illustrious",
+      "Interstice cloud"
+    ],
+    "limitations": [
+      "CPU-only generation works but is very slow.",
+      "Below 6 GB of VRAM, generation may be very slow or fail.",
+      "Apple Silicon support needs macOS 14 or later."
+    ],
+    "links": {
+      "github": "https://github.com/Acly/krita-ai-diffusion",
+      "website": "https://www.interstice.cloud",
+      "docs": "https://docs.interstice.cloud"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/mcmonkeyprojects/SwarmUI": {
+    "summary": "SwarmUI, formerly StableSwarmUI, is a free, open-source web interface for AI image, video and audio generation, developed by Alex \"mcmonkey\" Goodwin. Its Generate tab gives beginners a form-based view with an image editor and grid generator, while the Comfy Workflow tab exposes the full ComfyUI node graph underneath. The name comes from its ability to spread generation across several GPUs. It runs locally by default and collects no data. The project is at version 0.9.8 Beta, which its README describes as almost-release status.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Git and the .NET 8 SDK, with Python 3.11 or 3.12 recommended. A modern GPU is needed; the project site recommends an Nvidia RTX 30-series or newer. On Mac, only M-series machines are supported.",
+    "maker": "Alex \"mcmonkey\" Goodwin (mcmonkeyprojects)",
+    "license": "MIT",
+    "highlights": [
+      "Form-based Generate tab plus a full ComfyUI workflow tab",
+      "Image, video and some audio models",
+      "Multi-GPU \"swarm\" generation",
+      "Windows, Linux and Apple Silicon Macs",
+      "Install scripts, Docker, Colab, Runpod and Vast.ai templates",
+      "MIT license; version 0.9.8 Beta"
+    ],
+    "useCases": [
+      "Generating images locally without learning node graphs",
+      "Comparing settings side by side with the grid generator",
+      "Spreading a queue of jobs across several GPUs",
+      "Moving from a simple UI to ComfyUI workflows gradually"
+    ],
+    "gettingStarted": [
+      "On Windows, download and run the install script from the README; on Linux or Mac, use the setup command on this page and run the launch script.",
+      "Follow the installer in your browser to pick a backend and a starter model.",
+      "Open the Generate tab, enter a prompt and generate.",
+      "Open the Comfy Workflow tab when you want to edit the underlying graph."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Stable Diffusion",
+      "Flux",
+      "Wan",
+      "LTX-2",
+      "ACE-Step",
+      "Runpod",
+      "Google Colab"
+    ],
+    "limitations": [
+      "Still labelled beta.",
+      "Intel Macs are not supported.",
+      "Bundled or optional components carry their own licenses, including GPL and AGPL."
+    ],
+    "links": {
+      "github": "https://github.com/mcmonkeyprojects/SwarmUI",
+      "website": "https://swarmui.net/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/deepbeepmeep/WanGP": {
+    "summary": "WanGP, originally named Wan2GP, is a local web app by DeepBeepMeep for running open generative models on modest hardware. It began with Wan video models and now covers video, image, speech, music, 3D and interactive world models, with memory management that lets some of them run in as little as 4 GB of VRAM. It also includes Deepy, a built-in agent that plans multi-step generation and editing, plus a queue, plugins, an API and an MCP interface. It is free to use locally under its own community license, not an open-source one.",
+    "pricing": "Free to use locally, including inside a company, under the WanGP Community License 2.0. Selling the tool itself or offering it as a paid hosted service needs a separate commercial license.",
+    "requirements": "An NVIDIA GPU (GTX 10-series, RTX 20-series or newer) or a supported AMD RDNA card, with at least 4 GB of VRAM and 8 GB of RAM for the smallest models. Runs on Windows, Linux and macOS scripts, or Docker.",
+    "maker": "DeepBeepMeep",
+    "license": "WanGP Community License 2.0",
+    "highlights": [
+      "Select models run with 4 GB VRAM and 8 GB RAM",
+      "Video: Wan 2.1/2.2, LTX-2, Hunyuan Video and more",
+      "Image: FLUX, Qwen Image, Z-Image, Krea 2 and more",
+      "Built-in Deepy agent, generation queue and plugins",
+      "API and MCP interface for external agents",
+      "Version 21.10 released on 10 December 2026"
+    ],
+    "useCases": [
+      "Generating video on a consumer GPU",
+      "Restoring, upscaling and smoothing existing footage with Media Flow",
+      "Queueing long batches of generations overnight",
+      "Letting an agent plan a multi-shot sequence"
+    ],
+    "gettingStarted": [
+      "Clone the repository with the setup command on this page, or install through Pinokio.",
+      "Run the one-click installer script for your system.",
+      "Launch the app and open the local web interface.",
+      "Pick a model that fits your VRAM; it downloads on first use.",
+      "Enter a prompt and add the job to the queue."
+    ],
+    "worksWith": [
+      "Wan 2.2",
+      "LTX-2",
+      "Hunyuan Video",
+      "FLUX",
+      "Qwen Image",
+      "Z-Image",
+      "Pinokio",
+      "MCP clients"
+    ],
+    "limitations": [
+      "The license is source-available, not open source: resale, white-labelling and paid hosting are restricted.",
+      "The repository was renamed from Wan2GP, and the clone address still uses the old name.",
+      "Larger models, higher resolutions and longer videos need much more than the 4 GB minimum."
+    ],
+    "links": {
+      "github": "https://github.com/deepbeepmeep/WanGP",
+      "website": "https://wangp.ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/huggingface/diffusers": {
+    "summary": "Diffusers is Hugging Face's Python library for running and training pretrained diffusion models for images, video and audio. It offers two paths: ready-made pipelines that run inference in a few lines of code, and Modular Diffusers, which lets you assemble custom pipelines from blocks. Interchangeable schedulers trade speed for quality, and offloading and quantization keep large models usable on limited memory. Many open model releases publish their reference code as a Diffusers pipeline, so it is often the first place a new model can be run from Python.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python 3.11 or newer and PyTorch. A CUDA GPU is recommended for most models, and Apple Silicon is supported.",
+    "maker": "Hugging Face",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Pipelines, schedulers and models as separate components",
+      "Modular Diffusers for building custom pipelines from blocks",
+      "30,000+ compatible checkpoints on the Hugging Face Hub",
+      "Offloading and quantization for low-memory devices",
+      "Version 0.43.0 released on 12 November",
+      "Apache-2.0"
+    ],
+    "useCases": [
+      "Running a newly released open model from Python",
+      "Building image or video generation into an application",
+      "Training LoRAs and fine-tuning diffusion models",
+      "Swapping schedulers to balance speed against quality"
+    ],
+    "gettingStarted": [
+      "Install the library with one of the setup commands on this page.",
+      "Pick a model on the Hugging Face Hub and copy its pipeline example.",
+      "Load the pipeline, move it to your GPU and run a prompt.",
+      "Read the optimisation guide if the model does not fit in memory."
+    ],
+    "worksWith": [
+      "PyTorch",
+      "Hugging Face Hub",
+      "FLUX",
+      "Stable Diffusion",
+      "Qwen-Image",
+      "Z-Image"
+    ],
+    "limitations": [
+      "It is a code library with no graphical interface.",
+      "New models often need the development version from GitHub before a release includes them.",
+      "Version 0.42.1 fixed a security flaw in remote-code loading, so installs on 0.42.0 should be upgraded."
+    ],
+    "links": {
+      "github": "https://github.com/huggingface/diffusers",
+      "docs": "https://huggingface.co/docs/diffusers/index",
+      "changelog": "https://github.com/huggingface/diffusers/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ostris/ai-toolkit": {
+    "summary": "AI Toolkit by Ostris is a free, open-source training suite for fine-tuning diffusion models, mainly LoRAs. It runs as a web interface or from the command line and supports a long list of image, edit, video and audio models, including FLUX.2, the Qwen-Image family, Z-Image, Wan 2.2 and LTX-2. Jobs are started, stopped and monitored from the browser and keep running if you close it. Model makers such as Black Forest Labs point to it for LoRA training, and a new manager app handles installation and updates.",
+    "pricing": "Free and open source under the MIT license. Ostris Cloud and third-party GPU rentals are paid separately.",
+    "requirements": "An Nvidia GPU with enough memory for the model you train; the FLUX example config targets 24 GB. Python 3.10 or later (3.12 recommended), git, and Node.js above 20 for the UI.",
+    "maker": "Ostris",
+    "license": "MIT",
+    "highlights": [
+      "Web UI and command-line training",
+      "Image, instruction-edit, video and audio model support",
+      "Linux, Windows and experimental Apple Silicon support",
+      "UI can be protected with an auth token",
+      "Can train on RunPod, Modal or Ostris Cloud",
+      "MIT license"
+    ],
+    "useCases": [
+      "Training a style or character LoRA for an image model",
+      "Fine-tuning video models such as Wan 2.2 or LTX-2",
+      "Running training jobs on a rented cloud GPU",
+      "Monitoring several training runs from a browser"
+    ],
+    "gettingStarted": [
+      "Clone the repository with the setup command on this page and install its Python requirements.",
+      "Start the web UI, which needs Node.js above version 20.",
+      "Create a dataset by uploading images with captions.",
+      "Create a job, choose the base model and settings, and start training.",
+      "Download the LoRA when the job finishes."
+    ],
+    "worksWith": [
+      "FLUX.2",
+      "Qwen-Image",
+      "Z-Image",
+      "Wan 2.2",
+      "LTX-2",
+      "SDXL",
+      "RunPod",
+      "Modal"
+    ],
+    "limitations": [
+      "The README gives no VRAM table, so memory needs must be inferred per model.",
+      "Apple Silicon support is marked experimental.",
+      "The author asks that general questions go to Discord, not bug reports."
+    ],
+    "links": {
+      "github": "https://github.com/ostris/ai-toolkit"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/spinagon/ComfyUI-seamless-tiling": {
+    "summary": "ComfyUI-seamless-tiling is a small set of ComfyUI custom nodes by spinagon for generating images that tile without visible seams. It reproduces the Tiling option from AUTOMATIC1111, including independent tiling on the X or Y axis, by modifying the model before sampling and decoding with a circular VAE. Game artists use it for terrain, wall and background textures that must repeat cleanly. An Offset Image node shifts the result so you can check the seams. It is a single-purpose add-on, not a full texture pipeline.",
+    "pricing": "Free and open source under the GPL-3.0 license.",
+    "requirements": "A working ComfyUI installation and a model to run in it.",
+    "maker": "spinagon",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Nodes: Seamless Tile, Make Circular VAE, Circular VAE Decode, Offset Image",
+      "Independent X and Y axis tiling",
+      "Replicates the Tiling option from AUTOMATIC1111",
+      "Make Circular VAE patches the VAE once, not on every decode",
+      "GPL-3.0"
+    ],
+    "useCases": [
+      "Generating repeating terrain and ground textures for games",
+      "Making side-scrolling backgrounds that loop on one axis",
+      "Checking a generated texture for seams before export"
+    ],
+    "gettingStarted": [
+      "Install the node pack into ComfyUI's custom nodes folder, for example through ComfyUI-Manager, and restart ComfyUI.",
+      "Place the Seamless Tile node between the model loader and the sampler.",
+      "Decode with Make Circular VAE or Circular VAE Decode.",
+      "Add Offset Image at the end to inspect the seams."
+    ],
+    "worksWith": [
+      "ComfyUI"
+    ],
+    "limitations": [
+      "The README does not say which model architectures are supported.",
+      "It is a small project with 35 commits and no tagged releases."
+    ],
+    "links": {
+      "github": "https://github.com/spinagon/ComfyUI-seamless-tiling"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.photoroom.com": {
+    "summary": "Photoroom is an AI photo and video editor from Photoroom, Inc. aimed at online sellers. It removes backgrounds, generates studio-style product scenes, virtual models and try-on shots, and batch-edits large catalogues in one pass. Video tools turn product photos into ads and product-page clips. It runs on the web, iPhone, iPad and Android, with a Shopify app, and the same editing is available to developers through an API and an MCP server. Compared with general image generators, it is built around real product photos and e-commerce listing formats.",
+    "pricing": "Paid app plans are Pro, Max and Ultra, with 8,000, 25,000 and 75,000 AI credits a month. The API costs $0.02 per image for background removal and $0.10 per image for editing, with 1,000 free watermarked sandbox calls a month.",
+    "requirements": "A browser or the iOS or Android app, and a Photoroom account. API use needs an API key from the dashboard.",
+    "maker": "Photoroom, Inc.",
+    "highlights": [
+      "Background Remover with white, transparent or generated backgrounds",
+      "AI Fashion Models, Virtual Try-On and Ghost Mannequin tools",
+      "Batch Processing for editing thousands of images at once",
+      "Web, iPhone, iPad, Android and Shopify apps",
+      "API: $0.02 per background removal, $0.10 per editing call",
+      "1,000 free sandbox API calls a month, watermarked"
+    ],
+    "useCases": [
+      "Cutting out products and placing them on clean backgrounds",
+      "Generating lifestyle scenes and on-model shots for listings",
+      "Batch-editing a whole catalogue to one consistent look",
+      "Automating image clean-up in a marketplace through the API"
+    ],
+    "gettingStarted": [
+      "Open Photoroom on the web or install the mobile app, and start for free.",
+      "Upload a product photo and let the Background Remover cut it out.",
+      "Pick a background, a generated scene or a template, then export.",
+      "For the API, activate it in your account settings and copy your key from the dashboard."
+    ],
+    "worksWith": [
+      "Shopify",
+      "Claude",
+      "ChatGPT",
+      "Zapier",
+      "Make",
+      "Google Drive",
+      "Google Sheets"
+    ],
+    "limitations": [
+      "The Pro plan leaves out video tools and the Shopify integration, which start at Max.",
+      "Monthly exports are capped, at 1,000 on Pro.",
+      "The Visual Agent, Visual QA and Video APIs are Enterprise only."
+    ],
+    "links": {
+      "website": "https://www.photoroom.com",
+      "pricing": "https://www.photoroom.com/pricing",
+      "docs": "https://docs.photoroom.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://clipdrop.co": {
+    "summary": "Clipdrop is a web suite of single-purpose AI image tools: background removal and replacement, cleanup of unwanted objects, text removal, uncrop, relighting, upscaling, a universal resizer and text-to-image. It was built by InitML, a company founded in 2020, bought by Stability AI in 2023 and then by Jasper in February 2024. Each tool does one job on an uploaded image, and most need no prompt writing. Free use is capped per day, a Pro plan raises the caps and resolution, and developers reach the underlying models through the Jasper API.",
+    "pricing": "Free with daily caps, such as 20 background removals per 24 hours. A paid Pro plan raises each tool to 1,000 uses per 24 hours at high resolution, and API use is billed by usage through Jasper.",
+    "requirements": "A browser. The API needs a Jasper Business plan with an API subscription.",
+    "maker": "Jasper (InitML)",
+    "highlights": [
+      "Nine tools, including Cleanup, Uncrop, Relight and Text remover",
+      "Free: 20 background removals, cleanups, relights and 2x upscales a day",
+      "Pro: 1,000 uses per tool a day, high resolution, up to 16x upscale",
+      "Owned by Jasper since February 2024",
+      "Image API offered through Jasper"
+    ],
+    "useCases": [
+      "Removing or replacing the background of a photo",
+      "Erasing unwanted objects, people or text",
+      "Extending an image beyond its frame with Uncrop",
+      "Upscaling and relighting product or portrait shots"
+    ],
+    "gettingStarted": [
+      "Open the Clipdrop website and choose a tool.",
+      "Upload an image and let the tool process it.",
+      "Adjust the result where the tool allows, then download it.",
+      "Subscribe to Pro if you hit the daily caps or need high resolution."
+    ],
+    "worksWith": [
+      "Adobe Photoshop",
+      "Jasper API"
+    ],
+    "limitations": [
+      "API access is limited to Jasper Business customers with an API subscription.",
+      "The Jasper image API docs list eight endpoints and do not use the Clipdrop name.",
+      "No iOS or Android app is mentioned on the site."
+    ],
+    "links": {
+      "website": "https://clipdrop.co",
+      "pricing": "https://clipdrop.co/pricing",
+      "docs": "https://developers.jasper.ai/docs/using-images"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/danielgatis/rembg": {
+    "summary": "rembg is an open-source tool by Daniel Gatis that removes image backgrounds on your own machine. It can be used as a command-line tool, a Python library, an HTTP server or a Docker container, and it can process single files, whole folders or a raw video frame stream piped from FFmpeg. It runs ONNX models on CPU or GPU and offers many to choose from, including BiRefNet variants, ISNet, U2-Net, SAM and BEN3. The code is MIT, but each model has its own license, and the default model needs a paid agreement for commercial use.",
+    "pricing": "Free and open source under the MIT license. Model weights carry their own licenses, and the default bria-rmbg model needs a paid BRIA agreement for commercial use.",
+    "requirements": "Python 3.11 to 3.13. A GPU is optional: NVIDIA needs CUDA and cuDNN, and AMD needs ROCm. The CUDA Docker image takes about 11 GB of disk and the CPU image about 1.6 GB.",
+    "maker": "Daniel Gatis",
+    "license": "MIT",
+    "highlights": [
+      "CLI, Python library, HTTP server and Docker image",
+      "Requires Python 3.11 to 3.13",
+      "CPU, NVIDIA CUDA and AMD ROCm backends",
+      "About 20 models, including BiRefNet, ISNet, U2-Net, SAM and BEN3",
+      "Default bria-rmbg model is about 1 GB and not free commercially",
+      "MIT-licensed code"
+    ],
+    "useCases": [
+      "Batch-removing backgrounds from a folder of product photos",
+      "Adding background removal to a Python application",
+      "Running a private background-removal HTTP service",
+      "Cutting out subjects from video frames piped from FFmpeg"
+    ],
+    "gettingStarted": [
+      "Install with the pip setup command on this page, or use the Docker command.",
+      "Run the single-file mode on an image to get a PNG without its background.",
+      "Use folder mode to batch a directory, or server mode to expose an HTTP endpoint.",
+      "Switch to another model, such as a BiRefNet variant, if the default model's license does not suit you."
+    ],
+    "worksWith": [
+      "ONNX Runtime",
+      "Docker",
+      "FFmpeg",
+      "BiRefNet",
+      "SAM"
+    ],
+    "limitations": [
+      "The default model is not free for commercial use, so pick another model for commercial work.",
+      "Python 3.14 is not supported.",
+      "GPU acceleration depends on installing matching CUDA or ROCm runtime packages."
+    ],
+    "links": {
+      "github": "https://github.com/danielgatis/rembg"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ZhengPeng7/BiRefNet": {
+    "summary": "BiRefNet (Bilateral Reference Network) is a research model from Peng Zheng and co-authors for high-resolution dichotomous image segmentation, published in CAAI AIR in 2024. It separates a foreground subject from its background with fine edge detail, and also covers salient and camouflaged object detection and trimap-free matting. It has become a common backbone for open background-removal tools, with ComfyUI nodes, an Invoke node and rembg support. A successor, BiRefNet-V2, trains in 50 epochs instead of 600 and runs faster with less memory.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python with PyTorch 2.5 or later. A GPU is recommended; the README reports about 3.5 GB of VRAM at 1024x1024 in half precision.",
+    "maker": "Peng Zheng et al.",
+    "license": "MIT",
+    "highlights": [
+      "Loads in one line through Hugging Face Transformers",
+      "Variants for general use, 2048x2048 HR, matting and dynamic sizes",
+      "V2 reports 18.4 FPS at 3.2 GB VRAM on an RTX 5090 (1024x1024)",
+      "About 0.2B parameters",
+      "ONNX, TensorRT and GGUF conversions exist",
+      "MIT license"
+    ],
+    "useCases": [
+      "Removing backgrounds from product and portrait photos",
+      "Generating precise masks for compositing and matting",
+      "Fine-tuning a segmentation model for a custom domain",
+      "Powering a background-removal node in ComfyUI or Invoke"
+    ],
+    "gettingStarted": [
+      "Install PyTorch 2.5 or later and the requirements listed in the repository.",
+      "Load the pretrained weights from Hugging Face with the Transformers image segmentation loader.",
+      "Resize your image to 1024x1024 and run the model to get a mask.",
+      "Apply the mask as an alpha channel to cut out the subject."
+    ],
+    "worksWith": [
+      "Transformers",
+      "ComfyUI",
+      "Invoke",
+      "rembg",
+      "ONNX",
+      "TensorRT",
+      "Blender",
+      "fal.ai"
+    ],
+    "limitations": [
+      "It is research code with no installer or desktop app.",
+      "Loading through Transformers requires trusting remote code from the model repository.",
+      "The derivative RMBG-2.0 weights are non-commercial, unlike BiRefNet's own MIT weights."
+    ],
+    "links": {
+      "github": "https://github.com/ZhengPeng7/BiRefNet",
+      "huggingface": "https://huggingface.co/ZhengPeng7/BiRefNet",
+      "paper": "https://arxiv.org/abs/2401.03407"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/upscayl/upscayl": {
+    "summary": "Upscayl is a free, open-source desktop app that enlarges and sharpens low-resolution images. It is built on Real-ESRGAN models and runs them through Vulkan on your own GPU, so images stay on your machine. It ships for Linux, macOS 12 and later and Windows 10 and later, supports batch upscaling, and accepts custom models from a companion repository. Compared with paid upscalers it costs nothing and works offline, but it needs a Vulkan-compatible GPU. The same team also runs a separate Upscayl Cloud service.",
+    "pricing": "The desktop app is free and open source under the AGPL-3.0 license. Upscayl Cloud is a separate service with its own pricing.",
+    "requirements": "Linux, macOS 12 or later, or Windows 10 or later, with a Vulkan-compatible GPU.",
+    "maker": "Upscayl",
+    "license": "AGPL-3.0",
+    "highlights": [
+      "Linux, macOS 12+ and Windows 10+",
+      "Requires a Vulkan-compatible GPU; many integrated GPUs do not work",
+      "Batch upscaling",
+      "Custom models supported",
+      "Installs from Flathub, Snap, AppImage, Mac App Store or Homebrew",
+      "AGPL-3.0; version 2.15 is the latest announced"
+    ],
+    "useCases": [
+      "Enlarging old or low-resolution photos",
+      "Upscaling generated images for print",
+      "Processing a folder of images in one batch",
+      "Upscaling offline without sending files to a service"
+    ],
+    "gettingStarted": [
+      "Install the app from the releases page, an app store or the Homebrew setup command on this page.",
+      "Open Upscayl and select an image or a folder.",
+      "Choose a model and an output folder.",
+      "Start the upscale and compare the result with the original."
+    ],
+    "worksWith": [
+      "Real-ESRGAN"
+    ],
+    "limitations": [
+      "Many integrated graphics chips are not supported.",
+      "Cloud features on the website are not part of the open-source desktop app."
+    ],
+    "links": {
+      "github": "https://github.com/upscayl/upscayl",
+      "website": "https://upscayl.org"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.topazlabs.com": {
+    "summary": "Topaz Labs makes AI software for improving existing photos and video, not for generating new ones. Topaz Photo and Gigapixel upscale, denoise, sharpen and restore images, and Topaz Video upscales footage, interpolates frames and converts SDR to HDR. The desktop apps run on Windows and macOS with unlimited local rendering, and cloud rendering, browser versions, an iPhone app, a Premiere panel and an API sit alongside them. Its named model families include Starlight for video and Wonder and Bloom for images. Everything is sold by subscription.",
+    "pricing": "Subscription only. Gigapixel costs $29 a month or $149 a year, Topaz Photo $39 a month or $199 a year, and the Topaz Studio bundle of all apps $79 a month or $499 a year.",
+    "requirements": "Windows or macOS for the desktop apps, a browser for Topaz for Web, or an iPhone for the mobile app.",
+    "maker": "Topaz Labs",
+    "highlights": [
+      "Gigapixel upscales images up to 16x pixels",
+      "Starlight video models; Wonder and Bloom image models",
+      "Desktop apps include unlimited local rendering",
+      "Plugins for Photoshop, Lightroom Classic and Capture One",
+      "Web apps, iPhone app, Premiere panel and API",
+      "Gigapixel from $149 a year; Topaz Studio bundle $499 a year"
+    ],
+    "useCases": [
+      "Upscaling photos for large prints",
+      "Removing noise and blur from low-light shots",
+      "Restoring and upscaling old or compressed video",
+      "Converting frame rates and SDR footage to HDR"
+    ],
+    "gettingStarted": [
+      "Choose a plan on the Topaz Labs pricing page: a single app, the Studio bundle or a web plan.",
+      "Download the desktop app for Windows or macOS, or open Topaz for Web in a browser.",
+      "Load a photo or clip and pick an enhancement model.",
+      "Preview the result, then render locally or in the cloud."
+    ],
+    "worksWith": [
+      "Photoshop",
+      "Lightroom Classic",
+      "Capture One",
+      "Apple Photos",
+      "Affinity Photo",
+      "Adobe Premiere"
+    ],
+    "limitations": [
+      "The pricing page lists subscriptions only, with no perpetual license.",
+      "Personal plans allow limited commercial use; full commercial use needs a Pro plan.",
+      "Monthly video cloud credits expire at the end of each month."
+    ],
+    "links": {
+      "website": "https://www.topazlabs.com",
+      "pricing": "https://www.topazlabs.com/pricing",
+      "docs": "https://docs.topazlabs.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/chaiNNer-org/chaiNNer": {
+    "summary": "chaiNNer is a free, open-source desktop app for building image-processing pipelines by connecting nodes. It began as an AI upscaling tool and now handles general programmatic image work. You wire up nodes to load images or video, run upscaling models through PyTorch, NCNN, ONNX or TensorRT, and save the results, and whole folders can be processed in one run. It runs on Windows, macOS and Linux and downloads its own isolated Python, so there is no separate environment to set up. Unlike ComfyUI, it targets upscaling and image processing, not generation.",
+    "pricing": "Free and open source under the GPL-3.0 license.",
+    "requirements": "Windows, macOS or Linux. NVIDIA GPUs work with PyTorch, ONNX and TensorRT; AMD uses NCNN, or PyTorch with ROCm on Linux; Apple Silicon uses PyTorch MPS; Intel GPUs use NCNN only.",
+    "maker": "chaiNNer-org",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Backends: PyTorch, NCNN, ONNX and TensorRT",
+      "Batch folders with Load Images; video with Load Video",
+      "Windows, macOS and Linux",
+      "Downloads an isolated Python build on first start",
+      "PyTorch model support comes from the Spandrel library",
+      "GPL-3.0"
+    ],
+    "useCases": [
+      "Batch-upscaling game textures and concept art",
+      "Comparing several upscaling models on one image",
+      "Chaining resize, colour and format steps into one pipeline",
+      "Upscaling video frame by frame"
+    ],
+    "gettingStarted": [
+      "Download the installer for your system from the GitHub releases page.",
+      "Open the Dependency Manager and install the backend you need, such as PyTorch or NCNN.",
+      "Download an upscaling model, for example from OpenModelDB.",
+      "Build a chain that loads an image, loads the model, upscales and saves, then run it.",
+      "Swap in the Load Images node to process a whole folder."
+    ],
+    "worksWith": [
+      "PyTorch",
+      "NCNN",
+      "ONNX",
+      "TensorRT",
+      "OpenModelDB",
+      "Spandrel"
+    ],
+    "limitations": [
+      "The Load Images and Load Video batch nodes cannot be combined in one chain.",
+      "Some non-NVIDIA GPUs produce black output with NCNN when memory runs out.",
+      "Windows 8.1 and macOS 10.x or earlier are not supported."
+    ],
+    "links": {
+      "github": "https://github.com/chaiNNer-org/chaiNNer",
+      "website": "https://chainner.app"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/1038lab/ComfyUI-RMBG": {
+    "summary": "ComfyUI-RMBG is a custom node pack from 1038lab for background removal and segmentation inside ComfyUI workflows. It bundles many models behind a common set of nodes, among them RMBG-2.0, BiRefNet, BEN, INSPYRENET, SAM 2 and 3, Florence-2 and GroundingDINO, and can segment objects, faces, clothing and fashion items from a text prompt. Recent versions add AlphaAnything for extracting translucent layers such as hair, glass and smoke. Compared with single-model nodes, it lets you switch matting models without rebuilding the workflow. Each bundled model keeps its own license.",
+    "pricing": "Free and open source under the GPL-3.0 license. Bundled models carry their own licenses, some of them non-commercial.",
+    "requirements": "A working ComfyUI installation with Python dependencies from the pack's requirements file. Apple Silicon is supported through MPS.",
+    "maker": "1038lab (AILab)",
+    "license": "GPL-3.0",
+    "highlights": [
+      "50 nodes in version 3.5.0 (7 December 2026)",
+      "Bundles RMBG-2.0, BiRefNet, BEN, SAM 2 and 3, GroundingDINO",
+      "Text-prompt segmentation with tags or natural language",
+      "AlphaAnything extracts transparent layers or generates them",
+      "Most models download automatically on first use",
+      "GPL-3.0 code; bundled models have their own licenses"
+    ],
+    "useCases": [
+      "Producing transparent sprites and cut-outs inside a workflow",
+      "Segmenting clothing, faces or objects by text prompt",
+      "Replacing backgrounds as a step in a generation pipeline",
+      "Extracting hair, glass or smoke with soft transparency"
+    ],
+    "gettingStarted": [
+      "Install the pack with one of the setup commands on this page, or search for it in ComfyUI-Manager.",
+      "Install its Python requirements and restart ComfyUI.",
+      "Add an RMBG node to a workflow, connect an image and pick a model.",
+      "Run the workflow; most models download on first use."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "ComfyUI-Manager",
+      "BiRefNet",
+      "SAM 3",
+      "GroundingDINO",
+      "Florence-2",
+      "FLUX.2 Klein",
+      "Qwen-Image"
+    ],
+    "limitations": [
+      "VRMBG-3.0 must be downloaded manually because of BRIA's license terms.",
+      "AlphaAnything with FLUX.2 Klein 9B is non-commercial; the Qwen-Image option is Apache-2.0.",
+      "YOLO nodes need an extra optional package."
+    ],
+    "links": {
+      "github": "https://github.com/1038lab/ComfyUI-RMBG"
+    },
+    "checked": "2026-12-10"
+  }
+}

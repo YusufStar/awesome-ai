@@ -1,0 +1,1322 @@
+{
+  "https://suno.com/pricing": {
+    "summary": "Suno is a music generator that turns a text prompt or your own lyrics into a finished song with vocals and backing. Hobbyists and content creators use it for quick demos, soundtracks and full tracks, and can extend, cover or remix what it makes. The free plan runs the v6-mini model with 50 credits a day; paid plans unlock the v6 and v6-wild models, voices, custom models, stem separation and, on the higher tiers, the Suno Studio editor. Commercial use is included only on paid plans.",
+    "pricing": "The Free plan gives 50 credits a day with no downloads or commercial use. Pro costs $96 a year ($8 a month) or $10 billed monthly for 2,500 credits a month; Premier is $288 a year and Platinum $1,200 a year.",
+    "requirements": "A web browser and a Suno account.",
+    "maker": "Suno",
+    "highlights": [
+      "Free plan: 50 credits a day on the v6-mini model",
+      "Paid plans use the v6 and v6-wild models",
+      "Commercial use on paid plans only",
+      "Monthly download caps: 20 on Pro, 60 on Premier, 120 on Platinum",
+      "Stem separation on paid plans; Suno Studio from Premier",
+      "Audio uploads up to 8 minutes free, 30 minutes paid"
+    ],
+    "useCases": [
+      "Generating a full song from a short text idea",
+      "Setting your own lyrics to music",
+      "Making background music for videos and games",
+      "Extending or covering an uploaded recording"
+    ],
+    "gettingStarted": [
+      "Create a free account on the Suno site.",
+      "Describe the song you want or paste your own lyrics and a style.",
+      "Generate and listen to the results.",
+      "Use extend, cover or speed adjustment to refine a track.",
+      "Upgrade to a paid plan if you need downloads, stems or commercial use."
+    ],
+    "limitations": [
+      "The Free plan includes no song downloads and no commercial use.",
+      "Even paid plans cap downloads per month.",
+      "Subscription credits do not carry over between days or months."
+    ],
+    "links": {
+      "website": "https://suno.com/",
+      "pricing": "https://suno.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://elevenlabs.io/music": {
+    "summary": "ElevenLabs Music generates songs with vocals, or instrumental tracks, from a text prompt in the ElevenLabs web app or through its API. Tracks run from 3 seconds to 10 minutes, and you can regenerate a single section, shift genre mid-track or guide the style with a short audio reference. Music v2 is the default model and Music v2.5 is the most advanced. It shares one credit balance with ElevenLabs' speech and sound-effect tools. Self-serve paid plans allow commercial use except in film, TV and studio games, which need an Enterprise plan.",
+    "pricing": "The Free plan includes 10,000 credits a month for personal use, and music costs about 900 credits per minute. Starter costs $6 a month and adds commercial use of music.",
+    "requirements": "A web browser and an ElevenLabs account. The Music API needs a paid subscription and an API key.",
+    "maker": "ElevenLabs",
+    "highlights": [
+      "Models: Music v2 (default) and Music v2.5",
+      "Track length from 3 seconds to 10 minutes",
+      "Inpainting regenerates one section without redoing the track",
+      "Audio reference of about 30 seconds guides style",
+      "Stem separation into 2, 4 or up to 6 stems, depending on plan",
+      "Costs about 900 credits per minute of music"
+    ],
+    "useCases": [
+      "Creating backing tracks and jingles for videos and ads",
+      "Generating full songs with vocals from a prompt",
+      "Producing instrumental beds for podcasts and games",
+      "Adding music generation to an app through the API"
+    ],
+    "gettingStarted": [
+      "Create a free ElevenLabs account and open Music.",
+      "Describe the genre, mood, instruments and structure in a prompt.",
+      "Choose a fixed length or leave it on Auto, then generate.",
+      "Select a section and regenerate it if only part needs changing.",
+      "Move to a paid plan for commercial use or API access."
+    ],
+    "limitations": [
+      "Self-serve plans exclude use in film, TV and studio games.",
+      "The Free plan is for personal use only.",
+      "Output is MP3 at 44.1 kHz; the docs say other formats are planned."
+    ],
+    "links": {
+      "website": "https://elevenlabs.io/music",
+      "docs": "https://elevenlabs.io/docs/eleven-creative/products/music",
+      "pricing": "https://elevenlabs.io/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.aiva.ai/pricing": {
+    "summary": "AIVA is a music composition assistant from Aiva Technologies SARL. It generates new tracks in more than 250 styles within seconds, and you can then edit the result or export it as MIDI to continue in your own music software. You can also build custom style models or upload an audio or MIDI file as an influence. Compared with prompt-to-song generators, it targets soundtrack-style instrumental music and gives editable output. Who owns the copyright depends on the plan: AIVA keeps it on Free and Standard, and you own it on Pro.",
+    "pricing": "The Free plan allows 3 downloads a month for non-commercial use with credit to AIVA. Standard costs €11 a month and Pro €33 a month, both billed annually and excluding VAT.",
+    "requirements": "An AIVA account.",
+    "maker": "Aiva Technologies",
+    "highlights": [
+      "More than 250 styles, plus your own style models",
+      "Accepts an audio or MIDI file as an influence",
+      "MP3 and MIDI export on every plan; WAV on Pro",
+      "Free plan: 3 downloads a month, tracks up to 3 minutes",
+      "Standard allows monetisation on YouTube, Twitch, TikTok and Instagram only",
+      "Pro gives you copyright ownership and 300 downloads a month"
+    ],
+    "useCases": [
+      "Composing background music for videos and games",
+      "Generating a draft score to edit and arrange further",
+      "Exporting MIDI to rework in a DAW",
+      "Creating tracks in the style of a reference file"
+    ],
+    "gettingStarted": [
+      "Create a free account, which needs no credit card.",
+      "Pick a style or upload an audio or MIDI influence.",
+      "Generate a track and open it in the editor to adjust it.",
+      "Download it as MP3 or MIDI.",
+      "Move to Standard or Pro if you need to monetise the music."
+    ],
+    "limitations": [
+      "On Free and Standard, AIVA owns the copyright of the tracks.",
+      "The Free plan is non-commercial and requires credit to AIVA.",
+      "Track length is capped: 3 minutes on Free, 5 minutes on Standard and 5 minutes 30 seconds on Pro."
+    ],
+    "links": {
+      "website": "https://www.aiva.ai/",
+      "pricing": "https://www.aiva.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://aistudio.google.com/docs/music-generation": {
+    "summary": "Lyria is Google's music generation model family, offered to developers through the Gemini API. The lyria-3.5 model produces full songs of a couple of minutes with verses, choruses and bridges, and lyria-3-clip-preview always returns a 30-second clip for loops and previews. Prompts can be text alone or text with up to 10 images, and you can supply your own lyrics with section tags or ask for an instrumental. Billing is per song, not per subscription, and every output carries an inaudible SynthID watermark.",
+    "pricing": "lyria-3.5 costs $0.08 per song and lyria-3-clip-preview costs $0.04 per 30-second clip. Neither model has a free tier.",
+    "requirements": "A Gemini API key on a paid tier. Official examples cover Python, JavaScript, Java, Go and REST.",
+    "maker": "Google",
+    "highlights": [
+      "lyria-3.5 for full songs; lyria-3-clip-preview for 30-second clips",
+      "44.1 kHz stereo; MP3 by default, WAV available for lyria-3.5",
+      "Custom lyrics with [Verse], [Chorus] and [Bridge] tags",
+      "Text prompts plus up to 10 images as input",
+      "$0.08 per full song and $0.04 per clip; no free tier",
+      "Older Lyria RealTime model shuts down on 15 December 2026"
+    ],
+    "useCases": [
+      "Adding song generation to an app or game",
+      "Generating short loops and previews for content tools",
+      "Setting user-written lyrics to music",
+      "Scoring an image or a set of images with matching music"
+    ],
+    "gettingStarted": [
+      "Create a Gemini API key with billing enabled.",
+      "Start from one of the official examples for Python, JavaScript, Java or Go, or prepare a REST call.",
+      "Send a text prompt to the clip model to test, using the Interactions API.",
+      "Switch to lyria-3.5 and add lyrics with section tags for a full song.",
+      "Save the returned audio and the generated lyrics or structure notes."
+    ],
+    "worksWith": [
+      "Gemini API",
+      "Python",
+      "JavaScript",
+      "Java",
+      "Go"
+    ],
+    "limitations": [
+      "Generation is single-turn, so you cannot refine a song across follow-up prompts.",
+      "Prompts that ask for a specific artist's voice or copyrighted lyrics are blocked.",
+      "The clip model is still labelled preview, and the earlier Lyria RealTime API ends on 15 December 2026."
+    ],
+    "links": {
+      "docs": "https://aistudio.google.com/docs/music-generation",
+      "pricing": "https://aistudio.google.com/docs/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://stability.ai/stable-audio": {
+    "summary": "Stable Audio is Stability AI's family of music and sound-effect models, offered as a web app, an API and downloadable weights. The current generation, Stable Audio 3.0, comes in three sizes: Large for enterprise production through the API, Medium for full song composition with open weights, and Small models tuned to run on a phone or laptop. Tracks can be up to six minutes long, and you can rework a segment or extend a piece. Stability says the models are trained on fully licensed data, a point it uses to set them apart from rivals.",
+    "pricing": "The open Medium and Small weights are free under the Stability AI Community License for organisations with under $1M in annual revenue; above that an Enterprise license is required.",
+    "requirements": "A browser for the web app, a Stability AI API key for the API, or your own hardware for the open-weight Medium and Small models.",
+    "maker": "Stability AI",
+    "highlights": [
+      "Stable Audio 3.0 in Large, Medium, Small and Small SFX versions",
+      "Tracks up to six minutes long",
+      "Medium and Small have open weights; Large is API-only",
+      "Segment editing and track extension",
+      "Trained on fully licensed data",
+      "Legal indemnification only under the Enterprise license"
+    ],
+    "useCases": [
+      "Generating music beds for video and advertising",
+      "Creating sound effects from a text description",
+      "Reworking or extending part of an existing track",
+      "Running audio generation on your own hardware with the open weights"
+    ],
+    "gettingStarted": [
+      "Open the Stable Audio web app and sign in to try prompts in the browser.",
+      "Describe the genre, mood, instruments and length you want, then generate.",
+      "Edit a segment or extend the track if the first result is close.",
+      "For integration, request an API key on the Stability AI platform and call Stable Audio 3.0 Large.",
+      "For local use, download the Medium or Small weights from Hugging Face."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "fal",
+      "Replicate",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The largest model, 3.0 Large, has no downloadable weights.",
+      "Organisations with $1M or more in annual revenue need an Enterprise license for the open weights.",
+      "Legal indemnification is tied to the Enterprise license."
+    ],
+    "links": {
+      "website": "https://stability.ai/stable-audio",
+      "demo": "https://stableaudio.com/",
+      "github": "https://github.com/Stability-AI/stable-audio-3"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ACE-Music/ACE-Step-1.5": {
+    "summary": "ACE-Step 1.5 is an open-source music model, co-led by ACE Studio and StepFun, that generates full songs on your own machine. A language model plans the song, writing metadata, lyrics and captions, and a diffusion transformer renders the audio, from 10 seconds to 10 minutes with lyrics in 50+ languages. Beyond text-to-music it does covers, repainting of a section, stem separation and LoRA training from a handful of songs. It is fast for a local model: the README reports under 10 seconds per song on an RTX 3090.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.11 or 3.12 for a source install. A GPU with about 6 GB VRAM runs the 2B turbo model; the XL models need 12 GB or more.",
+    "maker": "ACE Studio and StepFun",
+    "license": "MIT",
+    "highlights": [
+      "Songs from 10 seconds to 10 minutes, lyrics in 50+ languages",
+      "2B turbo model runs in 6 GB VRAM or less without the language model",
+      "XL (4B) models need 12 GB VRAM with offload, 20 GB without",
+      "Runs on CUDA, Apple MPS, AMD ROCm, Intel XPU or CPU",
+      "LoRA training from about 8 songs",
+      "Gradio UI, REST API, CLI and portable Windows and macOS builds"
+    ],
+    "useCases": [
+      "Generating full songs locally from a prompt and lyrics",
+      "Repainting one section of a track without redoing the rest",
+      "Making a cover or separating stems from existing audio",
+      "Training a LoRA to capture a personal style"
+    ],
+    "gettingStarted": [
+      "Download the portable package for Windows or macOS, or install the uv package manager for a source install.",
+      "For a source install, get the code with the setup command on this page and sync its dependencies with uv.",
+      "Start the Gradio interface; the models download on first run.",
+      "Enter a style caption and lyrics, choose a duration and generate.",
+      "Try cover, repaint or the LoRA training tab once the basic run works."
+    ],
+    "worksWith": [
+      "Gradio",
+      "ComfyUI",
+      "MLX",
+      "Hugging Face",
+      "ModelScope"
+    ],
+    "limitations": [
+      "The repository now lives under the ACE-Music organisation; older ACE-Step links redirect to it.",
+      "The README warns about lookalike websites, so check links against the repository.",
+      "On Windows, AMD ROCm support requires Python 3.12."
+    ],
+    "links": {
+      "github": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "huggingface": "https://huggingface.co/ACE-Music/Ace-Step1.5",
+      "paper": "https://arxiv.org/abs/2602.00744",
+      "demo": "https://huggingface.co/spaces/ACE-Music/Ace-Step-v1.5"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/multimodal-art-projection/YuE": {
+    "summary": "YuE2 is an open lyrics-to-song model from the Multimodal Art Projection (M-A-P) community and partners including HKUST. Given lyrics and a style prompt, it first writes a melody-and-chord plan in symbolic notation that you can read and edit, then renders a full 48 kHz stereo song with vocals and accompaniment. The editable score is the main difference from other song generators, and it also enables zero-shot covers of transcribed recordings and score-level edits. The original YuE is kept on a separate branch. The weights are non-commercial, with an added permission for individual creators.",
+    "pricing": "Free to download. The code is Apache-2.0; the weights are CC BY-NC 4.0 with a creator permission, and companies must contact the makers for a commercial license.",
+    "requirements": "Linux, Python 3.12 and an NVIDIA GPU with BF16 support and 24 GB VRAM for the supported path. Windows, AMD, Apple Silicon and Intel paths are experimental.",
+    "maker": "Multimodal Art Projection (M-A-P), HKUST and partners",
+    "license": "Apache-2.0 (code); CC BY-NC 4.0 with creator permission (weights)",
+    "highlights": [
+      "Writes an editable melody and chord plan before rendering audio",
+      "48 kHz stereo output with vocals and accompaniment",
+      "Supported setup: Linux, Python 3.12, NVIDIA GPU with 24 GB VRAM",
+      "Native ComfyUI nodes and an official text-to-music workflow",
+      "Free hosted demo run by NOIZ, no install needed",
+      "Individual creators may monetise outputs; companies need a license"
+    ],
+    "useCases": [
+      "Generating a full song from lyrics and a style description",
+      "Editing the melody or chords before the audio is rendered",
+      "Producing a cover of a transcribed recording",
+      "Researching controllable song generation"
+    ],
+    "gettingStarted": [
+      "Try the hosted demo in a browser to hear what the model does.",
+      "For a local install, run the setup command on this page on a Linux machine with a 24 GB NVIDIA GPU.",
+      "Create a Python 3.12 virtual environment and install the package from the repository root.",
+      "Run the example generation script; model files download from Hugging Face on first use.",
+      "Inspect or edit the generated score, then render again."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Hugging Face",
+      "YuE2-Turbo",
+      "Maestro"
+    ],
+    "limitations": [
+      "Companies cannot use the weights commercially without a separate license.",
+      "Only the Linux and NVIDIA path is fully supported.",
+      "The README does not state a maximum song length or a full language list."
+    ],
+    "links": {
+      "github": "https://github.com/multimodal-art-projection/YuE",
+      "website": "https://map-yue2.github.io/",
+      "huggingface": "https://huggingface.co/m-a-p/YuE2-3B",
+      "paper": "https://arxiv.org/abs/2609.33757",
+      "demo": "https://yue.noizai.net/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Stability-AI/stable-audio-3": {
+    "summary": "This is Stability AI's library for running and fine-tuning the open Stable Audio 3 models. It covers Medium, a 1.4B-parameter model that needs a CUDA GPU and generates up to 380 seconds, and Small-Music and Small-SFX, 433M-parameter models that run on a CPU for up to 120 seconds. All handle text-to-audio, audio-to-audio editing, inpainting and continuation at 44.1 kHz stereo, and you can train stackable LoRAs for a target style. The larger 3.0 Large model is API-only and not supported here.",
+    "pricing": "The code is MIT. The weights use the Stability AI Community License, free for organisations under $1M in annual revenue, with an Enterprise license required above that.",
+    "requirements": "A CPU is enough for the Small models on macOS, Linux or Windows; Medium needs a CUDA GPU and Flash Attention 2. A Hugging Face account is needed to accept the gated weights.",
+    "maker": "Stability AI",
+    "license": "MIT (code); Stability AI Community License (weights)",
+    "highlights": [
+      "Medium: 1.4B parameters, up to 380 s, needs a CUDA GPU",
+      "Small-Music and Small-SFX: 433M parameters, run on CPU, up to 120 s",
+      "Peak VRAM from about 1.7 GB (Small) to 6.5 GB (Medium, 380 s)",
+      "Apple Silicon via CoreML and MLX; TensorRT on NVIDIA Linux",
+      "LoRA fine-tuning; LoRAs stack and adjust at runtime",
+      "Gradio UI, command-line tool and Python API"
+    ],
+    "useCases": [
+      "Generating music or sound effects locally from text",
+      "Inpainting or continuing an existing recording",
+      "Training a LoRA on your own audio library",
+      "Embedding the Small models in an on-device app"
+    ],
+    "gettingStarted": [
+      "Clone the repository and install it with uv, adding the UI extra if you want the Gradio interface.",
+      "Accept the model terms on Hugging Face, since the weights are gated.",
+      "Start with a Small model on CPU, or install Flash Attention 2 and use Medium on a CUDA GPU.",
+      "Launch the Gradio interface or the command-line tool and enter a prompt and duration.",
+      "Add the LoRA extra when you are ready to fine-tune."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "fal",
+      "Hugging Face",
+      "TensorRT",
+      "CoreML",
+      "MLX"
+    ],
+    "limitations": [
+      "Stable Audio 3.0 Large is API-only and cannot be run with this library.",
+      "The weights are gated and carry a revenue limit for free commercial use.",
+      "TensorRT acceleration is Linux and NVIDIA only."
+    ],
+    "links": {
+      "github": "https://github.com/Stability-AI/stable-audio-3",
+      "website": "https://stability.ai/stable-audio",
+      "paper": "https://arxiv.org/abs/2605.17991",
+      "demo": "https://huggingface.co/spaces/stabilityai/stable-audio-3",
+      "huggingface": "https://huggingface.co/stabilityai/stable-audio-3-medium"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/facebookresearch/audiocraft": {
+    "summary": "AudioCraft is Meta's PyTorch library for audio generation research. It bundles inference and training code for MusicGen (text-to-music) and AudioGen (text-to-sound), along with the EnCodec audio codec, Multi Band Diffusion, MAGNeT, MusicGen Style, JASCO and AudioSeal watermarking. Researchers use it as a reference baseline when building or comparing music and sound-effect models. It is older than most open music models listed here: the last commit is from March 2025, and the released weights are CC-BY-NC 4.0, so they cannot be used commercially.",
+    "pricing": "Free to use. The code is MIT and the model weights are CC-BY-NC 4.0, which excludes commercial use.",
+    "requirements": "Python 3.9, PyTorch 2.1.0 and FFmpeg. A GPU is advisable for generation; the README gives no memory figure.",
+    "maker": "Meta AI (FAIR)",
+    "license": "MIT (code); CC-BY-NC 4.0 (weights)",
+    "highlights": [
+      "Includes MusicGen, AudioGen, EnCodec, MAGNeT, JASCO and AudioSeal",
+      "Training code for EnCodec, MusicGen, Multi Band Diffusion and JASCO",
+      "Requires Python 3.9 and PyTorch 2.1.0",
+      "JASCO conditions music on chords, melodies and drum tracks",
+      "MIT code; weights are CC-BY-NC 4.0 (non-commercial)",
+      "Last commit to the repository: March 2025"
+    ],
+    "useCases": [
+      "Benchmarking a new music model against MusicGen",
+      "Generating sound effects from text with AudioGen",
+      "Training a custom audio codec or music model",
+      "Watermarking generated audio with AudioSeal"
+    ],
+    "gettingStarted": [
+      "Create a Python 3.9 environment and install PyTorch 2.1.0 first.",
+      "Install FFmpeg through your system package manager or conda.",
+      "Run the setup command on this page to install the library.",
+      "Load a pretrained MusicGen or AudioGen model and generate from a text prompt, following the model docs in the repository.",
+      "Clone the repository and install it in editable mode if you plan to train."
+    ],
+    "worksWith": [
+      "PyTorch",
+      "Hugging Face",
+      "Demucs"
+    ],
+    "limitations": [
+      "The pretrained weights are licensed for non-commercial use only.",
+      "The repository has had no commits since March 2025.",
+      "It pins old versions of Python and PyTorch, which can clash with current setups."
+    ],
+    "links": {
+      "github": "https://github.com/facebookresearch/audiocraft",
+      "docs": "https://facebookresearch.github.io/audiocraft/api_docs/audiocraft/index.html"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/magenta/magenta-realtime": {
+    "summary": "Magenta RealTime is a family of open-weight models from Google's Magenta team for generating music live. MRT2 streams music that you steer as it plays with text, audio prompts and MIDI, and MRT3 listens to an input track and generates an accompaniment for it. The project ships a Python library, a C++ inference engine, an AUv3 plugin for DAWs and a standalone macOS app. Unlike song generators that render a finished file, it is built to be played like an instrument, and real-time use needs an Apple Silicon Mac.",
+    "pricing": "Free. The code is Apache-2.0 and the model weights are CC-BY-4.0.",
+    "requirements": "An Apple Silicon Mac for real-time streaming, with a Pro or Max chip for the base models. Offline generation also runs on NVIDIA GPUs through the Python library; Python 3.12.",
+    "maker": "Google (Magenta)",
+    "license": "Apache-2.0 (code); CC-BY-4.0 (weights)",
+    "highlights": [
+      "mrt2_small (230M) runs in real time on any Apple Silicon Mac",
+      "mrt2_base (2.4B) and mrt3_base (2.3B) need a Pro or Max chip to stream",
+      "MRT2 is steered live by text, audio prompts and MIDI",
+      "MRT3 generates an accompaniment for an input audio track",
+      "AUv3 plugin, standalone macOS app and C++ engine included",
+      "Apache-2.0 code; CC-BY-4.0 weights"
+    ],
+    "useCases": [
+      "Jamming with a model that follows MIDI and text cues live",
+      "Generating a backing track for a recorded part",
+      "Building adaptive music into an app with the C++ engine",
+      "Experimenting with live music models in a DAW"
+    ],
+    "gettingStarted": [
+      "On an Apple Silicon Mac, create a Python 3.12 virtual environment with uv.",
+      "Run the setup command on this page to install the library with its MLX backend.",
+      "Initialise and download a model with the project's command-line tool.",
+      "Generate audio from a text prompt, or switch to the audio-to-audio mode for accompaniment.",
+      "Alternatively, download the standalone app or AUv3 plugin and use it without code."
+    ],
+    "worksWith": [
+      "MLX",
+      "JAX",
+      "AUv3 hosts (DAWs)",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Real-time streaming works on Apple Silicon only.",
+      "Fine-tuning is not supported yet.",
+      "The original Magenta RealTime v1 has moved to a legacy branch."
+    ],
+    "links": {
+      "github": "https://github.com/magenta/magenta-realtime",
+      "website": "https://magenta.withgoogle.com/magenta-realtime-3",
+      "docs": "https://magenta.github.io/magenta-realtime/",
+      "huggingface": "https://huggingface.co/google/magenta-realtime-2",
+      "paper": "https://arxiv.org/abs/2508.04651"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://elevenlabs.io/sound-effects": {
+    "summary": "ElevenLabs Sound Effects turns a text description into audio clips of up to 30 seconds, in the ElevenLabs web app or through an API. Each generation returns four candidates, and a looping option produces clips that repeat without an audible seam. Game, video and podcast makers use it for foley, ambience and interface sounds, and can also browse a library of generated effects sorted into hundreds of categories. The current model is SFX v3. It shares credits with ElevenLabs' speech and music tools, and free accounts are limited to personal use.",
+    "pricing": "The Free plan includes 10,000 credits a month for personal use; a generation costs 200 credits, or 40 credits per second with a set duration. Starter costs $6 a month and allows commercial use.",
+    "requirements": "A web browser and an ElevenLabs account, or an API key for programmatic use.",
+    "maker": "ElevenLabs",
+    "highlights": [
+      "SFX v3 is the current model; v2 is removed on 1 March 2027",
+      "Clips from 0.1 to 30 seconds, with a loop option",
+      "Four samples per generation in the web app",
+      "MP3 on the Free plan; MP3 and 48 kHz WAV on paid plans",
+      "200 credits per generation, or 40 credits per second at a set length",
+      "Free plan is personal use only"
+    ],
+    "useCases": [
+      "Creating foley and ambience for video edits",
+      "Generating looping background sounds for games",
+      "Producing interface and notification sounds",
+      "Adding sound-effect generation to a tool through the API"
+    ],
+    "gettingStarted": [
+      "Create a free ElevenLabs account and open Sound Effects.",
+      "Describe the sound in a prompt, and set a duration or leave it automatic.",
+      "Generate and compare the four samples, then download the one you want.",
+      "Turn on looping for ambience that needs to repeat.",
+      "Upgrade to a paid plan before using effects in commercial work."
+    ],
+    "limitations": [
+      "Effects made on the Free plan cannot be used commercially.",
+      "The API still defaults to the deprecated v2 model, so v3 has to be selected explicitly.",
+      "WAV export applies to non-looping effects only."
+    ],
+    "links": {
+      "website": "https://elevenlabs.io/sound-effects",
+      "docs": "https://elevenlabs.io/docs/overview/capabilities/sound-effects",
+      "pricing": "https://elevenlabs.io/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/stabilityai/stable-audio-3-small-sfx": {
+    "summary": "Stable Audio 3 Small-SFX is the sound-effects member of Stability AI's open Stable Audio 3 family. It is a compact text-to-audio model that runs on a CPU and generates variable-length stereo clips of up to 120 seconds, and it can also inpaint a region of a recording or continue a short one. Sound designers and developers use it for local or on-device effects where a hosted service is not an option. It was trained on licensed AudioSparx recordings and Creative Commons audio from Freesound, and the download is gated.",
+    "pricing": "Free to download under the Stability AI Community License, which covers commercial use for organisations under $1M in annual revenue. Above that an Enterprise license is required.",
+    "requirements": "A Hugging Face account to accept the gated terms. Runs on CPU; the model card reports a few seconds per clip on a MacBook Pro M4.",
+    "maker": "Stability AI",
+    "license": "Stability AI Community License",
+    "highlights": [
+      "433M-parameter model per the official library; no GPU required",
+      "Clips of up to 120 seconds from a text prompt",
+      "Inpainting and continuation of existing recordings",
+      "Trained on about 1.28M AudioSparx and Freesound recordings",
+      "Gated: accept the license and Gemma terms on Hugging Face",
+      "Community License: free under $1M annual revenue"
+    ],
+    "useCases": [
+      "Generating sound effects offline on a laptop",
+      "Extending or repairing a short recorded sound",
+      "Shipping on-device sound generation in an app",
+      "Prototyping game audio without a cloud service"
+    ],
+    "gettingStarted": [
+      "Log in to Hugging Face and accept the model's license conditions.",
+      "Install Stability AI's stable-audio-3 library from its GitHub repository.",
+      "Load the Small-SFX model by name and generate a clip from a text prompt.",
+      "Try the linked Colab or Kaggle notebook if you prefer not to install anything."
+    ],
+    "worksWith": [
+      "stable-audio-3",
+      "stable-audio-tools",
+      "Hugging Face",
+      "Google Colab",
+      "Kaggle"
+    ],
+    "limitations": [
+      "Access is gated behind the Stability license and the Gemma Terms of Use.",
+      "It generates sound effects only; music has its own Small-Music model.",
+      "Organisations with $1M or more in annual revenue need a paid license."
+    ],
+    "links": {
+      "huggingface": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx",
+      "github": "https://github.com/Stability-AI/stable-audio-3",
+      "paper": "https://arxiv.org/abs/2605.17991",
+      "demo": "https://huggingface.co/spaces/stabilityai/stable-audio-3"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/hkchengrex/MMAudio": {
+    "summary": "MMAudio is a research model that generates audio synchronised to a video, or from a text prompt alone. It was trained jointly on audio-visual and audio-text data, and a synchronisation module lines the sound up with the video frames. Researchers and video creators use it to add foley to silent or AI-generated clips. It comes from Ho Kei Cheng and co-authors at UIUC, Sony AI and Sony Group, and was published at CVPR 2025. The code is MIT, but the checkpoints are CC-BY-NC 4.0 and so not licensed for commercial work.",
+    "pricing": "Free to use. The code is MIT, and the checkpoints are CC-BY-NC 4.0, which excludes commercial use.",
+    "requirements": "Python 3.9 or later, PyTorch 2.5.1 or later and a GPU with about 6 GB of memory. Tested only on Ubuntu.",
+    "maker": "Ho Kei Cheng et al. (UIUC, Sony AI, Sony Group)",
+    "license": "MIT (code); CC-BY-NC 4.0 (weights)",
+    "highlights": [
+      "Video-to-audio and text-to-audio in one model",
+      "Inference takes about 6 GB of GPU memory in 16-bit mode",
+      "Command-line demo and Gradio interface",
+      "Training and evaluation code included",
+      "Tested on Ubuntu only",
+      "Checkpoints are CC-BY-NC 4.0 (non-commercial)"
+    ],
+    "useCases": [
+      "Adding synchronised foley to silent video clips",
+      "Giving sound to AI-generated video",
+      "Generating sound effects from a text prompt",
+      "Benchmarking video-to-audio research"
+    ],
+    "gettingStarted": [
+      "Install PyTorch 2.5.1 or later with the CUDA build that matches your GPU.",
+      "Get the code with the setup command on this page and install it in editable mode from the repository folder.",
+      "Run the demo script with a video file, a text prompt or both; weights download automatically.",
+      "Find the result in the output folder, or use the Gradio demo for a browser interface."
+    ],
+    "worksWith": [
+      "Gradio",
+      "Hugging Face",
+      "Google Colab",
+      "Replicate"
+    ],
+    "limitations": [
+      "The pretrained checkpoints are not licensed for commercial use.",
+      "It sometimes produces unintelligible speech-like sounds or unwanted background music.",
+      "It struggles with concepts it has not seen in training."
+    ],
+    "links": {
+      "github": "https://github.com/hkchengrex/MMAudio",
+      "website": "https://hkchengrex.com/MMAudio/",
+      "paper": "https://arxiv.org/abs/2412.15322",
+      "demo": "https://huggingface.co/spaces/hkchengrex/MMAudio"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/SonyResearch/Woosh-SFX": {
+    "summary": "Woosh is Sony AI's public release of a sound-effect foundation model, with inference code and open weights. It is a set of models: Woosh-Flow generates audio from a text prompt, Woosh-DFlow is its distilled, faster version, and Woosh-VFlow generates audio for a video with an optional text prompt. The audio autoencoder and text-audio encoder they rely on are released too. Researchers and sound designers can try it through test scripts, Gradio demos or an API server. The weights are CC-BY-NC, so the release suits research more than production.",
+    "pricing": "Free to use for non-commercial purposes. The code is mostly MIT and the weights are CC-BY-NC.",
+    "requirements": "A machine with a CPU or a CUDA GPU; the README states no VRAM figure.",
+    "maker": "Sony AI",
+    "license": "MIT (code); CC-BY-NC (weights)",
+    "highlights": [
+      "Text-to-audio (Flow, DFlow) and video-to-audio (VFlow) models",
+      "Includes the Woosh-AE autoencoder and Woosh-CLAP text encoder",
+      "Installs for CPU or CUDA through uv",
+      "Gradio demos and an API server included",
+      "Weights are downloaded from the GitHub release",
+      "MIT code; CC-BY-NC weights (non-commercial)"
+    ],
+    "useCases": [
+      "Generating sound effects from text for research",
+      "Adding sound to silent video clips",
+      "Comparing sound-effect models against a Sony baseline",
+      "Reusing the audio autoencoder in other generative work"
+    ],
+    "gettingStarted": [
+      "Clone the repository and install the dependencies with uv, choosing the CPU or CUDA option.",
+      "Download the weight archives from the v1.0.0 GitHub release and unzip them into the checkpoints folder.",
+      "Run the test script for the model you want and listen to the file it writes to the outputs folder.",
+      "Start the Gradio demo for Woosh-Flow or Woosh-DFlow to try prompts in a browser."
+    ],
+    "worksWith": [
+      "Gradio",
+      "CUDA"
+    ],
+    "limitations": [
+      "The weights are licensed for non-commercial use only.",
+      "The README does not state sample rate, clip length or memory needs.",
+      "The repository has been renamed to SonyResearch/Woosh; the old Woosh-SFX address redirects."
+    ],
+    "links": {
+      "github": "https://github.com/SonyResearch/Woosh",
+      "paper": "https://arxiv.org/abs/2604.01929"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://elevenlabs.io/text-to-speech": {
+    "summary": "ElevenLabs Text to Speech converts text into spoken audio through a web app and a streaming API. Eleven v4 is the flagship model, covering 90+ languages with multi-speaker dialogue, while Flash v2.5 trades some expressiveness for latency of about 100 ms in 32 languages. You can pick from a large voice library, clone a voice from a short sample or design a new one from a text description. Game developers, video creators and voice-agent builders use it for narration and character lines. The free plan is non-commercial and requires attribution.",
+    "pricing": "The Free plan includes 10,000 credits a month, roughly 10 minutes of speech, for non-commercial use with attribution. Starter costs $6 a month and adds a commercial license and instant voice cloning; Creator is $22 and Pro is $99 a month.",
+    "requirements": "A web browser and an ElevenLabs account, or an API key for the API and SDKs.",
+    "maker": "ElevenLabs",
+    "highlights": [
+      "Eleven v4 flagship: 90+ languages and multi-speaker dialogue",
+      "Flash v2.5: about 100 ms median latency, 32 languages",
+      "Inline audio tags such as [softly], [laughs] and [sighs]",
+      "Instant voice cloning from a 1 to 2 minute sample (Starter and up)",
+      "Voice Design creates a new voice from a text prompt",
+      "Free plan: 10,000 credits a month, about 10 minutes of audio"
+    ],
+    "useCases": [
+      "Narrating videos, audiobooks and e-learning",
+      "Voicing game characters and dialogue scenes",
+      "Giving a voice agent low-latency speech",
+      "Cloning your own voice for consistent narration"
+    ],
+    "gettingStarted": [
+      "Create a free ElevenLabs account and open Text to Speech.",
+      "Paste your text, choose a voice and pick a model such as Eleven v4.",
+      "Add audio tags in the text where you want a change in delivery.",
+      "Generate and download the audio.",
+      "For apps, create an API key and call the Text to Speech endpoint with streaming."
+    ],
+    "limitations": [
+      "The free plan is non-commercial and requires attribution to ElevenLabs.",
+      "SSML is not supported on Eleven v3 or v4.",
+      "Turbo v2.5 is deprecated in favour of Flash v2.5."
+    ],
+    "links": {
+      "website": "https://elevenlabs.io/text-to-speech",
+      "docs": "https://elevenlabs.io/docs/overview/models",
+      "pricing": "https://elevenlabs.io/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/hexgrad/kokoro": {
+    "summary": "Kokoro is an open-weight text-to-speech model with 82 million parameters, and this repository is its Python inference library. The small size makes it fast and cheap to run, so developers use it for bulk narration and on-device speech where larger models are too slow or costly. Version 1.0 ships 54 voices across 8 languages: American and British English, Spanish, French, Hindi, Italian, Japanese, Brazilian Portuguese and Mandarin. It outputs 24 kHz audio. The weights are Apache-2.0, so they can be used in commercial products.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python with pip, plus espeak-ng installed on the system. Apple Silicon Macs can use GPU acceleration through an MPS fallback setting.",
+    "maker": "hexgrad",
+    "license": "Apache-2.0",
+    "highlights": [
+      "82M parameters; 24 kHz output",
+      "v1.0: 54 voices across 8 languages",
+      "Uses the misaki G2P library, with espeak-ng as fallback",
+      "GPU acceleration on Apple Silicon through an MPS fallback setting",
+      "Apache-2.0 weights, usable commercially",
+      "Hosted demo on Hugging Face Spaces"
+    ],
+    "useCases": [
+      "Narrating large volumes of text at low cost",
+      "Running speech synthesis on modest or on-device hardware",
+      "Adding offline voice output to an app or game",
+      "Prototyping voice features before paying for an API"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the library.",
+      "Install espeak-ng with your system package manager, or its installer on Windows.",
+      "Create a pipeline with the language code that matches your chosen voice.",
+      "Pass in text and a voice name, then save the returned audio at 24 kHz.",
+      "Install the extra misaki language packs if you need Japanese or Mandarin."
+    ],
+    "worksWith": [
+      "misaki",
+      "espeak-ng",
+      "Hugging Face",
+      "PyTorch"
+    ],
+    "limitations": [
+      "The model card warns that websites with kokoro in their domain are not affiliated with the project.",
+      "Japanese and Mandarin need extra language packages.",
+      "The README does not describe voice cloning; you choose from the supplied voices."
+    ],
+    "links": {
+      "github": "https://github.com/hexgrad/kokoro",
+      "huggingface": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "demo": "https://huggingface.co/spaces/hexgrad/Kokoro-TTS"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/resemble-ai/chatterbox": {
+    "summary": "Chatterbox is a family of open text-to-speech models from Resemble AI that clone a voice from a short reference clip without training. The family includes Multilingual V3 (500M parameters, 23+ languages), Turbo (350M, English, low latency for voice agents) and Nano (110M, English, built for CPU and on-device use). Turbo and Nano accept tags such as [laugh] and [cough] in the text. Since August 2026 the project is retired research: the code stays public under MIT, but there is no support, no updates and no paid tier.",
+    "pricing": "Free and open source under the MIT license. There is no paid tier.",
+    "requirements": "Python 3.11 was the tested version. Runs on CUDA GPUs, Apple MPS or CPU; Nano is designed for CPU.",
+    "maker": "Resemble AI",
+    "license": "MIT",
+    "highlights": [
+      "Models: Multilingual V3 (500M), Turbo (350M) and Nano (110M)",
+      "Multilingual V3 covers 23+ languages",
+      "Tags such as [cough], [laugh] and [chuckle] in Turbo and Nano",
+      "Nano runs about 3x faster than real time on 8 CPU cores",
+      "Every output carries an imperceptible PerTh watermark",
+      "Retired in August 2026: no support or updates"
+    ],
+    "useCases": [
+      "Cloning a voice from a short reference clip",
+      "Running English speech synthesis on a CPU with Nano",
+      "Voicing agents or characters with laughs and coughs in the script",
+      "Generating multilingual narration locally"
+    ],
+    "gettingStarted": [
+      "Create a Python 3.11 environment.",
+      "Run the setup command on this page to install the package.",
+      "Load the Turbo, Nano or Multilingual model in a short Python script.",
+      "Pass in text and, for cloning, a reference clip of about 10 seconds.",
+      "Save the generated audio and check the examples in the repository for voice conversion."
+    ],
+    "worksWith": [
+      "PyTorch",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The README says Chatterbox is retired research and has not been maintained since August 2026.",
+      "Resemble AI no longer sells TTS or voice cloning products, so there is no hosted fallback from the maker.",
+      "Turbo and Nano are English only."
+    ],
+    "links": {
+      "github": "https://github.com/resemble-ai/chatterbox",
+      "demo": "https://huggingface.co/spaces/ResembleAI/Chatterbox"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/QwenLM/Qwen3-TTS": {
+    "summary": "Qwen3-TTS is an open-source series of speech models from the Qwen team at Alibaba Cloud, in 0.6B and 1.7B sizes. It comes in three types: Base clones a voice from about three seconds of audio, CustomVoice offers preset speakers with style control, and VoiceDesign creates a new voice from a written description. That last mode is useful for inventing character voices without a recording. The models cover 10 languages, follow instructions for emotion and pace, and support streaming with latency as low as 97 ms. All are Apache-2.0.",
+    "pricing": "Free and open source under the Apache-2.0 license. Alibaba Cloud also offers hosted versions through its paid DashScope API.",
+    "requirements": "Python 3.12 is suggested, with a CUDA GPU for practical speed. The README gives no VRAM figure.",
+    "maker": "Alibaba Cloud (Qwen team)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "0.6B and 1.7B models; VoiceDesign is 1.7B only",
+      "Voice cloning from about 3 seconds of reference audio",
+      "Voice design from a natural-language description",
+      "10 languages, including Chinese, English, Japanese and Korean",
+      "Streaming with end-to-end latency as low as 97 ms",
+      "Fine-tuning guide and vLLM-Omni serving included"
+    ],
+    "useCases": [
+      "Inventing voices for game characters from text descriptions",
+      "Cloning a speaker from a few seconds of audio",
+      "Producing multilingual narration with emotion control",
+      "Streaming speech in a real-time assistant"
+    ],
+    "gettingStarted": [
+      "Create a fresh Python 3.12 environment.",
+      "Run the setup command on this page to install the package.",
+      "Start the bundled local web demo with a model of your choice, or load one from Python.",
+      "Type text and either pick a preset voice, describe a voice or upload a short reference clip.",
+      "Install FlashAttention 2 if you want lower GPU memory use."
+    ],
+    "worksWith": [
+      "vLLM-Omni",
+      "DashScope",
+      "Hugging Face",
+      "ModelScope"
+    ],
+    "limitations": [
+      "The README states no VRAM requirement.",
+      "vLLM-Omni serving supports offline inference only.",
+      "The VoiceDesign model is not available in the smaller 0.6B size."
+    ],
+    "links": {
+      "github": "https://github.com/QwenLM/Qwen3-TTS",
+      "huggingface": "https://huggingface.co/collections/Qwen/qwen3-tts",
+      "paper": "https://arxiv.org/abs/2601.15621",
+      "demo": "https://huggingface.co/spaces/Qwen/Qwen3-TTS"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/QwenAudio/CosyVoice": {
+    "summary": "Fun-CosyVoice 3.0 is an open text-to-speech system from Alibaba's FunAudioLLM team that clones voices zero-shot across languages. It is built on a language model and is aimed at production use: it streams text in and audio out with latency as low as 150 ms, and it follows instructions for language, dialect, emotion, speed and volume. It covers 9 languages and more than 18 Chinese dialects and accents, which is its main edge for Chinese-language work. The repository includes training and inference scripts and now sits under the QwenAudio organisation.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python 3.10 in a conda environment and a CUDA GPU for practical speed. Some systems also need the sox libraries.",
+    "maker": "Alibaba (FunAudioLLM team)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "9 languages and 18+ Chinese dialects and accents",
+      "Bi-directional streaming with latency as low as 150 ms",
+      "Pronunciation fixes with Pinyin and CMU phonemes",
+      "Current model: Fun-CosyVoice3-0.5B-2512",
+      "vLLM and NVIDIA Triton TensorRT-LLM runtimes",
+      "Docker images with gRPC and FastAPI servers, plus a Gradio UI"
+    ],
+    "useCases": [
+      "Cloning a voice across languages from a short sample",
+      "Generating speech in Chinese dialects such as Cantonese",
+      "Serving low-latency streaming speech in production",
+      "Training or fine-tuning a custom speech model"
+    ],
+    "gettingStarted": [
+      "Clone the repository with its submodules.",
+      "Create a Python 3.10 conda environment and install the requirements.",
+      "Download the Fun-CosyVoice3-0.5B-2512 model from Hugging Face or ModelScope.",
+      "Launch the Gradio web interface or run an example script with text and a reference clip.",
+      "Switch to the vLLM or Triton runtime when you need more throughput."
+    ],
+    "worksWith": [
+      "vLLM",
+      "NVIDIA Triton",
+      "TensorRT-LLM",
+      "Docker",
+      "ModelScope",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The repository moved from the FunAudioLLM organisation to QwenAudio; old links redirect.",
+      "The latest model release noted in the README is from December 2025.",
+      "The README gives no VRAM requirement."
+    ],
+    "links": {
+      "github": "https://github.com/QwenAudio/CosyVoice",
+      "huggingface": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+      "paper": "https://arxiv.org/pdf/2505.17589"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/nari-labs/dia": {
+    "summary": "Dia is a 1.6B-parameter text-to-speech model from Nari Labs that generates a whole two-speaker conversation in one pass. You write a transcript with [S1] and [S2] speaker tags, and it produces both voices with natural turn-taking, including nonverbal sounds such as laughter, coughs and sighs. It can also continue in the voice of a short audio prompt. Most open TTS models render one speaker per call, so this suits podcasts and dialogue scenes. It supports English only, and a successor, Dia2, is developed in a separate repository.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "A CUDA GPU with about 4.4 GB of VRAM in half precision, and PyTorch 2.0 or later. It has only been tested on GPUs; CPU support is listed as coming later.",
+    "maker": "Nari Labs",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Two-speaker dialogue from [S1] and [S2] tags in one pass",
+      "Nonverbal tags such as (laughs), (coughs) and (sighs)",
+      "About 4.4 GB VRAM in half precision, 7.9 GB in float32",
+      "Roughly 2.1x real time on an RTX 4090 with compilation",
+      "Voice cloning from a 5 to 10 second clip with its transcript",
+      "Gradio UI, command-line tool and Hugging Face Transformers support"
+    ],
+    "useCases": [
+      "Generating podcast-style conversations from a script",
+      "Voicing two-character dialogue scenes",
+      "Adding laughter and other nonverbal cues to speech",
+      "Cloning a voice for short dialogue lines"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page on a machine with a CUDA GPU.",
+      "Write a script that starts with [S1] and alternates between [S1] and [S2].",
+      "Generate from the Gradio interface or the command-line tool.",
+      "Keep each generation to roughly 5 to 20 seconds of speech for natural pacing.",
+      "To clone a voice, put the transcript of a short reference clip before your script."
+    ],
+    "worksWith": [
+      "Hugging Face Transformers",
+      "Gradio",
+      "PyTorch"
+    ],
+    "limitations": [
+      "English only.",
+      "Input shorter than about 5 seconds or longer than about 20 seconds of audio sounds unnatural.",
+      "Newer development has moved to Dia2 in a separate repository."
+    ],
+    "links": {
+      "github": "https://github.com/nari-labs/dia",
+      "huggingface": "https://huggingface.co/nari-labs/Dia-1.6B-0626",
+      "demo": "https://huggingface.co/spaces/nari-labs/Dia-1.6B"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/fishaudio/fish-speech": {
+    "summary": "Fish Speech is Fish Audio's open-weight text-to-speech and voice-cloning codebase. Its newest flagship, Drama 3, is built for multi-character scenes and long content: it voices a script with several speakers, accepts follow-up direction on a previous take and can replace a single word inside existing audio. The earlier S2-Pro model is smaller, covers about a hundred languages and is the practical choice for a single GPU. Both follow inline tags such as [whisper] and [angry]. The license allows free commercial use only below USD 500,000 in annual revenue.",
+    "pricing": "Free for research and non-commercial use, and for commercial use while annual revenue is below USD 500,000. Above that, or to offer it as a hosted service, you need a separate license from Fish Audio.",
+    "requirements": "Linux or WSL with an NVIDIA GPU: at least 48 GB of GPU memory for Drama 3 and 24 GB for S2-Pro. S2-Pro can also run on CPU, Intel Arc or AMD ROCm.",
+    "maker": "Fish Audio",
+    "license": "Fish Audio Community License v1.0 (S2-Pro weights: Fish Audio Research License)",
+    "highlights": [
+      "Drama 3 flagship: 35B total parameters, 3B active per token",
+      "S2-Pro: 4B parameters, about a hundred languages",
+      "Inline tags such as [whisper], [angry], [laughing] and [pause]",
+      "Drama 3 needs 48 GB of GPU memory; S2-Pro needs 24 GB",
+      "Command line, API server and WebUI; SGLang-Omni recommended for serving",
+      "Free commercial use only under USD 500,000 annual revenue"
+    ],
+    "useCases": [
+      "Voicing multi-character audio drama from a script",
+      "Cloning a voice from 10 to 30 seconds of reference audio",
+      "Fixing a word in recorded speech without re-recording",
+      "Serving multilingual speech from your own GPU"
+    ],
+    "gettingStarted": [
+      "Read the install guide in the official docs and choose conda, uv or Docker on Linux or WSL.",
+      "Download the S2-Pro weights from Hugging Face, and Drama 3 as well if you have 48 GB of GPU memory.",
+      "Start the WebUI or the API server from the install you chose.",
+      "Enter a script with speaker and emotion tags and add a reference clip to clone a voice.",
+      "Use SGLang-Omni or vLLM-Omni when you need production serving."
+    ],
+    "worksWith": [
+      "SGLang-Omni",
+      "vLLM-Omni",
+      "Docker",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Offering the model to third parties as an API or hosted service needs a separate license at any revenue level.",
+      "Drama 3 runs on NVIDIA GPUs only and needs 48 GB of memory.",
+      "The S2-Pro weights are under a separate Fish Audio Research License."
+    ],
+    "links": {
+      "github": "https://github.com/fishaudio/fish-speech",
+      "docs": "https://speech.fish.audio/install/",
+      "huggingface": "https://huggingface.co/fishaudio/drama-3",
+      "paper": "https://arxiv.org/abs/2610.18010"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/index-tts/index-tts": {
+    "summary": "IndexTTS is a zero-shot text-to-speech system from bilibili's Index Team that clones a voice from a single reference clip. The latest version, IndexTTS-2.5, was released in August 2026 and covers Chinese, English, Japanese, Spanish and Arabic. Its distinguishing feature is that it separates timbre from emotion, so the emotion can come from a second reference clip, an eight-value emotion vector or a text description, and speaking speed is adjustable. It runs locally through a web interface or Python. Commercial use requires contacting bilibili under its model license.",
+    "pricing": "Free to download under the bilibili Model Use License Agreement. Commercial use requires contacting bilibili.",
+    "requirements": "A CUDA GPU is expected; the README gives no VRAM figure but suggests FP16 or BF16 to reduce memory. Some installs need CUDA Toolkit 12.8 or newer.",
+    "maker": "bilibili (Index Team)",
+    "license": "bilibili Model Use License Agreement",
+    "highlights": [
+      "IndexTTS-2.5 covers Chinese, English, Japanese, Spanish and Arabic",
+      "Emotion from a reference clip, an 8-emotion vector or text",
+      "Speed control from 0.5x to 2.0x",
+      "Pronunciation control with Pinyin, CMU phonemes and Kana",
+      "Real-time factor of about 0.21 on an RTX 4090 (bf16)",
+      "Local web UI, Python API and vLLM serving"
+    ],
+    "useCases": [
+      "Dubbing video with a cloned voice and controlled emotion",
+      "Voicing characters with different emotional deliveries",
+      "Fitting speech to a target duration by adjusting speed",
+      "Correcting pronunciation of names and rare words"
+    ],
+    "gettingStarted": [
+      "Clone the repository and install its dependencies with uv.",
+      "Download the IndexTTS-2.5 model from Hugging Face or ModelScope.",
+      "Run the bundled GPU check to confirm your card is detected.",
+      "Start the web interface, upload a reference voice clip and enter text.",
+      "Add an emotion reference clip or an emotion description to change the delivery."
+    ],
+    "worksWith": [
+      "vLLM",
+      "Hugging Face",
+      "ModelScope",
+      "Gradio"
+    ],
+    "limitations": [
+      "The license is not a standard open-source license, and commercial use needs bilibili's agreement.",
+      "The optional DeepSpeed acceleration can be hard to install on Windows.",
+      "Kana and phoneme pronunciation control are only in version 2.5; version 2 supports Pinyin only."
+    ],
+    "links": {
+      "github": "https://github.com/index-tts/index-tts",
+      "huggingface": "https://huggingface.co/IndexTeam/IndexTTS-2.5",
+      "paper": "https://arxiv.org/abs/2601.03888"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/SWivid/F5-TTS": {
+    "summary": "F5-TTS is an open text-to-speech model based on flow matching that speaks in the voice of a short reference clip without any training. The repository, from researchers at Shanghai Jiao Tong University's X-LANCE lab and partners, also includes a reproduction of E2 TTS. It is widely used as a base for fine-tuning on new voices and languages, helped by a Gradio fine-tuning app, a command-line tool and a Docker image. The code is MIT, but the pretrained models are CC-BY-NC because they were trained on the Emilia dataset.",
+    "pricing": "Free to use. The code is MIT; the pretrained models are CC-BY-NC, which excludes commercial use.",
+    "requirements": "Python 3.10 or later and FFmpeg, with PyTorch for NVIDIA, AMD (Linux), Intel or Apple Silicon hardware.",
+    "maker": "SWivid and contributors (SJTU X-LANCE)",
+    "license": "MIT (code); CC-BY-NC (weights)",
+    "highlights": [
+      "Diffusion Transformer with ConvNeXt V2, trained with flow matching",
+      "Clones a voice from a reference clip and its transcript",
+      "Multi-style and multi-speaker generation, plus a voice chat demo",
+      "Install paths for NVIDIA, AMD ROCm, Intel and Apple Silicon",
+      "Gradio apps for inference and fine-tuning; Triton runtime",
+      "MIT code; pretrained weights are CC-BY-NC"
+    ],
+    "useCases": [
+      "Cloning a voice from a few seconds of audio",
+      "Fine-tuning a speech model for a new language or speaker",
+      "Generating multi-speaker dialogue from a script",
+      "Researching flow-matching speech synthesis"
+    ],
+    "gettingStarted": [
+      "Create a Python 3.10 or later environment and install FFmpeg and the PyTorch build for your hardware.",
+      "Run the pip setup command on this page, or the Docker one if you prefer a container.",
+      "Launch the Gradio inference app.",
+      "Upload a short reference clip with its transcript, type the text to speak and generate.",
+      "Clone the repository instead if you want to train or fine-tune."
+    ],
+    "worksWith": [
+      "Gradio",
+      "Docker",
+      "NVIDIA Triton",
+      "TensorRT-LLM",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The pretrained models are non-commercial because of the Emilia training data.",
+      "AMD GPU support through ROCm is Linux only.",
+      "The latest base model in the README dates from March 2025."
+    ],
+    "links": {
+      "github": "https://github.com/SWivid/F5-TTS",
+      "website": "https://swivid.github.io/F5-TTS/",
+      "huggingface": "https://huggingface.co/SWivid/F5-TTS",
+      "paper": "https://arxiv.org/abs/2410.06885",
+      "demo": "https://huggingface.co/spaces/mrfakename/E2-F5-TTS"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/OHF-Voice/piper1-gpl": {
+    "summary": "Piper is a fast neural text-to-speech engine that runs entirely on the local machine and embeds espeak-ng to turn text into phonemes. This repository, maintained under the Open Home Foundation, is where development continues after the original rhasspy/piper was archived in October 2025. It is light enough for low-end hardware and is used by Home Assistant and the NVDA screen reader. You can call it from a command-line tool, a web server, a Python API or a C/C++ library, which makes it a common choice for offline or in-game speech.",
+    "pricing": "Free and open source under the GPL-3.0 license. Voices are licensed separately.",
+    "requirements": "Python with pip for the packaged install. A manual build guide and Docker files are provided for other setups.",
+    "maker": "Open Home Foundation",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Runs fully offline; embeds espeak-ng for phonemization",
+      "CLI, HTTP web server, Python API and C/C++ library (libpiper)",
+      "Used by Home Assistant, NVDA and LocalAI",
+      "Training guide for creating your own voices",
+      "GPL-3.0 engine; each voice has its own license",
+      "Open Home Foundation is looking for maintainers"
+    ],
+    "useCases": [
+      "Speaking responses in a local voice assistant",
+      "Adding offline speech to a game or embedded device",
+      "Reading text aloud in accessibility tools",
+      "Training a custom voice for a product"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the package.",
+      "Download a voice from the project's voices list, checking its license.",
+      "Synthesise a sentence to an audio file with the command-line tool.",
+      "Start the web server or use the Python API when you need to call it from an app."
+    ],
+    "worksWith": [
+      "Home Assistant",
+      "NVDA",
+      "LocalAI",
+      "Open Voice Operating System",
+      "espeak-ng"
+    ],
+    "limitations": [
+      "The GPL-3.0 license has copyleft terms that affect how you can embed it in closed software.",
+      "Voice licenses vary, so commercial use depends on the voice you pick.",
+      "The project is asking for maintainers, so the pace of updates may vary."
+    ],
+    "links": {
+      "github": "https://github.com/OHF-Voice/piper1-gpl",
+      "docs": "https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md",
+      "demo": "https://rhasspy.github.io/piper-samples/demo.html"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI": {
+    "summary": "Retrieval-based-Voice-Conversion-WebUI, usually called RVC, is an open-source voice conversion framework from the RVC-Project team. You train a voice model on about ten minutes of clean speech, then convert recorded lines or a live microphone into that voice. It replaces source features with the closest match from the training set, which reduces leakage of the original speaker's tone. The repository ships a browser interface for training and inference and a separate real-time voice changer. The current branch targets Python 3.12.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.12 x64 on Windows or Linux (Ubuntu 24.04 is recommended) plus FFmpeg. An NVIDIA GPU is the main target; AMD and Intel systems use DirectML on Windows or the CPU on Linux.",
+    "maker": "RVC-Project",
+    "license": "MIT",
+    "highlights": [
+      "Recommended training data: 10 minutes or more of low-noise speech",
+      "Real-time voice changer: 170 ms end-to-end latency, 90 ms with ASIO",
+      "RMVPE pitch extraction; pymss/MSST models for vocal separation",
+      "Model fusion merges checkpoints to blend timbres",
+      "NVIDIA builds include RTX 50 series; AMD and Intel use DirectML or CPU",
+      "MIT license"
+    ],
+    "useCases": [
+      "Re-voicing recorded dialogue lines in a trained voice",
+      "Changing a microphone voice live for streaming or chat",
+      "Making song covers after separating vocals from a track",
+      "Blending two trained voices into a new timbre"
+    ],
+    "gettingStarted": [
+      "Install Python 3.12 and create a virtual environment inside a copy of the repository.",
+      "Install the dependency set that matches your hardware: one of the NVIDIA sets, or the CPU set for AMD and Intel.",
+      "Download the HuBERT, RMVPE and pretrained base models from the project's Hugging Face repository into the assets folder.",
+      "Start the WebUI, which opens in the browser on port 7865.",
+      "Train a model on your audio in the training tab, then convert a file in the inference tab."
+    ],
+    "worksWith": [
+      "NVIDIA CUDA",
+      "DirectML",
+      "FFmpeg",
+      "ASIO audio devices",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The main README is in Chinese; the English instructions live in the docs folder.",
+      "The current setup instructions do not cover macOS.",
+      "The README announces an RVCv3 base model, but it has not been released."
+    ],
+    "links": {
+      "github": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+      "huggingface": "https://huggingface.co/lj1995/VoiceConversionWebUI/tree/main/",
+      "changelog": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/docs/en/Changelog_EN.md"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Anjok07/ultimatevocalremovergui": {
+    "summary": "Ultimate Vocal Remover (UVR) is a free desktop application by Anjok07 and aufr33 that splits songs into vocals, instrumentals and other stems. It puts several families of source-separation models, most of them trained by the UVR developers, behind a graphical interface, so no command line is needed. The installers bundle Python, PyTorch and all dependencies. The current release is v5.6 from 2023. The developers have announced UVR 6, a rewrite with a new interface and a command-line version, with the Windows build scheduled for December 11, 2026.",
+    "pricing": "Free and open source under the MIT license; donations are optional.",
+    "requirements": "64-bit Windows 10 or later, or macOS Big Sur or later; Linux runs from source on Debian and Arch-based systems. GPU acceleration needs at least an NVIDIA GTX 1060 6 GB, and FFmpeg is required for non-WAV files.",
+    "maker": "Anjok07 and aufr33",
+    "license": "MIT",
+    "highlights": [
+      "Installers for Windows 10+ and macOS Big Sur+ (Apple Silicon and Intel)",
+      "Model families: MDX-Net, MDX23C, Demucs v1 to v4 and VR Architecture",
+      "Beta build adds RoFormer, SCNet and Bandit models plus DirectML",
+      "GPU minimum is an NVIDIA GTX 1060 6 GB; 8 GB of VRAM recommended",
+      "Time-stretch and pitch-shift tools through Rubber Band",
+      "MIT licensed; credit UVR when reusing its models"
+    ],
+    "useCases": [
+      "Making karaoke or instrumental versions of songs",
+      "Extracting clean vocals for remixes and covers",
+      "Separating drums, bass and other stems with Demucs models"
+    ],
+    "gettingStarted": [
+      "Download the installer for your system from the GitHub releases page.",
+      "On Windows, install to the main C drive, as the README requires.",
+      "Open the app and choose an input file and an output folder.",
+      "Pick a process method and a model, fetching extra models from the built-in Download Center if needed.",
+      "Click Start Processing and collect the stems from the output folder."
+    ],
+    "worksWith": [
+      "Demucs",
+      "MDX-Net",
+      "MDX23C",
+      "FFmpeg",
+      "Rubber Band",
+      "DirectML"
+    ],
+    "limitations": [
+      "The latest stable release, v5.6, dates from September 2023.",
+      "UVR 6 for Windows is announced for December 11, 2026, with macOS and Linux to follow, so details on this page may change soon.",
+      "There is no Linux installer; Linux users run the Python source."
+    ],
+    "links": {
+      "github": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "download": "https://github.com/Anjok07/ultimatevocalremovergui/releases",
+      "changelog": "https://github.com/Anjok07/ultimatevocalremovergui/issues/2399"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/nomadkaraoke/python-audio-separator": {
+    "summary": "Audio Separator is a Python package and command-line tool from Nomad Karaoke that runs the model families used by Ultimate Vocal Remover without the GUI. It splits a track into vocals and instrumental, or stems such as drums, bass, piano and guitar, and some models remove noise, echo or reverb. Models download automatically on first use. It suits scripts and batch pipelines more than one-off desktop use, and it can ensemble several models or send jobs to a remote API deployment.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.10 or later (3.14.1 is not supported) and FFmpeg. GPU acceleration needs NVIDIA CUDA 11.8 or 12.2, or Apple Silicon on macOS Sonoma or later with PyTorch 2.13 or newer.",
+    "maker": "Nomad Karaoke",
+    "license": "MIT",
+    "highlights": [
+      "Runs MDX-Net, VR Arch, Demucs and MDXC (MDX23C, RoFormer) models",
+      "CLI plus an importable Separator class with an in-memory array mode",
+      "CUDA, Apple Silicon MPS/CoreML and CPU; DirectML is experimental",
+      "Ensemble presets combine several models with one option",
+      "Docker images for CPU and GPU on amd64 and arm64",
+      "MIT license; credit UVR when using its models"
+    ],
+    "useCases": [
+      "Producing karaoke instrumentals in a batch pipeline",
+      "Splitting stems inside a Python application",
+      "Removing noise, echo or reverb from recordings",
+      "Running separation on a remote GPU through the bundled API client"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page that matches your hardware, CPU or GPU.",
+      "Install FFmpeg if it is not already on your system.",
+      "Use the tool's environment info option to confirm that hardware acceleration is detected.",
+      "Run the tool on an audio file; the default model downloads on first use.",
+      "List the available models and pick another one if you need different stems."
+    ],
+    "worksWith": [
+      "Ultimate Vocal Remover models",
+      "PyTorch",
+      "ONNX Runtime",
+      "Docker",
+      "Conda",
+      "Google Colab",
+      "Modal"
+    ],
+    "limitations": [
+      "DirectML support is community-maintained: RoFormer models fall back to the CPU and Demucs is not supported there.",
+      "Getting PyTorch and ONNX Runtime to both use CUDA can take manual reinstalling.",
+      "Models trained by the UVR project should be credited when reused."
+    ],
+    "links": {
+      "github": "https://github.com/nomadkaraoke/python-audio-separator",
+      "demo": "https://huggingface.co/spaces/nomadkaraoke/audio-separator",
+      "changelog": "https://github.com/nomadkaraoke/python-audio-separator/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/adefossez/demucs": {
+    "summary": "Demucs is a music source separation model that splits a song into drums, bass, vocals and other. Version 4 uses a hybrid spectrogram and waveform architecture with a cross-domain Transformer. This repository is the maintained fork by the original author, Alexandre Défossez, who left Meta for Kyutai and says he is no longer adding features. Version 4.1.0, released in July 2026, modernised the packaging and moved the pretrained models to Hugging Face. Many other tools, including Ultimate Vocal Remover, build on its models.",
+    "pricing": "Free. The code is under the MIT license, but the README says the license of the pretrained weights is not clear.",
+    "requirements": "Python 3.10 or later on Windows, macOS or Linux; FFmpeg is optional but needed for FLAC output and some input formats. A GPU with 3 to 7 GB of memory speeds it up, and CPU processing takes roughly 1.5 times the track length.",
+    "maker": "Alexandre Défossez",
+    "license": "MIT (code)",
+    "highlights": [
+      "Four stems by default; a six-stem model adds guitar and piano",
+      "9.00 dB SDR on the MUSDB HQ test set",
+      "v4.1.0 (July 2026): lighter dependencies, models on Hugging Face",
+      "Two-stem mode isolates vocals for karaoke",
+      "About 7 GB of GPU memory by default, 3 GB with shorter segments",
+      "Code is MIT; the README calls the weight license unclear"
+    ],
+    "useCases": [
+      "Splitting a song into drums, bass, vocals and other stems",
+      "Making karaoke tracks with the two-stem vocal mode",
+      "Calling separation from another Python program",
+      "Training or fine-tuning separation models for research"
+    ],
+    "gettingStarted": [
+      "Install uv, or prepare a Python 3.10 or later environment.",
+      "Run the setup command on this page with the path to your track.",
+      "Find the separated WAV files in the output folder, grouped by model and track name.",
+      "Add the two-stem option if you only need vocals and accompaniment.",
+      "Shorten the segment length or switch to CPU if the GPU runs out of memory."
+    ],
+    "worksWith": [
+      "uv",
+      "PyTorch",
+      "FFmpeg",
+      "Google Colab",
+      "Ultimate Vocal Remover",
+      "Demucs-Gui",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The author is not actively developing it, so expect slow replies and no new features.",
+      "Weight licensing is unclear; the six-stem model was trained on Meta internal data and is likely CC BY-NC.",
+      "The piano stem of the six-stem model has bleeding and artifacts."
+    ],
+    "links": {
+      "github": "https://github.com/adefossez/demucs",
+      "paper": "https://arxiv.org/abs/2211.08553",
+      "changelog": "https://github.com/adefossez/demucs/blob/main/docs/release.md",
+      "demo": "https://huggingface.co/spaces/akhaliq/demucs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Rikorose/DeepFilterNet": {
+    "summary": "DeepFilterNet is a low-complexity speech enhancement framework by Hendrik Schröter that removes background noise from full-band 48 kHz audio. You can run it as a pre-compiled command-line binary with no Python, as a Python package with a PyTorch backend, or as a LADSPA plugin that acts as a noise-suppressing virtual microphone in PipeWire. It is designed for real-time use on modest hardware. Code and pretrained weights are both dual-licensed under MIT or Apache-2.0.",
+    "pricing": "Free and open source, dual-licensed under MIT or Apache-2.0, including the model weights.",
+    "requirements": "Linux, macOS or Windows. The binary needs no runtime, while the Python package needs PyTorch 1.9 or later; training is tested on Linux only.",
+    "maker": "Hendrik Schröter (Rikorose)",
+    "license": "MIT OR Apache-2.0",
+    "highlights": [
+      "Pre-compiled deep-filter binary needs no Python",
+      "The binary accepts 48 kHz WAV files only",
+      "LADSPA plugin for real-time microphone denoising in PipeWire",
+      "Python API enhances audio in a few lines; GPU backend optional",
+      "Pretrained DeepFilterNet, DeepFilterNet2 and DeepFilterNet3 models",
+      "Code and weights under MIT or Apache-2.0"
+    ],
+    "useCases": [
+      "Cleaning background noise from voice-over takes",
+      "Denoising a live microphone on Linux through PipeWire",
+      "Batch-enhancing speech files in a Python script",
+      "Training speech enhancement models on your own data"
+    ],
+    "gettingStarted": [
+      "Download the pre-compiled binary from the releases page, or run the setup command on this page for the Python package.",
+      "Convert your recording to a 48 kHz WAV file.",
+      "Run the tool on the file; the enhanced audio is written to an output folder.",
+      "Enable the post-filter option for very noisy recordings.",
+      "For live use on Linux, follow the LADSPA guide to add the PipeWire filter chain."
+    ],
+    "worksWith": [
+      "PipeWire",
+      "LADSPA hosts",
+      "PyTorch",
+      "Rust"
+    ],
+    "limitations": [
+      "The command-line binary only reads WAV files sampled at 48 kHz.",
+      "It is built for speech enhancement, not for music.",
+      "Training and the demo app are tested or available on Linux only."
+    ],
+    "links": {
+      "github": "https://github.com/Rikorose/DeepFilterNet",
+      "paper": "https://arxiv.org/abs/2305.08227",
+      "demo": "https://huggingface.co/spaces/hshr/DeepFilterNet2",
+      "download": "https://github.com/Rikorose/DeepFilterNet/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://ai.sony/news/sony-ai-and-audiokinetic-partner-to-create-first-ai-powered-text-to-audio-and-audio-to-audio-sound-effect-search-tool-for-professional-production": {
+    "summary": "Similar Sound Search is a sound-effect search feature in Audiokinetic's Wwise audio middleware, built with Sony AI and announced on August 20, 2025. Sound designers type a description or supply a reference clip, and it finds matching effects by analysing the audio itself instead of filenames or tags. It is part of the Media Pool introduced in Wwise 2025.1 and searches the user's own sound databases. The model is non-generative: it retrieves existing sounds and does not create new audio.",
+    "pricing": "No separate price is listed; Sony AI's announcement says it is available to all Wwise users from 2025.1.",
+    "requirements": "Wwise 2025.1 or later, with the Similar Sound Search package added in the Audiokinetic Launcher.",
+    "maker": "Sony AI and Audiokinetic",
+    "highlights": [
+      "Text-to-audio and audio-to-audio search inside Wwise",
+      "Part of the Media Pool in Wwise 2025.1",
+      "Optional package added through the Audiokinetic Launcher",
+      "Non-generative model; the search database is stored locally",
+      "Trained on licensed audio from BOOM Library and Pro Sound Effects"
+    ],
+    "useCases": [
+      "Finding a sound effect from a text description",
+      "Finding alternatives that sound like a reference clip",
+      "Surfacing poorly tagged files in a large sound library"
+    ],
+    "gettingStarted": [
+      "Install Wwise 2025.1 or later with the Audiokinetic Launcher.",
+      "Add the optional Similar Sound Search package during installation.",
+      "Point a Media Pool database at your sound library.",
+      "Type a description in the Media Pool search, or use Find Similar on a file in the results."
+    ],
+    "worksWith": [
+      "Wwise",
+      "Audiokinetic Launcher"
+    ],
+    "limitations": [
+      "It searches existing libraries only and does not generate sound.",
+      "It was designed specifically for sound effects."
+    ],
+    "links": {
+      "website": "https://ai.sony/news/sony-ai-and-audiokinetic-partner-to-create-first-ai-powered-text-to-audio-and-audio-to-audio-sound-effect-search-tool-for-professional-production"
+    },
+    "checked": "2026-12-10"
+  }
+}

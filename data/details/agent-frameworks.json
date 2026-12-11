@@ -1,0 +1,681 @@
+{
+  "https://code.claude.com/docs/en/agent-sdk/overview": {
+    "summary": "The Claude Agent SDK packages the agent harness behind Claude Code as Python and TypeScript libraries from Anthropic. Your application gets the same built-in tools, agent loop and context management, so an agent can read and edit files, run commands and search the web without you writing the tool loop. Hooks, subagents, MCP servers, permissions, resumable sessions, skills and plugins all carry over from Claude Code. It differs from the plain Claude client SDKs, where you implement tools yourself, and from Managed Agents, where Anthropic hosts the agent.",
+    "pricing": "The SDK is free to install. Model usage is billed to the API key or cloud provider account you authenticate with.",
+    "requirements": "Node.js 18.14 or later, or Python 3.10 or later, plus an Anthropic API key or credentials for Amazon Bedrock, Google Cloud or Microsoft Foundry.",
+    "maker": "Anthropic",
+    "license": "MIT (Python SDK repository); use governed by Anthropic's Commercial Terms of Service",
+    "highlights": [
+      "Python and TypeScript libraries that bundle a Claude Code binary",
+      "Built-in tools read and edit files, run commands and search the web",
+      "Hooks, subagents, MCP, permissions, sessions, skills and plugins",
+      "Authenticates with an API key, Bedrock, Google Cloud or Foundry",
+      "Python custom tools run as in-process MCP servers",
+      "Formerly the Claude Code SDK; a migration guide is provided"
+    ],
+    "useCases": [
+      "Building a bug-fixing or code review agent into your own tooling",
+      "Running Claude Code's agent loop inside a backend service or CI job",
+      "Creating domain agents with custom tools and permission rules"
+    ],
+    "gettingStarted": [
+      "Install Node.js 18.14 or later, or Python 3.10 or later.",
+      "Add the SDK to your project with one of the setup commands on this page.",
+      "Create an API key in the Claude Console and set it as an environment variable.",
+      "Write a short script that calls the query function with a prompt and a list of allowed tools.",
+      "Run the script and watch the agent stream its reasoning and tool calls."
+    ],
+    "worksWith": [
+      "Claude API",
+      "Amazon Bedrock",
+      "Claude Platform on AWS",
+      "Google Cloud Agent Platform",
+      "Microsoft Foundry",
+      "MCP servers"
+    ],
+    "limitations": [
+      "Third-party products may not offer claude.ai login or rate limits unless Anthropic has approved it.",
+      "Use is governed by Anthropic's Commercial Terms of Service, although the Python repository carries an MIT license.",
+      "Products built on it may not be branded as Claude Code."
+    ],
+    "links": {
+      "docs": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "github": "https://github.com/anthropics/claude-agent-sdk-python"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/openai/openai-agents-python": {
+    "summary": "The OpenAI Agents SDK is a lightweight open-source Python framework from OpenAI for building multi-agent workflows, described as a production-ready upgrade of its earlier Swarm experiment. It keeps to a few primitives: agents with instructions and tools, handoffs or agents-as-tools for delegation, and guardrails that validate inputs and outputs. Sessions manage conversation history, built-in tracing records each run for debugging, and newer additions cover sandbox agents for long-running work and realtime voice agents. It is provider-agnostic, supporting OpenAI's Responses and Chat Completions APIs and more than 100 other LLMs.",
+    "pricing": "Free and open source under the MIT license. Model usage is billed by whichever provider you call.",
+    "requirements": "Python 3.10 or newer and an API key for OpenAI or another supported model provider. The local sandbox client runs on macOS and Linux only; Windows needs the Docker option.",
+    "maker": "OpenAI",
+    "license": "MIT",
+    "highlights": [
+      "Handoffs, guardrails, sessions and tracing built in",
+      "Sandbox agents work in a container over long time horizons",
+      "Realtime and voice agent pipelines",
+      "Tools from functions, MCP servers and hosted tools",
+      "Requires Python 3.10 or newer",
+      "Separate JavaScript and TypeScript version available"
+    ],
+    "useCases": [
+      "Building a triage agent that hands off to specialist agents",
+      "Adding input and output guardrails to an LLM workflow",
+      "Running long tasks in a sandboxed workspace",
+      "Building low-latency voice agents"
+    ],
+    "gettingStarted": [
+      "Install the package with the setup command on this page.",
+      "Set your OpenAI API key as an environment variable.",
+      "Create an agent with a name and instructions.",
+      "Run it with the runner and print the final output.",
+      "Add tools, handoffs or guardrails as the docs describe."
+    ],
+    "worksWith": [
+      "OpenAI Responses API",
+      "Chat Completions API",
+      "LiteLLM",
+      "any-llm",
+      "MCP servers",
+      "Redis",
+      "Docker"
+    ],
+    "limitations": [
+      "Pull requests are accepted only from repository collaborators.",
+      "The local Unix sandbox client does not run on Windows."
+    ],
+    "links": {
+      "github": "https://github.com/openai/openai-agents-python",
+      "docs": "https://openai.github.io/openai-agents-python/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/langchain-ai/langgraph": {
+    "summary": "LangGraph is a low-level orchestration framework and runtime from LangChain for building long-running, stateful agents. You model a workflow as a graph of shared state, nodes and edges, mixing hand-coded steps with model-driven ones, and LangGraph adds persistence so runs resume after failures or pauses. It also provides human-in-the-loop interrupts, short- and long-term memory and streaming. It does not prescribe prompts or an agent architecture: for a ready-made agent loop, LangChain agents and Deep Agents sit on top of it. It works without LangChain and has a JavaScript counterpart, LangGraph.js.",
+    "pricing": "Free and open source under the MIT license. LangSmith, the company's hosted deployment and observability platform, is a separate product.",
+    "requirements": "Python. LangChain is optional.",
+    "maker": "LangChain",
+    "license": "MIT",
+    "highlights": [
+      "Durable execution with checkpointing and resume after failure",
+      "Human-in-the-loop interrupts to inspect and edit state",
+      "Short-term thread memory and long-term memory across sessions",
+      "Streams tokens, state updates and other events",
+      "Inspired by Pregel and Apache Beam",
+      "README names Klarna, Replit and Elastic as users"
+    ],
+    "useCases": [
+      "Building agents that pause for human approval",
+      "Running long workflows that survive restarts",
+      "Combining deterministic steps with LLM decisions in one graph",
+      "Serving as the runtime under a higher-level agent harness"
+    ],
+    "gettingStarted": [
+      "Install the package with the setup command on this page.",
+      "Define a state graph and the state it carries.",
+      "Add nodes and connect them with edges from start to end.",
+      "Compile the graph and invoke it with a user message.",
+      "Follow the quickstart in the docs to build a tool-calling agent."
+    ],
+    "worksWith": [
+      "LangChain",
+      "LangSmith",
+      "LangSmith Studio",
+      "Deep Agents",
+      "LangGraph.js"
+    ],
+    "limitations": [
+      "It is deliberately low level, and the docs point to LangChain agents or Deep Agents if you want a ready-made agent loop.",
+      "Deployment, tracing and the Studio UI come from LangSmith, a separate hosted product."
+    ],
+    "links": {
+      "github": "https://github.com/langchain-ai/langgraph",
+      "docs": "https://docs.langchain.com/oss/python/langgraph/overview"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/crewAIInc/crewAI": {
+    "summary": "CrewAI is an open-source Python framework from CrewAI Inc. for building multi-agent systems. It offers two building blocks: Crews, which are teams of role-based agents that collaborate autonomously, and Flows, which are event-driven workflows with precise control over execution, state and branching. The two combine, so a Flow can hand one step to a Crew. It is a standalone framework with its own primitives, and its command-line tool scaffolds, installs and runs projects. A commercial AMP Suite adds managed deployment, observability and governance.",
+    "pricing": "The framework is free and open source under the MIT license. The commercial AMP Suite is paid, and its Crew Control Plane is free to try.",
+    "requirements": "Python 3.10 to 3.13 and uv for dependency management, plus an API key for your model provider.",
+    "maker": "CrewAI",
+    "license": "MIT",
+    "highlights": [
+      "Crews for autonomous role-based agent teams",
+      "Flows for event-driven control with state and branching",
+      "CLI scaffolds, installs and runs a project",
+      "Built-in memory, knowledge, guardrails and observability",
+      "Requires Python 3.10 to 3.13",
+      "Over 100,000 certified developers, by the project's own count"
+    ],
+    "useCases": [
+      "Automating research and reporting with a team of agents",
+      "Building event-driven workflows that call agents for some steps",
+      "Adding human-in-the-loop checkpoints to an automation",
+      "Deploying and monitoring automations through the AMP console"
+    ],
+    "gettingStarted": [
+      "Install uv, then run the setup command on this page to install the CrewAI CLI.",
+      "Create a new crew project with the CLI and give it a name.",
+      "Add the API key for your model provider to the project.",
+      "Define agents and tasks in the generated files.",
+      "Install the project's dependencies and run the crew from the project folder."
+    ],
+    "worksWith": [
+      "uv",
+      "Claude Code",
+      "Amazon Bedrock Agents",
+      "Gmail",
+      "Slack",
+      "Salesforce"
+    ],
+    "limitations": [
+      "Anonymous telemetry is on by default and can be disabled with an environment variable.",
+      "Python 3.14 is not supported.",
+      "Managed deployment and governance are in the paid AMP Suite, not the open-source framework."
+    ],
+    "links": {
+      "github": "https://github.com/crewAIInc/crewAI",
+      "docs": "https://docs.crewai.com"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/mastra-ai/mastra": {
+    "summary": "Mastra is an open-source TypeScript framework for building AI agents and applications, from a Y Combinator W25 company of the same name. It combines agents, a graph-based workflow engine, memory, human-in-the-loop suspend and resume, evals and observability, and routes to more than 40 model providers through one interface. A local Studio UI lets you build and test agents, workflows and tools in the browser. Mastra embeds in React, Next.js or Node.js apps or runs as a standalone server, which suits teams that want agent tooling in the same language as their web stack.",
+    "pricing": "The framework is free and open source under the Apache-2.0 license. Code in the ee directories is free for development and testing but needs a Mastra enterprise license in production.",
+    "requirements": "Node.js (the docs cite 22.18 or later for running TypeScript files directly) and an API key for a model provider.",
+    "maker": "Mastra",
+    "license": "Apache-2.0 (ee directories under the Mastra Enterprise License)",
+    "highlights": [
+      "Model routing to 40+ providers through one interface",
+      "Workflows with then, branch and parallel steps",
+      "Suspend and resume for human approval, backed by storage",
+      "Studio UI runs locally on port 4111",
+      "Can author MCP servers",
+      "Core is Apache-2.0; ee directories need an enterprise license"
+    ],
+    "useCases": [
+      "Adding an agent to an existing Next.js or React app",
+      "Building multi-step workflows with human approval points",
+      "Testing agents and tools in a local browser UI",
+      "Exposing your own tools as an MCP server"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to scaffold a project.",
+      "Answer the prompts for the project name and model provider.",
+      "Start the development server.",
+      "Open Studio in your browser to chat with the example agent.",
+      "Edit the agent and its tools in the project's source folder."
+    ],
+    "worksWith": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "Vercel AI SDK UI",
+      "CopilotKit",
+      "Astro",
+      "SvelteKit",
+      "Hono"
+    ],
+    "limitations": [
+      "Enterprise features in the ee directories need a paid license for production use.",
+      "Pull requests are limited to collaborators; outside contributors are asked to file issues."
+    ],
+    "links": {
+      "github": "https://github.com/mastra-ai/mastra",
+      "docs": "https://mastra.ai/docs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/pydantic/pydantic-ai": {
+    "summary": "Pydantic AI is an open-source Python agent framework from the Pydantic team, which describes it as the Python AI SDK. It provides a typed agent loop in which models are swapped by changing a string, with tool arguments and structured outputs validated against your types and dependencies injected through a typed context. Beyond text agents it covers realtime voice, image generation and embeddings. Durable execution runs on engines such as Temporal, DBOS and Prefect, Pydantic Evals grades outputs and tool-call trajectories, and the companion Pydantic AI Harness adds memory, guardrails, sub-agents and a coding agent.",
+    "pricing": "Free and open source under the MIT license. Pydantic Logfire and the Pydantic AI Gateway are separate commercial services.",
+    "requirements": "Python and an API key for a model provider, or a local model through Ollama.",
+    "maker": "Pydantic",
+    "license": "MIT",
+    "highlights": [
+      "Outputs and tool arguments validated against Pydantic types",
+      "Providers include OpenAI, Anthropic, Google, Bedrock, Groq and Ollama",
+      "Durable execution on ten engines, including Temporal and DBOS",
+      "Realtime voice via OpenAI Realtime, Gemini Live and others",
+      "Human-in-the-loop tool approval built in",
+      "OpenTelemetry tracing through Logfire or any OTLP backend"
+    ],
+    "useCases": [
+      "Building agents whose output must match a strict schema",
+      "Running long agent workflows on a durable execution engine",
+      "Evaluating agent outputs and tool-call trajectories",
+      "Building realtime voice agents with tool calls"
+    ],
+    "gettingStarted": [
+      "Install the package with one of the setup commands on this page.",
+      "Set the API key for the model provider you plan to use.",
+      "Create an agent with a model string and an output type.",
+      "Add tools as decorated functions.",
+      "Run the agent and read the validated output."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "AWS Bedrock",
+      "Ollama",
+      "Temporal",
+      "Logfire",
+      "MCP servers"
+    ],
+    "limitations": [
+      "The README and docs promote Pydantic's commercial Logfire and Gateway services alongside the open-source library."
+    ],
+    "links": {
+      "github": "https://github.com/pydantic/pydantic-ai",
+      "docs": "https://pydantic.dev/docs/ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/google/adk-python": {
+    "summary": "Agent Development Kit (ADK) is Google's open-source, code-first toolkit for building, evaluating and deploying AI agents, and this repository is the Python version. ADK 2.0 adds a graph-based workflow runtime with routing, fan-out, loops, retries and human-in-the-loop steps, plus a Task API for structured delegation between agents. A built-in web UI and evaluation commands help test agents locally. It is optimized for Gemini but model-agnostic, with adapters for Claude, OpenAI, Ollama and LiteLLM, and agents deploy to Cloud Run, GKE or Google's Agent Runtime.",
+    "pricing": "Free and open source under the Apache-2.0 license. Model calls and Google Cloud deployment are billed separately.",
+    "requirements": "Python 3.11 or newer and access to a model, with Gemini as the default choice.",
+    "maker": "Google",
+    "license": "Apache-2.0",
+    "highlights": [
+      "ADK 2.0 adds graph workflows and a Task API",
+      "Tools from functions, OpenAPI specs and MCP",
+      "Built-in web UI for testing and debugging agents",
+      "Also available for Java, Kotlin, Go and TypeScript",
+      "Requires Python 3.11 or newer",
+      "Releases roughly every two weeks"
+    ],
+    "useCases": [
+      "Building multi-agent systems on Gemini",
+      "Defining deterministic workflows with loops, retries and approvals",
+      "Evaluating agents against test sets before release",
+      "Deploying agents to Cloud Run or Agent Runtime"
+    ],
+    "gettingStarted": [
+      "Install the package with the setup command on this page.",
+      "Define an agent with a name, a model, an instruction and tools.",
+      "Run it in the terminal or open the built-in web UI to chat with it.",
+      "Write an evaluation set and run the evaluation command.",
+      "Deploy the agent to Cloud Run or Agent Runtime when it is ready."
+    ],
+    "worksWith": [
+      "Gemini",
+      "Claude",
+      "OpenAI",
+      "Ollama",
+      "LiteLLM",
+      "Cloud Run",
+      "GKE",
+      "MCP"
+    ],
+    "limitations": [
+      "The workflow runtime and Task API are new in version 2.0.",
+      "Agent Runtime was formerly called Vertex AI Agent Engine, so older guides use that name."
+    ],
+    "links": {
+      "github": "https://github.com/google/adk-python",
+      "docs": "https://adk.dev/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/vercel/ai": {
+    "summary": "The AI SDK is Vercel's open-source, provider-agnostic TypeScript toolkit for building AI applications and agents. AI SDK Core gives one API for text generation, structured output, tool calls and agents across providers such as OpenAI, Anthropic and Google. AI SDK UI supplies framework-agnostic hooks for chat and generative interfaces, and a Harnesses layer runs agent harnesses behind a uniform API. Model strings route through the Vercel AI Gateway by default, or you can install a provider package to connect directly. It suits teams building in Next.js, React, Svelte, Vue or Node.js.",
+    "pricing": "The SDK is free and open source under the Apache-2.0 license. Model usage is billed by the Vercel AI Gateway or by the provider you connect to.",
+    "requirements": "Node.js 22 or newer and credentials for the Vercel AI Gateway or a model provider.",
+    "maker": "Vercel",
+    "license": "Apache-2.0",
+    "highlights": [
+      "One API for text, structured output, tool calls and agents",
+      "ToolLoopAgent class for agents that call tools in a loop",
+      "UI hooks such as useChat for Next.js, React, Svelte and Vue",
+      "Vercel AI Gateway is the default route for model strings",
+      "Requires Node.js 22 or newer",
+      "Full docs available as Markdown through llms.txt"
+    ],
+    "useCases": [
+      "Adding a streaming chat interface to a Next.js app",
+      "Switching model providers without rewriting application code",
+      "Generating structured objects validated by a schema",
+      "Building tool-calling agents in TypeScript"
+    ],
+    "gettingStarted": [
+      "Install the package with the setup command on this page in a Node.js 22 or newer project.",
+      "Set credentials for the Vercel AI Gateway or for a direct provider.",
+      "Call the text generation function with a model string and a prompt.",
+      "Add tools and wrap them in an agent for multi-step tasks.",
+      "Use the UI hooks to stream the result into a chat interface."
+    ],
+    "worksWith": [
+      "Next.js",
+      "React",
+      "Svelte",
+      "Vue",
+      "Angular",
+      "Node.js",
+      "Vercel AI Gateway",
+      "OpenAI"
+    ],
+    "limitations": [
+      "Model strings go through the Vercel AI Gateway unless you install and configure a provider package."
+    ],
+    "links": {
+      "github": "https://github.com/vercel/ai",
+      "docs": "https://ai-sdk.dev/docs/introduction"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/huggingface/smolagents": {
+    "summary": "smolagents is Hugging Face's small open-source Python library for building agents, with the core logic kept to about a thousand lines of code. Its main agent type, CodeAgent, writes its actions as Python code instead of JSON tool calls, which the README says takes about 30% fewer steps, and a ToolCallingAgent covers the conventional style. Generated code can run in sandboxes from E2B, Modal, Blaxel or Docker. It works with any model, local or hosted, and pulls tools from MCP servers, LangChain or Hub Spaces.",
+    "pricing": "Free and open source under the Apache-2.0 license. Hosted model calls are billed by the provider.",
+    "requirements": "Python, plus access to a model: a hosted provider or a local one through Transformers or Ollama.",
+    "maker": "Hugging Face",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Core agent logic fits in about 1,000 lines of code",
+      "CodeAgent writes actions as Python code; ToolCallingAgent uses JSON",
+      "Sandboxed execution through E2B, Modal, Blaxel or Docker",
+      "Models via Inference Providers, LiteLLM, Transformers or Ollama",
+      "Tools from MCP servers, LangChain and Hub Spaces",
+      "Command-line tools named smolagent and webagent"
+    ],
+    "useCases": [
+      "Prototyping an agent in a few lines of Python",
+      "Running agents on local open-weight models",
+      "Building a web-browsing or text-to-SQL agent",
+      "Sharing agents and tools on the Hugging Face Hub"
+    ],
+    "gettingStarted": [
+      "Install the library with the setup command on this page, which includes default tools such as web search.",
+      "Create a model object; the default uses Hugging Face Inference Providers.",
+      "Create a CodeAgent with a list of tools.",
+      "Run the agent with a task written in plain language.",
+      "Move code execution to a sandbox before using it on untrusted tasks."
+    ],
+    "worksWith": [
+      "Hugging Face Inference Providers",
+      "LiteLLM",
+      "Ollama",
+      "Transformers",
+      "E2B",
+      "Modal",
+      "Docker",
+      "MCP servers"
+    ],
+    "limitations": [
+      "The built-in local Python executor is not a security sandbox, so untrusted work should run in E2B, Modal, Blaxel or Docker."
+    ],
+    "links": {
+      "github": "https://github.com/huggingface/smolagents",
+      "docs": "https://huggingface.co/docs/smolagents/index"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.perplexity.ai/comet": {
+    "summary": "Comet is Perplexity's AI browser, with a built-in assistant that summarizes pages, answers questions about them and carries out tasks for you. It can draft email replies, help with scheduling, compare products and track prices across open tabs, and run errands such as ordering groceries. It is free to download, and Perplexity says no paid tier is needed for the core AI browsing features. Regular browser extensions work, and settings, bookmarks and extensions import in one click. A separate Comet Enterprise edition adds admin controls, audit logs and managed deployment.",
+    "pricing": "Free to download and use. Perplexity says no paid tier is required for the core AI browsing features.",
+    "requirements": "Mac, Windows, iOS or Android.",
+    "maker": "Perplexity",
+    "highlights": [
+      "Available for Mac, Windows, iOS and Android",
+      "Core AI browsing features are free",
+      "Assistant can summarize, answer questions about or translate a page",
+      "Imports settings, bookmarks and extensions in one click",
+      "Shortcuts save prompts for repeated tasks",
+      "Enterprise edition: SOC 2 Type II, HIPAA, MDM deployment"
+    ],
+    "useCases": [
+      "Summarizing and questioning long pages",
+      "Drafting email replies without switching tabs",
+      "Comparing products and tracking prices across tabs",
+      "Automating repetitive browsing tasks with shortcuts"
+    ],
+    "gettingStarted": [
+      "Download Comet from the official page for your platform.",
+      "Import your bookmarks, settings and extensions from your current browser.",
+      "Open a page and ask the assistant to summarize it.",
+      "Try a multi-step task, such as comparing products across open tabs."
+    ],
+    "limitations": [
+      "Only Mac, Windows, iOS and Android are listed, with more platforms promised.",
+      "Admin controls, audit logs and domain blocking are part of the separate Comet Enterprise edition."
+    ],
+    "links": {
+      "website": "https://www.perplexity.ai/comet",
+      "docs": "https://www.perplexity.ai/help-center/en/collections/18799298-comet"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://claude.com/chrome": {
+    "summary": "Claude in Chrome is Anthropic's browser extension that lets Claude read the pages you have open and click, type and fill forms on sites where you are signed in. It runs in Chrome's side panel, works across the tabs you add to its tab group and continues workflows in the background while you do other things. Saved shortcuts and scheduled tasks handle recurring jobs, and Claude Code can use it to test and debug web apps with console logs and network requests. Claude asks before purchases and other irreversible actions. It is generally available on paid plans.",
+    "pricing": "Included with paid Claude plans: Pro, Max, Ultra, Team and Enterprise.",
+    "requirements": "Google Chrome on a desktop computer and a paid Claude plan. Other Chromium-based browsers and mobile devices are not supported.",
+    "maker": "Anthropic",
+    "highlights": [
+      "Available on Pro, Max, Ultra, Team and Enterprise plans",
+      "Works across multiple tabs in a tab group",
+      "Shortcuts and scheduled tasks for recurring workflows",
+      "Claude Code integration reads console logs and network requests",
+      "Per-site permissions, with admin allowlists and blocklists",
+      "Google Chrome on desktop only"
+    ],
+    "useCases": [
+      "Filling in forms and updating web apps you are signed in to",
+      "Testing and debugging a web app from Claude Code",
+      "Scheduling recurring browser tasks",
+      "Pulling information from several tabs at once"
+    ],
+    "gettingStarted": [
+      "Open the Chrome Web Store listing in desktop Chrome and add the extension.",
+      "Sign in with your Claude account.",
+      "Pin the extension and grant the permissions it requests.",
+      "Click the toolbar icon to open the side panel and give Claude a task on the current page.",
+      "Choose whether Claude checks with you before each action or works within sites you approve."
+    ],
+    "worksWith": [
+      "Google Chrome",
+      "Claude Code",
+      "Claude Desktop",
+      "Cowork",
+      "1Password"
+    ],
+    "limitations": [
+      "Anthropic says its prompt-injection protections are not foolproof and advises against banking, health record and credential workflows.",
+      "It is not supported on other Chromium-based browsers or on mobile devices.",
+      "Background work continues only while Chrome is open."
+    ],
+    "links": {
+      "website": "https://claude.com/chrome",
+      "docs": "https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.diabrowser.com": {
+    "summary": "Dia is a browser from The Browser Company of New York built around an AI assistant for work. You ask it questions and it answers with context from your open tabs and connected tools such as Slack, Notion, Teams and Google Workspace. It also produces a Morning Brief of your calendar, inbox and key links, gathers scattered information into shareable reports and turns context into slide decks. The browser itself is free, but the free plan has no AI features: those sit in paid plans that start at $10 a month after a 14-day trial.",
+    "pricing": "The Free plan costs nothing but has no AI features. Better Answers costs $10 a month and Better Days costs $100 a month with 20 times the usage; a 14-day trial needs no credit card.",
+    "requirements": "macOS or Windows.",
+    "maker": "The Browser Company of New York",
+    "highlights": [
+      "Available for macOS and Windows",
+      "Ask Dia answers using open tabs and connected tools",
+      "Morning Brief covers calendar, inbox and key links",
+      "Profiles keep work and personal tabs, logins and AI separate",
+      "Built-in ad and tracker blocker",
+      "Dia for Work adds SSO and admin tools"
+    ],
+    "useCases": [
+      "Asking questions across open tabs and work tools",
+      "Getting a daily brief of meetings and email",
+      "Turning research across tools into a report or slide deck",
+      "Keeping work and personal browsing in separate profiles"
+    ],
+    "gettingStarted": [
+      "Download Dia from the official site for macOS or Windows.",
+      "Set up a profile and sign in to the sites you use.",
+      "Connect tools such as Slack, Gmail or GitHub.",
+      "Ask Dia a question about your open tabs, or open the Morning Brief.",
+      "Pick a paid plan when the 14-day trial ends if you want to keep the AI features."
+    ],
+    "worksWith": [
+      "Slack",
+      "Notion",
+      "Microsoft Teams",
+      "Google Workspace",
+      "Gmail",
+      "GitHub"
+    ],
+    "limitations": [
+      "The free plan has no AI features once the 14-day trial ends.",
+      "The pricing page says paid plans are rolling out to new Mac users first and do not yet cover Windows.",
+      "AI usage is metered in tasks with a monthly allowance, and extra usage is sold in $20 credit blocks."
+    ],
+    "links": {
+      "website": "https://www.diabrowser.com",
+      "pricing": "https://www.diabrowser.com/pricing",
+      "docs": "https://www.diabrowser.com/help"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/browser-use/browser-use": {
+    "summary": "Browser Use is an open-source browser agent from the company of the same name: you give it a task and a model carries it out in a real browser. Since version 1.0 the agent writes Python against the raw Chrome DevTools Protocol in a persistent REPL, built on Pydantic AI, instead of choosing from fixed actions. It runs with any LLM against a local Chromium or Chrome, or on Browser Use Cloud, which hosts stealth browsers with CAPTCHA solving and proxies. A command-line tool and an MCP server mode make it usable from coding agents.",
+    "pricing": "The library is free and open source under the MIT license. Browser Use Cloud is pay as you go from a $5 top-up, with browsers at $0.06 per browser-hour and $1 of free credit for eligible new signups.",
+    "requirements": "Python 3.11 or newer. Local runs need Chromium or Chrome and a model API key; cloud runs need a Browser Use API key.",
+    "maker": "Browser Use",
+    "license": "MIT",
+    "highlights": [
+      "Agent writes Python against raw CDP in a persistent REPL",
+      "Python library, CLI and MCP server mode",
+      "Works with OpenAI, Anthropic, Google and OpenAI-compatible servers",
+      "Cloud browsers cost $0.06 per browser-hour, billed per minute",
+      "Typed output, custom tools and domain allow and block lists",
+      "Requires Python 3.11 or newer"
+    ],
+    "useCases": [
+      "Automating multi-step tasks on websites that have no API",
+      "Extracting structured data from pages into typed output",
+      "Giving a coding agent a browser through MCP",
+      "Running many browser sessions in the cloud"
+    ],
+    "gettingStarted": [
+      "Create a Python 3.11 or newer virtual environment and run one of the setup commands on this page.",
+      "Log in to Browser Use Cloud or set its API key, or choose a local browser and a model key instead.",
+      "Write a short script that creates an agent with a task and runs it.",
+      "Read the result the agent returns.",
+      "Add a domain allow list before running tasks that touch sensitive sites."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Ollama",
+      "Pydantic AI",
+      "Chrome",
+      "Playwright",
+      "MCP clients"
+    ],
+    "limitations": [
+      "The project changes quickly and advises pinning an exact version; upgrading from 0.x needs its migration guide.",
+      "Domain restrictions and secret redaction are not a sandbox, so untrusted tasks should run in a container or VM.",
+      "Anonymized telemetry is on by default and can be disabled."
+    ],
+    "links": {
+      "github": "https://github.com/browser-use/browser-use",
+      "docs": "https://docs.browser-use.com",
+      "pricing": "https://browser-use.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/browserbase/stagehand": {
+    "summary": "Stagehand is Browserbase's open-source SDK for building browser agents. It pairs Playwright-style methods such as goto, click and locator with three AI primitives: act performs an action described in natural language, observe returns the actions available on a page, and extract pulls data into a schema you define. Because the AI steps re-resolve when a site changes, scripts mix deterministic code with steps that adapt. Version 4 runs against local Chrome or Browserbase's cloud browsers, with SDKs for TypeScript, Python and Go, plus a hosted MCP server and a browse CLI for coding agents.",
+    "pricing": "The SDK is free and open source under the MIT license. Hosted browsers need a Browserbase account and API key.",
+    "requirements": "Google Chrome for local runs and an LLM API key, or a Browserbase API key for hosted runs. The docs say it works with Chromium-based browsers such as Chrome, Edge, Arc and Brave.",
+    "maker": "Browserbase",
+    "license": "MIT",
+    "highlights": [
+      "act, observe and extract primitives beside Playwright-style APIs",
+      "SDKs for TypeScript, Python and Go",
+      "Version 4.0.0",
+      "Deep locators reach nested iframes and closed shadow DOMs",
+      "Hosted MCP server and a browse CLI for coding agents",
+      "Server-side caching on Browserbase skips repeat LLM calls"
+    ],
+    "useCases": [
+      "Writing browser automations that survive site redesigns",
+      "Extracting structured data from pages into a schema",
+      "Mixing fixed steps with natural-language steps in one script",
+      "Giving a coding agent a browser through MCP or a CLI"
+    ],
+    "gettingStarted": [
+      "Install the package for your language with one of the setup commands on this page.",
+      "Set an LLM API key, or a Browserbase API key to use its hosted browsers and model gateway.",
+      "Create a Stagehand instance and navigate to a page with the page API.",
+      "Call observe, act or extract with a plain-language instruction.",
+      "Replace steps that never change with plain locator calls."
+    ],
+    "worksWith": [
+      "Browserbase",
+      "Chrome",
+      "Edge",
+      "Arc",
+      "Brave",
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Server-side caching, proxies, session recordings and the model gateway are Browserbase platform features, not part of local runs.",
+      "The speed and token-efficiency figures on the website are the vendor's own benchmarks."
+    ],
+    "links": {
+      "website": "https://www.stagehand.dev",
+      "github": "https://github.com/browserbase/stagehand",
+      "docs": "https://docs.stagehand.dev"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool": {
+    "summary": "Computer use is a Claude API toolset from Anthropic that gives Claude screenshot, mouse and keyboard control of a desktop. Claude returns actions such as clicks, typing, scrolling and zoom; your application executes them in an environment you control and sends back screenshots until the task is done. Because nothing runs on Anthropic's side, it can drive any desktop environment your code can control. The current toolset version needs no beta header on recent models. Anthropic recommends a dedicated virtual machine or container and human confirmation for consequential actions.",
+    "pricing": "No separate fee: it follows standard Claude API tool use pricing. The toolset definition adds about 4,500 input tokens per request, and each screenshot is billed as image input.",
+    "requirements": "A Claude API key or access through Amazon Bedrock, Google Cloud or Microsoft Foundry, and a sandboxed desktop environment that you host, such as a VM or container.",
+    "maker": "Anthropic",
+    "highlights": [
+      "17 member tools, including screenshot, click, type, scroll and zoom",
+      "Client-executed: your application runs every action",
+      "Current toolset (computer_toolset_20260801) needs no beta header",
+      "Toolset definition adds about 4,500 input tokens per request",
+      "Screenshots cost roughly 1,000 to 1,800 input tokens each",
+      "Eligible for zero data retention"
+    ],
+    "useCases": [
+      "Automating desktop applications that have no API",
+      "Running end-to-end software tests through the real interface",
+      "Gathering information in the background across several apps"
+    ],
+    "gettingStarted": [
+      "Get a Claude API key, or access through a supported cloud platform.",
+      "Start from Anthropic's Docker-based reference implementation, which includes a virtual display, tool implementations and an agent loop.",
+      "Send a request that declares the computer toolset along with a task prompt.",
+      "Execute each action Claude returns and reply with the result or a new screenshot.",
+      "Repeat until Claude stops calling tools, with an iteration cap to limit cost."
+    ],
+    "worksWith": [
+      "Claude API",
+      "Amazon Bedrock",
+      "Claude Platform on AWS",
+      "Google Cloud",
+      "Microsoft Foundry",
+      "Docker"
+    ],
+    "limitations": [
+      "Anthropic says it may be too slow for tasks where a person is waiting, and suits background work better.",
+      "Claude can misjudge click coordinates or pick the wrong action, especially in niche applications or several at once.",
+      "It is not available in Claude Managed Agents."
+    ],
+    "links": {
+      "docs": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+      "demo": "https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo"
+    },
+    "checked": "2026-12-10"
+  }
+}

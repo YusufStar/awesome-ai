@@ -1,0 +1,2472 @@
+{
+  "about": "Approved setup commands. The website and the MCP server show a command only if it is listed here exactly as it appears in README.md. Only maintainers change this file: check the command against the project's own docs, then run `node scripts/commands.mjs approve`. `hosts` lists extra places an entry's commands may load from.",
+  "entries": {
+    "https://github.com/open-webui/open-webui": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install open-webui",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Docker",
+          "command": "docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/janhq/jan": {
+      "commands": [
+        {
+          "label": "Linux",
+          "command": "flatpak install flathub ai.jan.Jan",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://code.claude.com/docs/en/overview": {
+      "hosts": [
+        "claude.ai"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://claude.ai/install.sh | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://claude.ai/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/openai/codex": {
+      "hosts": [
+        "chatgpt.com"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "powershell -ExecutionPolicy ByPass -c \"irm https://chatgpt.com/codex/install.ps1 | iex\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/google-gemini/gemini-cli": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g @google/gemini-cli",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Homebrew",
+          "command": "brew install gemini-cli",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/anomalyco/opencode": {
+      "hosts": [
+        "opencode.ai"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://opencode.ai/v2/install | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm i -g @opencode/cli@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/OpenHands/OpenHands": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g @openhands/agent-canvas",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/aaif-goose/goose": {
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Homebrew",
+          "command": "brew install block-goose-cli",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Aider-AI/aider": {
+      "hosts": [
+        "aider.chat"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -LsSf https://aider.chat/install.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "powershell -ExecutionPolicy ByPass -c \"irm https://aider.chat/install.ps1 | iex\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://jules.google": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g @google/jules",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://devin.ai": {
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://cli.devin.ai/install.sh | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://static.devin.ai/cli/setup.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/features/copilot": {
+      "hosts": [
+        "gh.io"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://gh.io/copilot-install | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "winget install GitHub.Copilot",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://antigravity.google": {
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://antigravity.google/cli/install.sh | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://antigravity.google/cli/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://kiro.dev": {
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://cli.kiro.dev/install | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm 'https://cli.kiro.dev/install.ps1' | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/zed-industries/zed": {
+      "hosts": [
+        "zed.dev"
+      ],
+      "commands": [
+        {
+          "label": "Linux",
+          "command": "curl -f https://zed.dev/install.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "macOS",
+          "command": "brew install --cask zed",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/cline/cline": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm i -g cline",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Kilo-Org/kilocode": {
+      "hosts": [
+        "kilo.ai"
+      ],
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g @kilocode/cli",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://kilo.ai/cli/install | bash",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.coderabbit.ai": {
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://cli.coderabbit.ai/install.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://cli.coderabbit.ai/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/The-PR-Agent/pr-agent": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install \"pr-agent[github]\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/microsoft/playwright-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add playwright npx @playwright/mcp@latest",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx @playwright/mcp@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/ChromeDevTools/chrome-devtools-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add chrome-devtools --scope user npx chrome-devtools-mcp@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/firecrawl/firecrawl-mcp-server": {
+      "hosts": [
+        "firecrawl.dev"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --web firecrawl https://mcp.firecrawl.dev/v2/mcp-search",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "env FIRECRAWL_API_KEY=fc-YOUR_API_KEY npx -y firecrawl-mcp@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install mcp-server-fetch",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/BrowserMCP/mcp": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @browsermcp/mcp@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/exa-labs/exa-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install exa@claude-plugins-official",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/perplexityai/modelcontextprotocol": {
+      "hosts": [
+        "perplexity.ai"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http perplexity https://api.perplexity.ai/mcp --header \"Authorization: Bearer YOUR_API_KEY\"",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "claude mcp add perplexity --env PERPLEXITY_API_KEY=\"your_key_here\" -- npx -y @perplexity-ai/mcp-server",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/tavily-ai/tavily-mcp": {
+      "hosts": [
+        "tavily.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http tavily https://mcp.tavily.com/mcp",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx -y tavily-mcp@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/github/github-mcp-server": {
+      "hosts": [
+        "githubcopilot.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add-json github '{\"type\":\"http\",\"url\":\"https://api.githubcopilot.com/mcp\",\"headers\":{\"Authorization\":\"Bearer YOUR_GITHUB_PAT\"}}'",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Docker",
+          "command": "claude mcp add github -e GITHUB_PERSONAL_ACCESS_TOKEN=YOUR_GITHUB_PAT -- docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/upstash/context7": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --scope user context7 -- npx -y @upstash/context7-mcp --api-key YOUR_API_KEY",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx ctx7 setup",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/oraios/serena": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv tool install -p 3.13 serena-agent",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --scope user serena -- serena start-mcp-server --context claude-code --project-from-cwd",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/memory": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx -y @modelcontextprotocol/server-memory",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/modelcontextprotocol/servers/tree/main/src/git": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx mcp-server-git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://mcp.sentry.dev": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http sentry https://mcp.sentry.dev/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://linear.app/docs/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http linear-server https://mcp.linear.app/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://docs.gitlab.com/user/model_context_protocol/mcp_server/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add -s user --transport http GitLab https://<gitlab.example.com>/api/v4/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/googleapis/mcp-toolbox": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @toolbox-sdk/server --config tools.yaml",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/bytebase/dbhub": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @bytebase/dbhub@latest --transport http --port 8080 --dsn \"postgres://user:password@localhost:5432/dbname?sslmode=disable\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/crystaldba/postgres-mcp": {
+      "commands": [
+        {
+          "label": "pipx",
+          "command": "pipx install postgres-mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/supabase/mcp": {
+      "hosts": [
+        "supabase.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --scope project --transport http supabase \"https://mcp.supabase.com/mcp?features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching%2Cfeedback%2Cnotebooks\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/mongodb-js/mongodb-mcp-server": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx -y mongodb-mcp-server@latest setup",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/redis/mcp-redis": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx --from git+https://github.com/redis/mcp-redis.git redis-mcp-server --url redis://localhost:6379/0",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/motherduckdb/mcp-server-motherduck": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --scope user duckdb --transport stdio -- uvx mcp-server-motherduck --db-path :memory: --read-write --allow-switch-databases",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/awslabs/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add aws-api uvx awslabs.aws-api-mcp-server@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/cloudflare/mcp-server-cloudflare": {
+      "hosts": [
+        "cloudflare.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http cloudflare https://mcp.cloudflare.com/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/microsoft/mcp": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx -y @azure/mcp@latest server start",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/grafana/mcp-grafana": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx mcp-grafana",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Docker",
+          "command": "docker run --rm -i -e GRAFANA_URL=http://localhost:3000 -e GRAFANA_SERVICE_ACCOUNT_TOKEN=<your service account token> grafana/mcp-grafana -t stdio",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://vercel.com/docs/mcp/vercel-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http vercel https://mcp.vercel.com",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx -y add-mcp https://mcp.vercel.com -g",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Flux159/mcp-server-kubernetes": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add kubernetes -- npx mcp-server-kubernetes",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx mcp-server-kubernetes",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/hashicorp/terraform-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add terraform -s user -t stdio -- docker run -i --rm hashicorp/terraform-mcp-server",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://developers.notion.com/docs/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http notion https://mcp.notion.com/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/atlassian/atlassian-mcp-server": {
+      "hosts": [
+        "atlassian.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/taylorwilsdon/google_workspace_mcp": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx workspace-mcp --tool-tier core",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/todoist/todoist-mcp": {
+      "hosts": [
+        "todoist.net"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http todoist https://ai.todoist.net/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/figma/mcp-server-guide": {
+      "hosts": [
+        "figma.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http figma https://mcp.figma.com/mcp",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude plugin",
+          "command": "claude plugin install figma@claude-plugins-official",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/huggingface/hf-mcp-server": {
+      "hosts": [
+        "huggingface.co"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add hf-mcp-server -t http https://huggingface.co/mcp?login",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx @llmindset/hf-mcp-server",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://replicate.com/docs/reference/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add replicate https://mcp.replicate.com/sse --transport sse --scope user",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx -y replicate-mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/PrefectHQ/fastmcp": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv add fastmcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/modelcontextprotocol/python-sdk": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv add \"mcp[cli]\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/modelcontextprotocol/typescript-sdk": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install @modelcontextprotocol/server",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/modelcontextprotocol/inspector": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @modelcontextprotocol/inspector",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/IBM/mcp-context-forge": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install mcp-contextforge-gateway",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/docker/mcp-gateway": {
+      "commands": [
+        {
+          "label": "Docker",
+          "command": "docker mcp gateway run",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/anthropics/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add anthropics/skills",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install document-skills@anthropic-agent-skills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/anthropics/claude-plugins-official": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install commit-commands@claude-plugins-official",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/vercel-labs/agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add vercel-labs/agent-skills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/google/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add google/skills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/huggingface/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add huggingface/skills",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install hf-cli@huggingface-skills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/cloudflare/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add cloudflare/skills",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install cloudflare@cloudflare",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/microsoft/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add microsoft/skills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/supabase/agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add supabase/agent-skills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/stripe/ai": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install stripe@claude-plugins-official",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin add stripe@openai-curated",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/vercel-labs/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add vercel-labs/agent-skills",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills find",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://cli.github.com/manual/gh_skill": {
+      "commands": [
+        {
+          "label": "GitHub CLI",
+          "command": "gh skill install github/awesome-copilot git-commit",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "GitHub CLI",
+          "command": "gh skill search terraform",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://clawhub.ai": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm i -g clawhub",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/mattpocock/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install mattpocock-skills@claude-plugins-official",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/obra/superpowers": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install superpowers@claude-plugins-official",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/affaan-m/ECC": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add https://github.com/affaan-m/ECC",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install ecc@ecc",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/garrytan/gstack": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Leonxlnx/taste-skill": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/JuliusBrussee/caveman": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add JuliusBrussee/caveman -g",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/pbakaus/impeccable": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx impeccable install",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/addyosmani/agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add addyosmani/agent-skills",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install agent-skills@addy-agent-skills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/coreyhaines31/marketingskills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add coreyhaines31/marketingskills",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/msitarzewski/agency-agents": {
+      "commands": [
+        {
+          "label": "Homebrew",
+          "command": "brew install --cask msitarzewski/agency-agents/agency-agents",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/thedotmack/claude-mem": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx claude-mem install",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/wshobson/agents": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add wshobson/agents",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install python-development@claude-code-workflows",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Yeachan-Heo/oh-my-claudecode": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add https://github.com/Yeachan-Heo/oh-my-claudecode",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install oh-my-claudecode",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/davila7/claude-code-templates": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx claude-code-templates@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/jarrodwatts/claude-hud": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add jarrodwatts/claude-hud",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install claude-hud",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/VoltAgent/awesome-claude-code-subagents": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add VoltAgent/awesome-claude-code-subagents",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://code.claude.com/docs/en/memory": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/init",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/github/awesome-copilot": {
+      "commands": [
+        {
+          "label": "Copilot CLI",
+          "command": "copilot plugin marketplace add github/awesome-copilot",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://code.claude.com/docs/en/agent-sdk/overview": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install @anthropic-ai/claude-agent-sdk",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "pip",
+          "command": "pip install claude-agent-sdk",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/openai/openai-agents-python": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install openai-agents",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/langchain-ai/langgraph": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install -U langgraph",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/crewAIInc/crewAI": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv tool install crewai",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/mastra-ai/mastra": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm create mastra@latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/pydantic/pydantic-ai": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install pydantic-ai",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uv add pydantic-ai",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/google/adk-python": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install google-adk",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/vercel/ai": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install ai",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/huggingface/smolagents": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install \"smolagents[toolkit]\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/browser-use/browser-use": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install 'browser-use==1.0.12'",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uv add 'browser-use==1.0.12'",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/browserbase/stagehand": {
+      "commands": [
+        {
+          "label": "pnpm",
+          "command": "pnpm add @browserbasehq/stagehand 'zod@~4.4.3'",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "pip",
+          "command": "pip install stagehand",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://qwen.ai": {
+      "commands": [
+        {
+          "label": "Ollama",
+          "command": "ollama run qwen4",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.deepseek.com": {
+      "commands": [
+        {
+          "label": "Ollama cloud",
+          "command": "ollama run deepseek-v4.1-flash:cloud",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://mistral.ai/models": {
+      "commands": [
+        {
+          "label": "Ollama cloud",
+          "command": "ollama run mistral-large-4:cloud",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://ai.google.dev/gemma": {
+      "commands": [
+        {
+          "label": "Ollama",
+          "command": "ollama run gemma4",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://openai.com/open-models": {
+      "commands": [
+        {
+          "label": "Ollama",
+          "command": "ollama run gpt-oss",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.llama.com": {
+      "commands": [
+        {
+          "label": "Ollama",
+          "command": "ollama run llama4",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://huggingface.co/moonshotai": {
+      "commands": [
+        {
+          "label": "Ollama cloud",
+          "command": "ollama run kimi-k3.1-pro:cloud",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://huggingface.co/zai-org": {
+      "commands": [
+        {
+          "label": "Ollama cloud",
+          "command": "ollama run glm-5.3:cloud",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://ollama.com": {
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://ollama.com/install.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://ollama.com/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/ggml-org/llama.cpp": {
+      "hosts": [
+        "llama.app"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -LsSf https://llama.app/install.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://llama.app/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://lmstudio.ai": {
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://lmstudio.ai/install.sh | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://lmstudio.ai/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://jan.ai": {
+      "commands": [
+        {
+          "label": "Linux",
+          "command": "flatpak install flathub ai.jan.Jan",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://docs.vllm.ai": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv pip install vllm --torch-backend=auto",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://docs.sglang.ai": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv pip install --prerelease=allow sglang",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Docker",
+          "command": "docker pull lmsysorg/sglang:latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/ml-explore/mlx-lm": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install mlx-lm",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/mudler/LocalAI": {
+      "hosts": [
+        "localai.io"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -sSL https://localai.io/install.sh | sh",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://huggingface.co": {
+      "hosts": [
+        "hf.co"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -LsSf https://hf.co/cli/install.sh | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "powershell -ExecutionPolicy ByPass -c \"irm https://hf.co/cli/install.ps1 | iex\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://openrouter.ai": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install @openrouter/sdk",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "pip",
+          "command": "pip install openrouter",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://docs.litellm.ai": {
+      "hosts": [
+        "raw.githubusercontent.com/BerriAI"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/scripts/quickstart.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uv add litellm",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.llamaindex.ai": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install llama-index",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/langchain-ai/langchain": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install -U langchain",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uv add langchain",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://qdrant.tech": {
+      "commands": [
+        {
+          "label": "Docker",
+          "command": "docker run -p 6333:6333 qdrant/qdrant",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.trychroma.com": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install chromadb",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm install chromadb @chroma-core/default-embed",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/pgvector/pgvector": {
+      "commands": [
+        {
+          "label": "Homebrew",
+          "command": "brew install pgvector",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Docker",
+          "command": "docker pull pgvector/pgvector:pg19-trixie",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://milvus.io": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install -U pymilvus",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://lancedb.com": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install lancedb",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm install @lancedb/lancedb",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://langfuse.com": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install langfuse",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.promptfoo.dev": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g promptfoo",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Homebrew",
+          "command": "brew install promptfoo",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/confident-ai/deepeval": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install -U deepeval",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Arize-ai/phoenix": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install arize-phoenix",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uvx arize-phoenix serve",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/EleutherAI/lm-evaluation-harness": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install \"lm_eval[hf]\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/unslothai/unsloth": {
+      "hosts": [
+        "unsloth.ai"
+      ],
+      "commands": [
+        {
+          "label": "macOS/Linux",
+          "command": "curl -fsSL https://unsloth.ai/install.sh | sh",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Windows",
+          "command": "irm https://unsloth.ai/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://docs.axolotl.ai": {
+      "commands": [
+        {
+          "label": "Docker",
+          "command": "docker run --gpus '\"all\"' --rm -it --ipc=host axolotlai/axolotl-uv:main-latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/hiyouga/LLaMA-Factory": {
+      "commands": [
+        {
+          "label": "Docker",
+          "command": "docker run -it --rm --gpus=all --ipc=host hiyouga/llamafactory:latest",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://huggingface.co/docs/trl": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install trl",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uv pip install trl",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://platform.openai.com/docs": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install openai",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm install openai",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://docs.anthropic.com": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install anthropic",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm install @anthropic-ai/sdk",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://ai.google.dev/gemini-api/docs": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install -U google-genai",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm install @google/genai",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://docs.mistral.ai": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install mistralai",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm add @mistralai/mistralai",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://bfl.ai/models/flux-3-image-klein": {
+      "hosts": [
+        "github.com/huggingface"
+      ],
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/huggingface/diffusers.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/QwenLM/Qwen-Image": {
+      "hosts": [
+        "github.com/huggingface"
+      ],
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/huggingface/diffusers",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Tongyi-MAI/Z-Image": {
+      "hosts": [
+        "github.com/huggingface"
+      ],
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/huggingface/diffusers",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B": {
+      "hosts": [
+        "github.com/huggingface"
+      ],
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/huggingface/diffusers.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://huggingface.co/Qwen/Qwen-Image-Edit-2511": {
+      "hosts": [
+        "github.com/huggingface"
+      ],
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/huggingface/diffusers",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo": {
+      "hosts": [
+        "github.com/huggingface"
+      ],
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/huggingface/diffusers",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Weights",
+          "command": "HF_XET_HIGH_PERFORMANCE=1 hf download Tongyi-MAI/Z-Image-Turbo",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Comfy-Org/ComfyUI": {
+      "commands": [
+        {
+          "label": "comfy-cli",
+          "command": "pip install comfy-cli && comfy install",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "git",
+          "command": "git clone https://github.com/Comfy-Org/ComfyUI.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/invoke-ai/InvokeAI": {
+      "commands": [
+        {
+          "label": "Docker",
+          "command": "docker run --runtime=nvidia --gpus=all --volume invokeai-data:/invokeai --publish 127.0.0.1:9090:9090 ghcr.io/invoke-ai/invokeai",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/mcmonkeyprojects/SwarmUI": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone https://github.com/mcmonkeyprojects/SwarmUI",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/deepbeepmeep/WanGP": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone https://github.com/deepbeepmeep/Wan2GP.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/huggingface/diffusers": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install --upgrade diffusers[torch]",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "conda",
+          "command": "conda install -c conda-forge diffusers",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/ostris/ai-toolkit": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone https://github.com/ostris/ai-toolkit.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/danielgatis/rembg": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install \"rembg[cpu,cli]\"",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Docker",
+          "command": "docker run -v .:/data danielgatis/rembg i /data/input.png /data/output.png",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/upscayl/upscayl": {
+      "commands": [
+        {
+          "label": "Homebrew",
+          "command": "brew install --cask upscayl",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/1038lab/ComfyUI-RMBG": {
+      "commands": [
+        {
+          "label": "ComfyUI",
+          "command": "comfy node install ComfyUI-RMBG",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "git",
+          "command": "git clone https://github.com/1038lab/ComfyUI-RMBG",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/multimodal-art-projection/YuE": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone https://github.com/multimodal-art-projection/YuE.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/facebookresearch/audiocraft": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "python -m pip install -U audiocraft",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/magenta/magenta-realtime": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv pip install \"magenta-rt[mlx]\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/hkchengrex/MMAudio": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone https://github.com/hkchengrex/MMAudio.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/hexgrad/kokoro": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install kokoro",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/resemble-ai/chatterbox": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install chatterbox-tts",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/QwenLM/Qwen3-TTS": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install -U qwen-tts",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/nari-labs/dia": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/nari-labs/dia.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/SWivid/F5-TTS": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install f5-tts",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Docker",
+          "command": "docker container run --rm -it --gpus=all --mount 'type=volume,source=f5-tts,target=/root/.cache/huggingface/hub/' -p 7860:7860 ghcr.io/swivid/f5-tts:main f5-tts_infer-gradio --host 0.0.0.0",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/OHF-Voice/piper1-gpl": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install piper-tts",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/nomadkaraoke/python-audio-separator": {
+      "commands": [
+        {
+          "label": "pip (CPU)",
+          "command": "pip install \"audio-separator[cpu]\"",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "pip (GPU)",
+          "command": "pip install \"audio-separator[gpu]\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/adefossez/demucs": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx demucs MY_TRACK.mp3",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uv tool install demucs",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Rikorose/DeepFilterNet": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install deepfilternet",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/MrForExample/ComfyUI-3D-Pack": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone https://github.com/MrForExample/ComfyUI-3D-Pack.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/nv-tlabs/kimodo": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://github.com/nv-tlabs/kimodo.git",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "pip (demo)",
+          "command": "pip install \"kimodo[all] @ git+https://github.com/nv-tlabs/kimodo.git\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/freemocap/freemocap": {
+      "commands": [
+        {
+          "label": "pip (GPU)",
+          "command": "pip install freemocap[cuda]",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "pip (CPU)",
+          "command": "pip install freemocap[cpu]",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/nerfstudio-project/gsplat": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install gsplat",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/ahujasid/mcp-for-blender": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx mcp-for-blender setup",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://unity.com/features/ai": {
+      "commands": [
+        {
+          "label": "winget",
+          "command": "winget install Unity.CLI",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "brew",
+          "command": "brew install --cask unity-cli",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Unity-Technologies/unity-agent-plugin": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add Unity-Technologies/unity-agent-plugin",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install unity@unity-agent-plugin",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/YoYoGames/gm-cli": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g @gamemaker/gm-cli@latest",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx @gamemaker/gm-cli@latest init",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.blender.org/lab/mcp-server/": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install git+https://projects.blender.org/lab/blender_mcp.git#subdirectory=mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://sbox.game/dev/doc/editor/mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add sbox -- \"<engine>/bin/managed/sbox-cli.exe\" --connect",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/CoplayDev/unity-mcp": {
+      "commands": [
+        {
+          "label": "Unity UPM",
+          "command": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "OpenUPM",
+          "command": "openupm add com.coplaydev.unity-mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/IvanMurzak/Unity-MCP": {
+      "commands": [
+        {
+          "label": "OpenUPM",
+          "command": "openupm add com.ivanmurzak.unity.mcp",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm install -g unity-mcp-cli",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/CoderGamester/mcp-unity": {
+      "commands": [
+        {
+          "label": "Unity UPM",
+          "command": "https://github.com/CoderGamester/mcp-unity.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/flopperam/unreal-engine-mcp": {
+      "hosts": [
+        "flopperam.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add -H \"Authorization: Bearer YOUR_API_KEY\" --transport http flopperam-unreal https://agent.flopperam.com/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/db-lyon/ue-mcp": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx ue-mcp init",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Coding-Solo/godot-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add godot -- npx @coding-solo/godot-mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://ziva.sh": {
+      "commands": [
+        {
+          "label": "curl",
+          "command": "curl -fsSL https://ziva.sh/install.sh | bash",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "PowerShell",
+          "command": "irm https://ziva.sh/install.ps1 | iex",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/ahujasid/blender-mcp": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx mcp-for-blender setup",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add blender uvx mcp-for-blender",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/natepiano/bevy_brp": {
+      "commands": [
+        {
+          "label": "cargo",
+          "command": "cargo install bevy_brp_mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/DmitriyGolub/threejs-devtools-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add threejs-devtools-mcp -- npx threejs-devtools-mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/DaxianLee/cocos-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http cocos-creator http://127.0.0.1:3000/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://ludusengine.com/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http ludus https://mcp.ludusengine.com/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Donchitos/Claude-Code-Game-Studios": {
+      "commands": [
+        {
+          "label": "git",
+          "command": "git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.pixellab.ai": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add pixellab https://api.pixellab.ai/mcp -t http -H \"Authorization: Bearer YOUR_SECRET\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://retrodiffusion.ai": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add Retro-Diffusion/retro-diffusion-mcp",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install pixel-art@retro-diffusion",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://ludo.ai/features/sprite-generator": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g @ludoai/cli",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http ludo https://mcp.ludo.ai/mcp --header \"Authorization: ApiKey YOUR_API_KEY\"",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.autosprite.io": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http --scope user autosprite https://www.autosprite.io/api/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://www.godmodeai.co": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add lyogavin/godmodeai-sprites-skill",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/0x0funky/agent-sprite-forge": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install agent-sprite-forge@agent-sprite-forge",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Hugo-Dz/spritefusion-pixel-snapper": {
+      "commands": [
+        {
+          "label": "cargo",
+          "command": "cargo install spritefusion-pixel-snapper",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "brew",
+          "command": "brew install Hugo-Dz/tap/spritefusion-pixel-snapper",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/KennethJAllen/proper-pixel-art": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install proper-pixel-art",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "uv",
+          "command": "uv add proper-pixel-art",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/KohakuBlueleaf/PixelOE": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install pixeloe",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "git (ComfyUI)",
+          "command": "git clone https://github.com/KohakuBlueleaf/PixelOE",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/dimtoneff/ComfyUI-PixelArt-Detector": {
+      "commands": [
+        {
+          "label": "git (ComfyUI)",
+          "command": "git clone https://github.com/dimtoneff/ComfyUI-PixelArt-Detector",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://layer.ai": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http Layer https://mcp.app.layer.ai/mcp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/undreamai/LLMUnity": {
+      "commands": [
+        {
+          "label": "Unity UPM",
+          "command": "https://github.com/undreamai/LLMUnity.git",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/nobodywho-ooo/nobodywho": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install nobodywho",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add https://github.com/nobodywho-ooo/nobodywho --skill nobodywho",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/SciSharp/LLamaSharp": {
+      "commands": [
+        {
+          "label": "NuGet console",
+          "command": "Install-Package LLamaSharp",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/mlc-ai/web-llm": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install @mlc-ai/web-llm",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/k2-fsa/sherpa-onnx": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install sherpa-onnx sherpa-onnx-bin",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/moonshine-ai/moonshine": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install moonshine-voice",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add moonshine-ai/moonshine --skill moonshine-voice",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/Unity-Technologies/ml-agents": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "python -m pip install mlagents==1.1.0",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://ludo.ai": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http ludo https://mcp.ludo.ai/mcp --header \"Authorization: ApiKey YOUR_API_KEY\"",
+          "approved": "2026-12-10"
+        },
+        {
+          "label": "npm",
+          "command": "npm install -g @ludoai/cli",
+          "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/shyamsn97/mario-gpt": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install mario-gpt",
+          "approved": "2026-12-10"
+        }
+      ]
+    }
+  }
+}

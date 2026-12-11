@@ -1,0 +1,1176 @@
+{
+  "https://code.claude.com/docs/en/overview": {
+    "summary": "Claude Code is Anthropic's agentic coding tool. It reads a codebase, edits files, runs commands and works with git to build features, fix bugs and open pull requests. The same engine runs in the terminal, in VS Code and JetBrains, in a desktop app, on the web and in the Claude mobile app, so project instructions, settings and MCP servers carry across all of them. It can also run on a schedule in the cloud, in CI through GitHub Actions or GitLab, and from Slack on team plans.",
+    "pricing": "There is no free tier: it needs a paid Claude plan or API billing. Claude Pro, the cheapest plan that includes it, costs $20 a month or $17 a month billed annually.",
+    "requirements": "macOS 13+, Windows 10 1809+, Ubuntu 20.04+, Debian 10+ or Alpine 3.19+, with 4 GB of RAM and an internet connection. It needs a Pro, Max, Ultra, Team, Enterprise or Console account, or a provider such as Amazon Bedrock.",
+    "maker": "Anthropic",
+    "highlights": [
+      "Terminal CLI, VS Code, JetBrains, desktop app, web and mobile",
+      "Extensible with MCP servers, skills, hooks and subagents",
+      "Reads AGENTS.md as well as CLAUDE.md project instructions",
+      "Cloud scheduled tasks run while your computer is off",
+      "GitHub Actions and GitLab CI/CD for automated review",
+      "Native installs update themselves in the background"
+    ],
+    "useCases": [
+      "Building features and fixing bugs across many files",
+      "Writing tests, fixing lint errors and updating dependencies",
+      "Creating commits and pull requests from a description",
+      "Running scheduled reviews or CI triage without supervision"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page for your system.",
+      "Open a terminal in a project folder and start Claude Code.",
+      "Log in through the browser prompt with a paid Claude or Console account.",
+      "Ask it to explain the codebase, then request a small change.",
+      "Review the diff and let it commit the result."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Cursor",
+      "JetBrains IDEs",
+      "GitHub Actions",
+      "GitLab CI/CD",
+      "Slack",
+      "Chrome",
+      "Amazon Bedrock"
+    ],
+    "limitations": [
+      "The free Claude plan does not include Claude Code.",
+      "Sandboxing is not supported on native Windows; it needs WSL 2.",
+      "The Linux desktop app is in beta, for Ubuntu and Debian."
+    ],
+    "links": {
+      "website": "https://claude.com/product/claude-code",
+      "github": "https://github.com/anthropics/claude-code",
+      "docs": "https://code.claude.com/docs/en/overview",
+      "pricing": "https://claude.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/openai/codex": {
+    "summary": "Codex is OpenAI's coding agent. The open-source Codex CLI in this repository runs locally in a terminal on macOS, Linux and Windows, and the same agent is offered as an IDE extension, inside the ChatGPT desktop, web and mobile apps, and as Codex Cloud. Most people sign in with a ChatGPT plan, though an API key also works with extra setup. The docs cover sandboxing and approval settings, AGENTS.md instructions, MCP servers, skills, hooks, subagents and scheduled tasks, plus integrations with GitHub, GitLab, Slack and Linear.",
+    "pricing": "The CLI itself is free and open source. Using it needs a ChatGPT plan or an OpenAI API key; ChatGPT Plus costs $20 a month, and the pricing page lists limited Codex access on the Free and Go plans.",
+    "requirements": "macOS (Apple Silicon or x86_64), Linux (x86_64 or arm64) or Windows, plus a ChatGPT account or an OpenAI API key.",
+    "maker": "OpenAI",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Open-source CLI under Apache-2.0",
+      "Install by script, npm, Homebrew or a release download",
+      "IDE extension for VS Code, Cursor and Windsurf",
+      "Sign in with ChatGPT Plus, Pro, Business, Edu or Enterprise",
+      "Sandboxing, approvals, AGENTS.md, MCP, skills and hooks",
+      "Integrations: GitHub, GitLab (beta), Slack and Linear"
+    ],
+    "useCases": [
+      "Planning, writing and testing code changes from the terminal",
+      "Delegating longer tasks to a cloud agent",
+      "Reviewing pull requests automatically",
+      "Scheduling recurring coding chores"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page for your system.",
+      "Start Codex in a project folder from your terminal.",
+      "Choose to sign in with ChatGPT and complete the browser login.",
+      "Describe a small task and review the changes it proposes before approving."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Cursor",
+      "Windsurf",
+      "GitHub",
+      "GitLab",
+      "Slack",
+      "Linear",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "Using an API key in place of a ChatGPT sign-in requires additional setup.",
+      "The GitLab integration is in beta.",
+      "The old developers.openai.com Codex docs address now redirects to learn.chatgpt.com."
+    ],
+    "links": {
+      "website": "https://chatgpt.com/codex",
+      "github": "https://github.com/openai/codex",
+      "docs": "https://learn.chatgpt.com/docs",
+      "changelog": "https://github.com/openai/codex/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/google-gemini/gemini-cli": {
+    "summary": "Gemini CLI is Google's open-source terminal agent for querying and editing large codebases, automating shell tasks and running non-interactively in scripts. Since June 18, 2026 it is maintained for organisations with Gemini Code Assist Standard or Enterprise licenses on Google Cloud. Free individual access and Google AI Pro and Ultra sign-in moved to Antigravity CLI, which Google recommends for interactive use and for Gemini 4 models. Gemini CLI still supports MCP servers, GEMINI.md context files, checkpointing, extensions and sandboxing.",
+    "pricing": "The CLI is free and open source under Apache-2.0, but it has no free usage tier. It needs a Gemini Code Assist Standard or Enterprise license, or a paid Gemini API or Vertex AI key.",
+    "requirements": "Node.js with npm, or Homebrew or MacPorts, plus a Gemini Code Assist license with a Google Cloud project, a Gemini API key or Vertex AI credentials.",
+    "maker": "Google",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Free and Google AI plan access moved to Antigravity CLI",
+      "Built for Gemini Code Assist Standard and Enterprise licenses",
+      "Not tuned for the Gemini 4 model series",
+      "MCP servers, GEMINI.md context files and extensions",
+      "Non-interactive mode with text, JSON and stream output",
+      "Weekly stable and preview releases, plus nightly builds"
+    ],
+    "useCases": [
+      "Exploring and editing a large codebase from the terminal",
+      "Scripting code tasks in CI with non-interactive mode",
+      "Using Gemini under an enterprise Google Cloud license",
+      "Connecting internal tools to an agent through MCP"
+    ],
+    "gettingStarted": [
+      "Run one of the setup commands on this page.",
+      "Start the CLI and sign in with Google, a Gemini API key or Vertex AI credentials.",
+      "For a Code Assist license, set your Google Cloud project before signing in.",
+      "Open a project folder and ask the agent to explain or change the code."
+    ],
+    "worksWith": [
+      "Gemini Code Assist",
+      "Vertex AI",
+      "Gemini API",
+      "Google Cloud",
+      "MCP"
+    ],
+    "limitations": [
+      "Free individual access and Google AI Pro and Ultra sign-in moved to Antigravity CLI on June 18, 2026.",
+      "It is not optimised for Gemini 4 models; Google points those users to Antigravity CLI.",
+      "Google asks people not to use it to benchmark Gemini models."
+    ],
+    "links": {
+      "website": "https://geminicli.com",
+      "github": "https://github.com/google-gemini/gemini-cli",
+      "docs": "https://geminicli.com/docs/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/anomalyco/opencode": {
+    "summary": "OpenCode is an open-source AI coding agent from Anomaly, built in the open with more than 1,000 contributors. It runs as a terminal UI, a desktop app for macOS, Windows and Linux, and a mobile app for steering sessions, with an SDK for scripts and CI. It is not tied to one model vendor: it reaches more than 200 providers through Models.dev, including local models, and accepts ChatGPT or GitHub Copilot logins. Two built-in agents, a full-access build agent and a read-only plan agent, are switched with the Tab key.",
+    "pricing": "Free and open source under the MIT license, and free models can be used without an account. OpenCode Go, a subscription with curated models, starts at $10 a month.",
+    "requirements": "macOS, Windows or Linux. Free models work without an account; other models need a provider key or a ChatGPT or GitHub Copilot login.",
+    "maker": "Anomaly",
+    "license": "MIT",
+    "highlights": [
+      "Terminal UI, desktop app (beta), mobile app and SDK",
+      "200+ model providers through Models.dev, including local",
+      "Build and plan agents; plan is read-only by default",
+      "Log in with ChatGPT Plus or Pro, or GitHub Copilot",
+      "MCP servers, plugins, custom agents and agent skills",
+      "About 232k GitHub stars"
+    ],
+    "useCases": [
+      "Exploring and changing a codebase from the terminal",
+      "Using one coding agent across many model providers",
+      "Planning changes safely with the read-only plan agent",
+      "Running several agent sessions in parallel"
+    ],
+    "gettingStarted": [
+      "Run one of the setup commands on this page, or download the desktop app.",
+      "Start OpenCode inside a project folder.",
+      "Pick a free model, or log in with a provider you already pay for.",
+      "Press Tab to switch to the plan agent and ask for an approach.",
+      "Switch back to the build agent to carry out the change."
+    ],
+    "worksWith": [
+      "ChatGPT Plus",
+      "ChatGPT Pro",
+      "GitHub Copilot",
+      "Models.dev",
+      "MCP"
+    ],
+    "limitations": [
+      "The desktop app is still labelled beta.",
+      "The README advises removing versions older than 0.1.x before installing.",
+      "The repository now lives under anomalyco, so older guides that point to sst/opencode are out of date."
+    ],
+    "links": {
+      "website": "https://opencode.ai",
+      "github": "https://github.com/anomalyco/opencode",
+      "docs": "https://opencode.ai/docs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/OpenHands/OpenHands": {
+    "summary": "OpenHands is an open-source platform for running coding agents. Its main repository now centres on Agent Canvas, a self-hosted control centre for starting agent conversations and setting up automations, such as publishing reports to Slack or breaking GitHub issues into tasks. It runs the open-source OpenHands agent by default and can drive Claude Code, Codex, Gemini CLI, OpenCode or any agent that speaks the Agent Client Protocol. You bring your own LLM, and it runs on a laptop, in Docker or on OpenHands Cloud.",
+    "pricing": "The open-source version is free to self-host under the MIT license with your own LLM key. The Teams plan costs $500 a month with 10 users included, and Enterprise is custom priced.",
+    "requirements": "Node.js 24 or later and uv for the local install, or Docker for the sandboxed version. You supply your own LLM API key.",
+    "maker": "OpenHands",
+    "license": "MIT",
+    "highlights": [
+      "Agent Canvas: self-hosted control centre for coding agents",
+      "Drives Claude Code, Codex, Gemini CLI, OpenCode and ACP agents",
+      "Automations run on a schedule or from webhooks",
+      "Docker mode can give each conversation its own container",
+      "Integrates with Slack, GitHub, Linear, Notion and Datadog",
+      "Teams plan: $500 a month with 10 users included"
+    ],
+    "useCases": [
+      "Managing several coding agents from one screen",
+      "Automating recurring engineering reports",
+      "Turning GitHub issues into agent tasks",
+      "Running agents in isolated Docker sandboxes"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page, or start the Docker image described in the README.",
+      "Launch Agent Canvas and open it in your browser.",
+      "Add an LLM profile with your own API key.",
+      "Start a conversation with the default OpenHands agent on a small task."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Slack",
+      "GitHub",
+      "Linear",
+      "Notion"
+    ],
+    "limitations": [
+      "The install without a sandbox gives the agent full access to your filesystem.",
+      "Multi-user identity, RBAC and SSO need the paid Teams plan.",
+      "The project used to be published under All-Hands-AI, so older links use that name."
+    ],
+    "links": {
+      "website": "https://openhands.dev",
+      "github": "https://github.com/OpenHands/OpenHands",
+      "docs": "https://docs.openhands.dev",
+      "pricing": "https://openhands.dev/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/aaif-goose/goose": {
+    "summary": "goose is a general-purpose open-source AI agent for coding, research, writing, automation and data analysis. It is part of the Agentic AI Foundation at the Linux Foundation, after starting at Block, and ships as a desktop app and a CLI for macOS, Linux and Windows. It connects tools and data through the Model Context Protocol and works with more than 85 model providers, or loads local models directly without a separate server. It can also act as the agent backend for other apps over the Agent Client Protocol.",
+    "pricing": "Free and open source under the Apache-2.0 license. You pay your model provider; Tetrate Agent Router gives $10 in free credits on first sign-in through goose.",
+    "requirements": "macOS, Linux or Windows, plus access to an LLM provider or a local model. The Windows CLI runs from Git Bash, MSYS2 or PowerShell.",
+    "maker": "Agentic AI Foundation (Linux Foundation), originally Block",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Desktop app and CLI for macOS, Linux and Windows",
+      "Over 85 model providers, plus in-process local models",
+      "Tools and data connect through MCP extensions",
+      "Can serve as an agent backend over ACP",
+      "Part of the Agentic AI Foundation at the Linux Foundation",
+      "Repo also hosts oi-kit, Rust components for building agents"
+    ],
+    "useCases": [
+      "Building and testing code changes with any LLM",
+      "Automating tasks on your own machine",
+      "Adding tools to an agent through MCP extensions",
+      "Embedding an agent backend in your own app"
+    ],
+    "gettingStarted": [
+      "Install goose Desktop from the docs site, or run the setup command on this page for the CLI.",
+      "Choose and configure an LLM provider on the welcome screen or in the CLI configuration.",
+      "Start a session and give goose a small task, such as building a simple browser game.",
+      "Enable an extension, for example Computer Controller, so it can act outside the project."
+    ],
+    "worksWith": [
+      "Anthropic",
+      "OpenAI",
+      "Gemini",
+      "OpenRouter",
+      "Amazon Bedrock",
+      "GitHub Copilot",
+      "Tetrate Agent Router",
+      "MCP"
+    ],
+    "limitations": [
+      "oi-kit, the component library in the same repository, is in alpha.",
+      "The repository moved from block/goose, so older links and package names still refer to Block."
+    ],
+    "links": {
+      "website": "https://goose-docs.ai/",
+      "github": "https://github.com/aaif-goose/goose",
+      "docs": "https://goose-docs.ai/docs/quickstart"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Aider-AI/aider": {
+    "summary": "Aider is a command-line pair-programming tool that lets developers start a project or change an existing codebase by chatting with an LLM. It builds a map of the whole repository so it can work in larger projects, and it commits each change to git with a descriptive message, so edits can be reviewed and undone with normal git tools. It connects to most cloud LLMs and to local models. Compared with newer agent tools, it stays close to git and the terminal instead of adding its own interface.",
+    "pricing": "Free and open source under the Apache-2.0 license. You pay your LLM provider for API use.",
+    "requirements": "A terminal, a git repository and an API key for a cloud LLM, or a local model server.",
+    "maker": "Aider-AI",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Repository map helps it work in larger codebases",
+      "Automatic git commits for each AI change",
+      "Runs your linters and tests after edits",
+      "Supports 100+ programming languages",
+      "Watch mode acts on comments written in your editor",
+      "Voice input, images and web pages as context"
+    ],
+    "useCases": [
+      "Pair programming on an existing git repository",
+      "Adding features or tests through chat",
+      "Fixing failing lint or test runs automatically",
+      "Using a local model for code edits"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page for your system.",
+      "Open a terminal in a git repository and start Aider with your model's API key set.",
+      "Add the files you want it to edit to the chat.",
+      "Describe the change, then review the commit it creates."
+    ],
+    "worksWith": [
+      "Claude",
+      "DeepSeek",
+      "OpenAI",
+      "GPT-4o",
+      "git"
+    ],
+    "limitations": [
+      "The most recent commits on the main branch date from May 2026.",
+      "The README still recommends older models such as Claude 3.7 Sonnet, o3-mini and GPT-4o.",
+      "It is terminal only; editor use goes through watch mode on code comments."
+    ],
+    "links": {
+      "website": "https://aider.chat/",
+      "github": "https://github.com/Aider-AI/aider",
+      "docs": "https://aider.chat/docs/",
+      "changelog": "https://aider.chat/HISTORY.html"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://jules.google": {
+    "summary": "Jules is an asynchronous coding agent from Google. You connect a GitHub account, pick a repository and branch, and describe a task such as a bug fix, a version bump or new tests. Jules clones the repo into a cloud VM, drafts a plan with a Gemini model for you to approve, shows a diff and then opens a pull request. Unlike editor assistants, it runs in the background, so several tasks can run at once while you do other work. A command-line tool and a REST API are documented alongside the web app.",
+    "pricing": "The base Jules plan has no listed price and allows 15 tasks a day with 3 running at once. Google AI Pro raises that to 100 tasks a day and Google AI Ultra to 300; the Jules site does not show their prices.",
+    "requirements": "A Google account and a GitHub account. Tasks run in Google's cloud, so nothing is installed locally unless you want the CLI.",
+    "maker": "Google",
+    "highlights": [
+      "Each task runs in its own cloud VM",
+      "Base plan: 15 tasks a day, 3 at once, on Gemini 2.5 Pro",
+      "Google AI Pro: 100 tasks a day; Ultra: 300 a day, on Gemini 3 Pro",
+      "Assign work by adding a jules label to a GitHub issue",
+      "Reads an AGENTS.md file in the repository root",
+      "Docs cover a CLI called Jules Tools and a REST API"
+    ],
+    "useCases": [
+      "Fixing bugs in the background while you work on something else",
+      "Bumping dependency versions across a repository",
+      "Writing missing tests for existing code",
+      "Building small features from a written prompt"
+    ],
+    "gettingStarted": [
+      "Sign in to the Jules web app with a Google account and accept the privacy notice.",
+      "Connect your GitHub account and choose which repositories Jules can access.",
+      "Pick a repository and branch, write a specific prompt and ask for a plan.",
+      "Review and approve the plan, then check the diff and let Jules open the pull request.",
+      "Run the setup command on this page if you also want the terminal tool."
+    ],
+    "worksWith": [
+      "GitHub",
+      "Gemini 3 Pro",
+      "Gemini 2.5 Pro"
+    ],
+    "limitations": [
+      "The official site names GitHub as the only code host.",
+      "Paid plans are available only to individual Google accounts ending in @gmail.com.",
+      "Daily task limits are counted over a rolling 24 hours."
+    ],
+    "links": {
+      "website": "https://jules.google",
+      "docs": "https://jules.google/docs",
+      "changelog": "https://jules.google/docs/changelog/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://devin.ai": {
+    "summary": "Devin is an autonomous software engineering agent from Cognition. You hand it a ticket, bug or failing CI run from the web app, Slack, Microsoft Teams, Linear or Jira, and it writes, runs and tests code in its own virtual machine and browser until a pull request is ready. It can split a large task across parallel cloud agents, and scheduled or triggered automations let it pick up work without a prompt. Compared with editor assistants, it is built for delegation, and the same account also covers a terminal CLI, pull request review and a codebase wiki.",
+    "pricing": "The Free plan costs $0 and includes a light agent quota. Pro costs $20 a month, Max $200 a month and Teams $80 a month, and extra usage on Pro is billed at API pricing.",
+    "requirements": "A Devin account and a connected Git provider. Cloud sessions need nothing installed; the CLI has installers for macOS, Linux and Windows.",
+    "maker": "Cognition",
+    "highlights": [
+      "Each session runs in its own VM, with Windows, Mac and Linux machines",
+      "Takes tasks from Slack, Microsoft Teams, GitHub, Linear and Jira",
+      "Devin Review checks pull requests for bugs and vulnerabilities",
+      "Automations run on a schedule or on triggers such as failed CI",
+      "Free plan at $0; Pro is $20 a month and Max is $200 a month",
+      "Site shows SOC 2, ISO 27001 and FedRAMP badges"
+    ],
+    "useCases": [
+      "Delegating tickets from Linear or Jira and getting a pull request back",
+      "Fixing failed CI runs and triaging alerts automatically",
+      "Running large migrations split across parallel cloud agents",
+      "Reviewing pull requests for bugs before merge"
+    ],
+    "gettingStarted": [
+      "Create an account in the Devin web app and pick a plan.",
+      "Connect GitHub so Devin can reach your repositories.",
+      "Start a session with a clear task and a way to verify it, such as CI passing.",
+      "Review the pull request Devin opens and send follow-ups in the same session or thread.",
+      "Run the setup command on this page if you also want the terminal CLI, which can hand longer tasks to the cloud."
+    ],
+    "worksWith": [
+      "Slack",
+      "Microsoft Teams",
+      "GitHub",
+      "Linear",
+      "Jira",
+      "MCP"
+    ],
+    "limitations": [
+      "The Free plan has a light quota and limited model availability.",
+      "The pricing page does not publish exact credit amounts, so real cost depends on usage.",
+      "Devin Bots are listed only on the Max, Teams and Enterprise plans."
+    ],
+    "links": {
+      "website": "https://devin.ai",
+      "docs": "https://docs.devin.ai",
+      "pricing": "https://devin.ai/pricing",
+      "changelog": "https://docs.devin.ai/release-notes/overview",
+      "download": "https://devin.ai/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://cursor.com": {
+    "summary": "Cursor is an AI code editor and coding agent from Anysphere, which became part of SpaceX in 2026. The product is being renamed Grok Build: the site says so, and its docs and pricing now live on grok.com. You hand tasks to agents in the desktop editor, a terminal UI, Slack or GitHub, and cloud agents run in parallel on their own machines to build, test and demo changes for review. It offers models from OpenAI, Anthropic, Google and SpaceXAI alongside its own Composer model, which sets it apart from single-vendor tools.",
+    "pricing": "The Free plan includes limited Grok Build agent requests. Plus costs $8 a month and includes Grok Build; Premium at $30 a month adds cloud agents, automations and AI code review, with third-party models billed separately.",
+    "requirements": "macOS, Windows or Linux on x64 or ARM64 for the desktop app, and an account to sign in.",
+    "maker": "Anysphere (part of SpaceX)",
+    "highlights": [
+      "Site banner reads \"Cursor is now Grok Build\"; docs moved to docs.grok.com",
+      "Desktop downloads for macOS, Windows and Linux, on x64 and ARM64",
+      "Cloud agents work in parallel on their own computers",
+      "Models from OpenAI, Anthropic, Google and SpaceXAI, plus Composer 2",
+      "Terminal UI with headless runs for scripts and CI",
+      "Grok plans: Free, Plus $8, Premium $30, Super $100, Ultra $200 a month"
+    ],
+    "useCases": [
+      "Editing a codebase with an agent inside a desktop editor",
+      "Running long tasks on cloud agents while you keep working",
+      "Reviewing pull requests on GitHub with Bugbot",
+      "Automating recurring work with scheduled agents"
+    ],
+    "gettingStarted": [
+      "Download the desktop app for macOS, Windows or Linux from the download page.",
+      "Sign in and open a project folder.",
+      "Ask the agent for a small change and review the diff it proposes.",
+      "Follow the Quickstart in the docs to go from install to a first useful change."
+    ],
+    "worksWith": [
+      "GitHub",
+      "Slack",
+      "MCP",
+      "Grok 4.7",
+      "GPT-5",
+      "Composer 2"
+    ],
+    "limitations": [
+      "The rename is in progress: the app, download page and Bugbot still carry the Cursor name while docs and pricing use Grok Build.",
+      "Pricing sits on the shared Grok plans page, not a Cursor-only page, and the Free tier gives no request numbers.",
+      "On Premium and above, third-party models are billed separately from the plan."
+    ],
+    "links": {
+      "website": "https://cursor.com",
+      "docs": "https://docs.grok.com/build",
+      "pricing": "https://grok.com/pricing",
+      "changelog": "https://cursor.com/changelog",
+      "community": "https://forum.cursor.com/",
+      "download": "https://cursor.com/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/features/copilot": {
+    "summary": "GitHub Copilot is GitHub's AI coding agent. It works in editors, a terminal CLI, a desktop app, github.com, GitHub Mobile, Slack and Teams, and a session started from an issue or pull request can continue on another surface. You can delegate a task to the Copilot cloud agent, which opens and updates a pull request, and Copilot code review checks changes before merge. Its main difference from standalone agents is that it is built into GitHub itself, with a choice of models, your own API keys or local models through Ollama and Foundry Local.",
+    "pricing": "Free costs $0 with 2,000 completions a month and limited chat and agent use. Pro costs $10 per user a month with $15 of AI credits; Pro+ is $39 and Max is $100.",
+    "requirements": "A GitHub account. Editor use needs a supported editor, and the desktop app download on the product page is for Apple Silicon Macs.",
+    "maker": "GitHub (Microsoft)",
+    "highlights": [
+      "Editors: VS Code, Visual Studio, JetBrains, Xcode, Neovim, Eclipse and Zed",
+      "Free plan includes 2,000 completions a month",
+      "Pro is $10 a month with $15 of monthly AI credits",
+      "Cloud agent takes a task from an issue to a pull request",
+      "Bring your own key, or run local models with Ollama or Foundry Local",
+      "Automations run agent tasks on a schedule or trigger"
+    ],
+    "useCases": [
+      "Completing and editing code inside an existing editor",
+      "Delegating an issue to the cloud agent and reviewing its pull request",
+      "Reviewing local changes or pull requests before merge",
+      "Running scheduled triage tasks across repositories"
+    ],
+    "gettingStarted": [
+      "Sign in to GitHub and check that Copilot is available for your account; the Free plan costs nothing.",
+      "Open the Copilot home page on github.com, start a session and select a repository.",
+      "Ask a question about the code, or describe a change and review the proposed edits.",
+      "Create a pull request from the session and review it.",
+      "Run the setup command on this page to add the Copilot CLI to your terminal."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Visual Studio",
+      "JetBrains IDEs",
+      "Xcode",
+      "Neovim",
+      "Zed",
+      "Slack",
+      "Ollama"
+    ],
+    "limitations": [
+      "Chat and agent usage is metered in GitHub AI Credits, at $0.01 a credit.",
+      "The FAQ says data from individual subscribers can be used for model training unless they opt out.",
+      "Fusion High and Max model routing is limited to the Pro+ and Max plans."
+    ],
+    "links": {
+      "website": "https://github.com/features/copilot",
+      "docs": "https://docs.github.com/en/copilot",
+      "pricing": "https://github.com/features/copilot/plans",
+      "changelog": "https://github.blog/changelog/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://devin.ai/desktop": {
+    "summary": "Devin Desktop is Cognition's desktop IDE and agent command center, and the new name for Windsurf. It keeps the full Windsurf editor and adds a view for managing many agent sessions at once, as a board or a list grouped into Spaces. Sessions run on your machine or in Devin Cloud and can be handed from one to the other with the same context. Through the Agent Client Protocol it can also run third-party agents and models next to Cognition's own, which is the main difference from single-agent editors.",
+    "pricing": "The Free plan costs $0 with a light agent quota and unlimited inline edits and Tab completions. Pro costs $20 a month, Max $200 a month and Teams $80 a month.",
+    "requirements": "macOS on Apple Silicon or Intel (versions still receiving Apple security updates), Windows 10 64-bit on x64 or arm64, or Linux with glibc 2.28 or later. A Devin account is needed to sign in.",
+    "maker": "Cognition",
+    "highlights": [
+      "New name for Windsurf, built on the same IDE foundation",
+      "Board and list views for managing many agent sessions",
+      "Hand a session between your machine and Devin Cloud",
+      "Runs third-party agents through the Agent Client Protocol",
+      "Fusion pairs a lead model with a cheaper sidekick model",
+      "Downloads for macOS, Windows 10 and Linux"
+    ],
+    "useCases": [
+      "Running several coding agents in parallel from one window",
+      "Starting a task locally and handing it to the cloud to finish",
+      "Reviewing agent diffs with Devin Review before opening a pull request",
+      "Editing code with Supercomplete suggestions in a full IDE"
+    ],
+    "gettingStarted": [
+      "Download the installer for macOS, Windows or Linux from the download page.",
+      "Sign in with a Devin account; the Free plan is enough to start.",
+      "Open a project folder and start an agent session with a task.",
+      "Track sessions on the board, and hand one to Devin Cloud if it needs to keep running."
+    ],
+    "worksWith": [
+      "Devin Cloud",
+      "Agent Client Protocol",
+      "MCP",
+      "Slack",
+      "Linear",
+      "Jira",
+      "Sentry",
+      "Figma"
+    ],
+    "limitations": [
+      "Renamed from Windsurf, and some pieces such as the JetBrains plugin and the model docs still carry the Windsurf name.",
+      "The Free plan has limited model availability and a light agent quota."
+    ],
+    "links": {
+      "website": "https://devin.ai/desktop",
+      "docs": "https://docs.devin.ai",
+      "pricing": "https://devin.ai/pricing",
+      "download": "https://devin.ai/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://antigravity.google": {
+    "summary": "Google Antigravity is Google's agentic development platform. It ships as a desktop app for running several local agents in parallel, an agentic IDE, a terminal CLI, IDE extensions and a Python SDK for building and evaluating custom agents on the same harness. Agents plan work, produce artifacts such as implementation plans, walkthroughs and screenshots, and can drive a sandboxed Chromium browser to test front ends. Individual developers can use it at no charge with a weekly quota, and Google AI Pro and Ultra subscribers get higher limits and more models, including Claude.",
+    "pricing": "The Individual plan costs $0 a month with a baseline agent quota that refreshes weekly. Google AI Pro and Ultra subscriptions raise the quota, and Gemini Enterprise seats start at $30 per seat a month.",
+    "requirements": "macOS, Windows, Linux or Googlebook for the desktop apps. The Python SDK needs Python 3.10 or later.",
+    "maker": "Google",
+    "highlights": [
+      "App, IDE, CLI, IDE extensions and Python SDK share one agent harness",
+      "Runs on macOS, Windows, Linux and Googlebook",
+      "Individual plan is $0 a month with Gemini 4 Hydrogen",
+      "Agents test front ends in a sandboxed Chromium browser",
+      "MCP client for stdio and SSE servers, plus skills, hooks and plugins",
+      "Claude Sonnet 5.5 and Opus 5.5 on paid Google AI plans"
+    ],
+    "useCases": [
+      "Running several coding agents in parallel on a local project",
+      "Testing front-end changes with a browser-driving agent",
+      "Scheduling agent tasks and background subagents from the terminal",
+      "Prototyping and evaluating custom agents with the Python SDK"
+    ],
+    "gettingStarted": [
+      "Download the desktop app or IDE from the download page, or run the setup command on this page for the CLI.",
+      "Sign in and open a project folder.",
+      "Follow the Quickstart in the docs to launch your first agent.",
+      "Review the implementation plan and walkthrough the agent produces before accepting its changes."
+    ],
+    "worksWith": [
+      "Gemini 4 Hydrogen",
+      "Gemini 3.8 Flash",
+      "Claude Sonnet 5.5",
+      "Claude Opus 5.5",
+      "MCP servers",
+      "Google Cloud"
+    ],
+    "limitations": [
+      "Exact quota figures are not published, and limits vary by plan, trial status and task complexity.",
+      "Claude models need a paid, non-trial Google AI subscription, and enterprise use needs an administrator opt-in."
+    ],
+    "links": {
+      "website": "https://antigravity.google",
+      "docs": "https://antigravity.google/docs/overview/",
+      "pricing": "https://antigravity.google/pricing",
+      "changelog": "https://antigravity.google/docs/changelog/",
+      "download": "https://antigravity.google/download/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://kiro.dev": {
+    "summary": "Kiro is an agentic AI engineering system built and run by AWS. Instead of going straight from prompt to code, it writes a spec first, then builds, and then verifies the result against that spec, including property-based tests. It comes as an IDE, a CLI that also runs headless in CI/CD, web and iOS clients, and Kiro Crew, a desktop app for persistent agents that keep working while you are away. Agents can run locally or in parallel in the cloud, using Claude, GPT or open-weight models such as DeepSeek and Qwen.",
+    "pricing": "Free costs $0 with 50 credits a month. Pro costs $20 per user a month with 1,000 credits and extra credits at $0.04 each; higher tiers run up to Power at $200 a month.",
+    "requirements": "A Kiro sign-in. The CLI has installers for macOS, Linux and Windows, and the mobile client is an iOS app.",
+    "maker": "Amazon Web Services (AWS)",
+    "highlights": [
+      "Spec-driven workflow: capture intent first, verify results after",
+      "IDE, CLI, web app, iOS app and Kiro Crew desktop app",
+      "Free plan includes 50 credits a month",
+      "Pro is $20 per user a month with 1,000 credits",
+      "Supports AGENTS.md, Skills, MCP, ACP and Open VSX extensions",
+      "Memory keeps context and past decisions across sessions and clients"
+    ],
+    "useCases": [
+      "Turning a feature request into a spec before any code is written",
+      "Running parallel agents in the cloud on long tasks",
+      "Automating chores with hooks, such as running tests or updating docs",
+      "Running agents headless in CI/CD pipelines"
+    ],
+    "gettingStarted": [
+      "Download the IDE from the downloads page, or run the setup command on this page for the CLI.",
+      "Sign in and open a project.",
+      "Describe a feature and let Kiro draft a spec for you to review.",
+      "Approve the spec and let the agent build and verify the work."
+    ],
+    "worksWith": [
+      "Claude",
+      "GPT",
+      "DeepSeek",
+      "Qwen",
+      "MCP",
+      "Slack",
+      "GitHub",
+      "GitLab"
+    ],
+    "limitations": [
+      "The Free plan is limited to open-weight models and Claude Sonnet 4.5, with limits.",
+      "The Free tier is not offered for Enterprise or in AWS GovCloud (US) Regions, where prices are about 20% higher.",
+      "The enterprise IP indemnity excludes some models."
+    ],
+    "links": {
+      "website": "https://kiro.dev",
+      "docs": "https://kiro.dev/docs/",
+      "pricing": "https://kiro.dev/pricing/",
+      "changelog": "https://kiro.dev/changelog/",
+      "community": "https://discord.gg/kirodotdev",
+      "download": "https://kiro.dev/downloads/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/zed-industries/zed": {
+    "summary": "Zed is an open-source code editor from Zed Industries, written by the creators of Atom and Tree-sitter. It is a native app for macOS, Linux and Windows built for speed and real-time collaboration. Its agent panel runs Zed's own agent with your API keys or Zed-hosted models, and it can also host external agents such as Claude Agent, Codex and Gemini CLI through the Agent Client Protocol. Unlike editors forked from VS Code, it has its own codebase, and the editor is free to use with your own keys.",
+    "pricing": "The editor is free and open source, and the Personal plan costs $0 with your own API keys. Pro costs $10 a month with unlimited edit predictions and $5 of tokens, and further hosted usage is billed at API list price plus 10%.",
+    "requirements": "macOS, Linux or Windows. AI features need a provider API key (Anthropic, OpenAI or Google AI), an external agent, or a Zed plan.",
+    "maker": "Zed Industries",
+    "license": "GPL-3.0-or-later (Apache-2.0 components where marked)",
+    "highlights": [
+      "Native editor for macOS, Linux and Windows",
+      "External agents via ACP: Claude Agent, Codex, Gemini CLI, OpenCode",
+      "Personal plan is $0 with your own API keys or external agents",
+      "Pro is $10 a month with unlimited edit predictions and $5 of tokens",
+      "GPL-3.0-or-later, with Apache-2.0 components where marked",
+      "About 96.7k GitHub stars"
+    ],
+    "useCases": [
+      "Editing code in a fast native editor",
+      "Pair programming with teammates in real time",
+      "Running Claude Agent, Codex or Gemini CLI inside the editor",
+      "Using your own model API keys with the built-in agent"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page, or download the installer from the Zed website.",
+      "Open a project folder.",
+      "Open the agent panel and add a provider API key, or sign in to use Zed-hosted models.",
+      "Install an external agent from the ACP Registry if you prefer one, and start a new thread with it."
+    ],
+    "worksWith": [
+      "Claude Agent",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "GitHub Copilot",
+      "Anthropic API",
+      "OpenAI API",
+      "Google AI"
+    ],
+    "limitations": [
+      "There is no web version.",
+      "SSO, SAML and SCIM are planned for the Business plan but not available yet.",
+      "Business seats at $30 a month include no AI credit allotment."
+    ],
+    "links": {
+      "website": "https://zed.dev",
+      "github": "https://github.com/zed-industries/zed",
+      "docs": "https://zed.dev/docs",
+      "pricing": "https://zed.dev/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/cline/cline": {
+    "summary": "Cline is an open-source coding agent that runs as an extension for VS Code and its forks, a JetBrains plugin, a CLI, a desktop app and an SDK. It reads a project, edits files and runs terminal commands, asking for approval at each step unless you turn on auto-approve. Plan mode explores the code and proposes a strategy, and Act mode carries it out. The extension and CLI are free, and you pay only for model usage through your own API keys or Cline's provider, with no seat fees.",
+    "pricing": "The extension and CLI are free and open source under the Apache-2.0 license, with no subscription or seat fee. Model usage is billed separately through your own API keys or Cline's provider, and Enterprise pricing is custom.",
+    "requirements": "VS Code, Cursor, Windsurf, VSCodium, Antigravity or a JetBrains IDE for the extension. The CLI needs Node.js 20 or later, and you need a model provider account or API key.",
+    "maker": "Cline",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Plan and Act modes with approval for each edit and command",
+      "Checkpoints let you undo the agent's changes",
+      "Providers include Anthropic, OpenAI, Gemini, OpenRouter, Bedrock and Ollama",
+      "Extends with MCP servers, hooks, skills and .clinerules files",
+      "CLI has a headless mode for scripts and CI/CD",
+      "Apache-2.0; the JetBrains plugin is not open source"
+    ],
+    "useCases": [
+      "Making multi-file changes with step-by-step approval",
+      "Planning a change in Plan mode before any code is touched",
+      "Running headless agent tasks in CI/CD with the CLI",
+      "Coding with local models through Ollama or LM Studio"
+    ],
+    "gettingStarted": [
+      "Install the Cline extension in VS Code or a compatible editor, or run the setup command on this page for the CLI.",
+      "Choose a provider in settings: the Cline provider, a ClinePass subscription or your own API key.",
+      "Open a project and describe a task in Plan mode.",
+      "Switch to Act mode and approve the edits and commands as they come."
+    ],
+    "worksWith": [
+      "VS Code",
+      "JetBrains IDEs",
+      "Cursor",
+      "VSCodium",
+      "Anthropic",
+      "OpenRouter",
+      "Ollama",
+      "LM Studio"
+    ],
+    "limitations": [
+      "The JetBrains plugin is not open source, and the pricing page lists it under Enterprise.",
+      "The desktop app covers macOS and Windows only, and Windows is in beta.",
+      "Inference is always billed separately, and the pricing page gives no figures for it."
+    ],
+    "links": {
+      "website": "https://cline.bot",
+      "github": "https://github.com/cline/cline",
+      "docs": "https://docs.cline.bot/",
+      "pricing": "https://cline.bot/pricing",
+      "community": "https://discord.gg/cline"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Kilo-Org/kilocode": {
+    "summary": "Kilo Code is an open-source coding agent from Kilo for VS Code, JetBrains IDEs and the command line, with a cloud agent and automated pull request reviews on the web. It ships four built-in agents, Code, Plan, Ask and Debug, and lets you build custom ones. You can choose from more than 500 models through the Kilo Gateway at provider prices with no markup, switch model in the middle of a task, or bring your own keys and local models. A marketplace adds agents, skills, MCP servers and plugins.",
+    "pricing": "The extensions and CLI are free and open source under the MIT license. Kilo Gateway models are billed at provider rates with a 5% fee on credit purchases, Kilo Pass subscriptions start at $19 a month, and Teams costs $15 per user a month.",
+    "requirements": "VS Code or a JetBrains IDE for the extensions, or a terminal for the CLI. Paid models need Kilo credits or your own provider key.",
+    "maker": "Kilo (Kilo-Org)",
+    "license": "MIT",
+    "highlights": [
+      "Built-in Code, Plan, Ask and Debug agents, plus custom agents",
+      "500+ models at provider pricing with zero markup",
+      "The CLI is a fork of OpenCode",
+      "Cloud Agent runs tasks without a local machine",
+      "Auto mode approves permission prompts for unattended CI/CD runs",
+      "MIT licensed, about 28.3k GitHub stars"
+    ],
+    "useCases": [
+      "Writing and refactoring code across files from a prompt",
+      "Debugging with a dedicated Debug agent",
+      "Running unattended agent tasks in CI/CD",
+      "Reviewing pull requests automatically in the cloud"
+    ],
+    "gettingStarted": [
+      "Install the extension from the VS Code or JetBrains marketplace, or run a setup command on this page for the CLI.",
+      "Choose how to pay for inference: free models through the Kilo Gateway, Gateway credits, or your own provider key.",
+      "Pick an agent such as Plan or Code and describe the task.",
+      "Review the proposed changes, and switch models mid-task if you need to."
+    ],
+    "worksWith": [
+      "VS Code",
+      "JetBrains IDEs",
+      "Kilo Gateway",
+      "MCP servers"
+    ],
+    "limitations": [
+      "The main branch is closed to new features, which go to a v2 branch, so the project is mid-transition.",
+      "Cloud Agent and Code Review compute is billed separately, per second.",
+      "Buying Gateway credits carries a 5% processing fee."
+    ],
+    "links": {
+      "website": "https://kilo.ai/",
+      "github": "https://github.com/Kilo-Org/kilocode",
+      "docs": "https://kilo.ai/docs",
+      "pricing": "https://kilo.ai/pricing",
+      "community": "https://kilo.ai/discord"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://v0.app": {
+    "summary": "v0 is Vercel's AI agent for building web apps from prompts. You describe a landing page, dashboard or full-stack app, and it writes real code with tools such as Next.js, Tailwind and shadcn/ui, shows a live preview and fixes its own errors. The agent can search the web, inspect existing sites and connect to a backend. When the result is ready you deploy to Vercel in one click or open a pull request instead, which makes it a closer fit for teams already on Vercel than general-purpose app builders.",
+    "pricing": "Free costs $0 and is limited to 7 messages a day, with Vercel deploys, Design Mode and GitHub sync included. Plus costs $30 per user a month with $30 of monthly credits and $2 of daily credits; Business is $100 per user a month.",
+    "requirements": "A web browser and an account. Deployment runs on Vercel.",
+    "maker": "Vercel",
+    "highlights": [
+      "Generates code with Next.js, Tailwind and shadcn/ui",
+      "One-click deploy to Vercel, or open a pull request for review",
+      "Free plan allows 7 messages a day",
+      "Plus is $30 per user a month with $30 of monthly credits",
+      "Four model tiers: v0 Mini, Pro, Max and Max Fast",
+      "Agent can search the web, inspect sites and fix errors"
+    ],
+    "useCases": [
+      "Prototyping a landing page or dashboard from a prompt",
+      "Building a full-stack app connected to a backend",
+      "Turning a design idea into shadcn/ui components",
+      "Shipping a prototype to a live Vercel URL"
+    ],
+    "gettingStarted": [
+      "Open v0 in a browser and sign in.",
+      "Describe the app or component you want in the prompt box.",
+      "Check the live preview and ask for changes in follow-up messages.",
+      "Deploy to Vercel with one click, or open a pull request to review the code."
+    ],
+    "worksWith": [
+      "Vercel",
+      "Next.js",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "GitHub"
+    ],
+    "limitations": [
+      "The Free plan is capped at 7 messages a day.",
+      "Paid usage draws down credits at per-token model rates, so heavy use can exceed the included amount.",
+      "Training opt-out by default starts at the Business plan."
+    ],
+    "links": {
+      "website": "https://v0.app",
+      "docs": "https://v0.app/docs",
+      "pricing": "https://v0.app/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://lovable.dev": {
+    "summary": "Lovable is a full-stack AI development platform from the Stockholm company of the same name, first known as GPT Engineer. You describe a web app in plain language and it generates the front end, back end, database and authentication as editable code, then publishes it to a live URL. Newer projects are built on TanStack Start with a managed PostgreSQL backend, and you can connect your own Supabase project instead. Code syncs to GitHub, GitLab or Bitbucket on any plan, so you are not locked into the builder.",
+    "pricing": "The Free plan gives 5 build credits a day, capped at 30 a month. Pro starts at $25 a month for 100 monthly credits, and paid plans are priced by credits, not seats.",
+    "requirements": "A web browser and a Lovable account.",
+    "maker": "Lovable",
+    "highlights": [
+      "Generates front end, back end, database and auth from a prompt",
+      "Built-in backend: managed PostgreSQL, login and file storage",
+      "Git sync to GitHub, GitLab or Bitbucket on any plan",
+      "Free plan: 5 build credits a day, up to 30 a month",
+      "Pro starts at $25 a month for 100 credits",
+      "Founded in 2023 in Stockholm; formerly GPT Engineer"
+    ],
+    "useCases": [
+      "Building a working web app without setting up a codebase",
+      "Prototyping an internal tool or MVP in a browser",
+      "Publishing an app to a live URL",
+      "Handing generated code to developers through Git sync"
+    ],
+    "gettingStarted": [
+      "Create a free account with email, Google, GitHub or Apple.",
+      "Describe what you want to build.",
+      "Review the generated app and iterate with follow-up prompts.",
+      "Publish it to a live URL.",
+      "Sync the code to GitHub, GitLab or Bitbucket if you want it in your own repository."
+    ],
+    "worksWith": [
+      "GitHub",
+      "GitLab",
+      "Bitbucket",
+      "Supabase",
+      "Slack",
+      "Telegram",
+      "ChatGPT",
+      "MCP"
+    ],
+    "limitations": [
+      "It builds web apps only: no native iOS or Android output, and no choice of framework or database.",
+      "It is not HIPAA-compliant, and its standard terms bar payment card and government ID data.",
+      "Downloading a project as a zip file needs a paid plan."
+    ],
+    "links": {
+      "website": "https://lovable.dev",
+      "docs": "https://docs.lovable.dev",
+      "pricing": "https://lovable.dev/pricing",
+      "changelog": "https://docs.lovable.dev/changelog"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://bolt.new": {
+    "summary": "Bolt is a browser-based AI builder from StackBlitz for websites, apps, prototypes and slides. You chat with the Bolt Agent, which writes the project and picks a suitable model for each task. Bolt Cloud supplies the backend: hosting, databases, user authentication, analytics and custom domains, so a project can go from prompt to a live site without other services. You can start from a Figma file, a GitHub repository or a team template. The free plan includes hosting and databases, with token limits on how much you can build each day.",
+    "pricing": "Free costs $0 with 1M tokens a month and a 300K daily limit. Pro costs $25 a month with 10M tokens, rollover and no daily limit; Teams is $30 a month per seat.",
+    "requirements": "A web browser and a Bolt account.",
+    "maker": "StackBlitz",
+    "highlights": [
+      "Builds websites, apps, prototypes and slides from chat",
+      "Bolt Cloud adds hosting, databases, auth and analytics",
+      "Start from Figma, GitHub or a team template",
+      "Free plan: 1M tokens a month, 300K a day",
+      "Pro is $25 a month with 10M tokens and rollover",
+      "Standard agent for all users; Max agent on Pro"
+    ],
+    "useCases": [
+      "Prototyping a web app in the browser from a prompt",
+      "Turning a Figma design into a working site",
+      "Launching a site with a database and login on a custom domain",
+      "Creating slide decks by chatting"
+    ],
+    "gettingStarted": [
+      "Open Bolt in a browser and sign in.",
+      "Choose what to build and describe it in the chat, or import from Figma or GitHub.",
+      "Refine the result with follow-up prompts.",
+      "Publish it with Bolt hosting, and add a custom domain on a paid plan."
+    ],
+    "worksWith": [
+      "Figma",
+      "GitHub"
+    ],
+    "limitations": [
+      "The Free plan's 300K daily token limit is about 3 prompts.",
+      "Custom domains and the Max agent need a paid plan.",
+      "The site does not name the underlying AI models."
+    ],
+    "links": {
+      "website": "https://bolt.new",
+      "docs": "https://support.bolt.new",
+      "pricing": "https://bolt.new/pricing",
+      "community": "https://discord.com/invite/stackblitz"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://replit.com": {
+    "summary": "Replit is a cloud platform that turns a natural-language description into a working app, site or internal tool. Its Agent, at version 4, writes the code and keeps iterating, while built-in databases, authentication, hosting and monitoring handle the rest, so one Publish button takes a project live. A Design canvas lets you adjust layouts visually. It runs in the browser, in desktop apps for macOS and Windows and on iOS and Android. Compared with editor-based agents, everything from code to deployment stays inside one hosted workspace.",
+    "pricing": "Core costs $20 a month, or $18 a month billed annually, and includes $20 of usage on more capable models. Pro costs $100 a month, and Enterprise pricing is custom.",
+    "requirements": "A Replit account and a browser, the desktop app for macOS or Windows, or the mobile app for iOS or Android.",
+    "maker": "Replit",
+    "highlights": [
+      "Agent 4 builds and iterates on apps from a description",
+      "Built-in databases, authentication, hosting and monitoring",
+      "100+ integrations, including OpenAI, Stripe and Google Workspace",
+      "Builds websites, mobile apps, slides, games, documents and more",
+      "Web, desktop (macOS, Windows) and mobile (iOS, Android) clients",
+      "Core is $20 a month; Pro is $100 a month"
+    ],
+    "useCases": [
+      "Building an internal tool without local setup",
+      "Prototyping and publishing a web app from a prompt",
+      "Designing interfaces on a visual canvas",
+      "Analysing uploaded data and charting it in chat"
+    ],
+    "gettingStarted": [
+      "Sign in or create an account on the web, desktop or mobile app.",
+      "Choose Build and describe the app you want.",
+      "Review what the Agent produces and ask for changes.",
+      "Press Publish to host the app."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Stripe",
+      "Google Workspace"
+    ],
+    "limitations": [
+      "The pricing page gives no details for the Starter plan that the docs mention.",
+      "Publishing and database usage is billed by consumption on top of the plan.",
+      "Production database storage is capped at 1 GiB on the Starter plan."
+    ],
+    "links": {
+      "website": "https://replit.com",
+      "docs": "https://docs.replit.com/",
+      "pricing": "https://replit.com/pricing",
+      "community": "https://replit.com/community"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.coderabbit.ai": {
+    "summary": "CodeRabbit is an AI code review service that reviews every pull request automatically. The company now calls it agentic change management: a validation layer for code written by coding agents as well as people. Beyond line-level review it scores and routes pull requests, explains large diffs, runs security scans with proposed fixes, and generates and runs test scenarios. It works on GitHub, GitLab, Azure DevOps and Bitbucket, in the editor and from a CLI that coding agents can call before a commit. New customers pay per review instead of per developer seat.",
+    "pricing": "Reviews are paid per use: $1 per review of up to 25 files on Essentials and $3 per review of up to 50 files on Advanced, with no per-developer charge. Public repositories get free reviews, the CLI has a free plan, and there is a 14-day Advanced trial.",
+    "requirements": "An account on GitHub, GitLab, Azure DevOps or Bitbucket. The CLI has installers for macOS, Linux and Windows.",
+    "maker": "CodeRabbit",
+    "highlights": [
+      "Works with GitHub, GitLab, Azure DevOps and Bitbucket",
+      "Pay per review: $1 up to 25 files, $3 up to 50 files",
+      "Free pull request reviews for public repositories",
+      "IDE extension for VS Code, Cursor, Windsurf and JetBrains IDEs",
+      "CLI reviews local changes for Claude Code, Cursor, Codex and Gemini",
+      "Triage scores, ranks and routes pull requests"
+    ],
+    "useCases": [
+      "Reviewing every pull request before a human does",
+      "Checking agent-written code from the CLI before it is committed",
+      "Scanning pull requests for security issues and proposing fixes",
+      "Routing pull requests to the right reviewer by risk"
+    ],
+    "gettingStarted": [
+      "Sign up with your GitHub, GitLab, Azure DevOps or Bitbucket account; the trial needs no credit card.",
+      "Install the app on the repositories you want reviewed.",
+      "Open a pull request and read the review comments.",
+      "Add a .coderabbit.yaml file to the repository to tune the reviews.",
+      "Run the setup command on this page if you want reviews of local changes from the CLI."
+    ],
+    "worksWith": [
+      "GitHub",
+      "GitLab",
+      "Azure DevOps",
+      "Bitbucket",
+      "VS Code",
+      "Claude Code",
+      "Jira",
+      "Linear"
+    ],
+    "limitations": [
+      "Pricing moved from per-seat plans to pay-per-review, and only existing subscribers keep seat prices.",
+      "Security review is not part of Essentials and needs the Advanced tier.",
+      "Bots that author pull requests need a seat under either pricing model."
+    ],
+    "links": {
+      "website": "https://www.coderabbit.ai",
+      "docs": "https://docs.coderabbit.ai",
+      "pricing": "https://www.coderabbit.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.greptile.com": {
+    "summary": "Greptile is an AI code reviewer for pull requests. It indexes a repository into a graph of files, functions and dependencies, then uses a group of agents to judge a change against the whole codebase, not only the diff. Teams write rules in plain English, and it also learns standards from the comments engineers leave on pull requests. Its TREX agent writes and runs tests for each pull request in a sandbox. Pricing is by credit with no seat fees, and Enterprise customers can self-host it, including in air-gapped environments.",
+    "pricing": "Starter is free for one active developer with 50 credits a month. Pro costs $1 per credit with a 14-day trial; a base review uses 1 credit, a Plus review 3, an Apex review 10 and a TREX run 3.",
+    "requirements": "A repository on a supported host such as GitHub or GitLab. Self-hosting needs Docker Compose or Kubernetes and an Enterprise contract.",
+    "maker": "Greptile",
+    "highlights": [
+      "Reviews with a graph index of files, functions and dependencies",
+      "TREX writes and runs tests for each pull request in a sandbox",
+      "GitHub, GitLab, Bitbucket, Gitea and Perforce supported",
+      "Starter is free: one active developer, 50 credits a month",
+      "Pro is $1 per credit with no seat fees",
+      "Self-hosting with Docker Compose or Kubernetes on Enterprise"
+    ],
+    "useCases": [
+      "Catching multi-file logic bugs in pull requests",
+      "Enforcing team conventions written in plain English",
+      "Sending review findings to a coding agent to fix",
+      "Reviewing code inside an air-gapped network"
+    ],
+    "gettingStarted": [
+      "Sign up and connect GitHub or GitLab.",
+      "Enable the repositories you want reviewed.",
+      "Open a pull request to get your first review.",
+      "Add custom rules in plain English, or let it learn from your team's review comments."
+    ],
+    "worksWith": [
+      "GitHub",
+      "GitLab",
+      "Bitbucket",
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Jira",
+      "Linear"
+    ],
+    "limitations": [
+      "Self-hosting, SSO and role-based access control are Enterprise-only.",
+      "The free Starter tier covers a single active developer.",
+      "Cursor Origin support is in beta."
+    ],
+    "links": {
+      "website": "https://www.greptile.com",
+      "docs": "https://www.greptile.com/docs",
+      "pricing": "https://www.greptile.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://cursor.com/bugbot": {
+    "summary": "Bugbot is the AI code review agent from Cursor, the Anysphere product that is being renamed Grok Build. Once you connect your repositories it reviews every pull request update in the background and comments on likely bugs, security issues and code quality problems, with a stated focus on hard logic bugs and few false positives. Fixes can be applied in the editor or by a cloud agent through Autofix. Teams encode their standards in rules files that Bugbot reads. It is billed by usage on existing plans, not as a separate subscription.",
+    "pricing": "There is no separate Bugbot subscription: reviews are billed by usage on individual and team plans. The vendor puts the average review at $1.00 to $1.50, depending on pull request size and complexity.",
+    "requirements": "A Cursor (Grok Build) account and a repository on GitHub, GitHub Enterprise Server, GitLab, Bitbucket or Azure DevOps.",
+    "maker": "Anysphere (Cursor, part of SpaceX)",
+    "highlights": [
+      "Reviews run automatically on every pull request update",
+      "Supports GitHub, GitLab, Bitbucket and Azure DevOps",
+      "Autofix sends a cloud agent to fix bugs, up to 3 attempts per PR",
+      "Project rules live in a BUGBOT.md file in the .cursor folder",
+      "Average review costs $1.00 to $1.50, by size and complexity",
+      "Vendor says over 70% of flags are resolved before merge"
+    ],
+    "useCases": [
+      "Catching logic bugs in pull requests before merge",
+      "Making an AI review a required pre-merge check",
+      "Enforcing project-specific rules during review",
+      "Fixing reported bugs with a cloud agent"
+    ],
+    "gettingStarted": [
+      "Open the Bugbot page of the dashboard and connect your Git provider.",
+      "Choose which repositories Bugbot reviews.",
+      "Open or update a pull request and read the comments it leaves.",
+      "Add a rules file to the repository to teach it your standards."
+    ],
+    "worksWith": [
+      "GitHub",
+      "GitHub Enterprise Server",
+      "GitLab",
+      "Bitbucket",
+      "Azure DevOps",
+      "Cursor"
+    ],
+    "limitations": [
+      "The parent product is being renamed Grok Build, so docs sit on docs.grok.com while the product page still says Bugbot by Cursor.",
+      "Bugbot skips pull requests above its review-size limit and asks you to split them.",
+      "Autofix is not available on Azure DevOps, and MCP support needs a Team or Enterprise plan."
+    ],
+    "links": {
+      "website": "https://cursor.com/bugbot",
+      "docs": "https://docs.grok.com/build/agents-window/bugbot",
+      "pricing": "https://grok.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/The-PR-Agent/pr-agent": {
+    "summary": "PR-Agent is an open-source AI agent that describes, reviews and answers questions about pull requests. Qodo built it and then donated it to the community; it now lives in its own GitHub organization and is maintained separately from Qodo's commercial product. You run it yourself as a GitHub Action, a Docker container, a CLI or a webhook server, and trigger it with comment commands on a pull request. It works with GitHub, GitLab, Bitbucket, Azure DevOps and Gitea, and with any model reachable through LiteLLM, including local ones through Ollama.",
+    "pricing": "Free and open source under the MIT license. You pay your model provider for the tokens it uses.",
+    "requirements": "An API key for a supported model provider and an access token for your git host. It runs as a Python package, a Docker image or a GitHub Action.",
+    "maker": "PR-Agent community (donated by Qodo)",
+    "license": "MIT",
+    "highlights": [
+      "Commands to describe, review and ask questions about a pull request",
+      "GitHub, GitLab, Bitbucket, Azure DevOps and Gitea",
+      "Runs as a GitHub Action, Docker image, CLI or webhook",
+      "Any LiteLLM model: OpenAI, Claude, Gemini, Bedrock, Ollama and more",
+      "Community-maintained; donated by Qodo",
+      "MIT licensed, about 17k GitHub stars"
+    ],
+    "useCases": [
+      "Generating pull request descriptions automatically",
+      "Reviewing pull requests in a self-hosted setup",
+      "Asking questions about a change from a pull request comment",
+      "Running AI review in CI with your own model keys"
+    ],
+    "gettingStarted": [
+      "Get an API key for a model provider and an access token for your git host.",
+      "Run the setup command on this page, or use the Docker image or GitHub Action described in the docs.",
+      "Point it at a pull request and run the review command.",
+      "Add it as a GitHub Action or webhook so it runs on every new pull request."
+    ],
+    "worksWith": [
+      "GitHub",
+      "GitLab",
+      "Bitbucket",
+      "Azure DevOps",
+      "Gitea",
+      "OpenAI",
+      "Anthropic Claude",
+      "Ollama"
+    ],
+    "limitations": [
+      "The project offers no hosted service, so you run it yourself.",
+      "It moved from the qodo-ai organization and is separate from Qodo's commercial product.",
+      "The README calls it a community-maintained legacy project that is being donated to an open-source foundation."
+    ],
+    "links": {
+      "website": "https://www.pr-agent.ai",
+      "github": "https://github.com/The-PR-Agent/pr-agent",
+      "docs": "https://docs.pr-agent.ai/",
+      "changelog": "https://github.com/The-PR-Agent/pr-agent/releases"
+    },
+    "checked": "2026-12-10"
+  }
+}

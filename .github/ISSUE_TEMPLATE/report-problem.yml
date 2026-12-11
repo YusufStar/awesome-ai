@@ -1,0 +1,27 @@
+name: Report a problem
+description: Broken link, dead project, pivoted company or license change
+labels: [maintenance]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - Link is broken
+        - Project is dead or archived
+        - Company pivoted or shut down
+        - License or pricing changed
+        - Description is wrong
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details or source

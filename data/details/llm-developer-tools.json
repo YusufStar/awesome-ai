@@ -1,0 +1,940 @@
+{
+  "https://www.llamaindex.ai": {
+    "summary": "LlamaIndex is both an open-source framework for building LLM applications over your own data and the company behind it. The framework provides data connectors, indexes, retrievers and query engines, with more than 300 integration packages. The company's main focus has moved to LlamaParse, a hosted platform that parses and extracts data from PDFs, scans, slides and 130+ other formats so agents can use it. LiteParse is its open-source parser that runs locally without a vision model. The framework remains MIT licensed, while LlamaParse is billed in credits.",
+    "pricing": "The framework is free and open source under the MIT license. LlamaParse includes 10,000 free credits a month, then costs $1.50 per 1,000 credits, and the Pro plan is $500 a month with 400,000 credits.",
+    "requirements": "Python for the framework, plus an API key for the LLM and embedding provider you choose. LlamaParse needs a LlamaIndex cloud account.",
+    "maker": "LlamaIndex",
+    "license": "MIT",
+    "highlights": [
+      "Framework: data connectors, indexes, retrievers and query engines",
+      "Over 300 integration packages for the framework",
+      "LlamaParse handles 130+ document formats",
+      "Extraction returns line-level citations and bounding boxes",
+      "LlamaParse free plan: 10,000 credits a month, about 1,000 pages",
+      "Managed cloud in the US or EU, your VPC, on-prem or air-gapped"
+    ],
+    "useCases": [
+      "Building retrieval-augmented question answering over private documents",
+      "Parsing complex PDFs and scans into text an agent can use",
+      "Extracting structured fields from documents with a schema",
+      "Connecting an LLM app to many data sources"
+    ],
+    "gettingStarted": [
+      "Install the framework with the setup command on this page.",
+      "Set an API key for the model provider you plan to use.",
+      "Load your documents with a data connector and build an index over them.",
+      "Create a query engine from the index and ask a question about your data.",
+      "For hard documents, sign up for LlamaParse and parse the files there first."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "LlamaParse",
+      "LiteParse"
+    ],
+    "limitations": [
+      "The company says its primary focus has shifted to LlamaParse, and the framework README is updated less often than the docs.",
+      "Parsing cost depends on the tier, from 1 credit a page for Fast to 25 for Agentic Plus.",
+      "LlamaParse is a hosted paid service; only the framework and LiteParse are open source."
+    ],
+    "links": {
+      "website": "https://www.llamaindex.ai",
+      "github": "https://github.com/run-llama/llama_index",
+      "docs": "https://developers.llamaindex.ai/",
+      "pricing": "https://www.llamaindex.ai/pricing",
+      "community": "https://discord.com/invite/eN6D2HQ4aX"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/langchain-ai/langchain": {
+    "summary": "LangChain is an open-source framework for building agents and LLM applications, available for Python and for JavaScript and TypeScript. Its core is a small agent harness: one function creates an agent from a model, a list of tools and a system prompt, and a standard interface lets you swap model providers without rewriting code. Middleware adds guardrails, retries and routing. It is built on LangGraph, the company's lower-level orchestration library, and inherits durable execution and human-in-the-loop support from it. The related Deep Agents package adds planning and subagents, and the commercial LangSmith service handles tracing and evaluation.",
+    "pricing": "Free and open source under the MIT license. LangSmith, the hosted tracing and evaluation service, is a separate commercial product.",
+    "requirements": "Python, or Node.js for LangChain.js, and an API key for at least one model provider.",
+    "maker": "LangChain",
+    "license": "MIT",
+    "highlights": [
+      "Python library plus LangChain.js for JavaScript and TypeScript",
+      "One standard interface across model providers",
+      "Agent harness with middleware for guardrails, retries and routing",
+      "Built on LangGraph: durable execution and human-in-the-loop",
+      "Deep Agents adds planning, subagents and a virtual filesystem",
+      "MIT licensed"
+    ],
+    "useCases": [
+      "Building a tool-calling agent that works across model providers",
+      "Prototyping LLM features and swapping models later",
+      "Adding guardrails and retries around an agent loop",
+      "Tracing and evaluating agents with LangSmith"
+    ],
+    "gettingStarted": [
+      "Install LangChain with the setup command on this page, plus the integration package for your model provider.",
+      "Set the API key for that provider as an environment variable.",
+      "Create an agent by passing a model name, a list of tools and a system prompt.",
+      "Invoke the agent with a message and read the reply.",
+      "Optionally turn on LangSmith tracing to inspect each step."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Anthropic",
+      "Google Gemini",
+      "Hugging Face",
+      "Ollama",
+      "OpenRouter",
+      "AWS Bedrock",
+      "LangSmith"
+    ],
+    "limitations": [
+      "Provider integrations ship as separate packages that you install alongside the core.",
+      "Tracing and managed deployment rely on LangSmith, which is not part of the open-source library.",
+      "Workflows that mix fixed steps with agents are steered to LangGraph, not LangChain itself."
+    ],
+    "links": {
+      "website": "https://www.langchain.com",
+      "github": "https://github.com/langchain-ai/langchain",
+      "docs": "https://docs.langchain.com/oss/python/langchain/overview",
+      "community": "https://forum.langchain.com"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://qdrant.tech": {
+    "summary": "Qdrant is an open-source vector database and similarity search engine written in Rust. It stores embeddings with JSON metadata and applies filters during the index traversal, not before or after it, which keeps filtered searches fast and accurate. One query can combine dense and sparse vectors for hybrid search, and multivector support covers late-interaction models such as ColBERT. You can run the engine yourself from a Docker image or use Qdrant Cloud, which includes a free cluster. Hybrid cloud, private cloud and edge deployments are also offered.",
+    "pricing": "The engine is free and open source under Apache-2.0. Qdrant Cloud has a free single-node cluster with 1 GB of RAM and 4 GB of disk, and larger clusters are billed hourly by usage.",
+    "requirements": "Docker for local use, or a Qdrant Cloud account. Any language with a REST or gRPC client can connect.",
+    "maker": "Qdrant",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Written in Rust, with REST and gRPC APIs",
+      "Filters applied during HNSW traversal",
+      "Hybrid dense plus sparse search (BM25, SPLADE++, miniCOIL)",
+      "Scalar, binary and asymmetric quantization",
+      "Clients for Python, JavaScript, Go, Rust, .NET and Java",
+      "Free cloud cluster: 0.5 vCPU, 1 GB RAM, 4 GB disk"
+    ],
+    "useCases": [
+      "Powering retrieval for a RAG application",
+      "Running filtered semantic search over product or document catalogues",
+      "Combining keyword and vector search in one query",
+      "Storing long-term memory for AI agents"
+    ],
+    "gettingStarted": [
+      "Start a local instance with the Docker setup command on this page, or create a free cluster in Qdrant Cloud.",
+      "Install a client library for your language.",
+      "Create a collection with your vector size and distance metric.",
+      "Upload points with vectors and metadata, then run a filtered search.",
+      "Open the built-in web UI to inspect collections and results."
+    ],
+    "worksWith": [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Prometheus",
+      "Grafana",
+      "Datadog"
+    ],
+    "limitations": [
+      "The default Docker deployment has no authentication.",
+      "The pricing page lists no rates for paid clusters; estimates come from a calculator.",
+      "Qdrant Edge is in beta and the serverless option is waitlist only."
+    ],
+    "links": {
+      "website": "https://qdrant.tech",
+      "github": "https://github.com/qdrant/qdrant",
+      "docs": "https://qdrant.tech/documentation/",
+      "pricing": "https://qdrant.tech/pricing/",
+      "community": "https://qdrant.to/discord"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.trychroma.com": {
+    "summary": "Chroma is an open-source search database for AI applications, offering vector, sparse, full-text, regex and metadata search from Python, TypeScript and Rust clients. Its API is deliberately small, and it embeds and indexes documents for you, which suits prototypes. In October 2026 Chroma announced that it is joining Replit. The open-source project continues under Apache-2.0, with extra code moved into the public repository, but the hosted Chroma Cloud is being shut down: it became read-only on December 7, 2026 and stops serving reads on December 22, 2026. New projects should plan to run Chroma themselves.",
+    "pricing": "Free and open source under the Apache-2.0 license. The hosted Chroma Cloud is being wound down and stops serving reads on December 22, 2026.",
+    "requirements": "Python or Node.js for the client libraries. Self-hosting needs a machine or container to run the Chroma server.",
+    "maker": "Chroma (joining Replit)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Vector, BM25 and SPLADE sparse, full-text and regex search",
+      "Core API is four functions; embeds documents automatically",
+      "Clients for Python, TypeScript and Rust",
+      "Runs in memory or as a self-hosted server",
+      "Joining Replit, announced October 23, 2026",
+      "Chroma Cloud stops serving reads on December 22, 2026"
+    ],
+    "useCases": [
+      "Prototyping retrieval for an LLM app in a notebook",
+      "Adding semantic search over documents to an application",
+      "Self-hosting a search backend for RAG"
+    ],
+    "gettingStarted": [
+      "Install the client with the setup command on this page.",
+      "Create an in-memory client for a quick test, or start the local server for persistent storage.",
+      "Create a collection and add documents; Chroma embeds and indexes them.",
+      "Query the collection with text and optional metadata filters."
+    ],
+    "limitations": [
+      "Chroma Cloud became read-only on December 7, 2026 and stops serving reads on December 22, 2026.",
+      "Chroma is joining Replit, where the team will keep working on the project.",
+      "The README still advertises Chroma Cloud credits, which no longer reflects the wind-down."
+    ],
+    "links": {
+      "website": "https://www.trychroma.com",
+      "github": "https://github.com/chroma-core/chroma",
+      "docs": "https://docs.trychroma.com/",
+      "community": "https://discord.gg/MMeYNTmh3x"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/pgvector/pgvector": {
+    "summary": "pgvector is an open-source PostgreSQL extension that adds vector similarity search, so embeddings live in the same database as the rest of your data. It runs exact search by default and approximate search through HNSW and IVFFlat indexes, with six distance functions. Because it is plain Postgres, you keep transactions, JOINs, replication and point-in-time recovery, and any language with a Postgres client can use it. Version 1.0.0 turns on iterative index scans for HNSW by default, which helps filtered queries return enough rows. It suits teams that already run Postgres and do not want a separate vector database.",
+    "pricing": "Free and open source under the PostgreSQL License.",
+    "requirements": "PostgreSQL 15 or later. Packages exist for Docker, Homebrew, APT, Yum, PGXN and conda-forge, or you can build from source.",
+    "maker": "pgvector project (Andrew Kane)",
+    "license": "PostgreSQL License",
+    "highlights": [
+      "Version 1.0.0; supports Postgres 15 and later",
+      "HNSW and IVFFlat indexes; exact search by default",
+      "Six distance functions, including cosine, L2 and inner product",
+      "vector, halfvec, bit and sparsevec column types",
+      "Vectors up to 16,000 dimensions; indexes up to 2,000 (4,000 halfvec)",
+      "Hybrid search with Postgres full-text search"
+    ],
+    "useCases": [
+      "Adding semantic search to an existing Postgres application",
+      "Storing embeddings next to relational data for RAG",
+      "Combining full-text and vector search in SQL",
+      "Running nearest-neighbour queries with ordinary SQL filters"
+    ],
+    "gettingStarted": [
+      "Install the extension with a setup command on this page, or use a hosted Postgres provider that includes it.",
+      "Enable the extension in your database.",
+      "Add a vector column to a table and insert embeddings.",
+      "Query nearest neighbours by ordering rows on a distance operator.",
+      "Add an HNSW index once exact search becomes too slow."
+    ],
+    "worksWith": [
+      "PostgreSQL",
+      "Docker",
+      "Homebrew",
+      "Postgres.app",
+      "PGXN",
+      "conda-forge"
+    ],
+    "limitations": [
+      "Indexes cover at most 2,000 dimensions for the vector type; halfvec raises that to 4,000.",
+      "IVFFlat indexes do not support sparse vectors.",
+      "HNSW indexes build more slowly and use more memory than IVFFlat."
+    ],
+    "links": {
+      "github": "https://github.com/pgvector/pgvector"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://milvus.io": {
+    "summary": "Milvus is an open-source vector database built for large-scale similarity search, developed mainly by Zilliz and hosted under the LF AI & Data Foundation. It comes in three sizes: Milvus Lite, a Python library for notebooks and laptops, Standalone for a single machine, and Distributed, a Kubernetes-native cluster that separates storage from compute and scales to billions of vectors. It supports many index types, including HNSW, DiskANN and GPU indexing, plus native BM25 full-text search. Zilliz Cloud is the managed version and has a free plan.",
+    "pricing": "Free and open source under the Apache-2.0 license. The managed Zilliz Cloud has a free plan with 5 GB of storage, and dedicated clusters start at $126 a month.",
+    "requirements": "Python for Milvus Lite. Standalone runs on one machine, and Distributed runs on a Kubernetes cluster.",
+    "maker": "Zilliz (LF AI & Data Foundation project)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Three modes: Lite, Standalone and Distributed",
+      "Indexes: HNSW, IVF, FLAT, SCANN, DiskANN and GPU CAGRA",
+      "Native BM25 full-text search alongside dense vectors",
+      "Multi-tenancy by database, collection or partition key",
+      "Written in Go and C++; Kubernetes-native",
+      "Zilliz Cloud free plan: 5 GB storage, up to 5 collections"
+    ],
+    "useCases": [
+      "Running similarity search over billions of vectors",
+      "Prototyping locally, then moving to a cluster",
+      "Combining keyword and vector retrieval for RAG",
+      "Serving multi-tenant search with isolation per customer"
+    ],
+    "gettingStarted": [
+      "Install the Python client with the setup command on this page.",
+      "Start with Milvus Lite, which runs inside your Python process.",
+      "Create a collection, insert vectors with metadata, and run a search.",
+      "Move to Standalone, Distributed or Zilliz Cloud when your data grows."
+    ],
+    "worksWith": [
+      "LangChain",
+      "LlamaIndex",
+      "OpenAI",
+      "Hugging Face",
+      "DSPy",
+      "Haystack",
+      "Ragas",
+      "MemGPT"
+    ],
+    "limitations": [
+      "Milvus Lite is recommended for learning and prototyping, not production.",
+      "The Distributed mode is Kubernetes-native, so scaling out means operating a cluster.",
+      "Zilliz Cloud's free plan is capped at 5 collections."
+    ],
+    "links": {
+      "website": "https://milvus.io",
+      "github": "https://github.com/milvus-io/milvus",
+      "docs": "https://milvus.io/docs",
+      "pricing": "https://zilliz.com/pricing",
+      "community": "https://milvus.io/discord"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://lancedb.com": {
+    "summary": "LanceDB is an open-source database for multimodal AI data, built on the Lance columnar format. LanceDB Embedded runs inside your application, much like SQLite, and stores images, video, audio, text and embeddings next to their metadata in versioned tables. It offers vector, full-text and hybrid search with SQL filters, and works on local disk or object storage such as S3. The company now describes the product as a multimodal lakehouse, and its commercial LanceDB Enterprise adds distributed querying, feature engineering and training data pipelines. The embedded library is Apache-2.0 licensed.",
+    "pricing": "LanceDB Embedded is free and open source under the Apache-2.0 license. LanceDB Enterprise is sold through the sales team, and the website lists no public prices.",
+    "requirements": "Python, Node.js or Rust for the SDKs. Data lives on local disk or object storage, so the embedded library needs no separate server.",
+    "maker": "LanceDB",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Embedded library runs in-process, similar to SQLite",
+      "Vector, full-text and hybrid search with SQL filters",
+      "Stores raw media, embeddings and metadata in one table",
+      "Versioned tables with tags and time travel",
+      "Rust core with Python, TypeScript and Rust SDKs",
+      "Works on local disk or S3 object storage"
+    ],
+    "useCases": [
+      "Adding vector search to an app without running a database server",
+      "Storing and searching image, video and text datasets together",
+      "Giving agents a memory store",
+      "Curating and versioning training data"
+    ],
+    "gettingStarted": [
+      "Install the library with the setup command on this page.",
+      "Connect to a local folder or an object storage path to create a database.",
+      "Create a table from your records and their embeddings.",
+      "Run a vector or hybrid search with a filter."
+    ],
+    "worksWith": [
+      "PyTorch",
+      "Pandas",
+      "Polars",
+      "DuckDB",
+      "Apache Arrow",
+      "LangChain",
+      "LlamaIndex",
+      "CrewAI"
+    ],
+    "limitations": [
+      "The website publishes no pricing; paid deployments require contacting sales.",
+      "Distributed queries, materialized views and managed pipelines belong to LanceDB Enterprise, not the embedded library."
+    ],
+    "links": {
+      "website": "https://lancedb.com",
+      "github": "https://github.com/lancedb/lancedb",
+      "docs": "https://docs.lancedb.com",
+      "community": "https://discord.com/invite/G5DcmnZWKB"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://langfuse.com": {
+    "summary": "Langfuse is an open-source LLM engineering platform for tracing, evaluating and managing prompts in LLM and agent applications. It records each model call, retrieval step and agent action as a trace, tracks usage and cost, and scores outputs with LLM judges, code evaluators or human review. Teams use the managed cloud or self-host it with Docker Compose, Kubernetes or Terraform, and self-hosting includes all core features. Langfuse has been part of ClickHouse since January 2026. It also now offers an AI Gateway with per-user keys and spend tracking.",
+    "pricing": "Self-hosting is free under the MIT license. On Langfuse Cloud the Hobby plan is free with 50k units a month, and Core costs $29 a month with 100k units, then $8 per extra 100k.",
+    "requirements": "A Langfuse Cloud account, or your own deployment through Docker Compose, Kubernetes or Terraform. SDKs cover Python and JavaScript/TypeScript, and other languages use OpenTelemetry.",
+    "maker": "Langfuse (part of ClickHouse)",
+    "license": "MIT (except the ee folders)",
+    "highlights": [
+      "Tracing built on OpenTelemetry, with Python and JS/TS SDKs",
+      "Evaluations: LLM-as-a-judge, code evaluators and human review",
+      "Prompt management with versioning and a playground",
+      "100+ integrations, including LangChain, LiteLLM and OpenAI",
+      "Free Hobby cloud plan: 50k units a month, 2 users",
+      "MIT licensed apart from the ee folders"
+    ],
+    "useCases": [
+      "Debugging agent runs step by step from traces",
+      "Tracking token cost per user, session or feature",
+      "Running evaluations on production data and datasets",
+      "Versioning and rolling back prompts"
+    ],
+    "gettingStarted": [
+      "Create a project on Langfuse Cloud, or self-host with Docker Compose.",
+      "Copy the project's API keys into your application's environment.",
+      "Install the SDK with the setup command on this page and add tracing to your LLM calls.",
+      "Run your app and open the trace view to inspect calls, latency and cost.",
+      "Add an evaluator or a dataset once traces are flowing."
+    ],
+    "worksWith": [
+      "LangChain",
+      "LlamaIndex",
+      "LiteLLM",
+      "OpenAI",
+      "Vercel AI SDK",
+      "Pydantic AI",
+      "CrewAI",
+      "OpenTelemetry"
+    ],
+    "limitations": [
+      "The free Hobby plan allows 2 users and 30 days of data access.",
+      "For self-hosting, project-level RBAC, audit logs and retention policies need the Enterprise plan.",
+      "Code in the ee folders is not MIT licensed."
+    ],
+    "links": {
+      "website": "https://langfuse.com",
+      "github": "https://github.com/langfuse/langfuse",
+      "docs": "https://langfuse.com/docs",
+      "pricing": "https://langfuse.com/pricing",
+      "demo": "https://langfuse.com/docs/demo"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.promptfoo.dev": {
+    "summary": "Promptfoo is an open-source command-line tool and library for evaluating and red-teaming LLM applications. Developers describe test cases in a config file and run them against prompts, models and RAG pipelines, comparing results side by side, and evals run on your own machine. Its red-team mode probes apps for prompt injection, jailbreaks, data leaks and unsafe agent tool use. Promptfoo is now part of OpenAI, and the project states that it remains open source and MIT licensed. A commercial platform adds guardrails, an MCP proxy, code scanning and team features.",
+    "pricing": "The open-source tool is free under the MIT license. The Community tier is free with 10k red-team probes a month, and Enterprise and On-Premise plans are priced by quote.",
+    "requirements": "Node.js for the npm install, with Homebrew and pip as alternatives, plus API keys for the providers under test.",
+    "maker": "Promptfoo (part of OpenAI)",
+    "license": "MIT",
+    "highlights": [
+      "Evals for prompts, models and RAG pipelines, run locally",
+      "Red teaming that covers 50+ vulnerability types",
+      "Side-by-side model comparison",
+      "CI/CD integration with GitHub, GitLab and Jenkins",
+      "Now part of OpenAI; still MIT licensed",
+      "Free Community tier: 10k red-team probes a month"
+    ],
+    "useCases": [
+      "Regression-testing prompts before a release",
+      "Comparing models on your own test cases",
+      "Red-teaming a chatbot or agent for jailbreaks and data leaks",
+      "Scanning pull requests for LLM security issues"
+    ],
+    "gettingStarted": [
+      "Install promptfoo with a setup command on this page.",
+      "Create a config file listing your prompts, providers and test cases.",
+      "Set the API keys for the model providers you want to test.",
+      "Run the eval and open the results viewer to compare outputs.",
+      "Use the red-team setup to generate adversarial tests for your app."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Anthropic",
+      "Azure",
+      "Amazon Bedrock",
+      "Ollama",
+      "GitHub",
+      "GitLab",
+      "Jenkins"
+    ],
+    "limitations": [
+      "Promptfoo is now part of OpenAI; the README says it stays open source and MIT licensed.",
+      "Guardrails, the MCP proxy and team features belong to the commercial platform.",
+      "The free Community tier limits red teaming to 10k probes a month."
+    ],
+    "links": {
+      "website": "https://www.promptfoo.dev",
+      "github": "https://github.com/promptfoo/promptfoo",
+      "docs": "https://www.promptfoo.dev/docs/intro/",
+      "pricing": "https://www.promptfoo.dev/pricing/",
+      "changelog": "https://www.promptfoo.dev/docs/releases/",
+      "community": "https://discord.gg/gHPS9jjfbs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/confident-ai/deepeval": {
+    "summary": "DeepEval is an open-source evaluation framework for LLM applications, built by the founders of Confident AI. It works like Pytest: you write test cases, attach metrics with pass thresholds, and run them from the command line or in CI. It ships 41 ready-made metrics for RAG, agents, multi-turn chat, voice and MCP use, most of them scored by an LLM judge. It can also trace an app to evaluate individual components, generate synthetic test data and run public benchmarks such as MMLU. Everything runs locally, and the Confident AI cloud platform is optional.",
+    "pricing": "Free and open source under the Apache-2.0 license. The optional Confident AI cloud platform is a separate product.",
+    "requirements": "Python 3.10 or later and an API key for the judge model you choose.",
+    "maker": "Confident AI",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Pytest-style tests with a pass threshold per metric",
+      "41 metrics across RAG, agents, multi-turn, voice and MCP",
+      "End-to-end and component-level evaluation with tracing",
+      "Synthetic dataset generation and conversation simulation",
+      "Benchmarks such as MMLU, HellaSwag and HumanEval",
+      "Python package, plus a TypeScript version that plugs into Vitest"
+    ],
+    "useCases": [
+      "Unit-testing LLM outputs in CI",
+      "Scoring a RAG pipeline for faithfulness and answer relevancy",
+      "Evaluating agent trajectories and tool use",
+      "Generating synthetic test datasets"
+    ],
+    "gettingStarted": [
+      "Install DeepEval in a virtual environment with the setup command on this page.",
+      "Set an API key for the judge model, such as an OpenAI key, or configure another LLM.",
+      "Write a test file with a test case and a metric.",
+      "Run the test file with DeepEval's test runner.",
+      "Optionally log in to Confident AI to share reports."
+    ],
+    "worksWith": [
+      "LangChain",
+      "LangGraph",
+      "LlamaIndex",
+      "CrewAI",
+      "Pydantic AI",
+      "OpenAI Agents",
+      "Google ADK",
+      "Mastra"
+    ],
+    "limitations": [
+      "Most metrics call a judge LLM, so runs use tokens and can stall when the provider is rate limited.",
+      "Red teaming and guardrails are on the roadmap, not shipped features.",
+      "Production monitoring and shared reports need the Confident AI platform."
+    ],
+    "links": {
+      "website": "https://deepeval.com",
+      "github": "https://github.com/confident-ai/deepeval",
+      "docs": "https://deepeval.com/docs/getting-started",
+      "community": "https://discord.gg/3SEyvpgu2f"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Arize-ai/phoenix": {
+    "summary": "Phoenix is an AI observability and evaluation tool from Arize AI for tracing, testing and troubleshooting LLM applications. Apps are instrumented through OpenTelemetry using the OpenInference project, and Phoenix then shows traces, runs LLM-based evals, stores versioned datasets, compares experiments and offers a prompt playground. It is self-hosted: you run it locally from a Python package, in Docker or on Kubernetes. The source is public but licensed under the Elastic License 2.0, which is not an open-source license. Arize AX is the company's managed platform.",
+    "pricing": "Free to self-host under the Elastic License 2.0. Arize AX, the managed platform, is a separate commercial product.",
+    "requirements": "Python for the local install, or Docker or Kubernetes for deployment. Your app needs OpenTelemetry-based instrumentation.",
+    "maker": "Arize AI",
+    "license": "Elastic License 2.0",
+    "highlights": [
+      "Tracing built on OpenTelemetry and OpenInference",
+      "Evals, versioned datasets, experiments and a prompt playground",
+      "Remote MCP server lets Claude Code or Cursor query traces",
+      "PXI, a built-in agent for debugging traces and prompts",
+      "Runs locally, in Docker or on Kubernetes with a Helm chart",
+      "Elastic License 2.0, not an OSI-approved license"
+    ],
+    "useCases": [
+      "Tracing LLM and agent calls during development",
+      "Evaluating retrieval and response quality with LLM judges",
+      "Comparing prompt and model changes as experiments",
+      "Letting a coding agent inspect traces over MCP"
+    ],
+    "gettingStarted": [
+      "Install and start Phoenix locally with a setup command on this page.",
+      "Open the Phoenix UI in your browser.",
+      "Add OpenInference instrumentation for your framework so traces are sent to Phoenix.",
+      "Run your app and inspect the traces, then add evals or a dataset."
+    ],
+    "worksWith": [
+      "OpenAI Agents SDK",
+      "Claude Agent SDK",
+      "LangGraph",
+      "LlamaIndex",
+      "CrewAI",
+      "DSPy",
+      "Vercel AI SDK",
+      "LiteLLM"
+    ],
+    "limitations": [
+      "The Elastic License 2.0 does not allow offering Phoenix to others as a managed service.",
+      "Phoenix is self-hosted; the managed option is the separate Arize AX platform.",
+      "The README notes that portions of the code are patent protected."
+    ],
+    "links": {
+      "github": "https://github.com/Arize-ai/phoenix",
+      "docs": "https://arize.com/docs/phoenix"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/EleutherAI/lm-evaluation-harness": {
+    "summary": "lm-evaluation-harness is EleutherAI's open-source framework for evaluating generative language models on standard benchmarks. It implements more than 60 academic benchmarks with hundreds of subtasks, and runs them against local models through Transformers, vLLM or SGLang, or against hosted APIs from OpenAI, Anthropic and compatible servers. Tasks are defined in shared YAML configs with Jinja2 prompts, so different models are tested the same way. It is the backend for Hugging Face's Open LLM Leaderboard. A 2026 update lets you register model backends, filters and metrics from your own package instead of forking.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python, plus the extra for your backend, since the base package no longer includes Transformers or PyTorch. Local models need suitable hardware, and API models need provider keys.",
+    "maker": "EleutherAI",
+    "license": "MIT",
+    "highlights": [
+      "60+ academic benchmarks with hundreds of subtasks",
+      "Local backends: Transformers, vLLM, SGLang, GGUF, ONNX Runtime",
+      "API backends: OpenAI, Anthropic and OpenAI-compatible servers",
+      "YAML task configs with Jinja2 prompt templates",
+      "Logs results to Weights & Biases or the Hugging Face Hub",
+      "Backend for Hugging Face's Open LLM Leaderboard"
+    ],
+    "useCases": [
+      "Benchmarking an open model before release",
+      "Comparing a fine-tuned model against its base",
+      "Reproducing benchmark numbers from a paper",
+      "Adding a custom evaluation task in YAML"
+    ],
+    "gettingStarted": [
+      "Install the package with the setup command on this page, which includes the Hugging Face backend.",
+      "List the available tasks and pick one or more benchmarks.",
+      "Run an evaluation by naming a model backend, a model and the tasks.",
+      "Read the results table, or log results to Weights & Biases or the Hugging Face Hub."
+    ],
+    "worksWith": [
+      "Hugging Face Transformers",
+      "vLLM",
+      "SGLang",
+      "llama.cpp",
+      "OpenAI",
+      "Anthropic",
+      "Weights & Biases",
+      "ONNX Runtime"
+    ],
+    "limitations": [
+      "The base install no longer bundles Transformers or PyTorch, so you must pick a backend extra.",
+      "There is no hosted service; support runs through GitHub issues and the EleutherAI Discord."
+    ],
+    "links": {
+      "github": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "docs": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/docs",
+      "community": "https://discord.gg/eleutherai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/unslothai/unsloth": {
+    "summary": "Unsloth is a toolkit for running and fine-tuning open models on your own hardware. It comes in three forms: Unsloth Desktop, a native app, Unsloth Studio, a web UI, and Unsloth Core, a Python library. It supports LoRA, QLoRA, full fine-tuning, pretraining and reinforcement learning methods such as GRPO, and exports results to GGUF and other formats for local use. The project claims training is 2x faster with 70% less VRAM and no accuracy loss. The core library is Apache-2.0 licensed, while the Studio UI is AGPL-3.0.",
+    "pricing": "Free and open source: the core library is Apache-2.0 and the Studio UI is AGPL-3.0.",
+    "requirements": "Windows, Linux, WSL or macOS. It supports NVIDIA, AMD and Intel GPUs as well as CPUs, and the install examples use Python 3.13.",
+    "maker": "Unsloth AI",
+    "license": "Apache-2.0 (core); AGPL-3.0 (Studio UI)",
+    "highlights": [
+      "Three forms: Desktop app, Studio web UI and Core library",
+      "LoRA, QLoRA, full fine-tuning, pretraining, GRPO and DPO",
+      "Claims 2x faster training with 70% less VRAM",
+      "Exports to GGUF, NVFP4 and FP8",
+      "Windows, Linux, WSL and macOS; NVIDIA, AMD and Intel GPUs",
+      "Data Recipes build datasets from PDFs, CSVs and DOCX files"
+    ],
+    "useCases": [
+      "Fine-tuning an open model on your own GPU",
+      "Turning documents into a training dataset",
+      "Exporting a fine-tuned model to GGUF for local use",
+      "Training with reinforcement learning using GRPO"
+    ],
+    "gettingStarted": [
+      "Install Unsloth with the setup command on this page, or download the desktop installer.",
+      "Open the desktop app or Studio and pick a base model.",
+      "Load a dataset, or build one from your files with Data Recipes.",
+      "Start a LoRA fine-tuning run and watch training progress.",
+      "Export the result to GGUF to run it locally."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "MCP servers",
+      "Docker",
+      "Gemma 4",
+      "Qwen4",
+      "DeepSeek-V4"
+    ],
+    "limitations": [
+      "The Studio UI is AGPL-3.0, which is stricter than the Apache-2.0 core.",
+      "Server-side tools are on by default, and the README warns users to be careful.",
+      "The README states no minimum VRAM figure."
+    ],
+    "links": {
+      "website": "https://unsloth.ai",
+      "github": "https://github.com/unslothai/unsloth",
+      "docs": "https://unsloth.ai/docs",
+      "community": "https://discord.gg/unsloth"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.axolotl.ai": {
+    "summary": "Axolotl is a free, open-source framework for fine-tuning and post-training large language models. A single YAML file describes the whole job: dataset preprocessing, training, evaluation, quantization and inference. It covers LoRA, QLoRA and full fine-tuning, preference tuning methods such as DPO and ORPO, and reinforcement learning with GRPO, across text, vision and audio models. It is aimed at repeatable runs that scale from one GPU to multi-GPU and multi-node clusters. It ships as Docker images and PyPI packages and is documented for many GPU cloud providers.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "An NVIDIA GPU (Ampere or newer for bf16 and Flash Attention) or an AMD GPU, with Python 3.12 or newer and PyTorch 2.13.0 or newer.",
+    "maker": "Axolotl AI (Axolotl maintainers and contributors)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "One YAML config for preprocessing, training, eval and inference",
+      "LoRA, QLoRA, full fine-tuning, DPO, ORPO, KTO and GRPO",
+      "Multi-GPU with FSDP2 and DeepSpeed; multi-node with Torchrun and Ray",
+      "Vision-language and audio model support",
+      "Needs Python 3.12+ and PyTorch 2.13.0 or newer",
+      "Apache-2.0 licensed; telemetry is on by default with an opt-out"
+    ],
+    "useCases": [
+      "Fine-tuning an open model with LoRA from a config file",
+      "Scaling a training run across several GPUs or nodes",
+      "Running preference tuning or GRPO reinforcement learning",
+      "Launching training jobs on rented cloud GPUs"
+    ],
+    "gettingStarted": [
+      "Start the Docker image with the setup command on this page, or install the package into a Python 3.12 environment.",
+      "Fetch the example configs that ship with Axolotl.",
+      "Pick an example, such as a small LoRA config, and edit the base model and dataset.",
+      "Start training by passing the YAML file to the train command."
+    ],
+    "worksWith": [
+      "Hugging Face Hub",
+      "RunPod",
+      "Vast.ai",
+      "Modal",
+      "SkyPilot",
+      "Ray",
+      "DeepSpeed",
+      "Google Colab"
+    ],
+    "limitations": [
+      "Telemetry is on by default and has to be switched off with an environment variable.",
+      "Jobs are configured in YAML and run from the command line.",
+      "It needs a recent stack: Python 3.12 or newer and PyTorch 2.13.0 or newer."
+    ],
+    "links": {
+      "github": "https://github.com/axolotl-ai-cloud/axolotl",
+      "docs": "https://docs.axolotl.ai",
+      "community": "https://discord.gg/HhrNrHJPRb"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/hiyouga/LLaMA-Factory": {
+    "summary": "LlamaFactory, whose repository was formerly named LLaMA-Factory, is an open-source toolkit for fine-tuning more than 100 large language and vision-language models without writing code. You configure a run in the LLaMA Board web UI or from the command line, choosing among LoRA, QLoRA, freeze-tuning and full tuning, plus training approaches such as DPO, KTO, ORPO and PPO. It differs from config-only tools by offering a point-and-click interface built on Gradio. Trained models can be served through an OpenAI-style API using vLLM or SGLang workers. The project was published at ACL 2024.",
+    "pricing": "Free and open source under the Apache-2.0 license. Model weights keep their own licenses.",
+    "requirements": "Python 3.11 or later and PyTorch 2.0.0 or later. Estimated GPU memory for a 7B model is 6 GB for 4-bit QLoRA, 16 GB for LoRA and 60 GB for full tuning in pure bf16.",
+    "maker": "hiyouga (Yaowei Zheng) and contributors",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Supports 100+ LLMs and VLMs, including Qwen, DeepSeek, Gemma and GLM",
+      "LLaMA Board web UI built on Gradio, plus a command-line tool",
+      "LoRA, QLoRA, DoRA, OFT, freeze-tuning and full tuning",
+      "2- to 8-bit QLoRA via AQLM, AWQ, GPTQ, HQQ and others",
+      "4-bit QLoRA on a 7B model needs about 6 GB of GPU memory",
+      "OpenAI-style API serving with vLLM or SGLang workers"
+    ],
+    "useCases": [
+      "Fine-tuning a model through a web UI without writing training code",
+      "Running QLoRA on a single consumer GPU",
+      "Comparing tuning methods on the same dataset",
+      "Serving a fine-tuned model behind an OpenAI-style API"
+    ],
+    "gettingStarted": [
+      "Start the Docker image with the setup command on this page, or install from source with Python 3.11 or later.",
+      "Launch the LLaMA Board web UI.",
+      "Choose a base model, a dataset and a tuning method such as LoRA.",
+      "Start training and follow progress in the UI.",
+      "Chat with the tuned model in the UI, or serve it through the API."
+    ],
+    "worksWith": [
+      "vLLM",
+      "SGLang",
+      "Gradio",
+      "TensorBoard",
+      "Weights & Biases",
+      "MLflow",
+      "SwanLab",
+      "Google Colab"
+    ],
+    "limitations": [
+      "The repository is now hiyouga/LlamaFactory; links to the old LLaMA-Factory name redirect there.",
+      "Full fine-tuning needs far more memory than LoRA, about 60 GB for a 7B model.",
+      "The newest changelog entry in the README is dated October 26, 2025."
+    ],
+    "links": {
+      "github": "https://github.com/hiyouga/LlamaFactory",
+      "docs": "https://llamafactory.readthedocs.io/en/latest/",
+      "paper": "https://arxiv.org/abs/2403.13372"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/docs/trl": {
+    "summary": "TRL, short for Transformers Reinforcement Learning, is Hugging Face's library for post-training transformer language models. It provides trainer classes for supervised fine-tuning, preference optimization with DPO and KTO, reward modeling, knowledge distillation and online reinforcement learning with GRPO. It builds directly on the Transformers library. Its AsyncGRPOTrainer, now part of the stable API, speeds up reinforcement learning by letting a vLLM server stream rollouts while the trainer updates the model. The library reached version 1.0 in March 2026, and the documentation is at version 1.20.0.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python with PyTorch and the Transformers library. AsyncGRPOTrainer also needs a running vLLM server.",
+    "maker": "Hugging Face",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Stable trainers: SFT, DPO, KTO, GRPO, RLOO, Reward and Distillation",
+      "AsyncGRPOTrainer streams rollouts from a vLLM server",
+      "Integrates with Transformers, PEFT and DeepSpeed",
+      "Experimental trainers include ORPO, Online DPO and GKD",
+      "Docs at version 1.20.0; v1.0 shipped in March 2026",
+      "Apache-2.0 licensed"
+    ],
+    "useCases": [
+      "Fine-tuning a chat model on your own dataset with SFT",
+      "Aligning a model to preferences with DPO",
+      "Training with reward functions using GRPO",
+      "Distilling a large model into a smaller one"
+    ],
+    "gettingStarted": [
+      "Install TRL with a setup command on this page.",
+      "Prepare a dataset in one of the formats described in the docs.",
+      "Create a trainer, for example the SFT trainer, with a model name and your dataset.",
+      "Run training, then save the model or push it to the Hugging Face Hub."
+    ],
+    "worksWith": [
+      "Transformers",
+      "PEFT",
+      "DeepSpeed",
+      "vLLM",
+      "Hugging Face Hub",
+      "Unsloth"
+    ],
+    "limitations": [
+      "Several trainers, such as ORPO and Online DPO, sit in the experimental section and may change.",
+      "It is a code library with no graphical interface."
+    ],
+    "links": {
+      "github": "https://github.com/huggingface/trl",
+      "docs": "https://huggingface.co/docs/trl",
+      "huggingface": "https://huggingface.co/trl-lib"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://platform.openai.com/docs": {
+    "summary": "The OpenAI API is OpenAI's developer platform for its GPT, reasoning, voice and image models, led by the GPT-6 family. Developers build on the Responses API for text and tool use, the Realtime API for voice, and the Batch API for asynchronous jobs at half price. Built-in tools include web search, file search, code interpreter, computer use, shell and remote MCP servers, so many agent features need no extra infrastructure. Official SDKs cover TypeScript, Python, .NET, Java, Go and Ruby. The documentation has moved from platform.openai.com to developers.openai.com, and the older Assistants API has been retired.",
+    "pricing": "Pay per token. gpt-6.2-sol costs $2 per 1M input tokens and $10 per 1M output tokens, and gpt-5.4-nano costs $0.20 and $1.25.",
+    "requirements": "An OpenAI account and an API key. SDKs are available for TypeScript, Python, .NET, Java, Go and Ruby, plus a command-line tool.",
+    "maker": "OpenAI",
+    "highlights": [
+      "Models include GPT-6.2 Astra, GPT-6.2 Sol and GPT-5.4 mini",
+      "Responses, Realtime, Batch and Chat Completions APIs",
+      "Built-in tools: web search, file search, code interpreter, shell",
+      "SDKs for TypeScript, Python, .NET, Java, Go and Ruby",
+      "Batch API costs half the standard rate",
+      "Assistants API retired in favour of the Responses API"
+    ],
+    "useCases": [
+      "Adding chat, reasoning or extraction features to an app",
+      "Building agents with built-in web search and code execution",
+      "Running large offline jobs through the Batch API",
+      "Building voice agents on the Realtime API"
+    ],
+    "gettingStarted": [
+      "Create an API key in the OpenAI dashboard and store it safely.",
+      "Set the key as an environment variable so the SDK can read it.",
+      "Install an SDK with a setup command on this page.",
+      "Send a first request through the Responses API using the quickstart example."
+    ],
+    "worksWith": [
+      "OpenAI Agents SDK",
+      "MCP servers",
+      "Codex"
+    ],
+    "limitations": [
+      "The Assistants API, hosted Evals and Agent Builder have been retired or shut down.",
+      "The Flex pricing tier is being wound down and will not be added to new models.",
+      "Web search is billed per call on top of tokens, at $10 per 1,000 calls."
+    ],
+    "links": {
+      "docs": "https://developers.openai.com/api/docs/overview",
+      "pricing": "https://developers.openai.com/api/docs/pricing",
+      "changelog": "https://developers.openai.com/api/docs/changelog",
+      "github": "https://github.com/openai/openai-python"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.anthropic.com": {
+    "summary": "The Claude API, part of Anthropic's Claude Platform, gives programmatic access to the same Claude models used in claude.ai and Claude Code. Developers either write their own agent loop on the Messages API or use Claude Managed Agents, where Anthropic runs the loop, tools and sandbox. The current models are Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5, all with a 1M-token context window. Official SDKs cover seven languages, plus a command-line tool. The same models are also sold through Amazon Bedrock, Google Cloud and Microsoft Foundry, and the docs now live at platform.claude.com.",
+    "pricing": "Pay per token with no free tier; the minimum credit purchase is $5. Claude Sonnet 5.5 costs $2 per 1M input tokens and $10 per 1M output tokens, and Haiku 5.5 starts at $0.10 and $0.50.",
+    "requirements": "A Claude Console account with purchased credits and an API key. SDKs are available for Python, TypeScript, C#, Go, Java, PHP and Ruby.",
+    "maker": "Anthropic",
+    "highlights": [
+      "Models: Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5",
+      "1M-token context and 128K max output on all current models",
+      "SDKs: Python, TypeScript, C#, Go, Java, PHP and Ruby",
+      "Tool use, prompt caching, structured outputs and MCP connector",
+      "Managed Agents runs the agent loop and sandbox for you",
+      "Batch API gives 50% off input and output tokens"
+    ],
+    "useCases": [
+      "Adding Claude to an app for chat, extraction or content generation",
+      "Building long-running coding or research agents",
+      "Processing large document sets with the Batch API",
+      "Connecting Claude to remote MCP servers and custom tools"
+    ],
+    "gettingStarted": [
+      "Create an account in the Claude Console and buy credits; the minimum purchase is $5.",
+      "Create an API key, or sign in with the command-line tool on your own machine.",
+      "Install an SDK with a setup command on this page.",
+      "Send a first message through the Messages API, starting with Claude Opus 5.5 as the docs suggest."
+    ],
+    "worksWith": [
+      "Amazon Bedrock",
+      "Claude Platform on AWS",
+      "Google Cloud",
+      "Microsoft Foundry",
+      "MCP servers"
+    ],
+    "limitations": [
+      "There is no free tier or self-serve trial, and new accounts get no free credits.",
+      "Claude Haiku 5.5 charges higher prices for prompts over 100,000 tokens.",
+      "Models from Claude 4.7 on use a tokenizer that produces about 30% more tokens for the same text."
+    ],
+    "links": {
+      "docs": "https://platform.claude.com/docs/en/home",
+      "pricing": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "changelog": "https://platform.claude.com/docs/en/release-notes/overview",
+      "github": "https://github.com/anthropics/anthropic-sdk-python"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://ai.google.dev/gemini-api/docs": {
+    "summary": "The Gemini API is Google's developer interface for building apps and agents on Gemini models, with Google AI Studio as its console and documentation home. The main text models are Gemini 4 Carbon, Neon and Hydrogen, each with a 1M-token context, alongside models for images, video, music and real-time voice. The Interactions API became the default interface in June 2026, and the older generateContent API is now considered legacy. Built-in tools cover Google Search grounding, URL context and code execution. There is a free tier: Gemini 4 Hydrogen can be used at no charge.",
+    "pricing": "Gemini 4 Hydrogen is free on the free tier, where data is used to improve Google's products. On the paid tier Hydrogen costs $1.50 per 1M input tokens and $7.50 per 1M output tokens, and Carbon costs $4 and $20.",
+    "requirements": "A Google account and an API key from Google AI Studio. SDKs are available for Python, JavaScript, Java and Go.",
+    "maker": "Google",
+    "highlights": [
+      "Text models: Gemini 4 Carbon, Neon and Hydrogen, 1M context each",
+      "Interactions API is the default; generateContent is legacy",
+      "Tools: Google Search grounding, URL context and code execution",
+      "SDKs for Python, JavaScript, Java and Go, plus REST and a CLI",
+      "Free tier covers Gemini 4 Hydrogen input and output",
+      "Live API for real-time voice and video agents"
+    ],
+    "useCases": [
+      "Analysing long PDFs and other documents in a 1M-token context",
+      "Grounding answers in live Google Search results",
+      "Creating real-time voice agents with the Live API",
+      "Prototyping at no cost on the free tier"
+    ],
+    "gettingStarted": [
+      "Sign in to Google AI Studio and create an API key.",
+      "Install the Gen AI SDK with a setup command on this page.",
+      "Send a first request through the Interactions API with a Gemini 4 model.",
+      "Try prompts and model settings in the AI Studio playground before writing more code."
+    ],
+    "worksWith": [
+      "Google AI Studio",
+      "Google Search grounding",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Gemini 4 Carbon and Neon are not available on the free tier.",
+      "Data sent on the free tier is used to improve Google's products.",
+      "The generateContent API is now legacy, so older tutorials need migrating to the Interactions API."
+    ],
+    "links": {
+      "docs": "https://aistudio.google.com/docs",
+      "pricing": "https://aistudio.google.com/docs/pricing",
+      "github": "https://github.com/googleapis/python-genai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.mistral.ai": {
+    "summary": "The Mistral AI API is the hosted developer platform for Mistral's models, documented alongside the Studio console and the Vibe assistant. Developers call it from Python or TypeScript for chat, embeddings, speech-to-text, text-to-speech, function calling, structured output and batch jobs, and build agents and workflows in Studio. Besides Mistral's own models, such as Mistral Large 4 and Mistral Small 4, the catalog serves third-party open-weight models including DeepSeek V4.1 Flash and GLM 5.3. API usage is included in the Pro and Team plans, with pay-as-you-go beyond that; the free mode has no API usage.",
+    "pricing": "Free mode includes no API usage; the Pro plan costs $14.99 a month and Team $24.99 per user a month. Per-token prices run from $0.10 per 1M tokens for Ministral 3 (3B) to $0.70 input and $2.10 output for Mistral Large 4.",
+    "requirements": "A Mistral account on a plan with API usage, and an API key created in Studio. SDKs are available for Python and TypeScript.",
+    "maker": "Mistral AI",
+    "highlights": [
+      "Python and TypeScript SDKs, plus the Mistral CLI",
+      "Chat, embeddings, speech, function calling and structured output",
+      "Agents, workflows, traces and evaluations in Studio",
+      "Also serves DeepSeek V4.1 Flash, GLM 5.3 and GLM-5.4",
+      "Mistral Large 4: $0.70 input, $2.10 output per 1M tokens",
+      "Public MCP servers can be registered as connectors"
+    ],
+    "useCases": [
+      "Calling Mistral and third-party open-weight models through one API",
+      "Transcribing audio and generating speech with Voxtral",
+      "Extracting text from documents with the OCR models",
+      "Building agents and workflows in Mistral Studio"
+    ],
+    "gettingStarted": [
+      "Create a Mistral account and choose a plan that includes API usage.",
+      "Create an API key in Studio.",
+      "Install an SDK with a setup command on this page.",
+      "Send a first chat request with the SDK, or try a model in the Studio playground."
+    ],
+    "worksWith": [
+      "Mistral Studio",
+      "Vibe",
+      "MCP servers"
+    ],
+    "limitations": [
+      "Free mode allows no API calls; requests from free accounts fail with a payment-required error.",
+      "Regional inference adds 10% to the listed prices.",
+      "Older models, including Mistral Large 3 and Mistral Medium 3.5, are deprecated and retire on April 30, 2027."
+    ],
+    "links": {
+      "docs": "https://docs.mistral.ai",
+      "pricing": "https://docs.mistral.ai/inference/pricing",
+      "github": "https://github.com/mistralai/client-python"
+    },
+    "checked": "2026-12-10"
+  }
+}

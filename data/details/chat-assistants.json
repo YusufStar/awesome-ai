@@ -1,0 +1,647 @@
+{
+  "https://chatgpt.com": {
+    "summary": "ChatGPT is OpenAI's general-purpose AI assistant. The product is organised into three modes: Chat for questions, web search and image creation, Work for producing documents, slide decks, spreadsheets and PDFs with connected apps, and Codex, a coding agent. Deep research, voice, Study Mode, scheduled tasks and a proactive assistant called Dots sit on top of these. It runs on the web, in macOS and Windows desktop apps and on mobile. What sets it apart is the number of built-in tools under one account, from a coding agent to a site builder.",
+    "pricing": "Free plan with limited uploads, image creation, voice, deep research and Codex. Plus costs $20 a month and Pro has three tiers at $100, $200 and $500 a month; Go, Business and Enterprise plans are also offered.",
+    "requirements": "A modern web browser, or the macOS, Windows or mobile app. An OpenAI account is needed for most features beyond basic chat.",
+    "maker": "OpenAI",
+    "highlights": [
+      "Three modes: Chat, Work and Codex",
+      "Free plan has unlimited text chats, with limits on tools",
+      "Dots proactive assistant and Sites on Plus and Pro",
+      "Pro comes in three tiers: Pro 100, Pro 200 and Pro 500",
+      "Go plan may include ads",
+      "Pricing page names GPT-6.2 Sol and other GPT-6 models"
+    ],
+    "useCases": [
+      "Drafting and editing documents, slides and spreadsheets",
+      "Researching a topic with web search and deep research",
+      "Writing, testing and reviewing code with Codex",
+      "Creating and editing images from a description"
+    ],
+    "gettingStarted": [
+      "Open the ChatGPT website in a browser, or download the desktop or mobile app.",
+      "Create a free account so that chats are saved and uploads, images and voice are available.",
+      "Ask a question in Chat mode and add a file or photo if it helps.",
+      "Switch to Work mode to produce a document or slide deck, or to Codex for a coding task.",
+      "Upgrade to a paid plan if you reach the free limits on tools."
+    ],
+    "worksWith": [
+      "Gmail",
+      "Google Drive",
+      "Slack",
+      "Microsoft Teams",
+      "Notion",
+      "Outlook",
+      "Canva",
+      "PowerPoint"
+    ],
+    "limitations": [
+      "Free and Go plans do not include Dots or Sites.",
+      "The Go plan may show ads.",
+      "The free plan's context window is 27K, about 12 pages of input."
+    ],
+    "links": {
+      "website": "https://chatgpt.com",
+      "pricing": "https://chatgpt.com/pricing",
+      "docs": "https://help.openai.com",
+      "download": "https://chatgpt.com/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://claude.com": {
+    "summary": "Claude is Anthropic's AI assistant for writing, analysis, coding and working through large amounts of information. It runs on the web, desktop and mobile, with Projects, Artifacts, memory across conversations, web search, file creation and code execution. Connectors, plugins and skills extend it, and integrations cover Chrome, Google Workspace and Microsoft 365. Sibling products built on the same models include Claude Code, Claude Cowork, Claude Design, Docs and Slides. Anthropic presents safety as its distinguishing point, describing the models as trained with Constitutional AI.",
+    "pricing": "Free plan with usage limits that reset every 5 hours and every week. Pro costs $20 a month, or $17 a month billed annually; Max is $100 a month and Team starts at $20 per seat billed annually.",
+    "requirements": "A web browser or the desktop or mobile app, and a Claude account.",
+    "maker": "Anthropic",
+    "highlights": [
+      "Web, desktop and mobile apps",
+      "Free plan includes memory, connectors and up to 5 Projects",
+      "Pro is $20 a month, or $17 a month billed annually",
+      "Model families: Opus, Sonnet, Haiku and Fable (Mythos)",
+      "Context window up to 1M tokens, depending on the model",
+      "Integrations: Chrome, Google Workspace, Microsoft 365"
+    ],
+    "useCases": [
+      "Drafting and editing long documents",
+      "Analysing files, data and large codebases",
+      "Building small apps and visuals as Artifacts",
+      "Researching a question with web search"
+    ],
+    "gettingStarted": [
+      "Open the Claude website and create a free account, or download the desktop or mobile app.",
+      "Start a chat and attach a file if you want Claude to work from your own material.",
+      "Create a Project to keep related chats and reference files together.",
+      "Add a connector to bring in data from a tool you already use.",
+      "Move to Pro if you need Claude Code, Research or higher usage limits."
+    ],
+    "worksWith": [
+      "Chrome",
+      "Google Workspace",
+      "Microsoft 365",
+      "Microsoft Outlook",
+      "Claude Code"
+    ],
+    "limitations": [
+      "The free plan is limited to Sonnet and Haiku models.",
+      "Claude Code, Research and the Chrome and Microsoft 365 integrations need Pro or higher.",
+      "On Pro, the Fable model is paid for through usage credits."
+    ],
+    "links": {
+      "website": "https://claude.com",
+      "pricing": "https://claude.com/pricing",
+      "docs": "https://support.claude.com/en/",
+      "download": "https://claude.com/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://gemini.google.com": {
+    "summary": "Gemini is Google's AI assistant, used through a web app and Android and iOS apps with a Google account. It helps with writing, planning and research, and adds Deep Research, Canvas, Gemini Live voice conversations that can use the camera, and image, video and music generation. What sets it apart is the tie to Google's own services: it works with Gmail, Docs and Drive, shares models with AI Mode in Search, and its paid plans bundle cloud storage, Gemini Notebook and Google Flow credits.",
+    "pricing": "Free with a Google account. In the US, Google AI Plus costs $4.99 a month, Google AI Pro $19.99 and Google AI Ultra $99.99 or $199.99.",
+    "requirements": "A Google account and a web browser, or the Android or iOS app.",
+    "maker": "Google",
+    "highlights": [
+      "Free tier includes Deep Research, Canvas and Gemini Live",
+      "Models: Gemini 4 Hydrogen, Neon and Carbon, by plan",
+      "Google AI Plus $4.99, Pro $19.99, Ultra from $99.99 a month",
+      "Paid plans bundle 400 GB to 20 TB of Google storage",
+      "Images with Nano Banana, video with Gemini Omni",
+      "Personal Intelligence, Skills and Tasks features"
+    ],
+    "useCases": [
+      "Drafting emails and documents inside Google's apps",
+      "Producing cited reports with Deep Research",
+      "Talking through a problem by voice with Gemini Live",
+      "Generating and editing images and short videos"
+    ],
+    "gettingStarted": [
+      "Open the Gemini web app or install the Android or iOS app.",
+      "Sign in with a Google account.",
+      "Type or speak a request, and attach a file or photo if needed.",
+      "Try Deep Research or Canvas from the tools menu for longer work.",
+      "Consider a Google AI plan if you need higher limits or the larger models."
+    ],
+    "worksWith": [
+      "Gmail",
+      "Google Docs",
+      "Google Drive",
+      "Google Search",
+      "Google Photos",
+      "YouTube",
+      "Google Vids",
+      "Gemini Notebook"
+    ],
+    "limitations": [
+      "Prices are set per country and shown in local currency.",
+      "Gemini 4 Neon and Carbon need a paid plan; the free tier uses Hydrogen.",
+      "Project Genie is limited to the Ultra plan."
+    ],
+    "links": {
+      "website": "https://gemini.google/about/",
+      "pricing": "https://gemini.google/subscriptions/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://grok.com": {
+    "summary": "Grok is an AI assistant from SpaceXSI (SpaceX Super Intelligence LLC), whose site and terms are still hosted on the x.ai domain. It answers questions from your documents and the live web with sources, generates images and video, and has a voice mode with five voices. Around the chat sit Grok Build, a coding agent with a desktop app and CLI, and Grok Bot, AI teammates that work in tools such as Slack and Teams. It is available on the web, iOS, Android and inside X, and its paid tiers are bundled with X subscriptions.",
+    "pricing": "Free plan with limited chat and Grok Build requests. Plus costs $8 a month, Premium $30, Super $100 and Ultra $200, each bundled with X subscription features.",
+    "requirements": "A web browser or the iOS or Android app. An account is needed to keep chat history.",
+    "maker": "SpaceXSI (SpaceX Super Intelligence LLC)",
+    "highlights": [
+      "Modes: Auto, Fast, Expert and Heavy (a team of experts)",
+      "Expert and Heavy modes run Grok 4.7",
+      "Plans: Free, Plus $8, Premium $30, Super $100, Ultra $200",
+      "Paid tiers come with X subscription features",
+      "Add-ins for Excel, Word, PowerPoint, Outlook and Workspace",
+      "Signed-out chats are not saved or used for training"
+    ],
+    "useCases": [
+      "Getting sourced answers that draw on the live web",
+      "Generating and restyling images and short videos",
+      "Building and reviewing code with Grok Build",
+      "Talking through ideas in voice mode"
+    ],
+    "gettingStarted": [
+      "Open the Grok website, or install the iOS or Android app.",
+      "Try a question without signing in; that chat is not stored.",
+      "Create an account to keep history and unlock more modes.",
+      "Pick Fast for quick replies or Expert for harder questions.",
+      "Compare plans if you need image and video generation or higher limits."
+    ],
+    "worksWith": [
+      "X",
+      "Excel",
+      "Word",
+      "PowerPoint",
+      "Outlook",
+      "Google Workspace",
+      "Slack",
+      "Microsoft Teams"
+    ],
+    "limitations": [
+      "Image and video generation, Grok Bot and the latest models start at the Premium plan.",
+      "Third-party models in Grok Build are billed separately.",
+      "The site is signed SpaceX Super Intelligence LLC, while older material uses the xAI name."
+    ],
+    "links": {
+      "website": "https://grok.com",
+      "pricing": "https://grok.com/plans"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://copilot.com": {
+    "summary": "Microsoft Copilot is Microsoft's consumer AI assistant for finding answers, drafting text, creating images and researching topics. It is available on the web, as Windows and Mac desktop apps and on iOS and Android, with a free tier for signed-in Microsoft accounts. Several modes were renamed: Deep Research is now Researcher, Tasks is Cowork, Project is Notebook and Study and Learn is Guided Learning. Its main difference from other assistants is the link to Microsoft 365, where paid plans put Copilot inside Word, Excel, PowerPoint and Outlook.",
+    "pricing": "Free with a Microsoft account, with usage limits. Microsoft 365 Personal costs $9.99 a month and Microsoft 365 Premium $19.99 a month, each with higher Copilot limits.",
+    "requirements": "A Microsoft account and a web browser, or the Windows, Mac, iOS 26+ or Android 13+ app.",
+    "maker": "Microsoft",
+    "highlights": [
+      "Web, Windows, Mac, iOS and Android",
+      "Free tier with a Microsoft account; usage limits apply",
+      "Cowork plans and completes multi-step tasks",
+      "Researcher and Analyst for research and data analysis",
+      "Mobile apps need iOS 26 or Android 13 or later",
+      "Microsoft 365 Premium ($19.99 a month) raises AI limits"
+    ],
+    "useCases": [
+      "Getting web-grounded answers to everyday questions",
+      "Drafting and summarising inside Word, Excel, PowerPoint and Outlook",
+      "Researching a topic in depth with Researcher",
+      "Creating images from a description"
+    ],
+    "gettingStarted": [
+      "Open the Copilot website or download the app for Windows, Mac, iOS or Android.",
+      "Sign in with a Microsoft account, which is required to start chatting.",
+      "Ask a question in Chat, or open Create to make an image.",
+      "Try Researcher or Cowork for longer, multi-step work.",
+      "Look at Microsoft 365 plans if you want Copilot inside the Office apps."
+    ],
+    "worksWith": [
+      "Word",
+      "Excel",
+      "PowerPoint",
+      "Outlook",
+      "OneNote",
+      "OneDrive"
+    ],
+    "limitations": [
+      "You must sign in before you can chat.",
+      "On Microsoft 365 Family, AI features are for the subscription owner only.",
+      "AI-generated audio is available in English only."
+    ],
+    "links": {
+      "website": "https://copilot.com",
+      "pricing": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://chat.mistral.ai": {
+    "summary": "Mistral Vibe is the assistant from Mistral AI, called Le Chat until its rename. It joins two products: a chat assistant for work, with web search, deep research, document creation and connectors to more than 100 tools, and a coding agent that runs in a terminal, VS Code, JetBrains and Zed. Conversations, settings and plans carried over from Le Chat. It stands out as a mainstream assistant from a European provider, and enterprise customers can deploy it on their own servers, in a private cloud or on Mistral Cloud with data residency.",
+    "pricing": "Free plan with limited messages, web searches and coding sessions. Pro costs $14.99 a month and Team $24.99 per user a month, before taxes.",
+    "requirements": "A Mistral account and a web browser, or the macOS, Windows, Linux, iOS or Android app.",
+    "maker": "Mistral AI",
+    "highlights": [
+      "Le Chat is now Vibe; chats, settings and plans carried over",
+      "Web, macOS, Windows, Linux, iOS and Android apps",
+      "Coding agent in CLI, VS Code, JetBrains and Zed (via ACP)",
+      "100+ connectors, plus custom MCP connectors in beta",
+      "Pro costs $14.99 a month; Team $24.99 per user",
+      "Voice input powered by Voxtral"
+    ],
+    "useCases": [
+      "Researching a topic across the web and internal documents",
+      "Writing and reviewing code with the Vibe coding agent",
+      "Scheduling recurring tasks and briefings",
+      "Creating documents and presentations from a prompt"
+    ],
+    "gettingStarted": [
+      "Open the Mistral Vibe web app or install a desktop or mobile app.",
+      "Create a free Mistral account.",
+      "Ask a question, or turn on deep research for a sourced report.",
+      "Connect a tool such as email, calendar or GitHub from the connectors list.",
+      "Install the coding agent in your terminal or editor if you want it to work on a repository."
+    ],
+    "worksWith": [
+      "VS Code",
+      "JetBrains",
+      "Zed",
+      "Slack",
+      "GitHub",
+      "Jira",
+      "MCP"
+    ],
+    "limitations": [
+      "The free plan caps scheduled tasks at 5 and project folders at 2.",
+      "Custom agents and private deployment are Enterprise features.",
+      "Older guides and some store listings still use the Le Chat name."
+    ],
+    "links": {
+      "website": "https://mistral.ai/products/vibe",
+      "pricing": "https://mistral.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://chat.deepseek.com": {
+    "summary": "DeepSeek Web is the chat interface to DeepSeek's language models, offered free alongside iOS and Android apps. It has a DeepThink reasoning mode for harder problems and a Search toggle for answers that draw on the web. The company's site lists V4.1 Flash and V4 as the newest models, next to older V3 and R1 releases. DeepSeek also ships Harness, a desktop app for macOS and Windows that changes local files and runs long jobs in the background, and a separate pay-per-use API for developers.",
+    "pricing": "The chat app is free. API use is billed separately on the DeepSeek platform.",
+    "requirements": "A web browser, or the iOS or Android app. Harness needs an Apple silicon Mac on macOS 13 or later, or Windows x64.",
+    "maker": "DeepSeek",
+    "highlights": [
+      "Free chat on the web and in iOS and Android apps",
+      "DeepThink reasoning mode and a Search toggle",
+      "Models listed: V4.1 Flash, V4, V3.2, V3.1, R1 and V3",
+      "Harness desktop app for macOS 13+ (Apple silicon) and Windows",
+      "Separate API with web search, file input and URL reading"
+    ],
+    "useCases": [
+      "Asking everyday questions at no cost",
+      "Working through maths or logic problems with DeepThink",
+      "Looking up recent information with Search turned on",
+      "Running longer file-based jobs with the Harness desktop app"
+    ],
+    "gettingStarted": [
+      "Open DeepSeek Web in a browser, or get the app from the download page.",
+      "Sign in when asked.",
+      "Type a question and turn on DeepThink for step-by-step reasoning.",
+      "Turn on Search when the answer depends on recent information."
+    ],
+    "limitations": [
+      "The Android app is offered on the site as a direct APK download.",
+      "Harness has no Linux or Intel Mac build."
+    ],
+    "links": {
+      "website": "https://www.deepseek.com/en",
+      "docs": "https://api-docs.deepseek.com/",
+      "download": "https://www.deepseek.com/en/download/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.meta.ai": {
+    "summary": "Meta AI is Meta's personal assistant, available on the web, in iOS and Android apps, in a Mac app in beta, on AI glasses and inside Meta's social apps such as Facebook, Messenger and Instagram. It runs on Muse Spark, the first model from Meta Superintelligence Labs, with an Instant mode for fast answers and a Thinking mode for harder questions. Features include voice conversations, live AI that answers questions about what the camera sees, deep research with citations, shopping search and incognito chats. Its presence inside Meta's apps and glasses is what distinguishes it.",
+    "requirements": "A web browser, the iOS or Android app, or the Mac app (beta). Glasses features need Ray-Ban Meta or Oakley Meta glasses.",
+    "maker": "Meta",
+    "highlights": [
+      "Runs on Muse Spark, with Instant and Thinking modes",
+      "Voice conversations in 13 languages",
+      "Live AI answers questions about what your camera sees",
+      "Incognito Chats that Meta says it cannot access",
+      "Deep research drafts structured reports with citations",
+      "Shopping mode searches Facebook Marketplace and online listings"
+    ],
+    "useCases": [
+      "Asking questions inside the Meta apps you already use",
+      "Identifying and comparing things through the camera",
+      "Researching a topic with a cited report",
+      "Finding products and local recommendations"
+    ],
+    "gettingStarted": [
+      "Open the Meta AI website or install the iOS or Android app.",
+      "Sign in if you are asked to.",
+      "Choose Instant for a quick answer or Thinking for a harder question.",
+      "Try voice mode, or point the camera at something and ask about it."
+    ],
+    "worksWith": [
+      "Facebook",
+      "Messenger",
+      "Instagram",
+      "WhatsApp",
+      "Threads",
+      "Ray-Ban Meta glasses",
+      "Oakley Meta glasses",
+      "Google Workspace"
+    ],
+    "limitations": [
+      "New features reach the US first, and availability varies by country.",
+      "The Mac app is in beta."
+    ],
+    "links": {
+      "website": "https://ai.meta.com/meta-ai/",
+      "changelog": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs-first-model-built-to-prioritize-people/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/open-webui/open-webui": {
+    "summary": "Open WebUI is a self-hosted AI platform that can run entirely offline, giving individuals and teams a ChatGPT-style interface on their own hardware. It connects to local models through Ollama, to any OpenAI-compatible API, and to agents such as Claude Code and Codex through the Agent Client Protocol. Companion projects add a terminal and file browser for agents (Open Terminal), a proxy that exposes MCP tool servers, and knowledge base sync from more than 40 sources. It installs with pip, Docker, Kubernetes or a native desktop app.",
+    "pricing": "Free to self-host under the Open WebUI License. A paid Enterprise plan adds custom branding, SLA support and long-term support releases.",
+    "requirements": "Python 3.12 for the Python package, or Docker. The GPU images need the Nvidia Container Toolkit.",
+    "maker": "Open WebUI",
+    "license": "Open WebUI License",
+    "highlights": [
+      "Installs as a Python package, Docker image or desktop app",
+      "Docker image tags: main, slim, cuda, ollama and dev",
+      "Slim image is about 197 MB and idles near 300 MiB of RAM",
+      "ACP agents: Claude Code, Codex, Hermes Agent, OpenClaw",
+      "Main image bundles embeddings, document extraction and speech",
+      "Open WebUI License requires keeping the branding"
+    ],
+    "useCases": [
+      "Running a private chat interface for local Ollama models",
+      "Giving a team one place to reach several model providers",
+      "Asking questions over your own documents",
+      "Letting coding agents work in a terminal next to the chat"
+    ],
+    "gettingStarted": [
+      "Run one of the setup commands on this page, either the Python package or Docker.",
+      "Open the local address in a browser: port 8080 for the Python package, port 3000 for Docker.",
+      "Connect a running Ollama server or add an OpenAI-compatible API key.",
+      "Pick a model and send a first message."
+    ],
+    "worksWith": [
+      "Ollama",
+      "OpenAI API",
+      "Anthropic",
+      "vLLM",
+      "Claude Code",
+      "Codex",
+      "Hermes Agent",
+      "OpenClaw"
+    ],
+    "limitations": [
+      "The Open WebUI License is not a standard open-source license: it requires preserving Open WebUI branding.",
+      "MCP tool servers are connected through the separate mcpo proxy project.",
+      "The slim image relies on external services for embeddings, document extraction and speech recognition."
+    ],
+    "links": {
+      "github": "https://github.com/open-webui/open-webui",
+      "docs": "https://docs.openwebui.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/lobehub/lobehub": {
+    "summary": "LobeHub is an open-source agent workspace, formerly known as LobeChat. Teams create AI agents, hand them tasks and connect them to chat channels such as Discord, Slack, Telegram and WeChat. Agents can work in groups, in sequence, in parallel or in debate, keep memories you can review, and answer from an uploaded resource library. It also connects external agents such as Claude Code and Codex, and a marketplace supplies community agents, MCP servers and skills. You can self-host it with Docker Compose or use the hosted LobeHub Cloud.",
+    "pricing": "Free to self-host. LobeHub Cloud has a free plan with one-time trial credits, and its Plus plan is $216 a year (about $18 a month); Pro and Max tiers offer 5x and 10x the Plus limits.",
+    "requirements": "Docker with Docker Compose for self-hosting, plus an API key for at least one model provider. A Vercel deployment also needs PostgreSQL and S3-compatible storage.",
+    "maker": "LobeHub",
+    "license": "LobeHub Community License",
+    "highlights": [
+      "Setup guides for 40+ model providers and local models",
+      "Channels: Discord, Slack, Telegram, LINE, QQ, WeChat, Feishu, Lark",
+      "Agent teams work in sequence, in parallel or in debate",
+      "Marketplace for agents, MCP servers and skills",
+      "Docker Compose stack bundles PostgreSQL, Redis and SearXNG",
+      "One-click deploys for Vercel, Zeabur, Sealos and others"
+    ],
+    "useCases": [
+      "Running a team of agents on recurring tasks",
+      "Putting your own bots into Slack, Discord or Telegram",
+      "Tracking pull requests opened by coding agents",
+      "Answering questions from a shared file library"
+    ],
+    "gettingStarted": [
+      "Try LobeHub Cloud, or follow the self-hosting guide to start the Docker Compose stack.",
+      "Open the web interface and add an API key for a model provider.",
+      "Create an agent and give it a first task.",
+      "Add a skill or MCP server from the marketplace, or connect a chat channel."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "OpenClaw",
+      "Hermes",
+      "Discord",
+      "Slack",
+      "Telegram",
+      "WeChat"
+    ],
+    "limitations": [
+      "The LobeHub Community License requires a commercial license to distribute derivative works.",
+      "Self-hosting runs several services (PostgreSQL, Redis, file storage, search) instead of one container.",
+      "Renamed from LobeChat, so older guides use the old name."
+    ],
+    "links": {
+      "website": "https://lobehub.com",
+      "github": "https://github.com/lobehub/lobehub",
+      "docs": "https://lobehub.com/docs/usage/start",
+      "pricing": "https://lobehub.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Mintplex-Labs/anything-llm": {
+    "summary": "AnythingLLM is an all-in-one AI application from Mintplex Labs for chatting with your own documents and running agents privately. It ships with a built-in local model engine, a default embedder and a vector database, so it works without extra configuration, and it can also connect to cloud providers such as OpenAI, Anthropic and Google Gemini. It ingests PDF, TXT, DOCX and other files. The desktop app suits a single user, while the Docker version adds multi-user roles, white-labeling and an embeddable chat widget.",
+    "pricing": "The desktop app and self-hosted Docker version are free under the MIT license. Hosted cloud instances cost $50 a month (Basic) or $99 a month (Pro).",
+    "requirements": "macOS, Windows or Linux for the desktop app, or Docker for the server version. Cloud models need your own provider API key.",
+    "maker": "Mintplex Labs",
+    "license": "MIT",
+    "highlights": [
+      "Desktop apps for Mac, Windows and Linux, plus Docker",
+      "Built-in local LLM engine based on Lemonade and llama.cpp",
+      "LanceDB by default; PGVector, Qdrant, Pinecone and Chroma too",
+      "No-code agent builder, MCP support and scheduled tasks",
+      "Multi-user roles and embed widget are Docker only",
+      "Anonymous telemetry is on by default and can be turned off"
+    ],
+    "useCases": [
+      "Asking questions over a private set of documents",
+      "Running a local model without setting up a separate server",
+      "Building agents without writing code",
+      "Hosting a shared document assistant for a team"
+    ],
+    "gettingStarted": [
+      "Download the desktop app from the official download page, or follow the Docker guide for a server install.",
+      "Choose the built-in local model engine or enter an API key for a cloud provider.",
+      "Create a workspace and add a few documents to it.",
+      "Ask a question about those documents in the workspace chat."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Anthropic",
+      "Google Gemini",
+      "Ollama",
+      "LM Studio",
+      "AWS Bedrock",
+      "OpenRouter",
+      "Groq"
+    ],
+    "limitations": [
+      "Multi-user support, white-labeling and the chat widget are only in the Docker version.",
+      "Anonymous usage telemetry is sent unless you turn it off in the Privacy settings."
+    ],
+    "links": {
+      "website": "https://anythingllm.com",
+      "github": "https://github.com/Mintplex-Labs/anything-llm",
+      "docs": "https://docs.anythingllm.com",
+      "pricing": "https://anythingllm.com/pricing",
+      "download": "https://anythingllm.com/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/CherryHQ/cherry-studio": {
+    "summary": "Cherry Studio is a desktop AI workspace from CherryHQ for Windows, macOS and Linux that brings many model providers into one app. You can chat with several models side by side, set up agents with their own instructions, tools and permissions, build local knowledge bases from files and web pages, and generate images. Agents can run commands, automate a browser, follow a schedule and connect to messaging channels. A separate mobile app covers iOS and Android.",
+    "pricing": "Free and open source under the AGPL-3.0 license. A commercial license that lifts the AGPL terms is available from the maker.",
+    "requirements": "Windows, macOS or Linux. You supply API keys for cloud providers or run local models through Ollama or LM Studio.",
+    "maker": "CherryHQ",
+    "license": "AGPL-3.0",
+    "highlights": [
+      "Compare answers from several models side by side",
+      "Agents with Skills, MCP servers and tool permissions",
+      "Local knowledge bases from files, folders and web pages",
+      "Cloud providers plus Ollama and LM Studio for local models",
+      "Dictation and text-to-speech, including local models",
+      "AGPL-3.0, with a commercial license available on request"
+    ],
+    "useCases": [
+      "Comparing how different models answer the same prompt",
+      "Keeping API keys for many providers in one desktop app",
+      "Building a searchable knowledge base from local files",
+      "Scheduling agent tasks that run commands or a browser"
+    ],
+    "gettingStarted": [
+      "Download the installer for your system from the official download page.",
+      "Add an API key for a cloud provider, or point the app at Ollama or LM Studio.",
+      "Pick an assistant and model, then send a first message.",
+      "Add a second model to the same chat to compare answers."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Anthropic",
+      "Gemini",
+      "Ollama",
+      "LM Studio",
+      "MCP"
+    ],
+    "limitations": [
+      "AGPL-3.0 obligations apply to modified or redistributed versions unless you buy a commercial license.",
+      "The iOS and Android app is a separate project in its own repository."
+    ],
+    "links": {
+      "website": "https://cherryai.com",
+      "github": "https://github.com/CherryHQ/cherry-studio",
+      "docs": "https://cherryai.com/docs/en/",
+      "download": "https://cherryai.com/download"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/LibreChat-AI/LibreChat": {
+    "summary": "LibreChat is a self-hosted, MIT-licensed chat platform with a ChatGPT-style interface that puts many AI providers behind one login. It supports Anthropic, OpenAI, Google, AWS Bedrock, Azure OpenAI and any OpenAI-compatible endpoint, including local servers such as Ollama. On top of chat it adds a no-code agent builder with MCP tools, skills and subagents, a sandboxed code interpreter, web search and artifacts. Multi-user sign-in through OAuth2, LDAP or email, plus an admin panel, makes it a fit for organisations.",
+    "pricing": "Free and open source under the MIT license. You pay only for the model APIs you connect.",
+    "requirements": "Docker with Docker Compose for the standard install, and API keys for cloud providers or a local model server such as Ollama.",
+    "maker": "LibreChat",
+    "license": "MIT",
+    "highlights": [
+      "Multi-user auth: OAuth2, LDAP and email login",
+      "No-code agents with MCP, skills and subagents",
+      "Code interpreter runs Python, Node.js, Go, Rust and more",
+      "Artifacts render React, HTML and Mermaid in chat",
+      "Resumable streams reconnect after a dropped connection",
+      "OpenTelemetry export and Langfuse integration"
+    ],
+    "useCases": [
+      "Giving a company one chat interface for several AI providers",
+      "Sharing custom agents with specific users and groups",
+      "Running a private assistant on local models",
+      "Analysing uploaded files and images in chat"
+    ],
+    "gettingStarted": [
+      "Follow the Docker guide in the docs to copy the repository and its example environment file.",
+      "Add API keys for the providers you want to offer.",
+      "Start the Docker Compose stack and open the local web address.",
+      "Register an account, choose a provider and model, and send a message."
+    ],
+    "worksWith": [
+      "Anthropic",
+      "OpenAI",
+      "Azure OpenAI",
+      "AWS Bedrock",
+      "Google Vertex AI",
+      "Ollama",
+      "OpenRouter",
+      "Langfuse"
+    ],
+    "limitations": [
+      "Agent Channels for Slack are in beta.",
+      "Releases are still numbered below 1.0; the latest shown on GitHub is v0.8.9."
+    ],
+    "links": {
+      "website": "https://librechat.ai",
+      "github": "https://github.com/LibreChat-AI/LibreChat",
+      "docs": "https://librechat.ai/docs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/janhq/jan": {
+    "summary": "Jan is a free, open-source desktop app from Menlo Research that works as an offline alternative to ChatGPT. It downloads open models such as Llama, Gemma and Qwen from Hugging Face and runs them on your own machine with llama.cpp. It can also connect to cloud providers including OpenAI, Anthropic, Mistral and Groq. A built-in OpenAI-compatible server on port 1337 lets other applications use the local models, and MCP support adds tools. Because everything can run locally, it suits people who want privacy and control.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "macOS 13.6 or later, Windows 10 or later, or most Linux distributions. Plan on 8 GB of RAM for 3B models, 16 GB for 7B and 32 GB for 13B; NVIDIA, AMD and Intel Arc GPUs are supported.",
+    "maker": "Menlo Research",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Windows, macOS and Linux; also on Microsoft Store and Flathub",
+      "Local OpenAI-compatible API server on port 1337",
+      "llama.cpp backends: CPU, Vulkan, Metal, CUDA and ROCm",
+      "Suggested RAM: 8 GB for 3B, 16 GB for 7B, 32 GB for 13B models",
+      "MCP integration and custom assistants",
+      "Site reports more than 7.4 million downloads"
+    ],
+    "useCases": [
+      "Chatting with a language model fully offline",
+      "Serving a local model to other apps through an OpenAI-style API",
+      "Switching between local and cloud models in one app",
+      "Building task-specific assistants"
+    ],
+    "gettingStarted": [
+      "Download the installer from the Jan website or GitHub releases; on Linux you can use the setup command on this page.",
+      "Open the app and download a model from the built-in hub.",
+      "Start a new chat with that model.",
+      "Add a cloud provider key or turn on the local API server if you need them."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "llama.cpp",
+      "OpenAI",
+      "Anthropic",
+      "Mistral",
+      "Groq",
+      "MiniMax",
+      "MCP"
+    ],
+    "limitations": [
+      "Memory across conversations is listed on the site as coming soon.",
+      "Larger local models need a lot of RAM: 32 GB is suggested for 13B models."
+    ],
+    "links": {
+      "website": "https://jan.ai/",
+      "github": "https://github.com/janhq/jan",
+      "docs": "https://jan.ai/docs",
+      "changelog": "https://jan.ai/changelog"
+    },
+    "checked": "2026-12-10"
+  }
+}

@@ -1,0 +1,888 @@
+{
+  "https://academy.claude.com/": {
+    "summary": "Claude Academy is Anthropic's free learning site for Claude and for general AI skills. The catalog lists 30 courses. Product courses cover Claude, Claude Code, Claude Cowork, Claude Tag, the Claude Platform and the Model Context Protocol, and an AI Fluency series teaches how language models work, where they fall short and how to work with them. Courses are split into short lessons, most end with a quiz, and many award a completion badge. AI Fluency also comes in versions for educators, students, nonprofits, small businesses and scientists.",
+    "pricing": "Free. The site describes itself as free courses on Claude and AI from Anthropic.",
+    "maker": "Anthropic",
+    "highlights": [
+      "30 courses listed, from 45 minutes to 9 hours",
+      "Building with the Claude API: 67 lessons, about 9 hours",
+      "Claude Code 101: 12 lessons, about 1.5 hours",
+      "Two Model Context Protocol courses: introduction and advanced topics",
+      "Courses on Claude with Amazon Bedrock and on Google Cloud",
+      "Many courses award a completion badge"
+    ],
+    "useCases": [
+      "Learning Claude Code or the Claude API from Anthropic's own material",
+      "Training a team on AI fluency before a rollout",
+      "Learning the basics of the Model Context Protocol",
+      "Preparing a Claude Enterprise deployment as an administrator"
+    ],
+    "gettingStarted": [
+      "Open the course catalog and choose between a product course and the AI Fluency series.",
+      "Start with Claude 101 as a new user, or Claude Code 101 or Claude Platform 101 as a developer.",
+      "Take the lessons in order and finish with the quiz.",
+      "Move on to a longer course, such as Building with the Claude API, once the basics are clear."
+    ],
+    "limitations": [
+      "Some courses are marked beta, and several AI Fluency variants list no duration.",
+      "Not every course awards a completion badge."
+    ],
+    "links": {
+      "website": "https://academy.claude.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.deeplearning.ai/courses": {
+    "summary": "The DeepLearning.AI course catalog lists 137 programs: 111 short courses, 15 longer courses and 11 professional certificates, including the Machine Learning and Deep Learning Specializations. Many short courses run one to three hours and are built with partners such as Google Cloud, LangChain, Hugging Face, Anthropic and OpenAI, so a tool is often taught together with the company that makes it. Course videos are free to watch on the DeepLearning.AI platform. A paid Pro membership adds hands-on labs, graded assignments and certificates. Andrew Ng teaches several of the featured courses.",
+    "pricing": "Course videos are free. Pro membership adds full labs, graded assignments and certificates, starts with a 7-day free trial and is billed monthly or annually; the public membership page does not show the price.",
+    "requirements": "Courses are labelled beginner or intermediate, so check the level before you start.",
+    "maker": "DeepLearning.AI",
+    "highlights": [
+      "111 short courses, 15 courses and 11 professional certificates",
+      "66 beginner and 71 intermediate programs",
+      "Largest topics: GenAI applications (61), agents (51), prompting (47)",
+      "Partners include Google Cloud, LangChain, Hugging Face, Anthropic, OpenAI",
+      "All course videos are free; Pro adds labs and certificates",
+      "iOS and Android apps"
+    ],
+    "useCases": [
+      "Picking up a specific tool or technique in an afternoon",
+      "Completing a full specialization in machine learning or deep learning",
+      "Earning a certificate to show on a CV or LinkedIn profile"
+    ],
+    "gettingStarted": [
+      "Open the catalog and filter by topic, level or partner.",
+      "Create a free account and start watching a short course.",
+      "Start the 7-day Pro trial if you want the graded labs and a certificate."
+    ],
+    "limitations": [
+      "Certificates, full labs and graded assignments need a paid Pro membership.",
+      "The public membership page does not show Pro prices."
+    ],
+    "links": {
+      "website": "https://www.deeplearning.ai/courses",
+      "pricing": "https://www.deeplearning.ai/membership/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://course.fast.ai/": {
+    "summary": "Practical Deep Learning for Coders is a free course from fast.ai taught by Jeremy Howard, recorded at the University of Queensland in 2022. It is for people who can already code and want to apply deep learning to real problems. Nine lessons of about 90 minutes cover computer vision, natural language processing, tabular data, collaborative filtering and deploying a model as a web app. The approach is code-first: you train working models early and get to the mechanics, such as writing a training loop from scratch, as the course goes on. It needs only high school math.",
+    "pricing": "Free.",
+    "requirements": "About a year of coding experience, preferably in Python, and high school math. No special hardware is needed, because the notebooks run on cloud services with free options.",
+    "maker": "fast.ai (Jeremy Howard)",
+    "highlights": [
+      "9 lessons of about 90 minutes, with video, captions and notes",
+      "Uses PyTorch, fastai, Hugging Face Transformers and Gradio",
+      "Notebooks run on Kaggle or Paperspace Gradient, both with free options",
+      "Based on a book that is free to read online",
+      "Part 2 adds over 30 hours, up to Stable Diffusion",
+      "Dedicated help forum for the course"
+    ],
+    "useCases": [
+      "Training a first image or text classifier",
+      "Learning to deploy a model as a web application",
+      "Building the foundation for Part 2 on diffusion models"
+    ],
+    "gettingStarted": [
+      "Watch lesson 1 on the course site.",
+      "Open the lesson notebook on Kaggle or Paperspace Gradient instead of installing anything locally.",
+      "Run the notebook, then change it to use your own data.",
+      "Search the course forum when you get stuck."
+    ],
+    "worksWith": [
+      "PyTorch",
+      "fastai",
+      "Hugging Face Transformers",
+      "Gradio",
+      "Kaggle Notebooks",
+      "Paperspace Gradient"
+    ],
+    "limitations": [
+      "The Part 1 lessons were recorded in 2022.",
+      "The site advises against training on your own computer unless you have Linux and GPU experience."
+    ],
+    "links": {
+      "website": "https://course.fast.ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/learn": {
+    "summary": "Hugging Face Learn is the company's hub of hands-on courses built around its open-source libraries. It lists twelve courses: LLMs, agents, context engineering for code agents, training agents, post-training models, diffusion, audio, computer vision, deep reinforcement learning, robotics with LeRobot, 3D and games. The courses teach with the Hugging Face libraries and the models on its Hub. The page also links the Open-Source AI Cookbook, a collection of notebooks written by practitioners. Compared with the academies run by model vendors, the focus here is on open models and open-source tooling.",
+    "pricing": "Free to read online.",
+    "maker": "Hugging Face",
+    "highlights": [
+      "12 courses plus the Open-Source AI Cookbook",
+      "Includes the LLM, Agents, Diffusion and Audio courses",
+      "Context Course on context engineering for code agents",
+      "Robotics Course built on LeRobot",
+      "Deep RL, Computer Vision, ML for Games and ML for 3D courses",
+      "A smol course and Training Agents cover post-training"
+    ],
+    "useCases": [
+      "Learning the Hugging Face libraries by working through code",
+      "Building and deploying a first AI agent",
+      "Getting started with post-training a model",
+      "Finding worked notebooks in the cookbook"
+    ],
+    "gettingStarted": [
+      "Open the Learn page and pick the course that matches your goal.",
+      "Create a free Hugging Face account for the hands-on parts.",
+      "Start with the LLM Course if you are new to the libraries.",
+      "Ask questions in the Course category of the Hugging Face forum."
+    ],
+    "limitations": [
+      "Upkeep varies by course: the ML for Games course, for one, will get no new units.",
+      "The Learn page itself does not mention certificates."
+    ],
+    "links": {
+      "website": "https://huggingface.co/learn",
+      "community": "https://discuss.huggingface.co/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://karpathy.ai/zero-to-hero.html": {
+    "summary": "Neural Networks: Zero to Hero is Andrej Karpathy's video course on building neural networks from scratch in code. It starts with backpropagation and ends with a GPT and its tokenizer, using language models as the running example. Eight lectures, about 14.5 hours in total, build micrograd (a small backpropagation engine), the makemore character-level models, a WaveNet-style network and a Transformer. Where many courses start from a framework, this one writes each piece by hand, so you see what a framework does for you. The page marks the course as ongoing.",
+    "pricing": "Free.",
+    "requirements": "Solid Python programming and introductory math, such as derivatives and the Gaussian distribution.",
+    "maker": "Andrej Karpathy",
+    "highlights": [
+      "8 lectures, about 14 hours 32 minutes in total",
+      "Lecture 1 builds micrograd, a backpropagation engine (2h 25m)",
+      "Five makemore lectures: bigram, MLP, BatchNorm, manual backprop, WaveNet",
+      "Lecture 7 builds a GPT from scratch (1h 56m)",
+      "Lecture 8 builds the GPT tokenizer (2h 13m)",
+      "Course Discord server for questions"
+    ],
+    "useCases": [
+      "Understanding backpropagation by implementing it",
+      "Learning how a GPT works by writing one",
+      "Preparing to read and modify real model code"
+    ],
+    "gettingStarted": [
+      "Open the course page and start with the first lecture, on micrograd.",
+      "Write the code along with the video instead of only watching.",
+      "Continue through the makemore lectures in order, then the GPT and tokenizer lectures.",
+      "Join the course Discord if you want to ask questions."
+    ],
+    "limitations": [
+      "Marked as ongoing, with no schedule for further lectures.",
+      "The page lists videos only, with no quizzes or certificate."
+    ],
+    "links": {
+      "website": "https://karpathy.ai/zero-to-hero.html"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://academy.openai.com/": {
+    "summary": "OpenAI Academy is OpenAI's learning site for practical AI skills. It combines courses, live-streamed events with registration, on-demand replays, blog posts and videos about using ChatGPT, Codex and the OpenAI API. Four course tracks are listed: Apply AI at Work, Build with AI, Lead AI Adoption, and Teach and learn with AI. Content is grouped by audience, including knowledge workers, developers, leaders and educators, with communities for small businesses, nonprofits, government, veterans and news organizations. Its weight is on live sessions and workplace use more than on API reference material.",
+    "pricing": "The site shows no prices. Courses and events are reached through a Join Now sign-up.",
+    "maker": "OpenAI",
+    "highlights": [
+      "Tracks: Apply AI at Work, Build with AI, Lead AI Adoption, Teach and learn with AI",
+      "Live events with registration, plus replays with slides",
+      "Codex sessions such as Codex 101 and Codex bootcamp 201",
+      "Communities for small businesses, nonprofits, government and veterans",
+      "Runs on the Gradual community platform"
+    ],
+    "useCases": [
+      "Learning to use ChatGPT for everyday work tasks",
+      "Getting an introduction to agentic coding with Codex",
+      "Planning AI adoption as a team lead or workspace administrator",
+      "Attending live workshops aimed at a specific sector"
+    ],
+    "gettingStarted": [
+      "Open the site and choose the track that fits your role.",
+      "Join with an account to register for a live event.",
+      "Watch an on-demand replay, such as the Codex bootcamp, to see the format."
+    ],
+    "limitations": [
+      "No certifications are mentioned on the home page.",
+      "The home page does not say which content can be viewed without an account."
+    ],
+    "links": {
+      "website": "https://academy.openai.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/rasbt/LLMs-from-scratch": {
+    "summary": "LLMs from Scratch is the official code repository for Sebastian Raschka's book Build a Large Language Model (From Scratch), published by Manning in 2024. Chapter by chapter, the notebooks implement tokenization, attention, a GPT model, pretraining, and fine-tuning for classification and instruction following in PyTorch, without external LLM libraries. The main chapter code is written to run on an ordinary laptop. Beyond the book, the repository holds a large set of bonus material, including KV caching, alternative attention designs and from-scratch versions of Llama 3.2, Qwen3 and Gemma 3.",
+    "pricing": "The code is free under the Apache-2.0 license. The book and the video course are sold separately by Manning.",
+    "requirements": "Strong Python skills; deep learning experience helps, and Appendix A covers PyTorch basics. A GPU is optional and is used automatically if present.",
+    "maker": "Sebastian Raschka",
+    "license": "Apache-2.0",
+    "highlights": [
+      "7 chapters plus 5 appendices, including PyTorch basics and LoRA",
+      "Plain PyTorch, with no external LLM libraries",
+      "Main chapter code runs on a conventional laptop",
+      "Bonus: KV cache, Mixture-of-Experts, Llama 3.2, Qwen3, Gemma 3",
+      "Companion Manning video course: 17 hours 15 minutes",
+      "About 110,000 GitHub stars"
+    ],
+    "useCases": [
+      "Understanding LLM internals by implementing each part",
+      "Fine-tuning a small GPT for classification or instructions",
+      "Comparing architecture variants such as Llama, Qwen and Gemma in code"
+    ],
+    "gettingStarted": [
+      "Clone the repository or open the notebooks on GitHub.",
+      "Follow the setup guide in the repository to install Python and PyTorch.",
+      "Start at chapter 2 and run the notebooks in order, since chapter 1 has no code.",
+      "Read Appendix A first if PyTorch is new to you."
+    ],
+    "worksWith": [
+      "PyTorch"
+    ],
+    "limitations": [
+      "The repository holds the code; the full explanations are in the book, which is sold separately.",
+      "The author does not accept contributions that extend the main chapter code, to keep it matching the print book."
+    ],
+    "links": {
+      "github": "https://github.com/rasbt/LLMs-from-scratch"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://platform.claude.com/docs/en/home": {
+    "summary": "The Claude Platform Docs are Anthropic's official developer documentation for building with Claude models. They cover two ways to build: the Messages API, where you write the tool loop yourself, and Claude Managed Agents, where Anthropic runs the loop, tools and sandbox. Guides cover model choice, tool use, structured outputs, vision, prompt caching, the MCP connector and computer use, with SDK examples in seven languages plus a CLI. The docs also explain how to use Claude through Amazon Bedrock, Google Cloud and Microsoft Foundry, and dated release notes track API changes.",
+    "pricing": "The documentation is free to read. API use is billed per token: the home page lists Claude Opus 5.5 at $4 per million input tokens and $20 per million output tokens, and Claude Haiku 5.5 from $0.10 and $0.50.",
+    "requirements": "Programming experience in one of the supported languages, and a Claude Console account to make API calls.",
+    "maker": "Anthropic",
+    "highlights": [
+      "SDKs: Python, TypeScript, C#, Go, Java, PHP and Ruby, plus a CLI",
+      "Covers the Messages API and Claude Managed Agents",
+      "Model guide: Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5",
+      "Cloud guides for Amazon Bedrock, Google Cloud and Microsoft Foundry",
+      "Dated release notes; newest entries 9 December 2026",
+      "Links to the Claude Cookbook, starter apps and courses"
+    ],
+    "useCases": [
+      "Making a first API call to Claude",
+      "Choosing between the Messages API and Managed Agents",
+      "Looking up tool use, structured outputs or prompt caching",
+      "Checking release notes for new API features"
+    ],
+    "gettingStarted": [
+      "Open the quickstart from the docs home page.",
+      "Get an API key from the Claude Console, or sign in with the CLI.",
+      "Install the SDK for your language and send a first message.",
+      "Read the models overview to pick a model for your workload."
+    ],
+    "worksWith": [
+      "Python",
+      "TypeScript",
+      "Go",
+      "Java",
+      "Amazon Bedrock",
+      "Google Cloud",
+      "Microsoft Foundry",
+      "MCP"
+    ],
+    "limitations": [
+      "Covers the developer platform; Claude Code has its own documentation site."
+    ],
+    "links": {
+      "docs": "https://platform.claude.com/docs/en/home"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/anthropics/claude-cookbooks": {
+    "summary": "Claude Cookbooks is Anthropic's repository of notebooks and guides with code you can copy when building with Claude. Recipes cover classification, retrieval-augmented generation, summarization, tool use, vision, sub-agents, automated evaluations and prompt caching, along with third-party integrations such as Pinecone and Voyage AI. Newer folders cover the Claude Agent SDK, Managed Agents, skills and observability. The same material can be browsed on the Claude Cookbook site, which has category filters. Most examples are in Python, and you need a Claude API key to run them.",
+    "pricing": "Free and open source under the MIT license. Running the notebooks needs a Claude API key.",
+    "requirements": "A Claude API key and a Python notebook environment. The README suggests the Claude API Fundamentals course first if you are new to the API.",
+    "maker": "Anthropic",
+    "license": "MIT",
+    "highlights": [
+      "Recipes for RAG, classification, summarization, tool use and vision",
+      "Folders for Claude Agent SDK, Managed Agents, skills and observability",
+      "Third-party examples with Pinecone and Voyage AI",
+      "Browsable with category filters on the Claude Cookbook site",
+      "About 56,000 GitHub stars",
+      "MIT licensed"
+    ],
+    "useCases": [
+      "Copying a working pattern for RAG or tool use",
+      "Learning how to evaluate prompts and agents",
+      "Seeing how agents are built with the Claude Agent SDK",
+      "Cutting cost or latency with prompt caching"
+    ],
+    "gettingStarted": [
+      "Get a Claude API key from the Claude Console.",
+      "Browse the cookbook site or the repository folders for a recipe close to your task.",
+      "Open the notebook, set your API key and run the cells.",
+      "Adapt the code to your own data."
+    ],
+    "worksWith": [
+      "Claude API",
+      "Claude Agent SDK",
+      "Claude Managed Agents",
+      "Pinecone",
+      "Voyage AI"
+    ],
+    "limitations": [
+      "Examples are mostly Python, so other languages need porting by hand.",
+      "Some README links still point to the old repository name, anthropic-cookbook."
+    ],
+    "links": {
+      "github": "https://github.com/anthropics/claude-cookbooks",
+      "website": "https://platform.claude.com/cookbook",
+      "docs": "https://platform.claude.com/docs/en/home"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://developers.openai.com/cookbook": {
+    "summary": "The OpenAI Cookbook is OpenAI's collection of example code and guides for common tasks with its API. It can be browsed on the OpenAI developer site and is open source on GitHub. Entries are split into articles and longer examples, which are notebooks and app walkthroughs covering the Agents SDK, Codex workflows, realtime voice, vision and document understanding, evaluations, and the gpt-oss models. Every entry also has a Markdown version, which is convenient for handing to a coding agent. Most examples are in Python and need an OpenAI API key.",
+    "pricing": "Free and open source under the MIT license. Running the examples needs an OpenAI API key.",
+    "requirements": "An OpenAI account and API key. Most examples are Python notebooks.",
+    "maker": "OpenAI",
+    "license": "MIT",
+    "highlights": [
+      "Split into articles and longer example projects",
+      "Covers the Agents SDK, Codex, realtime voice, vision and evals",
+      "Includes guides for running and fine-tuning gpt-oss models",
+      "Each entry is available as Markdown, plus a combined export",
+      "About 78,000 GitHub stars",
+      "MIT licensed"
+    ],
+    "useCases": [
+      "Finding a runnable starting point for an OpenAI API task",
+      "Learning agent patterns with the Agents SDK",
+      "Setting up evaluations for prompts or voice agents",
+      "Monitoring API usage and cost"
+    ],
+    "gettingStarted": [
+      "Create an OpenAI account and an API key.",
+      "Browse the cookbook index for an example close to your task.",
+      "Open the notebook from the GitHub repository and set your API key as an environment variable.",
+      "Run it, then adapt the code."
+    ],
+    "worksWith": [
+      "OpenAI API",
+      "Agents SDK",
+      "Codex",
+      "Amazon Bedrock",
+      "Promptfoo"
+    ],
+    "limitations": [
+      "The index page has no topic filters or dates, so finding the newest entries takes scanning.",
+      "Most examples are in Python only."
+    ],
+    "links": {
+      "website": "https://developers.openai.com/cookbook",
+      "github": "https://github.com/openai/openai-cookbook"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://arena.ai/leaderboard": {
+    "summary": "Arena, formerly LMArena and before that Chatbot Arena, publishes public rankings of AI models based on how real people rate their output. In a battle, two anonymous models answer the same prompt, the user votes, and ratings are fitted with a Bradley-Terry model, a relative of chess Elo. Leaderboards cover text, web development, vision, documents, search, and image and video generation and editing. Agent leaderboards instead mine session traces for task completion, user praise, steerability and shell reliability. The project began as a UC Berkeley research experiment and is run by Arena Intelligence.",
+    "pricing": "The leaderboards are free to view.",
+    "maker": "Arena Intelligence",
+    "highlights": [
+      "Boards: Text, WebDev, Vision, Document, Search, image and video",
+      "Ratings fitted with Bradley-Terry on blind pairwise votes",
+      "Style control separates quality from length and formatting",
+      "Agent Arena Index built from four signals in session traces",
+      "Pareto charts plot score against median cost per task",
+      "Renamed from LMArena on 28 January 2026"
+    ],
+    "useCases": [
+      "Comparing models by human preference before choosing one",
+      "Checking how a new model ranks for coding or image work",
+      "Weighing agent quality against cost per task",
+      "Voting in blind battles to contribute ratings"
+    ],
+    "gettingStarted": [
+      "Open the leaderboard and pick a category such as Text or WebDev.",
+      "Read the confidence intervals, since close scores can overlap.",
+      "Check the methodology page to see how scores are computed.",
+      "Follow the leaderboard changelog for newly added models."
+    ],
+    "limitations": [
+      "Scores reflect user preference, which is not the same as accuracy on a fixed test set.",
+      "Older links and articles use the names LMArena or Chatbot Arena."
+    ],
+    "links": {
+      "website": "https://arena.ai/leaderboard",
+      "docs": "https://arena.ai/leaderboard/methodology",
+      "changelog": "https://arena.ai/company/leaderboard-changelog"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://artificialanalysis.ai/": {
+    "summary": "Artificial Analysis is an independent site that benchmarks AI models and the API providers that serve them. It tracks 788 models and lets you compare intelligence, output speed, latency and price side by side. Its Intelligence Index (v5.0.2) combines nine evaluations, and it reports the cost and time to complete a task, not only token prices. Separate leaderboards rank image, video and speech models, partly through blind preference arenas scored with Elo. Unlike leaderboards based only on votes, it measures provider endpoints directly and averages speed over the past five days.",
+    "pricing": "The site and its model-benchmark data API are free, with attribution required. A commercial API with more data is offered to partners, and no price is listed.",
+    "maker": "Artificial Analysis",
+    "highlights": [
+      "Intelligence Index v5.0.2 combines 9 evaluations",
+      "788 models tracked",
+      "Provider comparison: speed, latency, price and endpoint accuracy",
+      "Output speed and error rate averaged over the past 5 days",
+      "Image, video and speech arenas ranked by blind-preference Elo",
+      "Free data API with required attribution"
+    ],
+    "useCases": [
+      "Choosing the cheapest or fastest provider for a given model",
+      "Comparing models on cost per task instead of token price",
+      "Checking speed and latency before a latency-sensitive launch",
+      "Ranking image, video or speech models"
+    ],
+    "gettingStarted": [
+      "Open the site and look at the Intelligence Index chart.",
+      "Narrow the view to the models you are considering and compare price and speed.",
+      "Open the provider comparison to see how endpoints for the same model differ.",
+      "Read the methodology page before quoting a number.",
+      "Create an account and an API key if you want the data programmatically."
+    ],
+    "limitations": [
+      "Blended prices assume a fixed 7:2:1 mix of cached, input and output tokens, which may not match your workload.",
+      "The fuller commercial data API is documented only for partners."
+    ],
+    "links": {
+      "website": "https://artificialanalysis.ai/",
+      "docs": "https://artificialanalysis.ai/methodology"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.swebench.com/": {
+    "summary": "SWE-bench is a benchmark that tests language models and coding agents on real software issues taken from GitHub. The system gets a codebase and an issue and must produce a patch that resolves it. The original set has 2,294 problems from 12 Python repositories, and the Verified subset has 500 problems that software engineers confirmed are solvable, built with OpenAI's Preparedness team. The site hosts the official leaderboards for the Verified, Multimodal, Multilingual, Lite and Full variants. Its contacts are at Princeton and Stanford, and the Docker-based harness is open source, so you can run the evaluation yourself.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "For local evaluation: Docker on an x86_64 machine with at least 120 GB of free disk, 16 GB of RAM and 8 CPU cores. Support for arm64 is experimental.",
+    "maker": "SWE-bench team (Princeton and Stanford)",
+    "license": "MIT",
+    "highlights": [
+      "Verified: 500 problems confirmed solvable by software engineers",
+      "Original set: 2,294 problems from 12 Python repositories",
+      "Leaderboards: Verified, Multimodal, Multilingual, Lite and Full",
+      "Multimodal v2 open-sourced with 480 tasks in September 2026",
+      "Docker harness; cloud runs through Modal or sb-cli",
+      "MIT licensed"
+    ],
+    "useCases": [
+      "Comparing coding agents on a shared, published task set",
+      "Evaluating your own agent or model on real GitHub issues",
+      "Submitting results to the official leaderboards"
+    ],
+    "gettingStarted": [
+      "Browse the leaderboards on the site to see how agents rank.",
+      "Read the quickstart in the docs for the evaluation harness.",
+      "Install Docker and check that you have the disk space and memory the harness needs.",
+      "Run the harness on a smaller variant such as Lite or Verified, or use Modal or sb-cli to run in the cloud."
+    ],
+    "worksWith": [
+      "Docker",
+      "Modal",
+      "sb-cli",
+      "mini-SWE-agent",
+      "SWE-agent",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Local evaluation is heavy: at least 120 GB of disk and 16 GB of RAM.",
+      "The original tasks come from Python repositories; other languages are covered by the Multilingual variant."
+    ],
+    "links": {
+      "website": "https://www.swebench.com/",
+      "github": "https://github.com/swe-bench/SWE-bench",
+      "docs": "https://www.swebench.com/SWE-bench/",
+      "paper": "https://arxiv.org/abs/2310.06770"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://livebench.ai/": {
+    "summary": "LiveBench is a benchmark built to avoid test-set contamination by keeping its scored tasks private. Version 2.0 tests models as agents: each one gets a Linux sandbox, a fixed set of tools and a task, works until it stops or runs out of turns, and a grader then scores the state it left behind. Categories are coding, browser, design, research, reasoning, data analysis and long agentic tasks. The original one-shot question benchmark, an ICLR 2025 Spotlight paper, is frozen as v1. The maintainers run every listed model themselves on the private task set.",
+    "pricing": "Free to view. The harness and example tasks are open source under Apache 2.0.",
+    "requirements": "Viewing the leaderboard needs nothing. Running the harness needs Python 3.12, Docker, an x86-64 machine and a model API key.",
+    "maker": "LiveBench team",
+    "license": "Apache-2.0 (code)",
+    "highlights": [
+      "LiveBench 2.0 scores models as agents in a Docker sandbox",
+      "Seven categories, including browser, design and long agentic tasks",
+      "Scored tasks are private; the repo has examples and a demo suite",
+      "v1 question benchmark is frozen; two of its suites continue in 2.0",
+      "Code under Apache 2.0, leaderboard results under CC BY 4.0",
+      "Model requests go through a GitHub issue or email"
+    ],
+    "useCases": [
+      "Comparing models on agentic work unlikely to be in training data",
+      "Requesting evaluation of a new model",
+      "Running the open harness and demo suite to study the method"
+    ],
+    "gettingStarted": [
+      "Open the leaderboard on the site and look at the category you care about.",
+      "Read the repository README to see how tasks, sandboxes and graders work.",
+      "To try the harness, install it with Python 3.12 and Docker on an x86-64 machine and run the demo suite.",
+      "Open a model request issue if a model you need is missing."
+    ],
+    "worksWith": [
+      "Docker"
+    ],
+    "limitations": [
+      "You cannot reproduce the leaderboard scores yourself, because the scored tasks are private.",
+      "Scores are comparable only within the same harness version, sandbox image and task set.",
+      "Apple Silicon runs the sandbox images only under slow emulation."
+    ],
+    "links": {
+      "website": "https://livebench.ai/",
+      "github": "https://github.com/LiveBench/LiveBench",
+      "paper": "https://arxiv.org/abs/2406.19314",
+      "huggingface": "https://huggingface.co/livebench"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.tbench.ai/": {
+    "summary": "Terminal-Bench measures how well AI agents complete hard tasks in a terminal. Its leaderboard ranks agent and model pairs by the share of tasks they resolve, with 95% confidence intervals, token usage and cost. It is a continuous benchmark with tagged releases, and the leaderboard shows release 4.1. Stanford, Harbor and the Laude Institute host it. You run it through the Harbor framework, and some tasks need a sandbox with GPU access. The top entry on the 4.1 board resolves 71.2% of tasks, so the benchmark is not yet saturated.",
+    "pricing": "Free and open source under the Apache-2.0 license. Runs use your own model access and sandbox compute.",
+    "requirements": "The Harbor framework, model credentials and a cloud sandbox with GPU access. The maintainers use Modal.",
+    "maker": "Stanford, Harbor and the Laude Institute",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Ranks agent and model pairs by resolution rate with 95% intervals",
+      "Leaderboard release shown: Terminal-Bench 4.1",
+      "Top score on the 4.1 board: 71.2% of tasks resolved",
+      "Runs through the Harbor framework; maintainers use Modal sandboxes",
+      "Some tasks require a sandbox with GPU access",
+      "Apache-2.0 licensed; task contributions accepted by pull request"
+    ],
+    "useCases": [
+      "Comparing coding agents on terminal work",
+      "Evaluating your own agent against published results",
+      "Contributing new tasks to the benchmark"
+    ],
+    "gettingStarted": [
+      "Open the leaderboard to see how agent and model pairs rank.",
+      "Read the run page on the site for setup.",
+      "Install Harbor and choose a sandbox provider with GPU access, such as Modal.",
+      "Run the tagged dataset with your agent and model, then inspect the results in Harbor.",
+      "Upload the job to Harbor Hub if you want to share it."
+    ],
+    "worksWith": [
+      "Harbor",
+      "Modal",
+      "Daytona",
+      "Claude Code",
+      "mini-swe-agent",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Some tasks need GPUs, so the full set needs a GPU-enabled sandbox.",
+      "The site does not state the number of tasks or describe how results get onto the leaderboard."
+    ],
+    "links": {
+      "website": "https://www.tbench.ai/",
+      "github": "https://github.com/harbor-framework/terminal-bench",
+      "docs": "https://www.tbench.ai/run"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://epoch.ai/": {
+    "summary": "Epoch AI is an independent research nonprofit that studies the trajectory of AI and publishes the data behind its findings. Its data explorers cover more than 3,200 machine-learning models from 1950 to today, AI data centers tracked from satellite and permit data, chip sales, AI companies and polling on AI use. It also runs benchmarks, including FrontierMath and the Epoch Capabilities Index, and a hub of benchmark results. The group started in 2021 as volunteers collecting AI data. Its work is free to reuse under the CC BY 4.0 license.",
+    "pricing": "Free. Epoch's work can be reused under the CC BY 4.0 license with credit.",
+    "maker": "Epoch AI",
+    "highlights": [
+      "Database of 3,200+ ML models, 1950 to today",
+      "Data center tracker built from satellite and permit data",
+      "Benchmarks: FrontierMath, Epoch Capabilities Index, MirrorCode",
+      "Gradient Updates weekly newsletter and Epoch After Hours podcast",
+      "Work licensed under CC BY 4.0",
+      "Independent nonprofit supported by donors"
+    ],
+    "useCases": [
+      "Charting trends in AI models and compute",
+      "Sourcing figures on data centers and chip sales for a report",
+      "Checking benchmark results across frontier models",
+      "Following weekly commentary on AI progress"
+    ],
+    "gettingStarted": [
+      "Open the data explorers page and pick a dataset, such as AI models.",
+      "Explore the charts for the trend you are interested in.",
+      "Visit the benchmarking hub to compare model results.",
+      "Subscribe to Gradient Updates for weekly commentary."
+    ],
+    "limitations": [
+      "Reuse requires crediting the source and authors under CC BY 4.0.",
+      "The about page does not name specific funders; it points to a separate transparency page."
+    ],
+    "links": {
+      "website": "https://epoch.ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://latent.space/": {
+    "summary": "Latent Space is a publication, podcast and community for AI engineers, started by swyx as a newsletter in 2022. The podcast followed in 2023 with Alessio Fanelli as founding cohost. The main newsletter goes out two to three times a week with analysis of new models, tools and engineering practice, and AINews delivers a news briefing every weekday. There is also an AI for Science newsletter two to three times a month. Subscribing is free, and the paid Latent Space Pro tier adds the full weekday AINews by email. It is linked to the AI Engineer conference.",
+    "pricing": "Free to subscribe. Latent Space Pro is a paid tier that adds the full weekday AINews by email; the public pages checked do not show its price.",
+    "maker": "Latent Space (swyx)",
+    "highlights": [
+      "Main newsletter 2 to 3 times a week",
+      "AINews briefing every weekday",
+      "Podcast on Apple Podcasts, Spotify, YouTube and RSS",
+      "AI for Science newsletter 2 to 3 times a month",
+      "Weekly unrecorded LLM Paper Club",
+      "Wiki with 705 profiles and 281 writeups"
+    ],
+    "useCases": [
+      "Keeping up with daily AI news in one email",
+      "Hearing AI builders and researchers explain their work",
+      "Following trends in AI engineering practice",
+      "Joining a weekly paper discussion"
+    ],
+    "gettingStarted": [
+      "Open the site and subscribe with an email address.",
+      "Listen to a recent podcast episode in your usual podcast app or on YouTube.",
+      "Read a few AINews samples to decide whether the paid tier is worth it."
+    ],
+    "limitations": [
+      "Free subscribers get only samples of AINews; the full weekday email is paid.",
+      "The price of the paid tier is not shown on the public pages."
+    ],
+    "links": {
+      "website": "https://latent.space/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.deeplearning.ai/the-batch/": {
+    "summary": "The Batch is DeepLearning.AI's weekly AI newsletter, with 382 issues published by early December 2026. Each issue pairs a letter from the Andrew's Letters series with summaries of the week's main stories in research, business, hardware, science and culture. The site archives every issue and tags articles by section, so past coverage can be browsed by theme. A companion section, Data Points, carries further news items. It suits readers who want one curated read a week instead of a daily feed, and it is part of DeepLearning.AI's free plan.",
+    "pricing": "Free. DeepLearning.AI lists The Batch among the features of its free plan.",
+    "maker": "DeepLearning.AI",
+    "highlights": [
+      "Weekly; issue 382 is dated 4 December 2026",
+      "Includes the Andrew's Letters series",
+      "Sections: ML Research, Business, Hardware, Science, Culture, AI Careers",
+      "Data Points section for additional news",
+      "Included in DeepLearning.AI's free plan"
+    ],
+    "useCases": [
+      "Getting a weekly digest of AI news with commentary",
+      "Reading Andrew Ng's letters on AI and the industry",
+      "Looking up past coverage of a model or research result"
+    ],
+    "gettingStarted": [
+      "Open the site and read the latest weekly issue.",
+      "Enter your email in the subscribe section to get it each week.",
+      "Use the section tags to browse past articles by theme."
+    ],
+    "limitations": [
+      "It comes out once a week, so it is not a source for same-day news."
+    ],
+    "links": {
+      "website": "https://www.deeplearning.ai/the-batch/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://importai.substack.com/": {
+    "summary": "Import AI is a weekly newsletter by Jack Clark, a co-founder of Anthropic and former Policy Director of OpenAI. Each issue is built on close analysis of recent AI research and draws out what the work implies for the field. Clark was a technology reporter at Bloomberg and The Register before moving into AI policy, and the newsletter sets out to document the frontier of research and its consequences. It is published on Substack and has more than 156,000 subscribers. Paid subscribers can comment and get early access to special essays.",
+    "pricing": "Free to subscribe. A paid option adds commenting and early access to special essays; the about page does not state its price.",
+    "maker": "Jack Clark",
+    "highlights": [
+      "Weekly, published on Substack",
+      "Over 156,000 subscribers",
+      "Written by Jack Clark, a co-founder of Anthropic",
+      "Built on analysis of new research",
+      "Paid subscribers can comment and get early access to essays"
+    ],
+    "useCases": [
+      "Following AI research with its implications spelled out",
+      "Finding notable papers without reading arXiv every day",
+      "Tracking how the research frontier moves week to week"
+    ],
+    "gettingStarted": [
+      "Open the site and read the most recent issue.",
+      "Subscribe with an email address to get the weekly issue.",
+      "Browse the archive for earlier coverage of a topic."
+    ],
+    "limitations": [
+      "The author is a co-founder of Anthropic, so it is not written from outside the industry."
+    ],
+    "links": {
+      "website": "https://importai.substack.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://simonwillison.net/": {
+    "summary": "Simon Willison's Weblog is the personal blog of Simon Willison, creator of Datasette and the LLM command-line tool. It has run since 2002 and is updated frequently, with hands-on notes on new model releases, coding agents and open-source tools. Posts come as long entries, short link commentary, quotes and notes, and often draw on things he built or ran himself. More than 2,300 posts carry the ai tag. It is an independent read from a working developer, and everything is free, with a $10 a month sponsor option that delivers a monthly briefing early.",
+    "pricing": "Free to read. Sponsors paying $10 a month get the monthly briefing a month before the free copy.",
+    "maker": "Simon Willison",
+    "highlights": [
+      "2,356 posts tagged ai and 663 tagged llm",
+      "Content types: entries, links, quotes, notes and guides",
+      "Atom feed covering everything",
+      "Monthly briefing for sponsors at $10 a month via GitHub Sponsors",
+      "Separate TIL and tools sites",
+      "Author of Datasette, LLM and sqlite-utils"
+    ],
+    "useCases": [
+      "Getting a quick hands-on read on a new model release",
+      "Learning practical ways of working with coding agents",
+      "Finding small tools and tips for working with LLMs"
+    ],
+    "gettingStarted": [
+      "Open the site and read the latest entries on the home page.",
+      "Subscribe to the Atom feed in a feed reader.",
+      "Use tags such as ai or llm to browse a topic."
+    ],
+    "limitations": [
+      "It reflects one person's interests and is not systematic news coverage."
+    ],
+    "links": {
+      "website": "https://simonwillison.net/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.dwarkesh.com/": {
+    "summary": "The Dwarkesh Podcast is a long-form interview show hosted by Dwarkesh Patel and published through Substack, where it has more than 121,000 subscribers. Its tagline is deeply researched interviews. Recent interviews run from about one hour to over an hour and a half and feature AI researchers such as Paul Christiano and Daniel Kokotajlo, alongside historians such as Robert Caro. Patel also publishes his own essays on AI progress on the same site. Episodes are on YouTube, Apple Podcasts and Spotify, and no posts in the recent archive are marked as paid.",
+    "pricing": "Free to listen and subscribe. The pages checked show no paid tier.",
+    "maker": "Dwarkesh Patel",
+    "highlights": [
+      "Hosted by Dwarkesh Patel",
+      "Over 121,000 subscribers on Substack",
+      "Available on YouTube, Apple Podcasts and Spotify",
+      "Recent guests: Paul Christiano, Daniel Kokotajlo, Robert Caro",
+      "Essays by the host published alongside episodes",
+      "Companion flashcards site"
+    ],
+    "useCases": [
+      "Hearing AI researchers argue their views at length",
+      "Following debates about AI timelines and consequences",
+      "Listening to in-depth interviews on history and technology"
+    ],
+    "gettingStarted": [
+      "Open the site and pick an episode from the archive.",
+      "Listen on YouTube, Apple Podcasts or Spotify.",
+      "Subscribe by email to get new episodes and essays."
+    ],
+    "limitations": [
+      "Apple Podcasts lists the show under the older name The Lunar Society.",
+      "Not every episode is about AI; recent guests include historians."
+    ],
+    "links": {
+      "website": "https://www.dwarkesh.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://discuss.huggingface.co/": {
+    "summary": "The Hugging Face Forums are the company's official community discussion site, running on Discourse. People ask and answer questions about the Hugging Face libraries, models, the Hub, Spaces and the courses. Categories are split by skill level (Beginners, Intermediate), by library (Transformers, Datasets, Tokenizers, Accelerate, Diffusers, Optimum) and by deployment target, including Inference Endpoints, Amazon SageMaker, Azure and Google Cloud. Beginners is the largest category, with more than 9,000 topics. Recent threads cover subjects such as quantization choices, MCP tool dispatch and regression testing for agents.",
+    "pricing": "Free.",
+    "maker": "Hugging Face",
+    "highlights": [
+      "Beginners: 9,114 topics; Transformers: 4,561 topics",
+      "Per-library categories: Datasets, Tokenizers, Accelerate, Diffusers",
+      "Course category with 194 topics",
+      "Cloud categories: SageMaker, Azure ML and Google Cloud",
+      "Show and Tell category for sharing projects",
+      "Gradio category is archived and read-only"
+    ],
+    "useCases": [
+      "Getting help with an error in a Hugging Face library",
+      "Asking questions while following a Hugging Face course",
+      "Sharing a project in Show and Tell",
+      "Discussing research and model behavior"
+    ],
+    "gettingStarted": [
+      "Search the forum for your error message or question first.",
+      "Pick the category that matches your library or level.",
+      "Post a new topic there with your code and the full error.",
+      "Read the guidelines linked in the forum navigation before posting."
+    ],
+    "limitations": [
+      "The Gradio category is archived and read-only.",
+      "Replies are not guaranteed: recent topics had between 0 and 27."
+    ],
+    "links": {
+      "website": "https://discuss.huggingface.co/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://news.ycombinator.com/": {
+    "summary": "Hacker News is the link aggregator and discussion site owned and funded by Y Combinator. Users submit stories, mostly about technology and science, and vote them up, and a story's rank falls as it ages. AI model releases, papers and tools reach the front page regularly, each with a comment thread: on the day checked, 6 of the 30 front-page stories were about AI. Ask HN collects questions and Show HN is for sharing your own work. There is also an official read-only API with no rate limit, which makes it simple to build alerts or analysis on top.",
+    "pricing": "Free. The site is owned and funded by Y Combinator.",
+    "maker": "Y Combinator",
+    "highlights": [
+      "Sections: new, past, comments, ask, show and jobs",
+      "6 of 30 front-page stories were about AI on the day checked",
+      "Ranking: points divided by a power of the story's age",
+      "Official read-only API with no rate limit",
+      "Monthly Who Is Hiring thread",
+      "Owned by Y Combinator; the HN team is editorially independent"
+    ],
+    "useCases": [
+      "Scanning the day's main tech and AI stories",
+      "Reading discussion of a new model or tool release",
+      "Launching a project through Show HN",
+      "Pulling stories and comments through the API"
+    ],
+    "gettingStarted": [
+      "Open the front page and scan the top 30 stories.",
+      "Follow the comments link under a story to read the discussion.",
+      "Create an account to vote, comment or submit.",
+      "Read the guidelines and FAQ before posting, especially for Show HN."
+    ],
+    "limitations": [
+      "It covers all of technology, so AI stories are mixed in with everything else.",
+      "Downvoting comments and flagging need a minimum karma."
+    ],
+    "links": {
+      "website": "https://news.ycombinator.com/",
+      "docs": "https://github.com/HackerNews/API"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/papers": {
+    "summary": "Hugging Face Daily Papers is a daily feed of new AI research papers, credited to AK and the research community and showing an upvote count for each paper. Entries name who submitted them, carry an organization badge where there is one and link to a community discussion on Hugging Face. You can browse by day, week or month, or open the trending view. An optional email sends trending papers once a day. It shows dozens of papers a day against the hundreds on arXiv, and the old Papers with Code address now redirects to its trending page.",
+    "pricing": "Free.",
+    "maker": "Hugging Face",
+    "highlights": [
+      "Daily, Weekly and Monthly tabs plus a trending view",
+      "Community upvotes shown on every paper",
+      "Per-paper community discussion",
+      "Daily email of trending papers, after signing in",
+      "The Papers with Code address redirects to the trending page"
+    ],
+    "useCases": [
+      "Scanning each day's most upvoted AI papers",
+      "Following discussion on a specific paper",
+      "Catching up on a week or month of research"
+    ],
+    "gettingStarted": [
+      "Open the page to see the papers for the current day.",
+      "Switch to the Weekly or Monthly tab to catch up.",
+      "Open a paper to read its details and community comments.",
+      "Sign in and subscribe to get trending papers by email."
+    ],
+    "limitations": [
+      "The list depends on what the community submits and upvotes, so it is not complete.",
+      "The page has no paper-specific search box, only the site-wide search."
+    ],
+    "links": {
+      "website": "https://huggingface.co/papers"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://arxiv.org/list/cs.AI/recent": {
+    "summary": "This is arXiv's listing of recent submissions in the Artificial Intelligence (cs.AI) category, grouped by day with the newest first. Each entry gives the arXiv ID, title, authors, subject categories and any author comments, with links to the abstract, PDF, HTML and other formats. Nothing is ranked or curated, and the volume is high: 255 entries on the day checked and 1,625 across the five days listed. Entries can carry several subject categories, so work from machine learning and other fields appears here too. A separate view shows only the current day's new changes.",
+    "pricing": "Free.",
+    "maker": "arXiv",
+    "highlights": [
+      "Grouped by day, newest first, across five listing days",
+      "255 entries on 10 December 2026; 1,625 in the full recent list",
+      "Page sizes of 25, 50, 100 or all (up to 2,000)",
+      "Links to abstract, PDF, HTML and other formats for each paper",
+      "Separate view for the current day's new changes"
+    ],
+    "useCases": [
+      "Scanning every new AI preprint as it appears",
+      "Checking a day's submissions for work in your area",
+      "Getting abstracts and PDFs straight from the source"
+    ],
+    "gettingStarted": [
+      "Open the listing and choose a day from the date links at the top.",
+      "Raise the page size if you want more than 50 entries per page.",
+      "Skim the titles and subject lines, then open the abstract for anything relevant.",
+      "Use the new-changes view to see a single day's additions."
+    ],
+    "limitations": [
+      "Nothing is ranked or filtered, so expect hundreds of titles a day.",
+      "arXiv hosts preprints, which have not necessarily been peer reviewed."
+    ],
+    "links": {
+      "website": "https://arxiv.org/list/cs.AI/recent"
+    },
+    "checked": "2026-12-10"
+  }
+}

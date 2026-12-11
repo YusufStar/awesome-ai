@@ -1,0 +1,1576 @@
+{
+  "https://github.com/microsoft/TRELLIS.2": {
+    "summary": "TRELLIS.2 is Microsoft's open 4-billion-parameter image-to-3D model. It turns a single image into a textured mesh with base color, roughness, metallic and opacity maps, exported as GLB. Its O-Voxel sparse voxel representation handles open surfaces, non-manifold geometry and enclosed interior structures that iso-surface methods tend to lose. Code, weights and the full training pipeline are released under the MIT license. It is aimed at researchers and technical artists who run generation on their own high-memory NVIDIA GPUs.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Linux with an NVIDIA GPU that has at least 24 GB of memory (verified on A100 and H100). CUDA Toolkit 12.4 is recommended, along with Conda and Python 3.8 or later.",
+    "maker": "Microsoft",
+    "license": "MIT",
+    "highlights": [
+      "Generates at 512, 1024 or 1536 voxel resolution",
+      "About 3 s at 512 and 60 s at 1536 on an NVIDIA H100",
+      "PBR output: base color, roughness, metallic and opacity",
+      "Tested on Linux only; needs an NVIDIA GPU with 24 GB or more",
+      "Training code and shape-conditioned texture generation included",
+      "MIT; nvdiffrast and nvdiffrec dependencies have their own licenses"
+    ],
+    "useCases": [
+      "Turning concept art or photos into textured 3D assets",
+      "Generating PBR textures for an existing mesh",
+      "Fine-tuning or training a 3D generator on custom data",
+      "Trying image-to-3D in the hosted Hugging Face demo"
+    ],
+    "gettingStarted": [
+      "Try the hosted demo on Hugging Face Spaces to judge the output quality first.",
+      "On a Linux machine with a 24 GB NVIDIA GPU, get the repository together with its submodules.",
+      "Run the repository's setup script to create the conda environment and build the dependencies.",
+      "Run the example script on an image; the weights download from Hugging Face and it writes a GLB file and a preview video.",
+      "Launch the included web demo for interactive use."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "PyTorch",
+      "Conda"
+    ],
+    "limitations": [
+      "It takes image input only; there is no text-to-3D mode.",
+      "Exported GLB files are opaque by default, so transparency has to be connected by hand in your 3D software.",
+      "It has not been tested on Windows or macOS."
+    ],
+    "links": {
+      "github": "https://github.com/microsoft/TRELLIS.2",
+      "website": "https://microsoft.github.io/TRELLIS.2",
+      "huggingface": "https://huggingface.co/microsoft/TRELLIS.2-4B",
+      "paper": "https://arxiv.org/abs/2512.14692",
+      "demo": "https://huggingface.co/spaces/microsoft/TRELLIS.2"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/TencentARC/Pixal3D": {
+    "summary": "Pixal3D is an image-to-3D model from Tsinghua University and Tencent ARC Lab, accepted at SIGGRAPH 2026. It generates a mesh with PBR textures from a single image. Instead of injecting image features loosely through attention, it back-projects pixel features into 3D, so the geometry follows the input image closely. The main branch runs on the TRELLIS.2 backbone, and a paper branch reproduces the published results on Direct3D-S2. A multi-view mode added in September 2026 accepts several views with camera data.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "The same environment as TRELLIS.2, which means Linux and an NVIDIA GPU with CUDA. A low-VRAM mode loads models on demand.",
+    "maker": "Tencent ARC Lab and Tsinghua University",
+    "license": "MIT",
+    "highlights": [
+      "Outputs GLB; resolution 1536, or 1024 in low-VRAM mode",
+      "Multi-view inference with separate weights, added September 2026",
+      "Training code and data preparation toolkit included",
+      "Gradio web demo in the repo and a hosted demo on Hugging Face",
+      "Community ComfyUI integration listed in the README",
+      "MIT license; third-party components keep their own terms"
+    ],
+    "useCases": [
+      "Generating a 3D asset that matches a reference image closely",
+      "Reconstructing an object from four orbit views",
+      "Reproducing the SIGGRAPH 2026 paper results",
+      "Training the three-stage cascade on your own data"
+    ],
+    "gettingStarted": [
+      "Try the hosted demo on Hugging Face Spaces.",
+      "For local use, first set up the TRELLIS.2 environment by following its installation guide.",
+      "Install Pixal3D's additional dependencies as listed in the README.",
+      "Run the inference script on an image to get a GLB file, adding the low-VRAM option on smaller GPUs.",
+      "Start the bundled web demo for interactive generation."
+    ],
+    "worksWith": [
+      "TRELLIS.2",
+      "Direct3D-S2",
+      "ComfyUI",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Setup depends on a working TRELLIS.2 installation plus extra compiled packages.",
+      "Multi-view input needs camera parameters for each view in a transforms file.",
+      "The README does not state a VRAM figure."
+    ],
+    "links": {
+      "github": "https://github.com/TencentARC/Pixal3D",
+      "website": "https://ldyang694.github.io/projects/pixal3d/",
+      "huggingface": "https://huggingface.co/TencentARC/Pixal3D",
+      "paper": "https://arxiv.org/abs/2605.10922",
+      "demo": "https://huggingface.co/spaces/TencentARC/Pixal3D"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1": {
+    "summary": "Hunyuan3D 2.1 is Tencent's open image-to-3D system, made of a 3.3B-parameter shape model and a 2B-parameter texture model that paints PBR materials. Tencent released the full weights and training code, so developers can run it locally or fine-tune it. It supports macOS, Windows and Linux and includes a Gradio app with a low-VRAM mode. The Tencent community license does not apply in the EU, the UK or South Korea, and very large services need a separate license.",
+    "pricing": "Free to download under the Tencent Hunyuan 3D 2.1 Community License. Services with more than 1 million monthly active users must request a license from Tencent.",
+    "requirements": "Tested with Python 3.10 and PyTorch 2.5.1 with CUDA 12.4. Shape generation takes 10 GB of VRAM, and shape plus texture takes 29 GB.",
+    "maker": "Tencent",
+    "license": "Tencent Hunyuan 3D 2.1 Community License",
+    "highlights": [
+      "10 GB VRAM for shape, 21 GB for texture, 29 GB for both",
+      "Supports macOS, Windows and Linux",
+      "PBR texture model replaces the RGB texturing of version 2.0",
+      "Full weights and training code published",
+      "Community ComfyUI nodes and Unity support listed in the README",
+      "License excludes EU, UK and South Korea; 1M MAU cap"
+    ],
+    "useCases": [
+      "Generating a textured 3D asset from one image",
+      "Painting PBR textures onto an existing mesh",
+      "Fine-tuning the shape or texture model on custom data",
+      "Running 3D generation inside ComfyUI through community nodes"
+    ],
+    "gettingStarted": [
+      "Try the hosted demo on Hugging Face Spaces.",
+      "For local use, set up Python 3.10 with PyTorch 2.5.1 and install the repository requirements.",
+      "Build the custom rasterizer and renderer components as the README describes.",
+      "Launch the Gradio app, with low-VRAM mode if needed, and upload an image."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Unity",
+      "Gradio",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The license does not apply in the European Union, the United Kingdom or South Korea.",
+      "Texture generation needs 21 GB of VRAM."
+    ],
+    "links": {
+      "github": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+      "website": "https://3d.hunyuan.tencent.com",
+      "huggingface": "https://huggingface.co/tencent/Hunyuan3D-2.1",
+      "paper": "https://arxiv.org/pdf/2506.15442",
+      "demo": "https://huggingface.co/spaces/tencent/Hunyuan3D-2.1"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/facebookresearch/sam-3d-objects": {
+    "summary": "SAM 3D Objects is Meta's foundation model for reconstructing the 3D shape, texture and layout of objects from a single image. You supply an image and a mask for the object, and it returns a 3D model with its pose in the scene. It is trained to handle occlusion, clutter and small objects in natural photos, which separates it from generators tuned on clean renders. It is one half of SAM 3D, alongside SAM 3D Body for people. Code and gated checkpoints are released under the SAM License.",
+    "pricing": "Free to use under Meta's SAM License; checkpoints require an approved access request on Hugging Face.",
+    "requirements": "64-bit Linux and an NVIDIA GPU with at least 32 GB of VRAM, plus a Hugging Face account with approved access to the checkpoints.",
+    "maker": "Meta",
+    "license": "SAM License",
+    "highlights": [
+      "Single-object and multi-object reconstruction notebooks",
+      "Quick-start example exports a Gaussian splat as PLY",
+      "Needs 64-bit Linux and an NVIDIA GPU with at least 32 GB VRAM",
+      "Checkpoints are gated on Hugging Face and need an access request",
+      "Encoder weights and an artist object benchmark added June 2026",
+      "SAM License covers code and checkpoints"
+    ],
+    "useCases": [
+      "Turning objects in real photos into 3D models",
+      "Reconstructing several objects from one scene with their layout",
+      "Combining object and human reconstructions in one frame of reference",
+      "Benchmarking 3D reconstruction on real-world images"
+    ],
+    "gettingStarted": [
+      "Try the web demo in Meta's Segment Anything playground.",
+      "Request access to the gated checkpoint repository on Hugging Face and log in with a token.",
+      "Create the environment from the repository's setup guide on a Linux machine.",
+      "Run the demo script or the single-object notebook with an image and a mask.",
+      "Save the result as a Gaussian splat PLY file."
+    ],
+    "worksWith": [
+      "SAM 3D Body",
+      "Hugging Face",
+      "Segment Anything Playground"
+    ],
+    "limitations": [
+      "The SAM License is a custom Meta license with trade-control restrictions, not a standard open-source license.",
+      "You have to provide a mask for each object you want reconstructed.",
+      "The 32 GB VRAM requirement is above most consumer graphics cards."
+    ],
+    "links": {
+      "github": "https://github.com/facebookresearch/sam-3d-objects",
+      "website": "https://ai.meta.com/sam3d/",
+      "paper": "https://arxiv.org/abs/2511.16624",
+      "demo": "https://www.aidemos.meta.com/segment-anything/editor/convert-image-to-3d",
+      "huggingface": "https://huggingface.co/facebook/sam-3d-objects"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/wgsxm/PartCrafter": {
+    "summary": "PartCrafter is a research model, published at NeurIPS 2025, that generates a 3D mesh from one RGB image as several separate parts in a single pass. You set the number of parts yourself or let a vision-language model suggest it. A scene-level checkpoint trained on 3D-Front builds rooms out of multiple objects in the same way. It is fine-tuned from TripoSG, and differs from most image-to-3D models by returning parts you can split, edit or animate instead of one fused mesh.",
+    "pricing": "Free and open source under the MIT license. The optional part-suggestion and style-transfer features need your own Gemini API key.",
+    "requirements": "A CUDA GPU with at least 8 GB of VRAM. The authors tested on Debian 12 with Python 3.11 and PyTorch 2.5.1.",
+    "maker": "Yuchen Lin and collaborators",
+    "license": "MIT",
+    "highlights": [
+      "Object-level and scene-level checkpoints on Hugging Face",
+      "Runs on a CUDA GPU with at least 8 GB VRAM",
+      "Optional Gemini-based part-count suggestion and photo style transfer",
+      "Training code and data preprocessing scripts included",
+      "Tested on Linux; a community Windows fork exists",
+      "MIT license"
+    ],
+    "useCases": [
+      "Generating props that come apart into separate meshes",
+      "Building a multi-object room scene from one image",
+      "Preparing separate parts for rigging or animation",
+      "Researching compositional 3D generation"
+    ],
+    "gettingStarted": [
+      "Try the community demo on Hugging Face Spaces.",
+      "For local use, create a Python 3.11 environment with PyTorch and run the repository's setup script.",
+      "Run the inference script on one of the example images with a part count.",
+      "Add the background-removal option when you use your own images.",
+      "Find the generated part meshes in the results folder."
+    ],
+    "worksWith": [
+      "TripoSG",
+      "Gemini API",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "It was trained on rendered Objaverse images, so real photos may need the style-transfer step.",
+      "You have to choose the number of parts or rely on an external vision-language model.",
+      "The preprocessed training dataset has not been released."
+    ],
+    "links": {
+      "github": "https://github.com/wgsxm/PartCrafter",
+      "website": "https://wgsxm.github.io/projects/partcrafter",
+      "huggingface": "https://huggingface.co/wgsxm/PartCrafter",
+      "paper": "https://arxiv.org/abs/2506.05573",
+      "demo": "https://huggingface.co/spaces/alexnasa/PartCrafter"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/MrForExample/ComfyUI-3D-Pack": {
+    "summary": "ComfyUI-3D-Pack is a node suite by MrForExample that lets ComfyUI generate and process 3D assets in the same graph as image workflows. It wraps many open generators, including Hunyuan3D 2.1, PartCrafter, TripoSG, TRELLIS, Stable3DGen, InstantMesh and Stable Fast 3D, and adds nodes for Gaussian splatting, NeRF and mesh processing. Its value is one install and one interface for models that each have their own setup. The README's example workflows were last updated in June 2025.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "A working ComfyUI install. Pre-built dependencies cover Windows 10/11 with Python 3.12, CUDA 12.4 and PyTorch 2.5.1; other setups build from source, and some nodes need Visual Studio Build Tools or gcc.",
+    "maker": "MrForExample",
+    "license": "MIT",
+    "highlights": [
+      "Installs through ComfyUI-Manager",
+      "Wraps 19 model families, from TripoSR to Hunyuan3D 2.1",
+      "Pre-builds target Windows 10/11, Python 3.12 and CUDA 12.4",
+      "Docker instructions and a community Windows portable build",
+      "Example workflows provided for the wrapped models",
+      "MIT license; wrapped models keep their own licenses"
+    ],
+    "useCases": [
+      "Comparing several image-to-3D models in one ComfyUI graph",
+      "Chaining image generation into 3D mesh generation",
+      "Generating part-segmented meshes with the PartCrafter nodes",
+      "Texturing meshes with MV-Adapter multi-view images"
+    ],
+    "gettingStarted": [
+      "Install the pack from ComfyUI-Manager, or use the setup command on this page inside your custom nodes folder.",
+      "Let the bundled install script fetch the pre-built dependencies for your environment.",
+      "Copy the example input files into the ComfyUI input folder.",
+      "Open one of the example workflows and install any missing nodes through ComfyUI-Manager.",
+      "Queue the workflow; model weights download on first run."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "ComfyUI-Manager",
+      "Hunyuan3D 2.1",
+      "PartCrafter",
+      "TripoSG",
+      "TRELLIS",
+      "InstantMesh",
+      "Stable Fast 3D"
+    ],
+    "limitations": [
+      "It wraps the original TRELLIS, not TRELLIS.2.",
+      "Outside the pre-built Windows configuration, dependencies compile locally.",
+      "Stable Fast 3D weights require accepting Stability AI's terms on Hugging Face first."
+    ],
+    "links": {
+      "github": "https://github.com/MrForExample/ComfyUI-3D-Pack",
+      "docs": "https://github.com/MrForExample/ComfyUI-3D-Pack/blob/main/DOCKER_INSTRUCTIONS.md"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.meshy.ai/": {
+    "summary": "Meshy is a hosted 3D generator that turns text prompts or images into textured models, used by game developers, 3D-printing hobbyists and designers. Beyond generation it covers PBR texturing, a low-poly mode with adjustable polygon count, auto-rigging for humanoids and quadrupeds with motion presets, and printability checks. It stands out for its reach: plugins for the main engines and modelling tools, direct hand-off to print slicers, and an API, a CLI and a remote MCP server for agents. Free-plan output is licensed CC BY 4.0.",
+    "pricing": "The Free plan gives 100 credits a month with one concurrent task and CC BY 4.0 output. Paid plans start at Starter with 250 credits a month and private, customer-owned assets; API access starts at Pro, and prices are shown in local currency.",
+    "requirements": "A web browser and a Meshy account; mobile apps are on the App Store and Google Play. API use needs the Pro plan or higher.",
+    "maker": "Meshy",
+    "highlights": [
+      "Exports FBX, GLB, OBJ, USDZ, STL and 3MF",
+      "Plugins for Unity, Unreal, Godot, Blender, Maya, 3ds Max and Roblox",
+      "Auto-rigging for humanoids and quadrupeds with 500+ animations",
+      "API model list runs from meshy-6-lite to meshy-7.5",
+      "Remote MCP server and CLI for coding agents",
+      "Free plan: 100 credits a month, CC BY 4.0 license"
+    ],
+    "useCases": [
+      "Generating game props and characters from text or concept art",
+      "Checking and splitting models for 3D printing",
+      "Rigging and animating a generated character",
+      "Calling 3D generation from an app or agent through the API"
+    ],
+    "gettingStarted": [
+      "Create a free account on the Meshy website.",
+      "Choose Text to 3D or Image to 3D and enter a prompt or upload an image.",
+      "Pick a result, then texture it or reduce it to the polygon count you need.",
+      "Download the model in a format such as GLB or FBX, or send it to an engine through a plugin."
+    ],
+    "worksWith": [
+      "Unity",
+      "Unreal Engine",
+      "Godot",
+      "Blender",
+      "Roblox Studio",
+      "Bambu Studio",
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "The Free plan allows 10 model downloads a month, and its output requires attribution under CC BY 4.0.",
+      "API access is not included below the Pro plan.",
+      "Monthly credits reset each month and do not accumulate."
+    ],
+    "links": {
+      "website": "https://www.meshy.ai/",
+      "docs": "https://docs.meshy.ai/en",
+      "pricing": "https://www.meshy.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.tripo3d.ai/": {
+    "summary": "Tripo is a hosted text- and image-to-3D generator from VAST. Its line-up has two model series: the H series for high-detail assets, where H3.5 outputs triangle meshes of up to 5 million faces, and the P series for game-ready meshes, where P2.0 generates native quad topology of up to 25,000 quads. Texturing, part segmentation, retopology, auto-rigging and animation retargeting are available in Tripo Studio. A pay-per-task developer API, with an MCP server and a CLI, covers the same functions.",
+    "pricing": "The Free plan includes 200 credits a month. Paid plans start at Starter, $5 a month for 750 credits, and include commercial use; the developer API is billed per task, for example $0.20 to $0.30 for image to 3D.",
+    "requirements": "A web browser and a Tripo account. The developer API uses a prepaid balance, and its CLI needs Node.js 20 or later.",
+    "maker": "VAST (Tripo AI)",
+    "highlights": [
+      "H3.5: triangle meshes from 500 to 5,000,000 faces",
+      "P2.0: native quads up to 25k faces, or triangles up to 50k",
+      "Exports GLB, FBX, OBJ and USDZ",
+      "API priced per task, from $0.10 per generated model",
+      "Integrations named for Blender, ComfyUI, Unity and Unreal Engine",
+      "Free plan: 200 credits a month"
+    ],
+    "useCases": [
+      "Generating high-detail models for 3D printing or hero assets",
+      "Creating low-poly quad meshes for game engines",
+      "Rigging and animating generated characters",
+      "Adding 3D generation to an app through the API"
+    ],
+    "gettingStarted": [
+      "Create a free account in Tripo Studio.",
+      "Enter a text prompt or upload one or more images.",
+      "Choose an H-series model for detail or a P-series model for clean low-poly topology.",
+      "Texture, segment or rig the result as needed.",
+      "Export in a format such as GLB or FBX."
+    ],
+    "worksWith": [
+      "Blender",
+      "ComfyUI",
+      "Unity",
+      "Unreal Engine",
+      "MCP clients",
+      "fal",
+      "Bambu Lab"
+    ],
+    "limitations": [
+      "H3.5 outputs triangles only; quads need the retopology step or a P-series model.",
+      "On the Free plan, models carry an attribution requirement and Tripo keeps the IP.",
+      "Older Tripo pages quote different free credits and prices, so check the live pricing page before buying."
+    ],
+    "links": {
+      "docs": "https://developers.tripo3d.ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://hyper3d.ai/": {
+    "summary": "Rodin is the image- and text-to-3D generator on Hyper3D, the platform run by Deemos. It is aimed at teams that need assets ready for further production work, with clean topology, UVs and PBR materials. Beyond one-shot generation it supports partial edits of selected regions, part-level tools, and 3D ControlNet guidance from bounding boxes, voxels or point clouds. A WorldGen mode turns images into editable scenes made of separate objects. Plugins cover most modelling tools and engines, and an API and an MCP offering serve pipelines.",
+    "pricing": "You can start free, and extra credits are sold at $1.50 each. The Creator plan costs $30 a month, or $288 billed yearly, for about 60 models with unlimited private assets.",
+    "requirements": "A web browser and a Hyper3D account.",
+    "maker": "Deemos",
+    "highlights": [
+      "Exports STL, FBX, OBJ, GLB, GLTF and USDZ",
+      "Gen-2.5 model with Remix and Turbo generation options",
+      "3D ControlNet guides shape with boxes, voxels or point clouds",
+      "Plugins for Blender, Unity, Unreal, Godot, Maya and Cinema 4D",
+      "API, MCP access and a ComfyUI integration",
+      "Creator plan: $30 a month, about 60 models"
+    ],
+    "useCases": [
+      "Generating production assets with usable topology and UVs",
+      "Editing one region of a generated model without redoing it",
+      "Constraining a model's proportions with a bounding box or voxels",
+      "Building an editable scene from reference images"
+    ],
+    "gettingStarted": [
+      "Sign up on the Hyper3D site; the page says you can start with free credits.",
+      "Upload an image or type a prompt and pick a generation mode.",
+      "Review the result and refine it with partial edits or the part tools.",
+      "Export in a format such as GLB or FBX, or send it to your tool through a plugin."
+    ],
+    "worksWith": [
+      "Blender",
+      "Unity",
+      "Unreal Engine",
+      "Godot",
+      "Maya",
+      "3ds Max",
+      "Cinema 4D",
+      "ComfyUI"
+    ],
+    "limitations": [
+      "The Free plan keeps only 10 private assets.",
+      "Plans list an estimated number of models instead of a fixed credit count.",
+      "The ChatAvatar commercial license is only in the Business plan."
+    ],
+    "links": {
+      "website": "https://hyper3d.ai/",
+      "docs": "https://hyper3d.ai/features/api",
+      "pricing": "https://hyper3d.ai/subscribe"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.sloyd.ai/": {
+    "summary": "Sloyd is a browser-based 3D creation suite aimed at game developers, Roblox creators and 3D-printing users. It generates models from text or images, or from handcrafted parametric templates, and lets you set a target polygon count and choose quads or triangles. Rigging, animation, retexturing, splitting a model into parts and printability checks are built in. Its Pro plan offers unlimited 3D generation under fair-use limits, where most rivals meter every model in credits. It has also added image, video, audio and skybox tools.",
+    "pricing": "The free tier has a limited generation allowance for personal use. Plus costs $15 a month, or $12.50 a month billed yearly, for 100 generations; Pro costs $50 a month for unlimited generation under fair-use limits.",
+    "requirements": "A web browser and a Sloyd account.",
+    "maker": "Sloyd",
+    "highlights": [
+      "Exports GLB, FBX, OBJ, USDZ, BLEND, STL, 3MF and PLY",
+      "Plugins for Unity, Unreal, Blender, Godot and Roblox",
+      "Target polycount control with quad or triangle topology",
+      "Plus plan: $15 a month for 100 generations a month",
+      "API and MCP server; the API is billed separately",
+      "Commercial license on paid plans; free tier is personal use only"
+    ],
+    "useCases": [
+      "Generating low-poly game props with a set polygon budget",
+      "Customising parametric template models",
+      "Rigging and animating a generated character",
+      "Checking and preparing a model for 3D printing"
+    ],
+    "gettingStarted": [
+      "Open Sloyd in a browser and sign up for a free account.",
+      "Describe an object, upload an image, or start from a template.",
+      "Set the polygon count and topology, then retexture or rig the model if needed.",
+      "Export in a standard format or send the model to an engine with a plugin, which needs a paid plan."
+    ],
+    "worksWith": [
+      "Unity",
+      "Unreal Engine",
+      "Blender",
+      "Godot",
+      "Roblox",
+      "Claude",
+      "Cursor"
+    ],
+    "limitations": [
+      "Free accounts can only export community models and may not use output commercially.",
+      "API access is not part of any subscription and is paid for separately with prepaid credits.",
+      "Reselling models on marketplaces requires the Pro plan."
+    ],
+    "links": {
+      "website": "https://www.sloyd.ai/",
+      "docs": "https://sloyd.gitbook.io/documentation",
+      "pricing": "https://www.sloyd.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.kaedim3d.com/": {
+    "summary": "Kaedim is a managed 3D production platform for game studios, product design teams and e-commerce brands. Teams submit sketches, concept art, reference packs or product photos and get back 3D assets, which they can review, mark up and send back for unlimited revisions until approved. Its documentation says it combines machine learning with an in-house art team, which is what separates it from self-serve generators. Customer IP is not used to train models, and customers own their custom assets with commercial rights.",
+    "pricing": "Pricing is not published on the website; you book a demo to get a quote.",
+    "maker": "Kaedim",
+    "highlights": [
+      "Exports OBJ, FBX, GLB, GLTF and USD",
+      "Models are low-poly, quad-based, watertight and split into subparts",
+      "Review, markup and unlimited-revision workflow",
+      "ISO 27001 certified; data encrypted in transit and at rest",
+      "Customer IP is not used for AI training",
+      "Assets are returned in hours, according to the site"
+    ],
+    "useCases": [
+      "Turning concept art into game-ready props and characters",
+      "Producing product models and CGI from photos",
+      "Scaling asset production without adding modelling staff"
+    ],
+    "gettingStarted": [
+      "Book a demo through the Kaedim website, since pricing is not published.",
+      "Submit sketches, references or product photos together with a brief.",
+      "Review the returned model and mark up any changes.",
+      "Approve the asset and download it in the format your pipeline uses."
+    ],
+    "limitations": [
+      "No prices are shown on the website.",
+      "Turnaround is quoted in hours, not seconds, because assets go through production and review."
+    ],
+    "links": {
+      "website": "https://www.kaedim3d.com/",
+      "docs": "https://docs.kaedim3d.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/sakalond/StableGen": {
+    "summary": "StableGen is a Blender add-on by Ondřej Sakala that textures meshes and whole scenes with diffusion models running on a ComfyUI server. It renders guidance views from cameras in the scene, generates each view with the earlier ones as context, and projects the results back onto the surfaces. It can also generate meshes with TRELLIS.2, rig them with SkinTokens, estimate PBR maps and export to game engines. Unlike single-image texture tools, it keeps one texture consistent around an object, and it can install and manage ComfyUI itself.",
+    "pricing": "Free and open source under GPL-3.0. Some optional models, such as Qwen Image 2.1 and Bria FIBO 2.0, are licensed for non-commercial use only.",
+    "requirements": "Blender 4.2 to 4.5 or 5.1 and later on Windows, Linux or Apple Silicon macOS, plus ComfyUI. An NVIDIA GPU is preferred, with about 8 GB of VRAM for SDXL and 16 GB or more for Qwen Image, and 10 to 50 GB of disk space for models.",
+    "maker": "Ondřej Sakala (sakalond)",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Blender 4.2 to 4.5 or 5.1+; Blender 5.0 is not supported",
+      "Texturing with SDXL or Qwen Image; TRELLIS.2 for mesh generation",
+      "Masked Edit regenerates only the painted texture region",
+      "PBR maps through Marigold; LATO.2 low-poly remeshing",
+      "v0.5.0 installs and starts ComfyUI from inside Blender",
+      "GPL-3.0; some models it runs are non-commercial"
+    ],
+    "useCases": [
+      "Texturing an existing mesh or a whole scene from a prompt",
+      "Generating a rigged character from one prompt",
+      "Repainting part of a texture without touching the rest",
+      "Exporting textured, rigged assets to Unreal Engine, Unity or Godot"
+    ],
+    "gettingStarted": [
+      "Download the add-on ZIP for your system from the releases page and install it from disk in Blender's extension preferences.",
+      "Allow online access in Blender's network preferences.",
+      "Open the StableGen panel and choose where ComfyUI comes from: its own install, your existing folder, or a remote server.",
+      "Install the models you need from the same page, such as SDXL for texturing.",
+      "Select a mesh, add cameras, write a texture prompt and generate."
+    ],
+    "worksWith": [
+      "Blender",
+      "ComfyUI",
+      "TRELLIS.2",
+      "SDXL",
+      "Qwen Image",
+      "SkinTokens",
+      "Unreal Engine",
+      "Godot"
+    ],
+    "limitations": [
+      "Blender 5.0 is not supported.",
+      "The built-in ComfyUI installer has only been tested on Windows so far.",
+      "Qwen Image 2.1, Bria FIBO 2.0 and the DINOv3 encoder used by TRELLIS.2 carry their own license limits."
+    ],
+    "links": {
+      "github": "https://github.com/sakalond/StableGen",
+      "docs": "https://github.com/sakalond/StableGen/wiki",
+      "download": "https://github.com/sakalond/StableGen/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/carson-katri/dream-textures": {
+    "summary": "Dream Textures is Carson Katri's Blender add-on that runs Stable Diffusion inside Blender for texture and concept work. It generates images from text prompts, has an option for textures that tile without visible seams, and projects textures onto whole scenes using depth-to-image. It also covers inpainting, outpainting, 4x upscaling and a render pass for restyling animations. Models run on your own machine, with builds for NVIDIA cards, other Windows GPUs through DirectML, and Apple Silicon.",
+    "pricing": "Free and open source under GPL-3.0.",
+    "requirements": "Blender 3.6 or later with an NVIDIA GPU, another GPU through DirectML on Windows, or Apple Silicon. More than 4 GB of VRAM is recommended.",
+    "maker": "Carson Katri",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Latest release v0.4.1 has builds for Blender 4.1+ and 3.6 to 4.0",
+      "Windows builds for NVIDIA (CUDA) and AMD or other GPUs (DirectML)",
+      "macOS build for Apple Silicon; Linux is a manual install",
+      "Over 4 GB of VRAM recommended",
+      "Tileable output, texture projection, inpaint, outpaint and upscaling",
+      "GPL-3.0 license"
+    ],
+    "useCases": [
+      "Generating tileable textures from a text prompt",
+      "Projecting a generated texture onto a blocked-out scene",
+      "Making concept art and background assets without leaving Blender",
+      "Restyling a rendered animation with the render pass"
+    ],
+    "gettingStarted": [
+      "Download the build for your GPU and Blender version from the latest release.",
+      "Follow the release instructions to install the add-on in Blender and enable it.",
+      "Download a Stable Diffusion model through the add-on's setup, as the Setup wiki page describes.",
+      "Open the Dream Textures panel, type a prompt and generate.",
+      "Turn on the tiling option when you need a texture that repeats."
+    ],
+    "worksWith": [
+      "Blender",
+      "Stable Diffusion",
+      "SDXL",
+      "ControlNet",
+      "DirectML"
+    ],
+    "limitations": [
+      "There is no ready-made Linux or Intel Mac build; Linux needs a manual install.",
+      "The README still mentions DreamStudio cloud processing, but DreamStudio builds stopped with v0.2.0."
+    ],
+    "links": {
+      "github": "https://github.com/carson-katri/dream-textures",
+      "docs": "https://github.com/carson-katri/dream-textures/wiki/Setup",
+      "download": "https://github.com/carson-katri/dream-textures/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.adobe.com/products/substance3d/apps/sampler.html": {
+    "summary": "Substance 3D Sampler is Adobe's material authoring application for 3D artists and designers who build PBR materials from photos or scans. Its Image to Material feature removes shadows from a photo and generates albedo, roughness, normal and displacement maps. A layer-based workflow then handles tiling, fold removal, weathering effects and material blending before export to the other Substance apps. It is sold as part of the Substance 3D Collection, not on its own, and fits best if you already work in Painter, Designer or Stager.",
+    "pricing": "Sold in the Substance 3D Collection at US$59.99 a month for individuals and US$119.99 a month per license for teams, with a free trial. Verified students and teachers get it free for personal, non-commercial use.",
+    "requirements": "An Adobe account with a Substance 3D Collection subscription or trial.",
+    "maker": "Adobe",
+    "highlights": [
+      "Image to Material: albedo, roughness, normal and displacement maps",
+      "Exports .sbsar for Painter and Stager, .sbs for Designer",
+      "HP Z Captis scanner integration for 8K materials",
+      "Round-trips images to Photoshop; supports OpenPBR",
+      "Substance 3D Collection: US$59.99 a month for individuals",
+      "Education plan is for personal, non-commercial use only"
+    ],
+    "useCases": [
+      "Turning a photo of a surface into a tileable PBR material",
+      "Digitising fabric or material samples with a scanner",
+      "Adding weathering, snow or moss to an existing material",
+      "Feeding custom materials into Substance 3D Painter"
+    ],
+    "gettingStarted": [
+      "Start the free trial or subscribe to the Substance 3D Collection.",
+      "Install and open Sampler, then import a JPEG or PNG photo of a surface.",
+      "Apply Image to Material to generate the PBR maps.",
+      "Make the result tile and adjust it with layers and filters.",
+      "Export the material as an .sbsar file for Painter or Stager."
+    ],
+    "worksWith": [
+      "Substance 3D Painter",
+      "Substance 3D Designer",
+      "Substance 3D Stager",
+      "Photoshop",
+      "HP Z Captis"
+    ],
+    "limitations": [
+      "The product page lists no standalone Sampler plan; it comes with the Collection.",
+      "The education license cannot be used for commercial work."
+    ],
+    "links": {
+      "website": "https://www.adobe.com/products/substance3d/apps/sampler.html",
+      "pricing": "https://www.adobe.com/products/substance3d/plans.html"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/VAST-AI-Research/UniRig": {
+    "summary": "UniRig is a SIGGRAPH 2025 auto-rigging framework from Tsinghua University and Tripo. An autoregressive transformer predicts a skeleton for an arbitrary mesh, then a second stage predicts per-vertex skin weights, covering humanoids, animals and objects with one model. That range is what separates it from humanoid-only riggers such as Mixamo. The released checkpoint is trained on Articulation-XL2.0, and the training code and the Rig-XL and VRoid datasets are published. The authors now point users to SkinTokens, a successor that merges both stages into one model.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.11, PyTorch 2.3.1 or later and a CUDA GPU with at least 8 GB of VRAM.",
+    "maker": "VAST AI Research (Tripo) and Tsinghua University",
+    "license": "MIT",
+    "highlights": [
+      "Accepts OBJ, FBX, GLB and VRM input",
+      "Writes skeleton and skin weights as FBX; merges into GLB",
+      "Inference needs a CUDA GPU with at least 8 GB VRAM",
+      "Training code plus Rig-XL and VRoid datasets released",
+      "Successor SkinTokens announced by the same team",
+      "MIT license"
+    ],
+    "useCases": [
+      "Rigging generated or scanned meshes for animation",
+      "Rigging animals and objects that humanoid riggers cannot handle",
+      "Batch-rigging an asset library from scripts",
+      "Training a rigging model on the released datasets"
+    ],
+    "gettingStarted": [
+      "Create a Python 3.11 environment with PyTorch and install the repository requirements, including the sparse convolution and graph libraries the README lists.",
+      "Run the skeleton generation script on a mesh to predict a skeleton.",
+      "Run the skinning script on that skeleton to predict skin weights.",
+      "Run the merge script to combine the rig with the original mesh as a GLB file."
+    ],
+    "worksWith": [
+      "Blender",
+      "VRM Add-on for Blender",
+      "Hugging Face",
+      "PyTorch"
+    ],
+    "limitations": [
+      "The checkpoint trained on Rig-XL and VRoid, which reproduces the paper's main results, is still listed as planned.",
+      "Bone attribute prediction for physics-based secondary motion has not been released.",
+      "The authors recommend the newer SkinTokens project."
+    ],
+    "links": {
+      "github": "https://github.com/VAST-AI-Research/UniRig",
+      "website": "https://zjp-shadow.github.io/works/UniRig/",
+      "huggingface": "https://huggingface.co/VAST-AI/UniRig",
+      "paper": "https://arxiv.org/abs/2504.12451"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/jasongzy/Make-It-Animatable": {
+    "summary": "Make-It-Animatable is a CVPR 2025 Highlight research project by Zhiyang Guo and collaborators that makes character meshes ready for animation. It predicts joints, skinning weights and the pose needed to bring a character back to a rest pose, so standard motions can drive it. The models were trained on Mixamo characters and motions paired on the fly in Blender. Version 2 retrains them on the Hunyuan3D 2.1 ShapeVAE backbone, accepts mesh input only, and adds Blender integration to the demo app.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.11 with the repository requirements; the helper tool the README downloads is a Linux build. Training settings target an A100 80 GB GPU.",
+    "maker": "Zhiyang Guo and collaborators",
+    "license": "MIT",
+    "highlights": [
+      "Predicts joints, skin weights and pose-to-rest transformation",
+      "v2 uses the Hunyuan3D 2.1 ShapeVAE backbone; mesh inputs only",
+      "Hosted demos for v1 and v2 on Hugging Face Spaces",
+      "v2 code lives on a separate branch of the repository",
+      "Training code and Mixamo-based dataset published",
+      "MIT license"
+    ],
+    "useCases": [
+      "Rigging AI-generated humanoid characters",
+      "Rigging characters that are not in a rest pose",
+      "Applying Mixamo-style motions to a custom character",
+      "Training a rigging model on the published dataset"
+    ],
+    "gettingStarted": [
+      "Try the v2 demo on Hugging Face Spaces with your own mesh.",
+      "For local use, get the repository with its submodules and create a Python 3.11 environment.",
+      "Download the pretrained models and example data from the project's Hugging Face repository.",
+      "Launch the demo app, or switch to the v2 branch and launch its app instead."
+    ],
+    "worksWith": [
+      "Blender",
+      "Mixamo",
+      "Hunyuan3D 2.1",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Training data is Mixamo-rigged characters, and the README does not claim support for animals or objects.",
+      "Version 2 accepts meshes only.",
+      "The README does not state how much VRAM inference needs."
+    ],
+    "links": {
+      "github": "https://github.com/jasongzy/Make-It-Animatable",
+      "website": "https://jasongzy.github.io/Make-It-Animatable/",
+      "paper": "https://arxiv.org/abs/2411.18197",
+      "demo": "https://huggingface.co/spaces/jasongzy/Make-It-Animatable-v2",
+      "huggingface": "https://huggingface.co/jasongzy/Make-It-Animatable"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://actorcore.reallusion.com/auto-rig": {
+    "summary": "AccuRIG 2 is Reallusion's free standalone auto-rigging application, distributed through its ActorCore store. It places a skeleton, assigns skin weights and rigs fingers on character meshes, including models in irregular poses, and lets you adjust joints by hand before skinning. Version 2 adds in-app search and preview of more than 4,500 ActorCore motions. Rigged characters export as FBX or USD for the main engines and 3D tools. A fuller version, Advanced AccuRIG, is built into Character Creator 4.",
+    "pricing": "AccuRIG 2 is free. Additional ActorCore motions are sold separately, and Advanced AccuRIG requires Character Creator 4.",
+    "maker": "Reallusion",
+    "highlights": [
+      "Free download from ActorCore",
+      "Exports FBX and USD; saves iAvatar for Character Creator and iClone",
+      "Finger rigging with zero to five fingers per hand",
+      "Loads FBX and OBJ models with their textures",
+      "Search and preview 4,500+ ActorCore motions in the app",
+      "Bone offset tool fixes clipping after rigging"
+    ],
+    "useCases": [
+      "Rigging scanned or sculpted characters for game engines",
+      "Rigging characters with unusual finger counts",
+      "Previewing mocap motions on a character before buying them",
+      "Sending rigged characters to iClone or Character Creator"
+    ],
+    "gettingStarted": [
+      "Download AccuRIG 2 from the ActorCore auto-rig page and install it.",
+      "Load an FBX or OBJ character and turn it to face front.",
+      "Align the centre line, rig the body, then adjust the joint markers and rig each hand.",
+      "Test the rig with poses or motions and offset bones to fix clipping.",
+      "Export as FBX or USD, choosing your target application."
+    ],
+    "worksWith": [
+      "Unreal Engine",
+      "Unity",
+      "Blender",
+      "Maya",
+      "3ds Max",
+      "Cinema 4D",
+      "Omniverse",
+      "iClone"
+    ],
+    "limitations": [
+      "The free version can import several meshes but cannot rig them separately; that needs Character Creator 4.",
+      "Skin-weight editing and facial rig features are only in Advanced AccuRIG."
+    ],
+    "links": {
+      "website": "https://actorcore.reallusion.com/auto-rig",
+      "docs": "https://manual.reallusion.com/AccuRig-2/2.0/03-introducing-the-user-interface/quick-guide.htm"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.mixamo.com/": {
+    "summary": "Mixamo is Adobe's free web service for rigging humanoid characters automatically and applying animations from its library. You upload a character, the auto-rigger builds a skeleton, and you apply animations and download the result. It is free for anyone with an Adobe ID and needs no Creative Cloud subscription. Adobe's FAQ allows royalty-free use of its characters and animations in personal, commercial and non-profit projects. It only handles humanoid characters.",
+    "pricing": "Free for anyone with an Adobe ID.",
+    "requirements": "A web browser and a personal Adobe ID. Enterprise and Federated IDs, and accounts with a China country code, cannot use it.",
+    "maker": "Adobe",
+    "highlights": [
+      "Free with an Adobe ID; no Creative Cloud subscription needed",
+      "Automatic rigging for humanoid characters",
+      "Royalty-free use in personal, commercial and non-profit projects",
+      "Not available to Enterprise or Federated Adobe IDs"
+    ],
+    "useCases": [
+      "Rigging a humanoid character without manual weight painting",
+      "Adding library animations to a game or film prototype",
+      "Getting placeholder characters and animations for a project"
+    ],
+    "gettingStarted": [
+      "Sign in on the Mixamo site with an Adobe ID.",
+      "Upload a humanoid character in a neutral pose, or choose one from the library.",
+      "Let the auto-rigger build the skeleton.",
+      "Pick an animation, preview it on the character and download the result."
+    ],
+    "limitations": [
+      "The auto-rigger only works on humanoid characters with distinct head, body, arms and legs.",
+      "Characters should be in a neutral pose, without extra props or large appendages.",
+      "Enterprise and Federated Adobe IDs are excluded."
+    ],
+    "links": {
+      "website": "https://www.mixamo.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/nv-tlabs/kimodo": {
+    "summary": "Kimodo is NVIDIA's kinematic motion diffusion model, trained on 700 hours of commercially friendly optical motion capture. It generates 3D human and humanoid robot motion from text prompts and from constraints such as full-body keyframes, end-effector targets, 2D paths and waypoints. The repository includes a command-line tool, an interactive timeline demo that runs in the browser, and a benchmark for motion generation models. Compared with most open text-to-motion models, it adds fine kinematic control and robot skeletons, and its main checkpoints use the NVIDIA Open Model License.",
+    "pricing": "Free. The code is Apache-2.0 and most checkpoints use the NVIDIA Open Model License, while the SMPL-X checkpoint is limited to research and development.",
+    "requirements": "About 17 GB of VRAM, or under 3 GB if the text encoder runs on the CPU; tested mostly on RTX 3090, RTX 4090 and A100 cards. Developed on Linux, with Windows expected to work, especially through Docker.",
+    "maker": "NVIDIA",
+    "license": "Apache-2.0 (code); NVIDIA Open Model License (most weights)",
+    "highlights": [
+      "Checkpoints for SOMA, Unitree G1 and SMPL-X skeletons",
+      "About 17 GB VRAM, or under 3 GB with the text encoder on CPU",
+      "Timeline demo with keyframe, root path and end-effector tracks",
+      "Saves NPZ, MuJoCo qpos CSV (G1) and AMASS NPZ (SMPL-X)",
+      "SOMA-RP v1.2 models released October 15, 2026",
+      "Code Apache-2.0; SMPL-X checkpoint is research-only"
+    ],
+    "useCases": [
+      "Generating character motion from a text prompt",
+      "Authoring motion that hits set keyframes and paths",
+      "Creating reference motions for humanoid robot training",
+      "Benchmarking text-to-motion models on BONES-SEED"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page; use the demo variant if you want the interactive interface.",
+      "Start the demo, which serves a local web page, and pick a model.",
+      "Type one or more prompts on the timeline and add constraints if needed.",
+      "Generate, compare the samples and export the motion.",
+      "Use the command-line generator for batch runs."
+    ],
+    "worksWith": [
+      "MuJoCo",
+      "ProtoMotions",
+      "GMR",
+      "GEAR-SONIC",
+      "SOMA",
+      "SMPL-X",
+      "Unitree G1"
+    ],
+    "limitations": [
+      "The full 700-hour Rigplay 1 training set is proprietary; only the 288-hour BONES-SEED subset is public.",
+      "The SMPL-X checkpoint uses NVIDIA's internal research and development license, not the open model license.",
+      "It generates kinematic motion only; physical simulation is left to tools such as ProtoMotions."
+    ],
+    "links": {
+      "github": "https://github.com/nv-tlabs/kimodo",
+      "website": "https://research.nvidia.com/labs/sil/projects/kimodo/",
+      "docs": "https://research.nvidia.com/labs/sil/projects/kimodo/docs",
+      "huggingface": "https://huggingface.co/nvidia/Kimodo-SOMA-RP-v1.2",
+      "paper": "https://research.nvidia.com/labs/sil/projects/kimodo/assets/kimodo_tech_report.pdf",
+      "changelog": "https://github.com/nv-tlabs/kimodo/blob/main/CHANGELOG.md"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Tencent-Hunyuan/HY-Motion-1.0": {
+    "summary": "HY-Motion 1.0 is Tencent's series of text-to-motion models built on a Diffusion Transformer with flow matching. Developers use it to generate skeleton-based 3D human animation from English text prompts for existing animation pipelines. Tencent describes it as the first DiT text-to-motion model scaled to a billion parameters, pretrained on over 3,000 hours of motion data and fine-tuned on 400 hours of curated data. It supports macOS, Windows and Linux, and ships a batch command-line script and a Gradio app.",
+    "pricing": "Free to download under the Tencent HY-Motion 1.0 Community License. Services with more than 1 million monthly active users must request a license from Tencent.",
+    "requirements": "A GPU with at least 26 GB of VRAM for the standard model or 24 GB for Lite. macOS, Windows and Linux are supported.",
+    "maker": "Tencent",
+    "license": "Tencent HY-Motion 1.0 Community License",
+    "highlights": [
+      "Standard 1.0B model and a 0.46B Lite model",
+      "Minimum 26 GB VRAM, or 24 GB for Lite",
+      "Optional LLM module rewrites prompts and estimates duration",
+      "Community ComfyUI nodes and a Kaggle notebook are listed",
+      "FlowHMR, a video-to-motion model built on it, runs on 12 GB+",
+      "License excludes EU, UK and South Korea; 1M MAU cap"
+    ],
+    "useCases": [
+      "Generating humanoid animation clips from text",
+      "Batch-producing motions from a folder of prompts",
+      "Prototyping character actions before mocap or keyframing"
+    ],
+    "gettingStarted": [
+      "Try the hosted demo on Hugging Face Spaces or on Tencent's official site.",
+      "For local use, install PyTorch, get the repository with Git LFS and install the requirements.",
+      "Download the model weights by following the checkpoint instructions.",
+      "Launch the Gradio app and enter an English prompt of under 60 words.",
+      "Use the batch inference script when you have many prompts."
+    ],
+    "worksWith": [
+      "ComfyUI",
+      "Gradio",
+      "Hugging Face",
+      "FlowHMR",
+      "Kaggle"
+    ],
+    "limitations": [
+      "The license does not apply in the EU, the UK or South Korea.",
+      "It does not support animals, multi-person interaction, looping or in-place animation.",
+      "Prompts should be in English; other languages need the prompt rewriter."
+    ],
+    "links": {
+      "github": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+      "website": "https://hunyuan.tencent.com/motion",
+      "huggingface": "https://huggingface.co/tencent/HY-Motion-1.0",
+      "paper": "https://arxiv.org/pdf/2512.23464",
+      "demo": "https://huggingface.co/spaces/tencent/HY-Motion-1.0"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/zju3dv/GVHMR": {
+    "summary": "GVHMR is a SIGGRAPH Asia 2024 research method from Zhejiang University's 3D vision group that recovers world-grounded human motion from a single monocular video. It estimates motion in what the authors call gravity-view coordinates, which keeps the result upright and consistent in world space instead of only relative to the camera. Researchers and animators use it as a video mocap step that outputs SMPL body motion. A flag skips visual odometry for static cameras; otherwise camera motion is estimated with the built-in SimpleVO or with DPVO.",
+    "pricing": "Free for educational, research and non-profit use; commercial use needs permission from the authors.",
+    "requirements": "Python 3.10 and PyTorch, plus SMPL and SMPL-X body model files that require separate registration.",
+    "maker": "zju3dv (Zhejiang University)",
+    "license": "Custom non-commercial license",
+    "highlights": [
+      "Google Colab and Hugging Face demos",
+      "Script for running inference on a whole folder of videos",
+      "SimpleVO camera estimation is the default since March 2025",
+      "Focal length option for full-frame camera footage",
+      "Needs SMPL and SMPL-X body models from their official sites",
+      "Non-commercial license; commercial use needs the authors' permission"
+    ],
+    "useCases": [
+      "Extracting body motion from a single video clip",
+      "Creating reference animation from filmed performances",
+      "Comparing human motion recovery methods on 3DPW, RICH and EMDB"
+    ],
+    "gettingStarted": [
+      "Try the Colab or Hugging Face demo with a short video.",
+      "For local use, create a Python 3.10 environment and install the requirements from the install guide.",
+      "Register for and download the SMPL and SMPL-X body models, and place the pretrained checkpoints in the inputs folder.",
+      "Run the demo script on a video, adding the static-camera flag if the camera does not move."
+    ],
+    "worksWith": [
+      "SMPL",
+      "SMPL-X",
+      "DPVO",
+      "Google Colab",
+      "Hugging Face Spaces"
+    ],
+    "limitations": [
+      "The license forbids commercial use and requires modifications to be open source.",
+      "Body models and checkpoints have to be downloaded and placed by hand."
+    ],
+    "links": {
+      "github": "https://github.com/zju3dv/GVHMR",
+      "website": "https://zju3dv.github.io/gvhmr",
+      "paper": "https://arxiv.org/abs/2409.06662",
+      "demo": "https://huggingface.co/spaces/LittleFrog/GVHMR"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/facebookresearch/sam-3d-body": {
+    "summary": "SAM 3D Body is Meta's promptable model for recovering a full-body 3D human mesh from a single image. It estimates body, feet and hand pose on the Momentum Human Rig, a parametric mesh representation that separates skeleton from surface shape. Like other SAM models it accepts optional prompts, here 2D keypoints or masks, to guide the result. It is the human counterpart to SAM 3D Objects and can serve as a single-view mocap front end. Code and gated checkpoints use the SAM License.",
+    "pricing": "Free to use under Meta's SAM License; checkpoints require an approved access request on Hugging Face.",
+    "requirements": "Python 3.11 with PyTorch and Detectron2, and a Hugging Face account with approved access to the checkpoints.",
+    "maker": "Meta",
+    "license": "SAM License",
+    "highlights": [
+      "Checkpoints with DINOv3-H+ (840M) and ViT-H (631M) backbones",
+      "Optional hand refinement from a dedicated hand decoder",
+      "Accepts 2D keypoint and mask prompts",
+      "Person detector options include ViTDet and SAM 3",
+      "Notebook aligns results with SAM 3D Objects",
+      "SAM License covers code and checkpoints"
+    ],
+    "useCases": [
+      "Estimating 3D body, hand and foot pose from photos",
+      "Building a single-view mocap front end",
+      "Placing people and objects in one reconstructed scene",
+      "Benchmarking human mesh recovery"
+    ],
+    "gettingStarted": [
+      "Try the web demo in Meta's Segment Anything playground.",
+      "Request access to the checkpoint repositories on Hugging Face and log in.",
+      "Create a Python 3.11 environment and install the dependencies from the install guide, including Detectron2.",
+      "Download a checkpoint and run the demo script on a folder of images."
+    ],
+    "worksWith": [
+      "SAM 3D Objects",
+      "SAM 3",
+      "Momentum Human Rig",
+      "MoGe",
+      "Detectron2",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "It works on single images, and the README does not describe video or temporal tracking.",
+      "Output uses the Momentum Human Rig, not SMPL.",
+      "The SAM License is a custom Meta license, not a standard open-source one."
+    ],
+    "links": {
+      "github": "https://github.com/facebookresearch/sam-3d-body",
+      "website": "https://ai.meta.com/sam3d/",
+      "paper": "https://arxiv.org/abs/2602.15989",
+      "demo": "https://www.aidemos.meta.com/segment-anything/editor/convert-body-to-3d",
+      "huggingface": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/freemocap/freemocap": {
+    "summary": "FreeMoCap is an open-source markerless motion capture system from the FreeMoCap Project, built for research, education and training on a minimal budget. It records a subject with one or more cameras, calibrated with a ChArUco board, and reconstructs 3D skeletal motion that can be opened in Blender. The stable version installs from PyPI and opens a desktop GUI. A version 2 rewrite with a React and Electron interface is in alpha, with installers for Windows, Apple Silicon Macs and Linux. It is hardware-agnostic and AGPL-licensed, in contrast to commercial multi-camera systems.",
+    "pricing": "Free and open source under AGPL-3.0; the maintainers offer other license terms on request.",
+    "requirements": "Python 3.9 to 3.11, at least one camera and a ChArUco calibration board. An NVIDIA GPU is used on Windows and Linux, and macOS runs on the CPU.",
+    "maker": "The FreeMoCap Project",
+    "license": "AGPL-3.0",
+    "highlights": [
+      "One camera minimum, three recommended; no markers",
+      "Stable version supports Python 3.9 to 3.11",
+      "NVIDIA GPU tracking on Windows and Linux; CPU-only on macOS",
+      "v2.0.0-alpha.26 (November 2026) ships desktop installers",
+      "v2 lets you pick CUDA, CoreML, DirectML or CPU for pose inference",
+      "AGPL-3.0; other license terms on request"
+    ],
+    "useCases": [
+      "Recording full-body motion with a few cameras",
+      "Teaching biomechanics or motion capture on a small budget",
+      "Collecting movement data for research"
+    ],
+    "gettingStarted": [
+      "Create a Python 3.9 to 3.11 environment; 3.11 is recommended.",
+      "Run the setup command on this page that matches your hardware, GPU or CPU.",
+      "Launch the application from the terminal to open the GUI.",
+      "Set up your cameras and record a session.",
+      "Alternatively, download a version 2 alpha installer from the releases page."
+    ],
+    "worksWith": [
+      "Blender",
+      "MediaPipe",
+      "RTMPose",
+      "ONNX Runtime"
+    ],
+    "limitations": [
+      "Version 2 is still in alpha, and the README itself warns that the software might break.",
+      "The version 2 macOS installer supports Apple Silicon only.",
+      "The latest alpha lists open issues with calibration scaling and brightness-based video sync."
+    ],
+    "links": {
+      "github": "https://github.com/freemocap/freemocap",
+      "docs": "https://docs.freemocap.org/documentation/index_md.html",
+      "download": "https://github.com/freemocap/freemocap/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.rokoko.com/products/vision": {
+    "summary": "Rokoko Vision turns a single uploaded video into 3D character animation without a suit or markers. It is part of Rokoko Create, a web platform that also offers text-to-motion, and clips are cleaned up, looped and retargeted in Rokoko Studio. Vision 3.0 uses a rebuilt monocular solver. Live webcam capture has been removed and the dual-camera mode is being retired, so it now works from uploaded video only. The free Starter plan includes 30 seconds of processing a month with FBX export.",
+    "pricing": "Starter is free with 30 seconds of Vision processing a month. Basic costs $12 a month, or $10 a month billed annually, with 600 seconds and BVH export.",
+    "requirements": "A web browser for Rokoko Create and the Rokoko Studio app for editing and export.",
+    "maker": "Rokoko",
+    "highlights": [
+      "Free Starter plan: 30 seconds of video processing a month",
+      "Basic: $12 a month, or $10 billed annually, for 600 seconds",
+      "FBX export on all plans; BVH from Basic; CSV on Pro",
+      "Skeleton presets include HIK, Mixamo and UE5 Manny",
+      "Text-to-Motion included in Rokoko Create on all plans",
+      "No finger tracking at the launch of Vision 3.0"
+    ],
+    "useCases": [
+      "Capturing body motion from phone footage",
+      "Blocking out animation for previs or indie games",
+      "Generating motion drafts from text prompts",
+      "Retargeting captured motion to a custom character"
+    ],
+    "gettingStarted": [
+      "Create a free Rokoko account and open Rokoko Create in the browser.",
+      "Upload a video of your performer.",
+      "Wait for processing, then open the clip in Rokoko Studio.",
+      "Clean up, loop or retarget the motion.",
+      "Export as FBX, or as BVH on a paid plan."
+    ],
+    "worksWith": [
+      "Rokoko Studio",
+      "Rokoko Create",
+      "HIK skeleton",
+      "Mixamo skeleton",
+      "UE5 Manny"
+    ],
+    "limitations": [
+      "Live webcam capture was removed and dual-camera capture is being sunset.",
+      "Finger tracking is not supported at launch.",
+      "Retargeting to custom characters and BVH export need the Basic plan or higher."
+    ],
+    "links": {
+      "website": "https://www.rokoko.com/products/vision",
+      "pricing": "https://www.rokoko.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.quickmagic.ai/": {
+    "summary": "QuickMagic is an AI motion capture service that converts ordinary video or a text prompt into editable 3D animation data, with no suits, markers or multi-camera setup. It captures full-body or upper-body motion with optional hand and face tracking, and handles multiple people and moving cameras. Output targets a wide list of tools through formats such as FBX, BVH, BIP, C4D and VMD. It also provides presets for Unitree humanoid robots, aimed at simulation and imitation learning, which most mocap services do not offer.",
+    "pricing": "The Free plan gives 50 VCoins, 30-second videos and FBX export, with no commercial license. Basic costs $14.9 a month, or $11.9 a month billed yearly, with 200 credits a month and commercial use.",
+    "requirements": "A QuickMagic account. Uploads are limited to 50 MB and 30 seconds on the Free plan.",
+    "maker": "QuickMagic",
+    "highlights": [
+      "Exports FBX, BVH, BIP, C4D, VMD and engine-specific presets",
+      "Targets Blender, Unreal, Unity, Maya, 3ds Max, iClone and Roblox",
+      "Multi-person capture: 2 people on Basic, up to 6 on Studio",
+      "Robot presets for Unitree G1, H1 and H1_2",
+      "Free plan: 50 VCoins, 30-second clips, FBX only",
+      "Basic: $14.9 a month, or $11.9 billed yearly, 200 credits"
+    ],
+    "useCases": [
+      "Capturing body, hand and face motion from a video",
+      "Making MMD dance videos from reference footage",
+      "Drafting motion from a text description",
+      "Producing reference motions for humanoid robot simulation"
+    ],
+    "gettingStarted": [
+      "Sign up for a free QuickMagic account.",
+      "Upload a video and choose full-body or upper-body capture, with hand or face tracking if needed.",
+      "Wait for processing and preview the result.",
+      "Export in the format or skeleton preset for your tool."
+    ],
+    "worksWith": [
+      "Blender",
+      "Unreal Engine",
+      "Unity",
+      "Maya",
+      "3ds Max",
+      "iClone",
+      "Cascadeur",
+      "Roblox"
+    ],
+    "limitations": [
+      "Free-plan output has no commercial license, and assets are deleted after 15 days.",
+      "Credit cost per clip varies by feature, model, duration and frame rate, so it is hard to estimate in advance.",
+      "Maximum clip length is 120 seconds, even on the highest plans."
+    ],
+    "links": {
+      "website": "https://www.quickmagic.ai/",
+      "docs": "https://docs.quickmagic.ai/docs/intro.html",
+      "pricing": "https://www.quickmagic.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.deepmotion.com/": {
+    "summary": "DeepMotion offers two online AI animation products. Animate 3D converts video of people into 3D character animation, with face and hand tracking, up to eight people per video and cleanup settings such as physics simulation and foot locking. SayMotion generates animation from text prompts, and each product has its own documentation and API. You can upload a custom character as FBX, GLB or VRM and have motion retargeted to it automatically. The free tier is capped at 60 seconds of animation a month and limited to personal, non-commercial use.",
+    "pricing": "The Freemium plan gives up to 60 seconds of animation a month for personal, non-commercial use, where one credit equals one second. Paid plan prices are listed on DeepMotion's pricing pages.",
+    "requirements": "A DeepMotion account and a video in MP4, MOV or AVI format.",
+    "maker": "DeepMotion",
+    "highlights": [
+      "Animate 3D: video to animation, up to 8 people per clip",
+      "Face and hand tracking each add 0.5 credit per second",
+      "Exports FBX, BVH, GLB and MP4",
+      "Custom characters as FBX, GLB or VRM",
+      "Rotoscope Pose Editor for correcting tracked motion",
+      "Free tier: 60 seconds a month, non-commercial"
+    ],
+    "useCases": [
+      "Turning filmed performances into character animation",
+      "Generating animation clips from text with SayMotion",
+      "Retargeting motion onto a custom avatar",
+      "Adding video mocap to a product through the API"
+    ],
+    "gettingStarted": [
+      "Create a free DeepMotion account.",
+      "In Animate 3D, upload an MP4, MOV or AVI video.",
+      "Choose a default or custom character and settings such as face and hand tracking.",
+      "Run the job, preview the result and download it as FBX, BVH or GLB."
+    ],
+    "worksWith": [
+      "Ready Player Me",
+      "Avaturn",
+      "VRM avatars"
+    ],
+    "limitations": [
+      "Free-tier animations cannot be used commercially.",
+      "GLB export is only available with custom characters.",
+      "Animate 3D API access goes through a sales contact."
+    ],
+    "links": {
+      "website": "https://www.deepmotion.com/",
+      "pricing": "https://www.deepmotion.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://move.ai/": {
+    "summary": "Move AI is a UK company that builds markerless motion capture for VFX, entertainment and game studios, replacing suits and markers with video from ordinary cameras. Its range has two ends: Move One, single-camera capture through an iPhone app and the Move Platform, and Genesis, which the company calls its enterprise-grade multi-camera system. Multi-camera systems are configured and quoted through sales. The company says its data quality is comparable to optical systems. Move One uses a credit-based subscription with a small one-time free allowance.",
+    "pricing": "Move One gives 30 one-time free credits; Starter costs $18 a month plus VAT for 60 credits and Standard costs $48 for 180. Multi-camera system pricing is on request.",
+    "requirements": "Move One needs an iPhone for the iOS app, or a video file uploaded to the Move Platform. Genesis needs a multi-camera setup specified with Move AI.",
+    "maker": "Move AI",
+    "highlights": [
+      "Move One: single-camera capture with an iOS app",
+      "Genesis: enterprise multi-camera system with live and post modes",
+      "Move One Starter: $18 a month plus VAT for 60 credits",
+      "Gen 1 costs 1 credit per person per second; Gen 2 costs 2",
+      "Free accounts get 30 one-time credits and 30-second clips",
+      "Guides for Unreal Engine, Unity, Blender, Maya and Cinema 4D"
+    ],
+    "useCases": [
+      "Capturing performances for VFX and game cinematics without suits",
+      "Recording quick motion references with a single iPhone",
+      "Equipping a studio space with a markerless multi-camera system"
+    ],
+    "gettingStarted": [
+      "Create a Move account and install the Move One iOS app.",
+      "Record a performer for up to 30 seconds on the free allowance.",
+      "Send the take for processing on the Move Platform.",
+      "Download the animation as FBX and import it into your 3D tool.",
+      "For multi-camera capture, book a demo or use the system configurator on the website."
+    ],
+    "worksWith": [
+      "Unreal Engine",
+      "Unity",
+      "Blender",
+      "Maya",
+      "Cinema 4D",
+      "NVIDIA Omniverse"
+    ],
+    "limitations": [
+      "Monthly credits do not roll over.",
+      "Paid Move One recordings are capped at 60 seconds, free ones at 30.",
+      "There are no public prices for Genesis or other multi-camera systems."
+    ],
+    "links": {
+      "website": "https://move.ai/",
+      "docs": "https://docs.move.ai/knowledge",
+      "pricing": "https://docs.move.ai/knowledge/move-one-pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://cascadeur.com/": {
+    "summary": "Cascadeur is Nekki's standalone 3D character animation software built around physics-assisted keyframing. Animators pose characters with AutoPosing, which moves the rest of the body from a few control points, use AutoPhysics to add physically based motion, and let AI inbetweening fill frames between keys. It also cleans up mocap data, generates motions such as runs, jumps and idles, and retargets between skeletons. The newest version named on the site is 2026.2, which adds animation layers and easing. The Free plan is non-commercial and saves only in Cascadeur's own format.",
+    "pricing": "The Free plan is for non-commercial use and exports only the .casc format. Indie costs $19 a month or $96 a year for users under $100,000 in annual revenue; Pro costs $49 a month or $396 a year.",
+    "maker": "Nekki",
+    "highlights": [
+      "AutoPosing, AutoPhysics, ragdoll and AI inbetweening tools",
+      "FBX, DAE, GLB/GLTF and USD import and export on paid plans",
+      "Live Link streams animation to Unreal Engine",
+      "Quick rigging for humanoids and quadrupeds",
+      "Indie: $19 a month or $96 a year, under $100k revenue",
+      "Yearly Indie and Pro plans include a perpetual license"
+    ],
+    "useCases": [
+      "Keyframing action and combat animation with physics assistance",
+      "Cleaning up foot sliding and knee pops in mocap data",
+      "Retargeting animation between different skeletons",
+      "Generating base motions to refine by hand"
+    ],
+    "gettingStarted": [
+      "Download Cascadeur from the website and start on the Free plan.",
+      "Import a character and use quick rigging to build a rig.",
+      "Block out key poses with AutoPosing.",
+      "Apply inbetweening and AutoPhysics to refine the motion.",
+      "Export to FBX or another exchange format, which needs the Indie or Pro plan."
+    ],
+    "worksWith": [
+      "Unreal Engine",
+      "Unity",
+      "Blender",
+      "Maya",
+      "3ds Max",
+      "Daz 3D",
+      "Mixamo",
+      "Houdini"
+    ],
+    "limitations": [
+      "The Free plan cannot export FBX or DAE and does not allow commercial use.",
+      "Animation retargeting and quadruped AutoPosing are listed as Pro features.",
+      "Cloud generation features use credits, and subscription credits expire monthly."
+    ],
+    "links": {
+      "website": "https://cascadeur.com/",
+      "pricing": "https://cascadeur.com/plans"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.worldlabs.ai/": {
+    "summary": "Marble is World Labs' first product, a generator that turns text, images, panoramas, video or a 3D layout into explorable 3D worlds made of Gaussian splats. World Labs has announced that Marble and its API will be discontinued on January 8, 2027; new accounts can no longer be created, and plan changes ended on December 8, 2026. Its successor is Atlas, a separate product announced in September 2026 with its own accounts, API and documentation. Existing users should download their worlds before the shutdown.",
+    "pricing": "Marble no longer sells plans or credits, and unused purchased credits are refunded after the shutdown. Atlas developer usage is billed in credits at 1,000 credits per US dollar.",
+    "requirements": "A web browser and a World Labs account. Atlas accounts and API keys are separate from Marble ones.",
+    "maker": "World Labs",
+    "highlights": [
+      "Marble shuts down January 8, 2027; files deleted after February 28",
+      "No new Marble accounts; successor Atlas has its own sign-up",
+      "Marble exports: SPZ and PLY splats, collider meshes, GLB meshes",
+      "Free plan could generate but not export; GLB mesh needed Pro",
+      "Atlas outputs splats, point clouds, depth and video up to 1 minute",
+      "Atlas API billed at 1,000 credits per US dollar"
+    ],
+    "useCases": [
+      "Generating explorable environments from an image or prompt",
+      "Blocking out a scene with Chisel and generating a world over it",
+      "Exporting splats and collider meshes for game or film work",
+      "Reconstructing a space from photos with Atlas"
+    ],
+    "gettingStarted": [
+      "If you already use Marble, open each world and download its splats, meshes and panoramas before January 8, 2027.",
+      "If you are new, go to Atlas, since Marble no longer accepts sign-ups.",
+      "Create an Atlas account, which is separate from any Marble account.",
+      "Follow the Atlas documentation to generate or reconstruct a first world from images."
+    ],
+    "worksWith": [
+      "Spark",
+      "Blender",
+      "Unreal Engine",
+      "Unity",
+      "Houdini"
+    ],
+    "limitations": [
+      "Marble and the Marble API are discontinued on January 8, 2027.",
+      "Atlas uses separate accounts, and the discontinuation notice does not offer to migrate Marble worlds.",
+      "Atlas subscription prices were not listed on the pages checked."
+    ],
+    "links": {
+      "website": "https://www.worldlabs.ai/",
+      "docs": "https://docs.worldlabs.ai/",
+      "changelog": "https://docs.worldlabs.ai/discontinuation.md",
+      "demo": "https://atlas.worldlabs.ai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0": {
+    "summary": "HunyuanWorld 1.0 is Tencent's open model that generates explorable 360° 3D worlds from a text prompt or an image. It first creates a panorama as a world proxy, then splits it into semantic layers and reconstructs a layered mesh, so results export to standard graphics pipelines with foreground objects kept separate. The open version is built on FLUX. Tencent has since released successors, including HunyuanWorld-Voyager, HunyuanWorld 1.5 (WorldPlay) and HY-World 2.0 in April 2026, so this is now the oldest model in the line.",
+    "pricing": "Free to download under the Tencent HunyuanWorld-1.0 Community License. Services with more than 1 million monthly active users must request a license from Tencent.",
+    "requirements": "Tested with Python 3.10 and PyTorch 2.5.0 with CUDA 12.4. The quantized mode targets consumer GPUs such as the RTX 4090.",
+    "maker": "Tencent",
+    "license": "Tencent HunyuanWorld-1.0 Community License",
+    "highlights": [
+      "Separate text-to-panorama and image-to-panorama models",
+      "Mesh export, with optional Draco compression",
+      "Quantized lite version runs on consumer GPUs such as the RTX 4090",
+      "Browser-based model viewer included in the repo",
+      "Foreground layers are chosen with text labels",
+      "License excludes EU, UK and South Korea; 1M MAU cap"
+    ],
+    "useCases": [
+      "Generating a 360° environment from a prompt",
+      "Turning concept art into an explorable scene",
+      "Creating background worlds for VR or game prototypes"
+    ],
+    "gettingStarted": [
+      "Create the conda environment from the repository's environment file, which uses Python 3.10 and PyTorch 2.5.0.",
+      "Install the extra components the README lists, including Real-ESRGAN and ZIM.",
+      "Log in to Hugging Face so the model weights can download.",
+      "Run the panorama generation script with a prompt or an image, then the scene generation script on the panorama.",
+      "Open the bundled model viewer in a browser and load the generated scene files."
+    ],
+    "worksWith": [
+      "FLUX",
+      "Real-ESRGAN",
+      "ZIM",
+      "Draco",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The license does not apply in the EU, the UK or South Korea.",
+      "Newer models in the family, up to HY-World 2.0, have followed it.",
+      "The bundled viewer may fail to load some scenes because of hardware limits."
+    ],
+    "links": {
+      "github": "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0",
+      "website": "https://3d-models.hunyuan.tencent.com/world/",
+      "huggingface": "https://huggingface.co/tencent/HunyuanWorld-1",
+      "paper": "https://arxiv.org/abs/2507.21809",
+      "demo": "https://3d.hunyuan.tencent.com/sceneTo3D"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager": {
+    "summary": "HunyuanWorld-Voyager is Tencent's video diffusion model that takes one image and a user-defined camera path and generates aligned RGB and depth video. Because depth comes with every frame, the output converts directly into point clouds for 3D reconstruction, without a separate reconstruction model. A world cache lets it extend scenes along long camera paths. It is aimed at researchers with large GPUs: 540p generation needs at least 60 GB of GPU memory. Tencent released HY-World 2.0 as a newer world model in April 2026.",
+    "pricing": "Free to download under the Tencent HunyuanWorld-Voyager Community License. Services with more than 1 million monthly active users must request a license from Tencent.",
+    "requirements": "Linux and an NVIDIA GPU with CUDA and at least 60 GB of memory; 80 GB is recommended.",
+    "maker": "Tencent",
+    "license": "Tencent HunyuanWorld-Voyager Community License",
+    "highlights": [
+      "Minimum 60 GB GPU memory at 540p; 80 GB recommended",
+      "Generates RGB and depth video along a custom camera path",
+      "Bundled script exports the result as a PLY point cloud",
+      "Gradio demo included in the repo",
+      "Tested on Linux with a single 80 GB GPU",
+      "License excludes EU, UK and South Korea; 1M MAU cap"
+    ],
+    "useCases": [
+      "Generating a camera fly-through from one image",
+      "Creating point clouds for 3D scene reconstruction",
+      "Estimating depth for video",
+      "Researching world-consistent video generation"
+    ],
+    "gettingStarted": [
+      "Set up the environment on a Linux machine with an 80 GB NVIDIA GPU by following the installation guide.",
+      "Download the model weights as described in the checkpoint instructions.",
+      "Launch the Gradio demo, upload an image and choose a camera direction to build the condition video.",
+      "Enter a text prompt and generate the RGB-D video.",
+      "Run the conversion script to export a point cloud."
+    ],
+    "worksWith": [
+      "Gradio",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "The 60 GB memory requirement is beyond consumer graphics cards.",
+      "The license does not apply in the EU, the UK or South Korea.",
+      "Output is RGB-D video and point clouds, not a textured mesh."
+    ],
+    "links": {
+      "github": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
+      "website": "https://3d-models.hunyuan.tencent.com/world/",
+      "huggingface": "https://huggingface.co/tencent/HunyuanWorld-Voyager",
+      "paper": "https://arxiv.org/abs/2506.04225"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/nv-tlabs/lyra": {
+    "summary": "Project Lyra is a series of open generative 3D world models from NVIDIA's Spatial Intelligence Lab, with Lyra 1.0 and Lyra 2.0 in one repository. Lyra 1.0 generates 3D and 4D scenes feed-forward from a single image or video by self-distilling a video diffusion model. Lyra 2.0 takes an image, a camera trajectory and text captions, generates a long 3D-consistent exploration video, and lifts it to a Gaussian splatting scene. It ships with an interactive GUI and training code. The code is Apache-2.0, but the two versions' weights have different licenses.",
+    "pricing": "Free. The code is Apache-2.0, Lyra 1.0 weights use the NVIDIA Open Model License, and Lyra 2.0 weights are limited to research and development use.",
+    "requirements": "A high-memory NVIDIA GPU. Runtimes are quoted on an H100 80 GB, and Lyra 1.0 was tested only on H100 and A100 cards.",
+    "maker": "NVIDIA",
+    "license": "Apache-2.0 (code); model weights licensed separately",
+    "highlights": [
+      "Lyra 2.0 GUI and training code released July 2026",
+      "Lyra 2.0: about 9 minutes per 80 frames on one H100 80 GB",
+      "Distilled 4-step mode cuts that to about 35 seconds",
+      "Reconstruction step outputs a Gaussian splat PLY scene",
+      "Lyra 1.0 weights: NVIDIA Open Model License",
+      "Lyra 2.0 weights: NVIDIA research and development license"
+    ],
+    "useCases": [
+      "Generating an explorable 3D scene from one image",
+      "Authoring camera paths through a generated world",
+      "Producing Gaussian splat scenes for simulation or research",
+      "Training world models with the released code"
+    ],
+    "gettingStarted": [
+      "Follow the Lyra 2.0 installation guide in its subfolder of the repository.",
+      "Download the checkpoints from the Hugging Face model page.",
+      "Generate an exploration video from a sample image with a preset zoom trajectory, or author a path in the GUI.",
+      "Run the reconstruction step to lift the video into a Gaussian splatting scene."
+    ],
+    "worksWith": [
+      "NVIDIA Cosmos",
+      "GEN3C",
+      "Wan 2.1",
+      "Hugging Face"
+    ],
+    "limitations": [
+      "Lyra 2.0 weights are under NVIDIA's internal scientific research and development license, so commercial use needs a custom license.",
+      "The fast distilled mode can weaken prompt following and produce repetitive patterns.",
+      "Runtimes and tests are reported only on H100 and A100 GPUs."
+    ],
+    "links": {
+      "github": "https://github.com/nv-tlabs/lyra",
+      "website": "https://research.nvidia.com/labs/sil/projects/lyra2/",
+      "huggingface": "https://huggingface.co/nvidia/Lyra-2.0",
+      "paper": "https://arxiv.org/abs/2604.13036"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.jawset.com/": {
+    "summary": "Postshot is a desktop application from Jawset Visual Computing that turns ordinary photos or video into radiance-field scenes, including Gaussian splats. Camera tracking, training and rendering all run on your own NVIDIA GPU, with a live preview while the scene trains. You can mask, merge and render captures, then bring them into Unreal Engine or After Effects through its integrations. Unlike cloud capture services, nothing is uploaded, and image count and model size are not capped. The stable release is for Windows, and the newest build adds macOS on Apple silicon.",
+    "pricing": "There are three plans: Free, Indie and Studio. Free covers non-commercial use only, while Indie adds commercial use, watermark-free rendering and PLY and SPZ export.",
+    "requirements": "Windows 10 or later with an NVIDIA GPU of CUDA compute capability 7.5 or higher, such as a GeForce RTX 2060. Build 1.1.1596 also supports macOS 15 or later on Apple silicon.",
+    "maker": "Jawset Visual Computing",
+    "highlights": [
+      "Inputs: JPG, PNG, TIF, EXR, DNG, RAW, MOV, MP4, MKV",
+      "Needs an NVIDIA GPU, GeForce RTX 2060 or Quadro T400 class and up",
+      "Paid plans export splats as PLY and SPZ",
+      "Unreal Engine and After Effects integrations",
+      "Build 1.1.1596 adds macOS 15+ on Apple silicon and drops UE 5.4",
+      "Free plan is limited to non-commercial use"
+    ],
+    "useCases": [
+      "Scanning real locations into splat scenes for virtual production",
+      "Capturing props and environments for Unreal Engine levels",
+      "Rendering splat fly-throughs in After Effects",
+      "Aligning captures with geo-referenced data or AprilTags"
+    ],
+    "gettingStarted": [
+      "Download the installer from the Jawset website and install it.",
+      "Import a set of photos or a video clip of your subject into a new project.",
+      "Start training and watch the live preview until the scene is sharp enough.",
+      "Mask or crop the result, then render it or open it through the Unreal Engine or After Effects integration."
+    ],
+    "worksWith": [
+      "Unreal Engine",
+      "After Effects",
+      "COLMAP",
+      "RealityScan"
+    ],
+    "limitations": [
+      "Files saved on the Free plan can only be used within the Free plan, and splat export needs a paid plan.",
+      "On Windows it requires an NVIDIA GPU.",
+      "The command-line interface, HDR color and training above 4K are limited to the Studio plan."
+    ],
+    "links": {
+      "website": "https://www.jawset.com/",
+      "docs": "https://www.jawset.com/user-guide/postshot",
+      "pricing": "https://www.jawset.com/shop/pricing",
+      "changelog": "https://www.jawset.com/builds/postshot/changelog.atom"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/nerfstudio-project/gsplat": {
+    "summary": "gsplat is an open-source library for CUDA-accelerated differentiable rasterization of 3D Gaussians, with Python bindings for PyTorch. It was started by people from the Nerfstudio team and now has contributors from Berkeley, NVIDIA, Meta and other labs. Researchers and tool builders use it as the training and rendering core of their own splat pipelines, in place of the original 3D Gaussian Splatting reference code, which its authors say it beats on speed and memory use. Beyond the base method it covers 3DGUT, MCMC densification, batched rendering, and LiDAR and fisheye camera models.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "An NVIDIA GPU with CUDA, plus Python and PyTorch (2.7 or later for the main branch). Prebuilt wheels exist for some Linux and Windows combinations, and other setups compile from source.",
+    "maker": "Nerfstudio project and contributors",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Python API on PyTorch, with CUDA code compiled on first use",
+      "Supports 3DGUT, MCMC densification and batching over scenes and views",
+      "Camera models include fisheye, FTheta and spinning LiDAR",
+      "Multi-GPU distributed support for the dense 3DGS path",
+      "Latest tagged release is v1.5.3; the main branch needs PyTorch 2.7+",
+      "Apache-2.0 license, described in a JMLR 2025 paper"
+    ],
+    "useCases": [
+      "Training Gaussian splat scenes from COLMAP captures",
+      "Building a custom splat trainer or viewer on a tested rasterizer",
+      "Benchmarking new densification strategies on standard datasets",
+      "Rendering large splat scenes in real time for research demos"
+    ],
+    "gettingStarted": [
+      "Install PyTorch with CUDA support for your GPU.",
+      "Run the setup command on this page to install the library, which compiles its CUDA code the first time it is used.",
+      "Clone the repository and install the requirements for the examples.",
+      "Run the example trainer on a COLMAP capture, or the image-fitting example for a quick check."
+    ],
+    "worksWith": [
+      "PyTorch",
+      "CUDA",
+      "COLMAP",
+      "Nerfstudio"
+    ],
+    "limitations": [
+      "The rasterizer is CUDA only, so it needs an NVIDIA GPU.",
+      "Features listed under v1.6.0 are on the main branch and not yet in the PyPI release.",
+      "It is a library, not an app: you write or adapt a training script yourself."
+    ],
+    "links": {
+      "github": "https://github.com/nerfstudio-project/gsplat",
+      "docs": "https://docs.gsplat.studio/main/",
+      "paper": "https://arxiv.org/abs/2409.06765"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ahujasid/mcp-for-blender": {
+    "summary": "MCP for Blender, formerly blender-mcp, is a community add-on and server by Siddharth Ahuja that connects Blender to AI assistants through the Model Context Protocol. The assistant can read the scene, run Blender Python, and check its work through viewport captures and renders. It also searches and imports assets from Poly Haven, Sketchfab and Poly Pizza, and calls 3D generators including Meshy, Tripo, Hyper3D Rodin and Hunyuan3D. It has about 38,000 GitHub stars. It is not affiliated with the Blender Foundation, which publishes a separate official server.",
+    "pricing": "Free and open source under GPL-3.0-or-later. Some of the asset and generation services it calls need their own API keys or paid plans.",
+    "requirements": "Blender 3.0 or newer, Python 3.10 or newer and the uv package manager, plus an MCP-capable client.",
+    "maker": "Siddharth Ahuja",
+    "license": "GPL-3.0-or-later",
+    "highlights": [
+      "Works with Blender 3.0 and newer; needs Python 3.10+ and uv",
+      "One setup command configures Claude, Codex, Cursor, VS Code and others",
+      "Imports assets from Poly Haven, Sketchfab and Poly Pizza",
+      "Generates models through Meshy, Tripo, Hyper3D Rodin and Hunyuan3D",
+      "World Labs Gaussian-splat worlds need Blender 5.3 or later",
+      "GPL-3.0-or-later since version 2.4.0; earlier versions were MIT"
+    ],
+    "useCases": [
+      "Blocking out scenes and props from a text description",
+      "Applying materials and lighting by asking in plain language",
+      "Pulling HDRIs, textures and models from asset libraries into a scene",
+      "Generating a 3D model from a prompt and importing it"
+    ],
+    "gettingStarted": [
+      "Install the uv package manager with its official installer.",
+      "Run the setup command on this page, which registers the server with your AI clients.",
+      "Install and enable the add-on in Blender's preferences, then start the server from the MCP for Blender sidebar tab.",
+      "Save your file, then ask your assistant to describe the scene or add an object."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "OpenCode",
+      "Antigravity",
+      "Poly Haven"
+    ],
+    "limitations": [
+      "The assistant can run arbitrary Python in Blender and the add-on's socket has no authentication, so keep it on localhost and save your work first.",
+      "Anonymous usage telemetry is on by default and can be turned off.",
+      "It is a third-party project, not made or endorsed by the Blender Foundation."
+    ],
+    "links": {
+      "github": "https://github.com/ahujasid/mcp-for-blender",
+      "website": "https://www.mcp-for-blender.com/"
+    },
+    "checked": "2026-12-10"
+  }
+}

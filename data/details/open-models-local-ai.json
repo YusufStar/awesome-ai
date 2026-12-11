@@ -1,0 +1,909 @@
+{
+  "https://qwen.ai": {
+    "summary": "Qwen is the family of large language and multimodal models built by Alibaba Cloud and published as open weights on Hugging Face, ModelScope and GitHub. The newest series is Qwen4: its first open model, Qwen4-35B-A3B, was released on 4 December 2026 under Apache-2.0, takes text, image and video input and has a native context window of about one million tokens. The series flagship, Qwen4-Max, is not among the open weights. Earlier open releases include the Qwen3.8 series, Qwen3-VL, Qwen3-Omni and Qwen-Image, and the team also maintains Qwen Code, a terminal coding agent.",
+    "pricing": "The open-weight models are free to download, and Qwen4-35B-A3B is under the Apache-2.0 license. Hosted API access through Qwen Cloud is billed separately.",
+    "requirements": "Hardware able to run the chosen model, and a recent version of a supported runtime such as vLLM, SGLang, Transformers, llama.cpp, Ollama or mlx-vlm. The Qwen4-35B-A3B model card gives no VRAM figures.",
+    "maker": "Alibaba Cloud",
+    "license": "Apache-2.0 (Qwen4-35B-A3B); set per model",
+    "highlights": [
+      "Qwen4-35B-A3B released 4 December 2026 under Apache-2.0",
+      "35B parameters with 3B active per token, mixture-of-experts",
+      "Native context window of 1,048,576 tokens",
+      "Text, image and video input; text output",
+      "Qwen3.8 series includes a 2.4T-parameter text model",
+      "Runs with vLLM, SGLang, Transformers, llama.cpp, Ollama and MLX"
+    ],
+    "useCases": [
+      "Running a multimodal model on your own hardware",
+      "Fine-tuning an open-weight model for a specific domain",
+      "Serving a model behind your own endpoint with vLLM or SGLang",
+      "Building long-context agents with a one-million-token window"
+    ],
+    "gettingStarted": [
+      "Install Ollama and run the setup command on this page to pull a Qwen4 model and chat with it locally.",
+      "For server use, download the weights from Hugging Face or ModelScope and serve them with vLLM or SGLang.",
+      "Apply the sampling settings from the model card, which differ between thinking and non-thinking modes.",
+      "To try the models without your own hardware, use the hosted Qwen chat site."
+    ],
+    "worksWith": [
+      "Ollama",
+      "vLLM",
+      "SGLang",
+      "Transformers",
+      "llama.cpp",
+      "MLX",
+      "Unsloth",
+      "LiteRT-LM"
+    ],
+    "limitations": [
+      "The flagship Qwen4-Max is not among the open weights: the Qwen4 collection holds only Qwen4-35B-A3B and its FP8 variant.",
+      "Licenses are set per model, so check each model card before commercial use."
+    ],
+    "links": {
+      "website": "https://qwen.ai",
+      "github": "https://github.com/QwenLM",
+      "huggingface": "https://huggingface.co/Qwen"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.deepseek.com": {
+    "summary": "DeepSeek is a Hangzhou-based AI lab that publishes its reasoning and chat models as open weights and also runs them as a web chat, a mobile app, a desktop client called DeepSeek Harness and an API. The current line is DeepSeek V4.1 Flash, a 763B-parameter model that accepts text and images, alongside the larger text-only V4 Pro. The V4.1 Flash weights are on Hugging Face under the MIT license, so they can be self-hosted and used commercially. The hosted API offers a 1M-token context and halves its prices outside peak hours.",
+    "pricing": "Weights are free under the MIT license. On the API, deepseek-flash costs $0.15 input and $0.60 output per 1M tokens off-peak and double that at peak hours; V4 Pro costs $0.66 and $1.98 off-peak.",
+    "requirements": "A DeepSeek platform account and API key for the hosted API. Self-hosting means serving 763B-parameter weights with an engine such as vLLM, SGLang or Transformers.",
+    "maker": "DeepSeek (Hangzhou DeepSeek Artificial Intelligence)",
+    "license": "MIT",
+    "highlights": [
+      "DeepSeek V4.1 Flash: 763B parameters, text and image input",
+      "DeepSeek V4 Pro: 1.7T parameters, text only",
+      "API context of 1M tokens with up to 384K output tokens",
+      "V4.1 Flash weights are MIT licensed on Hugging Face",
+      "API accepts OpenAI and Anthropic formats, with tool calls and JSON output",
+      "Off-peak API prices are half the peak rates"
+    ],
+    "useCases": [
+      "Calling a low-cost reasoning model through an OpenAI-compatible API",
+      "Self-hosting open weights with vLLM or SGLang",
+      "Working through long documents or codebases in a 1M-token context",
+      "Running agent tasks in the DeepSeek Harness desktop client"
+    ],
+    "gettingStarted": [
+      "Try the model in DeepSeek's web chat to see how it behaves.",
+      "Create an API key on the DeepSeek platform and add a balance.",
+      "Point an OpenAI-compatible or Anthropic-compatible client at the DeepSeek API and choose the Flash or V4 Pro model.",
+      "To use it through Ollama's cloud instead, run the setup command on this page.",
+      "To self-host, download the weights from Hugging Face and serve them with vLLM or SGLang."
+    ],
+    "worksWith": [
+      "vLLM",
+      "SGLang",
+      "Transformers",
+      "Ollama",
+      "llama.cpp",
+      "LM Studio",
+      "Docker Model Runner"
+    ],
+    "limitations": [
+      "V4 Pro does not accept images; vision is only on V4.1 Flash.",
+      "API prices double during weekday peak hours, 01:00 to 04:00 and 06:00 to 10:00 UTC.",
+      "The model card lists no hardware requirements, and at 763B parameters the weights are far beyond consumer GPUs."
+    ],
+    "links": {
+      "website": "https://www.deepseek.com",
+      "github": "https://github.com/deepseek-ai",
+      "docs": "https://api-docs.deepseek.com/",
+      "pricing": "https://api-docs.deepseek.com/quick_start/pricing",
+      "huggingface": "https://huggingface.co/deepseek-ai",
+      "demo": "https://chat.deepseek.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://mistral.ai/models": {
+    "summary": "Mistral AI's model catalog lists the French lab's models for reasoning, coding, speech, OCR, embeddings, safety classification and time-series forecasting. Several are released as open weights on Hugging Face, and the same models are served through Mistral's API and Studio console. The flagship, Mistral Large 4, is a mixture-of-experts model with 1.05T total and 52B active parameters, a 1M-token context, multimodal input and coverage of more than 160 languages. Smaller options such as Ministral 3 and the Timestral forecasters, which run on CPU, need far less hardware.",
+    "pricing": "Open weights are free to download under each model's license. On Mistral's API, Mistral Large 4 costs $0.70 per 1M input tokens and $2.10 per 1M output tokens.",
+    "requirements": "Hardware depends on the model: Timestral runs on CPU, Ministral 3 is 3B to 14B parameters, and Large 4 is 1.05T parameters. Hosted use needs a Mistral account and API key.",
+    "maker": "Mistral AI",
+    "license": "Mistral Ecosystem Open-Weight License (Mistral Large 4); other models vary",
+    "highlights": [
+      "Mistral Large 4: 1.05T-parameter MoE, 52B active, 1M-token context",
+      "Mistral Small 4: 119B total, 6.5B active, merges Instruct, Magistral, Devstral",
+      "Ministral 3 in 3B, 8B and 14B sizes with image understanding",
+      "Timestral forecasters from 5M to 209M parameters run on CPU",
+      "Also Voxtral speech, OCR 4.1, Clipstral embeddings and Shieldstral",
+      "Large 4 ships under the Mistral Ecosystem Open-Weight License"
+    ],
+    "useCases": [
+      "Self-hosting a multilingual reasoning model",
+      "Running small vision-capable models on modest hardware",
+      "Transcribing and generating speech with Voxtral",
+      "Forecasting time series on CPU with Timestral"
+    ],
+    "gettingStarted": [
+      "Browse the model catalog and pick a model by task and size.",
+      "Open its model card in the Mistral docs to check context size, license and API name.",
+      "Download open weights from the Mistral AI organization on Hugging Face, or create an API key in Mistral Studio.",
+      "To try Large 4 through Ollama's cloud, run the setup command on this page."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "Mistral Studio",
+      "Mistral API"
+    ],
+    "limitations": [
+      "Not every model in the catalog is open weight, so check each model card before planning to self-host.",
+      "Large 4 uses Mistral's own Ecosystem Open-Weight License, not Apache-2.0 or MIT; read its terms before commercial hosting.",
+      "Mistral Large 3 and Mistral Medium 3.5 are deprecated and retire on April 30, 2027."
+    ],
+    "links": {
+      "website": "https://mistral.ai/models",
+      "docs": "https://docs.mistral.ai/models",
+      "pricing": "https://mistral.ai/pricing",
+      "huggingface": "https://huggingface.co/mistralai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://ai.google.dev/gemma": {
+    "summary": "Gemma is Google DeepMind's family of open models, built to run on your own hardware, from phones to servers. Gemma 4 comes in five sizes: E2B and E4B for mobile devices, 12B for laptops and desktops, and 26B and 31B for desktops and servers. All of them take text, image and video input, and the three smallest also take audio. Gemma 4 is released under the Apache-2.0 license, while older generations fall under the Gemma Terms of Use. Offshoots cover medicine, biology, embeddings, function calling and safety classification.",
+    "pricing": "Free to download and use. Gemma 4 is released under the Apache-2.0 license.",
+    "requirements": "Hardware depends on size: E2B and E4B target mobile devices, 12B laptops and desktops, 26B and 31B desktops and servers. Weights are downloaded from Hugging Face or Kaggle.",
+    "maker": "Google DeepMind",
+    "license": "Apache-2.0 (Gemma 4)",
+    "highlights": [
+      "Gemma 4 sizes: E2B, E4B, 12B, 26B A4B (4B active) and 31B",
+      "128K context on E2B and E4B, 256K on 12B and larger",
+      "Text, image and video input on all sizes; audio on E2B, E4B and 12B",
+      "Gemma 4 is licensed under Apache-2.0",
+      "Variants: MedGemma 2, EmbeddingGemma 2, CellGemma, DiffusionGemma",
+      "Runs in Ollama, llama.cpp, LM Studio, MLX, vLLM and LiteRT-LM"
+    ],
+    "useCases": [
+      "Running a multimodal assistant offline on a laptop or phone",
+      "Fine-tuning a small model with LoRA for a narrow task",
+      "Building on-device features with Google AI Edge",
+      "Embedding text, code and images with EmbeddingGemma 2"
+    ],
+    "gettingStarted": [
+      "Try Gemma 4 31B in Google AI Studio to judge output quality.",
+      "Install Ollama, then run the setup command on this page to download and chat with Gemma 4 locally.",
+      "Pick a size for your device: E2B or E4B for phones, 12B for laptops, 26B or 31B for desktops and servers.",
+      "Follow the Gemma docs for fine-tuning or for serving with vLLM or SGLang."
+    ],
+    "worksWith": [
+      "Ollama",
+      "llama.cpp",
+      "LM Studio",
+      "MLX",
+      "Hugging Face Transformers",
+      "Keras",
+      "vLLM",
+      "Unsloth"
+    ],
+    "limitations": [
+      "The 26B and 31B models do not process audio.",
+      "The official model table gives target devices but no memory figures per size.",
+      "The ai.google.dev/gemma pages now redirect to deepmind.google and gemma.ai."
+    ],
+    "links": {
+      "website": "https://deepmind.google/models/gemma",
+      "docs": "https://gemma.ai/",
+      "github": "https://github.com/google-gemma",
+      "huggingface": "https://huggingface.co/collections/google/gemma-4",
+      "community": "https://discuss.ai.google.dev/c/gemma"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://openai.com/open-models": {
+    "summary": "gpt-oss is OpenAI's pair of open-weight reasoning models: gpt-oss-120b for high-reasoning production use and gpt-oss-20b for local and low-latency use. Both are mixture-of-experts models released under Apache-2.0, so they can be fine-tuned and deployed commercially. The smaller one runs within 16 GB of memory and the larger one on a single 80 GB GPU. They expose their full chain of thought, let you set the reasoning effort, and support function calling and structured outputs. A companion gpt-oss-safeguard line classifies content against a safety policy that you write.",
+    "pricing": "Free and open weight under the Apache-2.0 license.",
+    "requirements": "About 16 GB of memory for gpt-oss-20b, or a single 80 GB GPU such as an NVIDIA H100 for gpt-oss-120b. The reference code needs Python 3.12 and is untested on Windows, where Ollama is suggested.",
+    "maker": "OpenAI",
+    "license": "Apache-2.0",
+    "highlights": [
+      "gpt-oss-120b: 117B parameters, 5.1B active, fits one 80 GB GPU",
+      "gpt-oss-20b: 21B parameters, 3.6B active, runs within 16 GB",
+      "Apache-2.0 license",
+      "Reasoning effort adjustable: low, medium or high",
+      "Function calling, web browsing, Python execution, structured outputs",
+      "Needs the harmony response format to work correctly"
+    ],
+    "useCases": [
+      "Running a reasoning model offline on a 16 GB laptop or desktop",
+      "Serving an OpenAI-compatible endpoint from your own GPUs with vLLM",
+      "Fine-tuning an open reasoning model for a specialised domain",
+      "Classifying content against a custom policy with gpt-oss-safeguard"
+    ],
+    "gettingStarted": [
+      "Try both models in the gpt-oss browser playground.",
+      "Install Ollama, then run the setup command on this page to download and chat with the model.",
+      "Use the 20b model on machines with about 16 GB of memory and the 120b model on an 80 GB GPU.",
+      "For production serving, follow the OpenAI Cookbook guides for vLLM or Transformers."
+    ],
+    "worksWith": [
+      "Ollama",
+      "LM Studio",
+      "vLLM",
+      "Hugging Face Transformers",
+      "Codex",
+      "Google Colab"
+    ],
+    "limitations": [
+      "The models only work correctly with the harmony response format, which most runtimes apply for you.",
+      "The repository's PyTorch, Triton and Metal implementations are reference code, not production servers.",
+      "The repository accepts bug fixes but not new feature contributions."
+    ],
+    "links": {
+      "website": "https://openai.com/open-models",
+      "github": "https://github.com/openai/gpt-oss",
+      "docs": "https://cookbook.openai.com/topic/gpt-oss",
+      "huggingface": "https://huggingface.co/collections/openai/gpt-oss-68911959590a1634ba11c7a4",
+      "demo": "https://gpt-oss.com/",
+      "paper": "https://arxiv.org/abs/2508.10925"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://www.llama.com": {
+    "summary": "Llama is Meta's family of open-weight language models, running from Llama 2 through the Llama 3 series to Llama 4, plus the Llama Guard safety models. Llama 4, released in April 2025, is natively multimodal and uses a mixture-of-experts design in two variants, Scout and Maverick. Weights are free to download but come under Meta's own community license, which is not an open-source license. Meta's model list still ends at Llama 4, and llama.com now redirects to Meta's developer site, which leads with the newer Muse models and keeps Llama as a documentation section.",
+    "pricing": "Weights are free to download under the Llama 4 Community License. Organisations with more than 700 million monthly active users must request a separate license from Meta.",
+    "requirements": "Llama 4 Scout runs on a single 80 GB GPU with Int4 quantization, two with FP8, and at least four GPUs at full bf16 precision. Downloading the weights requires accepting Meta's license.",
+    "maker": "Meta",
+    "license": "Llama 4 Community License",
+    "highlights": [
+      "Llama 4 Scout (17B, 16 experts): 10M-token context",
+      "Llama 4 Maverick (17B, 128 experts): 1M-token context",
+      "License requires a request to Meta above 700M monthly active users",
+      "Products must display \"Built with Llama\"",
+      "Weights via Hugging Face, Kaggle or a signed download link from Meta",
+      "Llama Guard 4 and Prompt Guard safety models"
+    ],
+    "useCases": [
+      "Self-hosting a multimodal chat model",
+      "Fine-tuning or distilling an open-weight base model",
+      "Filtering prompts and responses with Llama Guard",
+      "Running a general-purpose model locally through Ollama"
+    ],
+    "gettingStarted": [
+      "Install Ollama and run the setup command on this page for the quickest local test.",
+      "For the original weights, request access on Hugging Face or Kaggle and accept the Llama 4 license.",
+      "Read the model card and prompt format in the Llama docs on Meta's developer site.",
+      "Serve the model with vLLM by following the cookbook in the Llama docs."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "Kaggle",
+      "vLLM",
+      "LangChain",
+      "LangGraph",
+      "LlamaIndex"
+    ],
+    "limitations": [
+      "No new Llama generation has followed Llama 4 from April 2025, and Meta's developer site now leads with Muse models.",
+      "The license is not open source: it adds a 700M-user cap, naming rules and an acceptable use policy.",
+      "llama.com redirects to dev.meta.ai, where Llama lives under a docs section."
+    ],
+    "links": {
+      "website": "https://dev.meta.ai/",
+      "docs": "https://dev.meta.ai/llama",
+      "github": "https://github.com/meta-llama/llama-models"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/moonshotai": {
+    "summary": "Kimi is the open-weight model line from Moonshot AI, published on Hugging Face for teams that self-host large agentic models. The newest release, Kimi K3.1 Pro, is a mixture-of-experts model with 2.8T total and 104B active parameters, a 1M-token context and text and image input. It follows Kimi K3 and the 1T-parameter K2 series. The license is close to MIT but adds conditions for large model-as-a-service businesses and very large consumer products. Moonshot also serves the models through its own platform, with OpenAI-compatible and Anthropic-compatible APIs.",
+    "pricing": "Weights are free under the Kimi K3.1 Pro License. Model-as-a-service businesses with more than $20 million in revenue over 12 months need a separate agreement with Moonshot AI.",
+    "requirements": "The model card gives no hardware minimum; at 2.8T parameters, self-hosting is a data-center job. Hosted use needs a Kimi platform account and API key.",
+    "maker": "Moonshot AI",
+    "license": "Kimi K3.1 Pro License (MIT-style with model-as-a-service conditions)",
+    "highlights": [
+      "Kimi K3.1 Pro: 2.8T parameters, 104B active per token",
+      "1M-token context with text and image input",
+      "Reasoning effort setting: low, high or max",
+      "MaaS providers above $20M yearly revenue need a separate agreement",
+      "Earlier 1T-parameter models: K2.5, K2.6 and K2.7-Code",
+      "Model card recommends vLLM, SGLang or TokenSpeed for serving"
+    ],
+    "useCases": [
+      "Self-hosting a very large agentic model on a GPU cluster",
+      "Running long coding and tool-calling sessions in a 1M-token context",
+      "Calling Kimi through an OpenAI-compatible or Anthropic-compatible API",
+      "Analysing images alongside text"
+    ],
+    "gettingStarted": [
+      "Chat with the model on the Kimi website to see how it behaves.",
+      "For hosted use, create an API key on the Kimi platform and select the K3.1 Pro model.",
+      "To use it through Ollama's cloud, run the setup command on this page.",
+      "To self-host, download the weights from Hugging Face and follow the vLLM or SGLang recipe linked from the model card."
+    ],
+    "worksWith": [
+      "vLLM",
+      "SGLang",
+      "TokenSpeed",
+      "Docker Model Runner",
+      "llama.cpp",
+      "Ollama",
+      "LM Studio"
+    ],
+    "limitations": [
+      "Commercial products with over 100 million monthly users or $20 million in monthly revenue must show the Kimi K3.1-Pro name in their interface.",
+      "The license is custom, not a standard MIT or Apache license.",
+      "The model card states no hardware requirements."
+    ],
+    "links": {
+      "website": "https://www.moonshot.ai",
+      "github": "https://github.com/moonshotai",
+      "huggingface": "https://huggingface.co/moonshotai",
+      "docs": "https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart",
+      "demo": "https://www.kimi.ai",
+      "community": "https://discord.gg/TYU2fdJykW"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co/zai-org": {
+    "summary": "GLM is the open-weight model family from Z.ai (Zhipu AI), aimed at coding and long-running agent tasks. The current open flagship, GLM-5.3, is a 753B-parameter text model that shares its base with GLM-5.2 and improves on it through post-training. GLM-5.3-Flash is a smaller 321B sibling that also accepts images. Both are on Hugging Face under an MIT-style license whose one extra condition applies only to model-as-a-service businesses with more than $10 billion in yearly revenue. The organization also hosts OCR, vision and video models.",
+    "pricing": "Weights are free under the GLM-5.3 License. Only model-as-a-service businesses with more than $10 billion in 12-month revenue must pass a Z.ai security review before commercial use.",
+    "requirements": "The model card lists no hardware minimum; the 753B-parameter weights are served on GPU clusters or Huawei Ascend NPUs. Hosted use needs a Z.ai or inference-provider account.",
+    "maker": "Z.ai (Zhipu AI)",
+    "license": "GLM-5.3 License (MIT-style with a model-as-a-service condition)",
+    "highlights": [
+      "GLM-5.3: 753B-parameter text model for coding and agents",
+      "GLM-5.3-Flash: 321B model with image input",
+      "Reasoning effort setting: low, high or max",
+      "Serves with vLLM, SGLang, Transformers or KTransformers",
+      "License adds a review only for MaaS firms above $10B revenue",
+      "BF16 weight variants published for GLM-5.3 and GLM-5.3-Flash"
+    ],
+    "useCases": [
+      "Self-hosting a coding model for agent workflows",
+      "Running long-horizon agent tasks with adjustable reasoning effort",
+      "Fine-tuning GLM with Slime or ms-swift",
+      "Extracting text from documents with GLM-OCR"
+    ],
+    "gettingStarted": [
+      "Try GLM-5.3 in the chat on Z.ai's website.",
+      "For hosted use, get an API key from the Z.ai API platform or pick a provider through Hugging Face Inference Providers.",
+      "To use it through Ollama's cloud, run the setup command on this page.",
+      "To self-host, download the weights from Hugging Face and serve them with vLLM or SGLang as the model card describes."
+    ],
+    "worksWith": [
+      "vLLM",
+      "SGLang",
+      "Transformers",
+      "KTransformers",
+      "Unsloth",
+      "TokenSpeed",
+      "Docker Model Runner",
+      "OpenRouter"
+    ],
+    "limitations": [
+      "GLM-5.3 is text only; image input needs GLM-5.3-Flash.",
+      "Neither the model card nor the repository states hardware requirements.",
+      "The model code repository is Apache-2.0, but the weights carry the separate GLM-5.3 License."
+    ],
+    "links": {
+      "github": "https://github.com/zai-org/GLM-5",
+      "huggingface": "https://huggingface.co/zai-org",
+      "docs": "https://docs.z.ai/guides/llm/glm-5.3",
+      "paper": "https://arxiv.org/abs/2602.15763",
+      "community": "https://discord.gg/Hc5z9bx5Xw"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://ollama.com": {
+    "summary": "Ollama is an open-source tool that downloads and runs open models on your own computer and serves them through a local API. One command pulls a model from its public library and starts a chat, and other apps, editors and coding agents can then use the same local server. The company also runs a cloud service that hosts larger models, billed per token and reached through the same interface. Ollama is MIT licensed, runs on macOS, Windows and Linux, and its API also works with OpenAI and Anthropic clients.",
+    "pricing": "Free and open source under the MIT license for local use. Cloud models are pay per token with no subscription, and Pro costs $20 a month with $60 of usage credits included.",
+    "requirements": "macOS, Windows or Linux, or Docker. Local models need enough memory for the model you choose, and cloud models need an Ollama account.",
+    "maker": "Ollama",
+    "license": "MIT",
+    "highlights": [
+      "Local REST API, plus OpenAI and Anthropic compatible endpoints",
+      "MIT licensed, for macOS, Windows, Linux and Docker",
+      "Cloud models billed per token; local use is unlimited",
+      "Launch feature sets up Claude Code, Codex, OpenCode and others",
+      "Official Python and JavaScript libraries",
+      "Homepage reports 9M+ monthly installs and 1B+ model downloads"
+    ],
+    "useCases": [
+      "Running open models privately on a laptop or workstation",
+      "Giving coding agents such as Claude Code or Codex an open model backend",
+      "Serving a local model API for apps built with LangChain or LlamaIndex",
+      "Using large open models in the cloud without a local GPU"
+    ],
+    "gettingStarted": [
+      "Install Ollama with the setup command on this page, or download the installer from the website.",
+      "Pick a model from the library and run it from the terminal to start chatting.",
+      "Point your app or agent at the local API, or use the launch feature to configure a coding agent.",
+      "Sign in to use cloud models when a model is too large for your machine."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "OpenCode",
+      "Copilot CLI",
+      "Open WebUI",
+      "LangChain",
+      "LlamaIndex",
+      "LiteLLM"
+    ],
+    "limitations": [
+      "Unused monthly cloud credits do not roll over.",
+      "Pay-as-you-go and Pro accounts are limited to 3 concurrent cloud requests.",
+      "Cloud models are hosted mainly in the United States."
+    ],
+    "links": {
+      "website": "https://ollama.com",
+      "github": "https://github.com/ollama/ollama",
+      "docs": "https://docs.ollama.com",
+      "pricing": "https://ollama.com/pricing",
+      "download": "https://ollama.com/download",
+      "community": "https://discord.com/invite/ollama"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ggml-org/llama.cpp": {
+    "summary": "llama.cpp is an open-source C/C++ engine for running large language and multimodal models on ordinary hardware, built on the ggml library. It loads models in the GGUF format, can download them straight from Hugging Face, and ships a command-line chat, an OpenAI-compatible server and a built-in chat app. Desktop apps such as LM Studio and Jan use it as their runtime, so working with it directly gives the most control over settings. The project lives under the ggml-org organization, and the llama.cpp team and Hugging Face also publish a small companion desktop app called Llama.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Runs on macOS, Windows and Linux, with Docker and Android builds also documented. Memory depends on the model; the project site suggests 16 GB for Gemma 4 12B and 24 GB for gpt-oss 20B.",
+    "maker": "ggml-org (the llama.cpp team)",
+    "license": "MIT",
+    "highlights": [
+      "One command-line tool with chat, completion and server modes",
+      "OpenAI-compatible and Anthropic-compatible local endpoints",
+      "Downloads GGUF models directly from Hugging Face",
+      "Vision input, tool calling, structured output and GBNF grammars",
+      "Llama desktop app for macOS and Windows 11, a 1 MB download",
+      "MIT licensed"
+    ],
+    "useCases": [
+      "Running GGUF models on a laptop or desktop",
+      "Serving a local OpenAI-compatible endpoint for apps and coding agents",
+      "Constraining model output with a grammar",
+      "Building local inference into Android or Apple platform apps"
+    ],
+    "gettingStarted": [
+      "Install with the setup command on this page, or download a prebuilt binary from the releases page.",
+      "Start a chat by pointing the command-line tool at a GGUF model repository on Hugging Face.",
+      "Switch to server mode to expose an OpenAI-compatible API to other tools.",
+      "On macOS or Windows 11, install the Llama app instead if you prefer a menu bar or tray interface."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "OpenAI SDK",
+      "Pi",
+      "Docker",
+      "Tailscale"
+    ],
+    "limitations": [
+      "The Llama desktop app covers macOS and Windows 11; Linux gets the command-line version only.",
+      "The README now documents a single command with cli, completion and server tools, so older guides may not match."
+    ],
+    "links": {
+      "website": "https://llama.app",
+      "github": "https://github.com/ggml-org/llama.cpp",
+      "changelog": "https://github.com/ggml-org/llama.cpp/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://lmstudio.ai": {
+    "summary": "LM Studio is a desktop app for finding, downloading and running local language models on macOS, Windows and Linux. It uses llama.cpp as its runtime on every platform and Apple's MLX on Apple silicon, and it serves loaded models over OpenAI-compatible endpoints for other tools. It differs from command-line runners by putting model search, chat, document chat and server controls in one interface. Local use is free. The company now leads its site with Bionic, an agent for open models, and sells paid plans that add hosted models and higher limits.",
+    "pricing": "The Free plan costs $0 and covers local models, the Bionic agent and LM Link for up to 5 devices. Bionic+ costs $20 a month and adds hosted open models, and Pro costs $100 a month.",
+    "requirements": "macOS 14 or later on Apple silicon, Windows on x64 with AVX2 or on ARM, or Linux on x64 or ARM64 (Ubuntu 20.04 or newer). 16 GB of RAM is recommended, plus 4 GB of dedicated VRAM on Windows.",
+    "maker": "LM Studio",
+    "highlights": [
+      "Runtimes: llama.cpp on all platforms, MLX on Apple silicon",
+      "OpenAI-compatible local server, reachable across your network",
+      "Chat with attached documents fully offline",
+      "MCP client, lms command-line tool, Python and TypeScript SDKs",
+      "llmster headless mode for servers and CI",
+      "Free plan includes the Bionic agent and LM Link for 5 devices"
+    ],
+    "useCases": [
+      "Trying open models locally without using a terminal",
+      "Serving a local API for coding tools such as Claude Code or Codex",
+      "Chatting with private documents offline",
+      "Running models headless on a server with llmster"
+    ],
+    "gettingStarted": [
+      "Download the installer from the LM Studio website, or use the setup command on this page.",
+      "Search for a model in the app and download a size that fits your memory.",
+      "Load the model and start a chat.",
+      "Turn on the local server to use the model from other apps through the OpenAI-compatible API."
+    ],
+    "worksWith": [
+      "llama.cpp",
+      "MLX",
+      "Hugging Face",
+      "Claude Code",
+      "Codex",
+      "OpenClaw",
+      "MCP servers"
+    ],
+    "limitations": [
+      "Intel Macs are not supported.",
+      "Hosted models, web page extraction and higher usage limits need a paid plan.",
+      "On Linux it ships as an AppImage, and Ubuntu versions above 22 are not well tested."
+    ],
+    "links": {
+      "website": "https://lmstudio.ai",
+      "docs": "https://lmstudio.ai/docs/app",
+      "pricing": "https://lmstudio.ai/pricing",
+      "download": "https://lmstudio.ai/download",
+      "community": "https://discord.gg/aPQfnNkxGC"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://jan.ai": {
+    "summary": "Jan is an open-source desktop app from Menlo Research that works as a ChatGPT-style assistant on your own computer. It downloads open models from Hugging Face and runs them offline with llama.cpp, and it can also connect to cloud providers such as OpenAI, Anthropic, Mistral and Groq from the same interface. Unlike most desktop model runners, the whole app is open source under Apache-2.0. It includes a local OpenAI-compatible server, custom assistants and Model Context Protocol support, and the project now lists a separate Jan Agent product alongside Jan Desktop.",
+    "pricing": "Free and open source under the Apache-2.0 license. Cloud models are billed by their own providers.",
+    "requirements": "macOS 13.6 or later, Windows 10 or later, or most Linux distributions. The README suggests 8 GB of RAM for 3B models, 16 GB for 7B and 32 GB for 13B; GPU acceleration covers NVIDIA, AMD and Intel Arc.",
+    "maker": "Menlo Research",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Runs open models fully offline using llama.cpp",
+      "Connects to OpenAI, Anthropic, Mistral, Groq and other providers",
+      "Local OpenAI-compatible API server on port 1337",
+      "MCP integration and custom assistants",
+      "Builds for Windows, macOS and Linux, plus Flathub and Microsoft Store",
+      "Apache-2.0 licensed; homepage shows release v0.8.8"
+    ],
+    "useCases": [
+      "Chatting with a local model without sending data to a cloud service",
+      "Switching between local and cloud models in one app",
+      "Exposing a local model to other tools through an OpenAI-compatible API",
+      "Building assistants for specific tasks"
+    ],
+    "gettingStarted": [
+      "Download the installer for your system from the Jan website or GitHub releases; on Linux you can use the setup command on this page.",
+      "Open the app and download a model, or add an API key for a cloud provider.",
+      "Start a chat with the selected model.",
+      "Enable the local API server if other apps need to use the model."
+    ],
+    "worksWith": [
+      "llama.cpp",
+      "Hugging Face",
+      "OpenAI",
+      "Anthropic",
+      "Mistral",
+      "Groq",
+      "MiniMax",
+      "MCP servers"
+    ],
+    "limitations": [
+      "The memory feature is listed as coming soon.",
+      "Larger local models need a lot of RAM, about 32 GB for a 13B model according to the README."
+    ],
+    "links": {
+      "website": "https://jan.ai",
+      "github": "https://github.com/janhq/jan",
+      "docs": "https://docs.jan.ai/",
+      "changelog": "https://jan.ai/changelog",
+      "download": "https://github.com/janhq/jan/releases/latest",
+      "community": "https://discord.com/invite/FTk2MvZwJH",
+      "huggingface": "https://huggingface.co/janhq"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.vllm.ai": {
+    "summary": "vLLM is an open-source library for serving large language models at high throughput. It began at UC Berkeley's Sky Computing Lab and is now maintained by a community of more than 2,000 contributors from universities and companies. Teams use it to put open models behind an OpenAI-compatible API in production. Its PagedAttention memory management, continuous batching and prefix caching are built for many concurrent requests, which suits multi-user serving more than single-user desktop runners do. It supports more than 200 model architectures from Hugging Face.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Linux with Python 3.11 to 3.14. NVIDIA GPUs need compute capability 7.5 or higher (T4, RTX 20 series and newer); AMD GPUs need ROCm 6.3 or above.",
+    "maker": "vLLM community (started at UC Berkeley's Sky Computing Lab)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Supports 200+ model architectures on Hugging Face",
+      "OpenAI-compatible server, Anthropic Messages API and gRPC",
+      "PagedAttention, continuous batching and prefix caching",
+      "NVIDIA, AMD and Intel GPUs; x86, ARM and PowerPC CPUs",
+      "Quantization: FP8, MXFP4, NVFP4, INT4, AWQ, GPTQ, GGUF",
+      "Structured outputs, tool calling and multi-LoRA serving"
+    ],
+    "useCases": [
+      "Serving an open model to many users behind an OpenAI-compatible API",
+      "Running batch inference jobs at high throughput",
+      "Hosting several LoRA adapters on one base model",
+      "Generating rollouts for reinforcement learning fine-tuning"
+    ],
+    "gettingStarted": [
+      "Create a fresh Python environment on a Linux machine with a supported GPU.",
+      "Install vLLM with the setup command on this page.",
+      "Start the server with a Hugging Face model name to get an OpenAI-compatible endpoint.",
+      "Send a chat request from any OpenAI client pointed at the local server."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "OpenAI clients",
+      "Anthropic clients",
+      "NVIDIA CUDA",
+      "AMD ROCm",
+      "Intel GPUs",
+      "Docker"
+    ],
+    "limitations": [
+      "There is no native Windows support; the docs point to WSL or community forks.",
+      "Prebuilt binaries from version 0.33.0 target CUDA 13.0 only, so CUDA 12.9 users must stay on 0.32.0.",
+      "Apple silicon works only through the community-maintained vLLM-Metal plugin."
+    ],
+    "links": {
+      "github": "https://github.com/vllm-project/vllm",
+      "docs": "https://docs.vllm.ai/en/stable/",
+      "paper": "https://arxiv.org/abs/2309.06180",
+      "changelog": "https://github.com/vllm-project/vllm/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.sglang.ai": {
+    "summary": "SGLang is an open-source serving framework for large language, vision-language and diffusion models, hosted by the non-profit LMSYS organization. Teams deploy it from a single GPU up to large distributed clusters when they need low latency and high throughput. Its best-known technique is RadixAttention, a prefix cache that reuses work across requests that share the start of a prompt, which fits agent and multi-turn workloads. It is compatible with OpenAI and Hugging Face APIs and runs on a wide range of accelerators. The built-in SGLang Diffusion extends serving to image, video and audio generation.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "A supported accelerator: NVIDIA or AMD GPUs, Intel Xeon CPUs or Arc GPUs, Google TPUs, Huawei Ascend NPUs or Apple silicon. It installs from PyPI or as a Docker image.",
+    "maker": "SGLang project, hosted by LMSYS",
+    "license": "Apache-2.0",
+    "highlights": [
+      "RadixAttention prefix caching and multi-GPU parallelism",
+      "Compatible with OpenAI and Hugging Face APIs",
+      "Runs on NVIDIA, AMD, Intel, Google TPU, Ascend and Apple silicon",
+      "SGLang Diffusion serves image, video and audio models",
+      "Docs report use across more than 400,000 GPUs",
+      "Apache-2.0 licensed; docs now live at docs.sglang.io"
+    ],
+    "useCases": [
+      "Serving open models to production traffic with low latency",
+      "Running agent workloads that reuse long shared prompts",
+      "Generating rollouts for reinforcement learning",
+      "Serving diffusion models for image and video generation"
+    ],
+    "gettingStarted": [
+      "Prepare a machine with a supported accelerator.",
+      "Install SGLang with the setup command on this page, or pull the Docker image.",
+      "Launch the server with a Hugging Face model name.",
+      "Send a request to the OpenAI-compatible endpoint, following the Quickstart in the docs."
+    ],
+    "worksWith": [
+      "Hugging Face",
+      "OpenAI clients",
+      "NVIDIA GPUs",
+      "AMD Instinct",
+      "Google TPU",
+      "Huawei Ascend",
+      "Apple silicon"
+    ],
+    "limitations": [
+      "The old docs.sglang.ai address redirects to docs.sglang.io.",
+      "Support for AWS Trainium and Cambricon chips is still in progress.",
+      "Community support runs on Slack; there is no Discord server."
+    ],
+    "links": {
+      "github": "https://github.com/sgl-project/sglang",
+      "docs": "https://docs.sglang.io/",
+      "community": "https://slack.sglang.io",
+      "changelog": "https://github.com/sgl-project/sglang/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ml-explore/mlx-lm": {
+    "summary": "MLX LM is a Python package from Apple's ml-explore team for running and fine-tuning large language models on Apple silicon with the MLX framework. It pulls models from the Hugging Face Hub, where the MLX Community organization hosts many converted and quantized versions, and it can convert, quantize and upload your own. The package covers text generation, an interactive chat, a local server, and both LoRA and full fine-tuning. Unlike cross-platform engines such as llama.cpp, it targets Macs with Apple silicon only, and it can spread inference and fine-tuning across several machines.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "An Apple silicon Mac with Python. Running models that are large relative to RAM needs macOS 15.0 or later.",
+    "maker": "Apple (ml-explore)",
+    "license": "MIT",
+    "highlights": [
+      "Runs only on Apple silicon Macs",
+      "Generate, chat, convert, prompt-cache and server commands",
+      "LoRA and full fine-tuning, including on quantized models",
+      "Quantizes models and uploads them to the Hugging Face Hub",
+      "Prompt caching and a rotating KV cache for long contexts",
+      "Distributed inference and fine-tuning; MIT licensed"
+    ],
+    "useCases": [
+      "Running open models natively on a Mac",
+      "Fine-tuning a model with LoRA on Apple silicon",
+      "Converting and quantizing Hugging Face models to MLX format",
+      "Serving a local model for other apps"
+    ],
+    "gettingStarted": [
+      "On an Apple silicon Mac, install the package with the setup command on this page.",
+      "Run the generate command with a model from the MLX Community organization on Hugging Face.",
+      "Use the chat command for an interactive session that keeps context.",
+      "Follow the LoRA guide in the repository to fine-tune on your own data."
+    ],
+    "worksWith": [
+      "MLX",
+      "Hugging Face Hub",
+      "MLX Community models"
+    ],
+    "limitations": [
+      "Apple silicon only: there is no Intel Mac, Windows or Linux support.",
+      "Models that are large relative to installed RAM run slowly."
+    ],
+    "links": {
+      "github": "https://github.com/ml-explore/mlx-lm",
+      "huggingface": "https://huggingface.co/mlx-community"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/mudler/LocalAI": {
+    "summary": "LocalAI is an open-source AI engine, created by Ettore Di Giacinto and maintained by the LocalAI team, that runs open models for chat, images, speech and video on your own machines. It answers requests in the OpenAI and Anthropic API formats, so existing clients can point at it with little change. Where most local runners focus on text models through one engine, LocalAI bundles more than 80 backends across modalities and adds agents, MCP servers and a web UI. It runs on a laptop, a server or a cluster, and a GPU is optional. Version 5.0 added a desktop app.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Linux or macOS on Apple silicon for the install script, or Docker or Podman elsewhere. No GPU is needed, though one makes it faster.",
+    "maker": "Ettore Di Giacinto (mudler) and the LocalAI team",
+    "license": "MIT",
+    "highlights": [
+      "API accepts OpenAI and Anthropic request formats",
+      "80+ backends for text, vision, speech, images, video and music",
+      "Works on CPU alone; NVIDIA, AMD, Intel, Apple and Vulkan GPUs optional",
+      "Agents with tools, MCP servers, files and skills",
+      "Distributed mode with PostgreSQL and NATS, plus P2P",
+      "LocalAI 5.0 adds a desktop app for macOS and Linux"
+    ],
+    "useCases": [
+      "Replacing a hosted OpenAI endpoint with a self-hosted one",
+      "Running text, image and speech models behind a single API",
+      "Spreading model workloads across several machines",
+      "Running private agents with MCP tools"
+    ],
+    "gettingStarted": [
+      "Install with the setup command on this page, or start the Docker image.",
+      "Start LocalAI yourself, since the install script does not launch it, and open the built-in web UI.",
+      "Download a model, for example the Gemma 4 sample from the quickstart, which is 4.3 GB.",
+      "Point an OpenAI or Anthropic client at your LocalAI address."
+    ],
+    "worksWith": [
+      "OpenAI clients",
+      "Anthropic clients",
+      "MCP servers",
+      "Docker",
+      "Podman",
+      "NVIDIA Jetson"
+    ],
+    "limitations": [
+      "The LocalAI name, logo and mascot are not covered by the MIT license.",
+      "The Windows desktop app is experimental.",
+      "User roles and quotas are available only in development builds."
+    ],
+    "links": {
+      "website": "https://localai.io/",
+      "github": "https://github.com/mudler/LocalAI",
+      "docs": "https://localai.io/docs/start/quickstart/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://huggingface.co": {
+    "summary": "Hugging Face is the main public platform for sharing machine learning models, datasets and demo apps. Its Hub hosts more than 2 million models and 500,000 datasets, and Spaces runs over a million hosted apps. Beyond hosting, the company maintains widely used open-source libraries such as Transformers, Diffusers and Datasets, and sells compute: Inference Providers for calling models through one API, dedicated Inference Endpoints and GPU-backed Spaces. The open-weight model families in this directory, from Gemma to DeepSeek, publish their weights here, so it is usually the first stop for downloading a model.",
+    "pricing": "Hosting public models, datasets and basic CPU Spaces is free. PRO costs $9 a month, Team costs $20 per user a month, and paid Spaces GPUs start at $0.40 an hour.",
+    "requirements": "A free account for uploads, gated models and access tokens. Paid compute needs a payment method.",
+    "maker": "Hugging Face",
+    "highlights": [
+      "2M+ models, 500k+ datasets and 1M+ Spaces",
+      "Inference Providers: one API for 45,000+ models, no service fees",
+      "Libraries: Transformers, Diffusers, PEFT, TRL, Datasets, Accelerate",
+      "Free CPU Spaces and ZeroGPU; paid GPUs from $0.40 an hour",
+      "PRO is $9 a month; Team is $20 per user a month",
+      "Used by more than 400,000 organizations"
+    ],
+    "useCases": [
+      "Finding and downloading open models and datasets",
+      "Hosting a demo app on Spaces",
+      "Calling hosted models through Inference Providers",
+      "Sharing private models and datasets within a team"
+    ],
+    "gettingStarted": [
+      "Create a free account on the website.",
+      "Install the command-line tool with the setup command on this page and log in with an access token.",
+      "Search the Hub for a model and download it, or load it with the Transformers library.",
+      "Create a Space to host a demo, or call a model through Inference Providers."
+    ],
+    "worksWith": [
+      "Transformers",
+      "Diffusers",
+      "Gradio",
+      "Docker",
+      "PEFT",
+      "TRL",
+      "smolagents",
+      "LeRobot"
+    ],
+    "limitations": [
+      "Storage beyond the free allowance is billed, at $12 per TB a month for public and $18 for private repositories.",
+      "SSO, audit logs and storage regions need a Team or Enterprise plan.",
+      "Some models are gated and require accepting a license before download."
+    ],
+    "links": {
+      "website": "https://huggingface.co",
+      "github": "https://github.com/huggingface",
+      "docs": "https://huggingface.co/docs",
+      "pricing": "https://huggingface.co/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://openrouter.ai": {
+    "summary": "OpenRouter is a hosted gateway that puts one API in front of hundreds of text, image, video and audio models from many providers. Developers send requests in the OpenAI or Anthropic format, switch models by changing a model name, and get automatic fallbacks when a provider is down or rate limited. Unlike self-hosted gateways such as LiteLLM, there is nothing to deploy, and all usage is billed from one credit balance. Inference is charged at each provider's list price, and OpenRouter takes a fee when you buy credits. It also offers free model variants with daily limits.",
+    "pricing": "Inference is billed at each provider's list price with no markup, and the Standard plan adds a 5.5% fee on credit purchases. Free model variants allow 50 requests a day, or 1,000 a day once you have bought at least $10 of credits.",
+    "requirements": "An OpenRouter account and API key. It works from any language over HTTP, with official TypeScript and Python SDKs.",
+    "maker": "OpenRouter",
+    "highlights": [
+      "One API key and one bill for hundreds of models",
+      "OpenAI-compatible and Anthropic-compatible endpoints",
+      "Automatic fallbacks around outages and rate limits",
+      "Free model variants: 50 requests a day, 1,000 after buying $10 of credits",
+      "5.5% platform fee on credit purchases; inference at list price",
+      "EU in-region routing on Business and Enterprise plans"
+    ],
+    "useCases": [
+      "Comparing models from different providers with the same code",
+      "Adding provider fallbacks to a production app",
+      "Running coding agents such as Claude Code or Codex on other models",
+      "Consolidating a team's model spend into one bill"
+    ],
+    "gettingStarted": [
+      "Create an account and an API key on the OpenRouter website.",
+      "Buy credits, or start with a free model variant.",
+      "Install an SDK with the setup command on this page, or point an existing OpenAI client at the OpenRouter base address.",
+      "Send a request with a model name from the model list, then switch models by changing that name."
+    ],
+    "worksWith": [
+      "OpenAI SDK",
+      "Anthropic clients",
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "OpenCode",
+      "Hermes"
+    ],
+    "limitations": [
+      "A negative credit balance blocks free models until you add credits.",
+      "Bring-your-own-key usage is fee-free only up to $25,000 of list-price inference a month, then costs 5%.",
+      "EU in-region routing needs the Business plan, which has an 8% fee, or Enterprise."
+    ],
+    "links": {
+      "website": "https://openrouter.ai",
+      "docs": "https://openrouter.ai/docs/quickstart",
+      "pricing": "https://openrouter.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.litellm.ai": {
+    "summary": "LiteLLM is an open-source AI gateway and Python SDK from BerriAI that gives applications one OpenAI-format interface to more than 100 model providers. The SDK is a single completion function that takes the same arguments for every provider. The gateway is a self-hosted proxy where each app or person gets a virtual key with a budget and rate limit, and every request and its cost is logged. Unlike hosted routers such as OpenRouter, you run it yourself and provider keys stay inside the gateway. It also fronts MCP servers and A2A agents.",
+    "pricing": "The SDK and gateway are free and open source under the MIT license. Enterprise features need a license key priced by usage through sales, with a free 30-day trial.",
+    "requirements": "Python for the SDK. The gateway quickstart uses Docker and Postgres, and production deployments use Helm, Terraform or Kubernetes.",
+    "maker": "BerriAI",
+    "license": "MIT (enterprise directory under a separate commercial license)",
+    "highlights": [
+      "One OpenAI-format interface to 100+ LLM providers",
+      "Virtual keys with budgets and rate limits per key, team or tag",
+      "Retries, fallbacks, load balancing and per-request cost tracking",
+      "MCP gateway and A2A agent gateway with per-team access",
+      "README cites 8 ms P95 latency at 1,000 requests per second",
+      "MIT core; SSO beyond 5 users and audit logs need a license"
+    ],
+    "useCases": [
+      "Giving teams one internal endpoint for every model provider",
+      "Tracking and capping LLM spend per team or project",
+      "Switching providers without changing application code",
+      "Controlling which teams can call which MCP servers"
+    ],
+    "gettingStarted": [
+      "For the SDK, add the package with the setup command on this page and call the completion function with a model name.",
+      "For the gateway, run the quickstart setup command on this page, which uses Docker and Postgres.",
+      "Add your provider keys and models to the gateway.",
+      "Create a virtual key with a budget and point an OpenAI client at the gateway address."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Anthropic",
+      "Gemini",
+      "Amazon Bedrock",
+      "Azure",
+      "LangChain",
+      "Claude Code",
+      "Codex"
+    ],
+    "limitations": [
+      "SSO is free for up to 5 users and needs an enterprise license beyond that.",
+      "Audit logs, SCIM and some guardrail integrations are enterprise only.",
+      "Code under the enterprise directory is not MIT licensed."
+    ],
+    "links": {
+      "website": "https://www.litellm.ai/",
+      "github": "https://github.com/BerriAI/litellm",
+      "docs": "https://docs.litellm.ai",
+      "community": "https://discord.gg/wuPM9dRgDw"
+    },
+    "checked": "2026-12-10"
+  }
+}

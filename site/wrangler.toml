@@ -1,0 +1,5 @@
+# Cloudflare Pages project settings, used by `npm run deploy` (wrangler pages deploy).
+# The site is a static export in out/; functions/ holds the MCP server (functions/mcp.ts).
+name = "awesome-ai"
+pages_build_output_dir = "out"
+compatibility_date = "2026-11-01"

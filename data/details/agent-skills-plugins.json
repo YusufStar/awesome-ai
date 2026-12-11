@@ -1,0 +1,1820 @@
+{
+  "https://github.com/anthropics/skills": {
+    "summary": "This is Anthropic's public repository of Agent Skills for Claude. A skill is a folder with a SKILL.md file of instructions, plus optional scripts and resources, that Claude loads only when a task calls for it. The repo holds the docx, pdf, pptx and xlsx document skills, example skills for creative, technical and enterprise work, a copy of the Agent Skills specification and a template for writing your own. It also works as a Claude Code plugin marketplace, so the skills install as plugins, and the same skills can be used in Claude.ai and through the Claude API.",
+    "pricing": "Free and open source under the Apache-2.0 license. Using the example skills in Claude.ai needs a paid Claude plan.",
+    "requirements": "Claude Code, a paid Claude.ai plan, or the Claude API.",
+    "maker": "Anthropic",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Document skills for docx, pdf, pptx and xlsx files",
+      "Example skills for design, web app testing and MCP server building",
+      "Doubles as the anthropic-agent-skills plugin marketplace",
+      "Includes the Agent Skills spec and a starter template",
+      "Apache-2.0 licensed, about 206.7k GitHub stars",
+      "README labels the skills as demonstration and educational examples"
+    ],
+    "useCases": [
+      "Creating and editing Word, PDF, PowerPoint and Excel files with Claude",
+      "Learning how to structure a skill from working examples",
+      "Starting a custom skill from the template",
+      "Installing example skills into Claude Code as plugins"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the first setup command on this page to add the repository as a marketplace.",
+      "Run the second setup command to install the document skills plugin.",
+      "Ask Claude for a task that needs a skill, such as extracting fields from a PDF.",
+      "Copy the template folder and edit its SKILL.md file to write your own skill."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude.ai",
+      "Claude API"
+    ],
+    "limitations": [
+      "The README says the skills are for demonstration and education, and that behavior in Claude may differ from what they show.",
+      "In Claude.ai, the example skills are limited to paid plans."
+    ],
+    "links": {
+      "github": "https://github.com/anthropics/skills",
+      "docs": "https://support.claude.com/en/articles/12512176-what-are-skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/anthropics/claude-plugins-official": {
+    "summary": "This repository backs claude-plugins-official, the plugin marketplace that Claude Code adds by default the first time you start an interactive terminal session. It holds the plugins Anthropic develops and maintains itself, a reference example plugin, and an older folder of third-party and channel plugins. A plugin bundles commands, agents, skills, hooks and MCP servers behind one install. Third-party authors no longer submit here: they go through Anthropic's directory, and the marketplace file is being reduced to first-party plugins over time. The full catalog is browsed in Claude Code or on the Claude Marketplace site.",
+    "pricing": "Free and open source under the Apache-2.0 license. Each plugin carries its own license file.",
+    "requirements": "Claude Code. The docs note v2.1.339 or later for the one-step install form used on this page.",
+    "maker": "Anthropic",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Marketplace name: claude-plugins-official",
+      "Registered automatically in interactive Claude Code sessions",
+      "Auto-update is on by default for this marketplace",
+      "Third-party submissions go through claude.ai/directory/manage",
+      "Includes a reference example plugin for authors",
+      "Apache-2.0 licensed, about 49.6k GitHub stars"
+    ],
+    "useCases": [
+      "Installing Anthropic-maintained plugins such as commit-commands",
+      "Studying the example plugin before writing your own",
+      "Browsing official plugins from the Discover tab in Claude Code"
+    ],
+    "gettingStarted": [
+      "Start Claude Code in a project; the official marketplace is added on the first interactive session.",
+      "Run the setup command on this page to install the commit-commands plugin, or open the plugin browser and pick one from the Discover tab.",
+      "Review what the plugin adds and choose user, project or local scope.",
+      "Type a slash in the prompt to find the plugin's skills listed under its name."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude desktop app",
+      "VS Code",
+      "JetBrains IDEs"
+    ],
+    "limitations": [
+      "Pull requests that add third-party plugins are not monitored; submissions go through Anthropic's directory.",
+      "Anthropic says it cannot verify what MCP servers, files or software a plugin includes, so review each one before installing.",
+      "Plugins installed on your computer at user or local scope are not available in cloud sessions."
+    ],
+    "links": {
+      "website": "https://claude.com/plugins",
+      "github": "https://github.com/anthropics/claude-plugins-official",
+      "docs": "https://code.claude.com/docs/en/discover-plugins"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/vercel-labs/agent-skills": {
+    "summary": "Agent Skills is Vercel's official collection of skills for AI coding agents, written in the open Agent Skills format. Each skill packages instructions and optional scripts for one job: React and Next.js performance rules, a UI review against more than 100 web design guidelines, a writing review, React Native guidance, and deploying or auditing a Vercel project. It is the default example repository for the skills CLI, so one command installs it into most agents. The collection is small and focused on front-end work, unlike the large general-purpose packs.",
+    "pricing": "Free and open source. The README states the MIT license.",
+    "requirements": "Node.js to run the skills CLI and an agent that supports Agent Skills. The deploy and optimize skills work against a Vercel project.",
+    "maker": "Vercel",
+    "license": "MIT",
+    "highlights": [
+      "Eight skills, including react-best-practices and deploy-to-vercel",
+      "web-design-guidelines checks UI code against 100+ rules",
+      "react-best-practices has 40+ React and Next.js performance rules",
+      "vercel-optimize audits cost, performance and caching",
+      "Follows the Agent Skills (SKILL.md) format",
+      "MIT license per the README, about 35.8k GitHub stars"
+    ],
+    "useCases": [
+      "Reviewing React and Next.js code for performance problems",
+      "Auditing UI code for accessibility and UX issues",
+      "Deploying an app to Vercel from an agent session",
+      "Checking docs and prose against a writing handbook"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page in your project.",
+      "Choose which skills to install and which agents to install them for.",
+      "Ask your agent for a matching task, such as a UI review or a deploy.",
+      "Update the skills later with the same CLI."
+    ],
+    "worksWith": [
+      "skills CLI",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "Vercel"
+    ],
+    "limitations": [
+      "The repository sidebar shows no license; the MIT license is stated only in the README.",
+      "Coverage is limited to React, React Native, web design, writing and Vercel tasks."
+    ],
+    "links": {
+      "website": "https://skills.sh/vercel-labs/agent-skills",
+      "github": "https://github.com/vercel-labs/agent-skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://agentskills.io": {
+    "summary": "Agent Skills is an open format for giving AI agents new capabilities, and agentskills.io is its home. A skill is a folder with a SKILL.md file that holds a name, a description and instructions, plus optional scripts, references and assets. Agents use progressive disclosure: they read only names and descriptions at startup, load the full instructions when a task matches, and open bundled files as needed. Anthropic developed the format and released it as an open standard that many agent products have adopted. The site hosts the specification, a quickstart and a client showcase.",
+    "pricing": "Free. The specification is an open standard, with code under Apache-2.0 and documentation under CC-BY-4.0.",
+    "requirements": "Nothing to install. To use a skill you need an agent or client that supports the format.",
+    "maker": "Anthropic and the Agent Skills community",
+    "license": "Apache-2.0 (code), CC-BY-4.0 (documentation)",
+    "highlights": [
+      "Defines the SKILL.md folder format",
+      "Three loading stages: discovery, activation, execution",
+      "Only name and description load at startup, keeping context small",
+      "Originally developed by Anthropic, open to contributions",
+      "Site includes a quickstart, the full spec and a client showcase",
+      "Code is Apache-2.0, documentation is CC-BY-4.0"
+    ],
+    "useCases": [
+      "Writing a skill that works across several agent products",
+      "Checking a skill against the official specification",
+      "Finding out which clients support skills",
+      "Packaging team procedures as version-controlled folders"
+    ],
+    "gettingStarted": [
+      "Read the overview to see how a skill folder is laid out.",
+      "Follow the quickstart to create a first skill with a SKILL.md file.",
+      "Check the frontmatter and structure against the specification.",
+      "Load the skill in a client from the showcase and try a matching task."
+    ],
+    "limitations": [
+      "It is a specification and documentation site, not a tool or a skill directory.",
+      "Support varies by client, so check the client showcase before relying on a feature."
+    ],
+    "links": {
+      "website": "https://agentskills.io",
+      "github": "https://github.com/agentskills/agentskills",
+      "docs": "https://agentskills.io/specification",
+      "community": "https://discord.gg/MKPE9g8aUy"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/google/skills": {
+    "summary": "This is Google's official repository of Agent Skills for its products and technologies. Most of the roughly 233 skills cover Google Cloud, from getting started and infrastructure to databases, security and the Well-Architected Framework, with further skills for the Gemini API, Firebase, Google Ads and Google Analytics. It also links out to separate Google collections for Android, Flutter and Maps. The skills install through the skills CLI or as a plugin marketplace for Claude Code, Codex and the Antigravity CLI, so an agent gets current, vendor-written guidance instead of relying on training data.",
+    "pricing": "Free and open source under the Apache-2.0 license. The Google Cloud services the skills describe are billed separately.",
+    "requirements": "An agent that supports Agent Skills, and Node.js for the skills CLI route.",
+    "maker": "Google",
+    "license": "Apache-2.0",
+    "highlights": [
+      "About 233 skills in the repository",
+      "60 infrastructure skills covering GKE, Compute Engine and storage",
+      "34 AI and ML skills, 26 for security and identity",
+      "Also covers Gemini API, Firebase, Google Ads and Analytics",
+      "Plugin marketplace for Claude Code, Codex and Antigravity CLI",
+      "Apache-2.0 licensed, about 25.9k GitHub stars"
+    ],
+    "useCases": [
+      "Giving an agent current guidance for Google Cloud services",
+      "Reviewing an architecture against the Well-Architected Framework",
+      "Building with the Gemini API or Firebase from an agent session",
+      "Setting up Google Ads or Analytics integrations"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page in your project.",
+      "Pick the skills you need and the agents to install them for.",
+      "Ask your agent for a Google Cloud task and check that it loads the matching skill.",
+      "Use the CLI's update command from time to time to pick up changes."
+    ],
+    "worksWith": [
+      "skills CLI",
+      "Claude Code",
+      "Codex",
+      "Antigravity CLI",
+      "Google Cloud",
+      "Firebase",
+      "Gemini API"
+    ],
+    "limitations": [
+      "Skills for Android, Dart, Flutter, Firestore and Maps live in separate linked collections, not in this repository.",
+      "Support is through the GitHub issue tracker."
+    ],
+    "links": {
+      "website": "https://skills.sh/google/skills",
+      "github": "https://github.com/google/skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/huggingface/skills": {
+    "summary": "Hugging Face Skills are Agent Skills for AI and machine learning work on the Hugging Face Hub. The 18 skills cover the hf command-line tool, dataset workflows, training with TRL and Sentence Transformers, vision fine-tuning, Gradio apps, Spaces, experiment tracking and deploying models to Amazon SageMaker. Hugging Face recommends installing the hf-cli skill first, since it teaches an agent the Hub commands for models, datasets, Spaces and jobs. The skills work with Claude Code, Codex, Gemini CLI and Cursor, and an AGENTS.md bundle covers agents without skill support.",
+    "pricing": "Free and open source under the Apache-2.0 license. Compute used by the training and deployment skills is billed by the provider.",
+    "requirements": "A skills-aware agent and the hf command-line tool, which the hf-cli skill and the skill installer rely on.",
+    "maker": "Hugging Face",
+    "license": "Apache-2.0",
+    "highlights": [
+      "18 skills, with hf-cli recommended as the first install",
+      "Training skills for TRL, Sentence Transformers and vision models",
+      "Six skills for planning and running SageMaker deployments",
+      "hf-mem estimates GPU memory without downloading a model",
+      "Works with Claude Code, Codex, Gemini CLI and Cursor",
+      "Apache-2.0 licensed, about 11.5k GitHub stars"
+    ],
+    "useCases": [
+      "Managing Hub models, datasets and Spaces from an agent session",
+      "Fine-tuning language or vision models on cloud GPUs",
+      "Building and deploying Gradio demos on Spaces",
+      "Planning a model deployment to Amazon SageMaker"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the first setup command on this page to add the marketplace.",
+      "Run the second setup command to install the hf-cli skill.",
+      "Ask your agent for a Hub task, such as finding a dataset or starting a job.",
+      "Add further skills by name with the hf CLI as you need them."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "Cursor",
+      "Hugging Face Hub",
+      "Amazon SageMaker",
+      "Gradio"
+    ],
+    "limitations": [
+      "Install steps differ by agent: Claude Code uses a marketplace, Codex needs skills copied or linked, and Gemini CLI uses extensions.",
+      "The cloud deployment skills target Amazon SageMaker only."
+    ],
+    "links": {
+      "github": "https://github.com/huggingface/skills",
+      "docs": "https://huggingface.co/docs/hub/agents-cli"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/openai/plugins": {
+    "summary": "This is OpenAI's curated collection of Codex plugin examples. Each plugin sits in its own folder with a required manifest and optional skills, MCP server configuration, app connections, agents, commands, hooks and assets, so Codex and ChatGPT can treat them as one installable unit. The repository carries the default marketplace file that Codex reads, plus a second one for API-key logins. Examples include Figma, Notion, Expo and bundles for building iOS, macOS and web apps. OpenAI's older skills repository is deprecated and points here for current skill and plugin examples.",
+    "pricing": "The plugins are free to browse and install. The repository shows no license.",
+    "requirements": "Codex, as the CLI or inside the ChatGPT desktop app.",
+    "maker": "OpenAI",
+    "highlights": [
+      "Each plugin has a plugin.json manifest in a .codex-plugin folder",
+      "Plugins can bundle skills, MCP config, agents, commands and hooks",
+      "Examples include Figma, Notion, Expo, Netlify and Remotion",
+      "Replaces the deprecated openai/skills repository",
+      "About 8.6k GitHub stars",
+      "No license shown in the README or repository sidebar"
+    ],
+    "useCases": [
+      "Studying complete examples before writing a Codex plugin",
+      "Installing ready-made bundles for Figma, Notion or Expo work",
+      "Copying a plugin folder as a starting point for your own"
+    ],
+    "gettingStarted": [
+      "Open the Plugins Directory in Codex and look through the curated marketplace.",
+      "Install a plugin such as Figma or Notion from there.",
+      "Start a task that uses the plugin's skills or MCP server.",
+      "Read OpenAI's Build plugins guide and copy an example folder to write your own."
+    ],
+    "worksWith": [
+      "Codex",
+      "ChatGPT desktop app",
+      "Figma",
+      "Notion",
+      "Expo",
+      "Netlify",
+      "Remotion",
+      "Google Slides"
+    ],
+    "limitations": [
+      "The repository shows no license, so reuse terms are unclear.",
+      "The README does not explain how to install plugins; OpenAI's Codex docs cover that."
+    ],
+    "links": {
+      "github": "https://github.com/openai/plugins",
+      "docs": "https://developers.openai.com/codex/plugins/build"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/cloudflare/skills": {
+    "summary": "Cloudflare Skills is Cloudflare's collection of Agent Skills for building on Workers, the Agents SDK and the rest of its Developer Platform. A top-level skill helps an agent pick the right product and routes it to more specific skills and docs. The 25 skills cover Wrangler, Durable Objects, Workers best practices and profiling, frameworks such as Next.js and Astro on Workers, email, Turnstile, web performance and Cloudflare One. Native plugins for Claude Code and Codex also install the Cloudflare MCP server, which gives the agent API access and current docs.",
+    "pricing": "Free and open source under the Apache-2.0 license. Cloudflare services you deploy to are billed under your Cloudflare plan.",
+    "requirements": "A skills-aware agent such as Claude Code or Codex. Deploying needs a Cloudflare account.",
+    "maker": "Cloudflare",
+    "license": "Apache-2.0",
+    "highlights": [
+      "25 skills, from wrangler and durable-objects to cloudflare-one",
+      "Entry skill routes agents to the right product and docs",
+      "Native plugins for Claude Code and Codex",
+      "Plugin install adds the Cloudflare MCP server",
+      "Also installs with the skills CLI, gh skill, Cursor or VS Code",
+      "Apache-2.0 licensed, about 3.7k GitHub stars"
+    ],
+    "useCases": [
+      "Deploying and debugging Workers with an agent",
+      "Building stateful AI agents on the Agents SDK",
+      "Running Next.js, Astro or SvelteKit on Workers",
+      "Planning a migration to Cloudflare One"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the first setup command on this page to add the marketplace.",
+      "Run the second setup command to install the Cloudflare plugin.",
+      "Ask your agent which Cloudflare product fits your project; the entry skill routes it from there.",
+      "Try a concrete task, such as deploying a Worker."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "OpenCode",
+      "skills CLI",
+      "GitHub CLI",
+      "Cloudflare MCP server"
+    ],
+    "limitations": [
+      "The plugin bundles only the main Cloudflare MCP server; product-specific servers are not included.",
+      "Some skills track preview software, such as the Sandbox 1.0 preview."
+    ],
+    "links": {
+      "github": "https://github.com/cloudflare/skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/microsoft/skills": {
+    "summary": "Microsoft Skills is Microsoft's repository of skills, custom agents, AGENTS.md templates and MCP configurations that ground coding agents in Azure SDKs and Microsoft AI Foundry. It holds about 175 skills split by language, with sets for Python, .NET, TypeScript, Java and Rust plus language-neutral core and Foundry skills. A web Skill Explorer lets you browse them and install with one click. The maintainers label the repository a work in progress and advise installing only the skills a project needs, because loading them all degrades an agent's context.",
+    "pricing": "Free and open source under the MIT license. Azure services are billed separately.",
+    "requirements": "A skills-aware agent such as GitHub Copilot, or one that reads .claude or .opencode skill folders, and Node.js for the skills CLI route.",
+    "maker": "Microsoft",
+    "license": "MIT",
+    "highlights": [
+      "About 175 skills: 39 Python, 28 .NET, 25 TypeScript, 25 Java, 7 Rust",
+      "Custom agents: backend, frontend, infrastructure, planner, presenter",
+      "MCP configs for docs, GitHub and browser automation",
+      "Skill Explorer site with one-click installs",
+      "Also installs as a Copilot CLI plugin marketplace",
+      "MIT licensed, about 3.3k GitHub stars"
+    ],
+    "useCases": [
+      "Grounding an agent in Azure SDK usage for your language",
+      "Building on Microsoft AI Foundry with agent help",
+      "Reusing AGENTS.md templates and custom agent roles",
+      "Picking a few SDK skills from the Skill Explorer"
+    ],
+    "gettingStarted": [
+      "Browse the Skill Explorer to find the skills for your language and services.",
+      "Run the setup command on this page and select only those skills.",
+      "Ask your agent for an Azure SDK task and check that the skill loads.",
+      "Add the AGENTS.md template or a custom agent if your setup uses them."
+    ],
+    "worksWith": [
+      "GitHub Copilot CLI",
+      "GitHub Copilot in VS Code",
+      "Claude Code",
+      "OpenCode",
+      "skills CLI",
+      "Azure SDKs",
+      "Microsoft AI Foundry"
+    ],
+    "limitations": [
+      "The README marks the repository as a work in progress, with skills and tests still changing.",
+      "Loading every skill causes what the README calls context rot, so install selectively.",
+      "The README gives both 174 and 175 as the skill count."
+    ],
+    "links": {
+      "website": "https://microsoft.github.io/skills/",
+      "github": "https://github.com/microsoft/skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/supabase/agent-skills": {
+    "summary": "Supabase Agent Skills is Supabase's official skill pack for developers who build on Supabase with AI agents. It has two skills. The supabase skill covers the products, client libraries, server-side rendering integrations, auth troubleshooting, the CLI, the MCP server and migrations. The Postgres best-practices skill holds performance guidance in eight prioritised categories, including query performance, connection management and Row-Level Security. Both follow the Agent Skills format, install together or one at a time, and are described as compatible with more than 18 agents.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "An agent that supports Agent Skills, and Node.js for the skills CLI route.",
+    "maker": "Supabase",
+    "license": "MIT",
+    "highlights": [
+      "Two skills: supabase and supabase-postgres-best-practices",
+      "Postgres guidance in eight prioritised categories",
+      "Covers auth, SSR, migrations, the CLI and the MCP server",
+      "Compatible with 18+ agents per the README",
+      "Also a Claude Code plugin marketplace",
+      "MIT licensed, about 3.2k GitHub stars"
+    ],
+    "useCases": [
+      "Writing Supabase client and auth code with an agent",
+      "Reviewing Postgres queries and schema for performance",
+      "Setting up Row-Level Security policies correctly",
+      "Creating and applying database migrations"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page in your project.",
+      "Install both skills, or pick just one.",
+      "Ask your agent for a Supabase task, such as adding auth or tuning a slow query.",
+      "Use the Claude Code plugin marketplace route instead if you prefer plugin installs."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "GitHub Copilot",
+      "Cursor",
+      "Cline",
+      "skills CLI",
+      "Supabase MCP server"
+    ],
+    "limitations": [
+      "The pack contains only two skills."
+    ],
+    "links": {
+      "github": "https://github.com/supabase/agent-skills",
+      "docs": "https://supabase.com/docs/guides/getting-started/ai-skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/stripe/ai": {
+    "summary": "Stripe's ai repository is the home of its agent plugins, skills and benchmarks for building on Stripe with AI. Official plugins exist for Claude Code, Codex, Cursor, Grok Build and Gemini, and the skills can also be installed by hand with the skills CLI. They steer an agent toward Stripe's current integration practices. The plugins work alongside Stripe's hosted MCP server, which uses OAuth. The older agent toolkit, local MCP and AI SDK packages that used to live here are deprecated and get no further updates, including security fixes.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "A supported agent (Claude Code, Codex, Cursor, Grok Build or Gemini) and a Stripe account for the MCP server.",
+    "maker": "Stripe",
+    "license": "MIT",
+    "highlights": [
+      "Official plugins for Claude Code, Codex, Cursor, Grok Build and Gemini",
+      "Hosted remote MCP server at mcp.stripe.com with OAuth",
+      "Agent toolkit, local MCP and AI SDK packages are deprecated",
+      "Deprecated packages get no further security fixes",
+      "Manually installed skills do not auto-update",
+      "MIT licensed, about 2.1k GitHub stars"
+    ],
+    "useCases": [
+      "Building a Stripe integration with an agent that follows current practices",
+      "Connecting an agent to a Stripe account through the hosted MCP server",
+      "Migrating off the deprecated agent toolkit packages"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page for your agent to install the Stripe plugin.",
+      "Connect the hosted Stripe MCP server and authorise it with OAuth if you want the agent to reach your account.",
+      "Ask your agent to build or review a Stripe integration.",
+      "If you installed the skills by hand, update them yourself from time to time."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Grok Build",
+      "Gemini",
+      "skills CLI",
+      "Stripe MCP server"
+    ],
+    "limitations": [
+      "The agent toolkit, local MCP server, AI SDK and token meter packages are deprecated and receive no further updates.",
+      "Skills installed manually with the skills CLI do not update on their own."
+    ],
+    "links": {
+      "github": "https://github.com/stripe/ai",
+      "docs": "https://docs.stripe.com/mcp"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/vercel-labs/skills": {
+    "summary": "skills is a command-line tool from Vercel Labs for the open agent skills ecosystem. It installs skills from GitHub, GitLab, any git URL or a local path into the folders each coding agent reads, either for the current project or globally, and can find, list, check, update and remove them. One install can target several agents at once, and the tool supports OpenCode, Claude Code, Codex, Cursor and 75 more. It is the installer most skill repositories point to, and its anonymous install counts feed the skills.sh leaderboard.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Node.js 22.20 or later and at least one supported coding agent.",
+    "maker": "Vercel Labs",
+    "license": "MIT",
+    "highlights": [
+      "Commands include add, find, list, check, update, remove and init",
+      "Sources: GitHub, GitLab, git URLs and local paths",
+      "Supports OpenCode, Claude Code, Codex, Cursor and 75 more agents",
+      "Project scope by default, with a global option",
+      "Requires Node.js 22.20 or later",
+      "MIT licensed, about 43.1k GitHub stars"
+    ],
+    "useCases": [
+      "Installing a skill repository into several agents at once",
+      "Searching for skills from the terminal",
+      "Keeping installed skills up to date",
+      "Creating a new skill from a starter"
+    ],
+    "gettingStarted": [
+      "Install Node.js 22.20 or later.",
+      "Run the first setup command on this page to add Vercel's example skills to your project.",
+      "Choose the skills and the agents to install them for.",
+      "Run the second setup command to search for more skills.",
+      "Use the update command later to refresh what you installed."
+    ],
+    "worksWith": [
+      "OpenCode",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub",
+      "GitLab",
+      "skills.sh"
+    ],
+    "limitations": [
+      "Anonymous usage telemetry is on by default and is turned off with an environment variable.",
+      "Skills come from third-party repositories, and Vercel says it cannot guarantee their quality or security."
+    ],
+    "links": {
+      "website": "https://skills.sh",
+      "github": "https://github.com/vercel-labs/skills",
+      "docs": "https://skills.sh/docs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://skills.sh": {
+    "summary": "skills.sh is a public directory and leaderboard of agent skills, made by Vercel. It ranks skills by anonymous install data from the open-source skills CLI, with all-time, trending and hot views, a search box and filters by agent. Each entry maps to a GitHub repository and installs through the same CLI, so the site works as the browsing front end for that tool. Vercel runs routine security audits on listed skills but says it cannot guarantee the quality or security of every one, so reviewing a skill before installing is still up to you.",
+    "pricing": "Free to browse. Listed skills install with the free, open-source skills CLI.",
+    "requirements": "A web browser to browse. Installing a listed skill needs the skills CLI and Node.js.",
+    "maker": "Vercel",
+    "highlights": [
+      "Leaderboard with All Time, Trending (24h) and Hot tabs",
+      "Rankings come from anonymous skills CLI install data",
+      "Search and filter by agent, such as Claude Code, Cursor or Codex",
+      "Top entry, find-skills, shows 4.8M installs",
+      "Audits section covers routine security checks on skills"
+    ],
+    "useCases": [
+      "Finding popular skills for a specific agent",
+      "Checking how widely a skill is installed before trying it",
+      "Looking up security audit results for skills",
+      "Browsing all skills from one GitHub repository"
+    ],
+    "gettingStarted": [
+      "Open the site and browse the leaderboard or search for a topic.",
+      "Open a skill's page and read what it does and where its source lives.",
+      "Check the Audits section before you install.",
+      "Install the skill with the skills CLI, using the command shown on the site."
+    ],
+    "worksWith": [
+      "skills CLI",
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Vercel states it cannot guarantee the quality or security of every listed skill.",
+      "Rankings reflect install counts from one CLI, not reviews or quality checks.",
+      "The docs describe no manual submission process."
+    ],
+    "links": {
+      "website": "https://skills.sh",
+      "github": "https://github.com/vercel-labs/skills",
+      "docs": "https://skills.sh/docs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://cli.github.com/manual/gh_skill": {
+    "summary": "gh skill is a command group in the GitHub CLI for installing and managing agent skills that live in GitHub repositories. It can search for skills, preview one before installing, install a single skill or everything in a repository, list what is installed, update it and prepare a skill for publishing. Installs target a chosen agent and scope, and can be pinned to a tag or commit. It writes source-tracking metadata into each skill so updates can be detected later. GitHub marks the feature as a preview that may change without notice.",
+    "pricing": "Free as part of the GitHub CLI.",
+    "requirements": "The GitHub CLI in a version that includes the skill command group, and a supported agent.",
+    "maker": "GitHub",
+    "highlights": [
+      "Subcommands: install, list, preview, publish, search, update",
+      "Targets dozens of agents, including Copilot, Claude Code and Cursor",
+      "Project scope by default, or user scope in the home directory",
+      "Pin a skill to a git tag or commit SHA",
+      "Installs from a GitHub repository or a local directory",
+      "In preview and subject to change without notice"
+    ],
+    "useCases": [
+      "Installing a skill from a GitHub repository for a chosen agent",
+      "Previewing a skill's contents before installing it",
+      "Pinning skills to a fixed version for a team",
+      "Validating and publishing your own skills"
+    ],
+    "gettingStarted": [
+      "Install the GitHub CLI and sign in.",
+      "Run the second setup command on this page to search for skills on a topic.",
+      "Preview a skill you like before installing it.",
+      "Run the first setup command on this page to install a skill, choosing the agent and scope.",
+      "Update installed skills later with the update subcommand."
+    ],
+    "worksWith": [
+      "GitHub Copilot",
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI",
+      "Antigravity",
+      "OpenCode",
+      "Cline"
+    ],
+    "limitations": [
+      "The feature is in preview and may change without notice.",
+      "Run non-interactively, it defaults to GitHub Copilot as the target agent.",
+      "It finds skills only in repositories that follow the skills folder convention with a SKILL.md file."
+    ],
+    "links": {
+      "website": "https://cli.github.com",
+      "docs": "https://cli.github.com/manual/gh_skill"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://claude.com/plugins": {
+    "summary": "This is the plugins section of Claude Marketplace, Anthropic's web catalog for extending Claude and Claude Code. A plugin bundles tools, skills and integrations behind one install. The page listed 658 plugins under the Claude and Claude Code filter, with search, further filters and an Anthropic verified badge on many entries. Listings include Frontend Design, Superpowers, Code Review, Context7, Playwright, GitHub, Vercel and Supabase. Each listing's Claude Code button copies the install command for the official marketplace, so the site is the browsing front end for what Claude Code installs.",
+    "pricing": "Free to browse. The page lists no prices for plugins.",
+    "requirements": "A web browser to browse. Installing needs Claude Code or a Claude account.",
+    "maker": "Anthropic",
+    "highlights": [
+      "658 plugins listed under the Claude and Claude Code filter",
+      "Anthropic verified badge on many listings",
+      "Listings include Frontend Design, Superpowers and Context7",
+      "Claude Code button copies a ready install command",
+      "Submit a plugin link for authors",
+      "Sits beside connectors, agents and service partners"
+    ],
+    "useCases": [
+      "Browsing official plugins before installing them in Claude Code",
+      "Finding an integration for a service such as GitHub, Vercel or Supabase",
+      "Submitting your own plugin for listing"
+    ],
+    "gettingStarted": [
+      "Open the page and search or filter for what you need.",
+      "Open a listing and read what the plugin bundles.",
+      "Use the listing's Claude Code button to copy its install command, then run it in your terminal.",
+      "For claude.ai or Cowork, add the plugin to your account from the plugin settings instead."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Cowork"
+    ],
+    "limitations": [
+      "The page does not define what the Anthropic verified badge means.",
+      "No install counts are shown on the listings page.",
+      "Anthropic says it cannot verify what plugins include, so review one before installing."
+    ],
+    "links": {
+      "website": "https://claude.com/plugins",
+      "github": "https://github.com/anthropics/claude-plugins-official",
+      "docs": "https://code.claude.com/docs/en/discover-plugins"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://clawhub.ai": {
+    "summary": "ClawHub is the public registry for OpenClaw skills and plugins, run by the OpenClaw Foundation. Authors publish text-based skills, each a SKILL.md file with supporting files, as versioned releases with changelogs and tags, and the registry also catalogs code plugins, bundle plugins and experimental whole-agent templates. Search is embedding-based, and public pages show automated scan results before you install. OpenClaw itself can search, install and update from the registry, so the separate clawhub CLI is only needed for signed-in tasks such as publishing. The registry code is open source under the MIT license.",
+    "pricing": "The registry software is free and open source under the MIT license. The site lists no prices.",
+    "requirements": "An OpenClaw install to use skills. Publishing needs the clawhub CLI and a GitHub account.",
+    "maker": "OpenClaw Foundation",
+    "license": "MIT",
+    "highlights": [
+      "Registry for OpenClaw skills, plugins and agent templates",
+      "Versioned releases with changelogs, tags and pinning",
+      "Automated scans on releases, with results on public pages",
+      "Embedding-based vector search across skills",
+      "Publishing needs a GitHub account that passes an age gate",
+      "MIT licensed, about 9.6k GitHub stars"
+    ],
+    "useCases": [
+      "Finding and installing skills for an OpenClaw agent",
+      "Publishing and versioning your own skill",
+      "Checking a skill's scan results before installing it",
+      "Pinning a skill to a known version"
+    ],
+    "gettingStarted": [
+      "Browse or search the registry on the website.",
+      "Install a skill into your workspace with OpenClaw's own skill commands.",
+      "To publish, run the setup command on this page to get the clawhub CLI.",
+      "Log in with GitHub, then publish your skill folder with a slug and a version."
+    ],
+    "worksWith": [
+      "OpenClaw",
+      "GitHub"
+    ],
+    "limitations": [
+      "It serves OpenClaw agents and is not a general registry for other coding agents.",
+      "Anyone can upload, so safety relies on automated scans, user reports and moderators.",
+      "Install telemetry is recorded when you are logged in, unless you turn it off with an environment variable."
+    ],
+    "links": {
+      "website": "https://clawhub.ai",
+      "github": "https://github.com/openclaw/clawhub",
+      "docs": "https://docs.openclaw.ai/clawhub/",
+      "community": "https://community.openclaw.ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/mattpocock/skills": {
+    "summary": "Skills for Real Engineers is Matt Pocock's personal set of agent skills, taken from his own agent setup. The skills are small, easy to adapt and composable, and they work with any model. They cover planning interviews that pin down requirements, turning a spec into tickets, test-driven development, bug diagnosis, issue triage, code review and architecture improvement. Some you invoke yourself and others the model picks up when relevant. The author positions the pack against larger frameworks that take over your whole process: you keep your workflow and add only the pieces you want.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "A coding agent that supports skills, such as Claude Code, Codex, GitHub Copilot or Gemini CLI.",
+    "maker": "Matt Pocock",
+    "license": "MIT",
+    "highlights": [
+      "Skills include grill-me, tdd, triage, to-spec and code-review",
+      "Split into user-invoked and model-invoked skills",
+      "The Claude Code plugin updates itself",
+      "Skills CLI route supports Cursor, OpenCode, Devin, Amp and Pi",
+      "A setup skill configures issue tracker and triage labels per repo",
+      "MIT licensed, about 344k GitHub stars"
+    ],
+    "useCases": [
+      "Stress-testing a plan with a requirements interview before coding",
+      "Driving an agent through red-green-refactor TDD",
+      "Triaging issues with consistent labels",
+      "Breaking a spec into tickets an agent can implement"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the plugin in Claude Code.",
+      "Run the pack's setup skill once in each repository to configure your issue tracker and docs location.",
+      "Start with a planning skill such as grill-me on your next feature.",
+      "Let the model-invoked skills, such as tdd and code-review, load on their own as you work."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "Cursor",
+      "OpenCode",
+      "Devin",
+      "Amp"
+    ],
+    "limitations": [
+      "Only the Claude Code plugin self-updates; other install routes need manual or scheduled updates.",
+      "It is one developer's personal workflow, so expect to adapt the skills to your own."
+    ],
+    "links": {
+      "website": "https://skills.sh/mattpocock/skills",
+      "github": "https://github.com/mattpocock/skills",
+      "docs": "https://aihero.dev/skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/obra/superpowers": {
+    "summary": "Superpowers is a software development methodology for coding agents, built from composable skills by Jesse Vincent and the team at Prime Radiant. Instead of letting an agent jump straight into code, it walks it through brainstorming a design, setting up a git worktree, writing a detailed plan, executing the plan with a fresh subagent per task, test-driven development, code review between tasks and a clean branch finish. It installs separately into each harness and supports many, including Claude Code, Codex, Cursor, Gemini CLI and OpenCode. It is free under the MIT license.",
+    "pricing": "Free and open source under the MIT license. Prime Radiant takes enterprise support inquiries by email.",
+    "requirements": "A supported coding agent, such as Claude Code, Codex, Cursor, Gemini CLI or OpenCode, and git for the worktree step.",
+    "maker": "Jesse Vincent and Prime Radiant",
+    "license": "MIT",
+    "highlights": [
+      "Seven-step workflow from brainstorming to finishing a branch",
+      "Runs each plan task with a fresh subagent, then reviews it",
+      "Enforces red-green-refactor test-driven development",
+      "Supports Claude Code, Codex, Cursor, Gemini CLI, OpenCode and more",
+      "Extra skills for systematic debugging and writing new skills",
+      "MIT licensed, about 335.9k GitHub stars"
+    ],
+    "useCases": [
+      "Turning a rough idea into a reviewed design before coding",
+      "Running long implementation plans through subagents",
+      "Keeping an agent on a test-first discipline",
+      "Debugging systematically with a fixed process"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page in Claude Code to install the plugin.",
+      "Start a new session and describe what you want to build.",
+      "Answer the brainstorming questions and approve the design.",
+      "Review the written plan, then let the agent execute it task by task.",
+      "Choose how to finish the branch: merge, pull request, keep or discard."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot CLI",
+      "OpenCode",
+      "Antigravity",
+      "Grok Build CLI"
+    ],
+    "limitations": [
+      "You install it separately for each harness you use, and the method differs by harness.",
+      "It is an opinionated process: critical code review findings block progress until fixed."
+    ],
+    "links": {
+      "website": "https://primeradiant.com/superpowers/",
+      "github": "https://github.com/obra/superpowers"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/affaan-m/ECC": {
+    "summary": "ECC is a large open-source system of agents, skills, commands, hooks and rules for coding agents, maintained by affaan-m and formerly published as everything-claude-code. Its README describes it as a performance optimization system for agent harnesses and lists 72 agents, 328 skills and 99 command shims, along with memory, research-first workflows and AgentShield, a scanner for prompts, hooks, MCP config, permissions and secrets. Claude Code is the primary target, with a native Codex plugin and beta adapters for Cursor and OpenCode. The toolkit is free; a separate hosted GitHub App is paid.",
+    "pricing": "The toolkit is free and open source under the MIT license. The hosted ECC Pro GitHub App for private repositories costs $19 per active seat a month.",
+    "requirements": "Node.js 18 or newer. The Claude Code plugin route also needs Git and Claude Code 2.1 or newer.",
+    "maker": "affaan-m",
+    "license": "MIT",
+    "highlights": [
+      "72 agents, 328 skills and 99 command shims per the README",
+      "Claude Code is primary; Codex plugin; Cursor and OpenCode in beta",
+      "AgentShield scans prompts, hooks, MCP config and secrets",
+      "Latest release 2.2.3, dated 2026-10-01",
+      "Hosted ECC Pro GitHub App costs $19 per active seat a month",
+      "MIT licensed, about 320.8k GitHub stars"
+    ],
+    "useCases": [
+      "Adding a ready-made set of agents and skills to Claude Code",
+      "Scanning an agent setup for risky hooks, permissions and secrets",
+      "Standardising a plan, test and review workflow across harnesses",
+      "Carrying memory and rules between sessions"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the first setup command on this page to add the ECC marketplace.",
+      "Run the second setup command to install the plugin.",
+      "Or use the guided setup described in the README to pick components for your harness.",
+      "Start a session and try one of the bundled agents or skills on a small task."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "Kimi Code",
+      "Gemini",
+      "Antigravity",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "The README warns that third-party re-uploads and unofficial mirrors may contain malware, so install only from official channels.",
+      "Cursor and OpenCode adapters are in beta, and Gemini support is experimental.",
+      "Renamed from everything-claude-code, and older posts may show the legacy marketplace identifier."
+    ],
+    "links": {
+      "website": "https://ecc.tools",
+      "github": "https://github.com/affaan-m/ECC",
+      "pricing": "https://ecc.tools/pricing",
+      "changelog": "https://github.com/affaan-m/ECC/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
+    "summary": "UI UX Pro Max is an open-source design skill from nextlevelbuilder that gives coding agents a searchable design database. Its Design System Generator reads a project's requirements and produces a tailored design system, drawing on 194 color palettes, 74 font pairings, 141 UX guidelines and 194 reasoning rules, with stack-specific guidance for 22 tech stacks from React and Vue to SwiftUI and Flutter. The search scripts are plain Python with no network calls. It installs as a Claude Code plugin or through its own CLI, which supports more than two dozen assistants.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3 for the search scripts, and a supported assistant such as Claude Code. The CLI route needs Node.js.",
+    "maker": "nextlevelbuilder",
+    "license": "MIT",
+    "highlights": [
+      "Design System Generator, added in v2.0",
+      "194 color palettes, 74 font pairings and 25 chart types",
+      "141 UX guidelines and 194 reasoning rules",
+      "Guidance for 22 tech stacks, including React, SwiftUI and Flutter",
+      "Search scripts use only the Python standard library, no network calls",
+      "MIT licensed, about 162.1k GitHub stars"
+    ],
+    "useCases": [
+      "Generating a design system for a new product",
+      "Choosing a color palette and font pairing for an industry",
+      "Reviewing an interface against UX guidelines",
+      "Getting stack-specific UI advice for React, Vue or SwiftUI"
+    ],
+    "gettingStarted": [
+      "Install Python 3 if it is not already on your machine.",
+      "In Claude Code, run the first setup command on this page to add the marketplace.",
+      "Run the second setup command to install the skill.",
+      "Ask your agent to design a page or generate a design system for your project."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "Antigravity",
+      "GitHub Copilot",
+      "Kiro",
+      "Codex CLI",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Search results are guidance for the agent; they do not rewrite an app automatically.",
+      "The project website shows lower counts than the README, so the two are out of sync.",
+      "Python must be installed by the user; the README tells agents not to install it for you."
+    ],
+    "links": {
+      "website": "https://uupm.cc",
+      "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/garrytan/gstack": {
+    "summary": "gstack is an open-source set of agent skills from Garry Tan, president and CEO of Y Combinator, exposed as slash commands for Claude Code, Codex CLI and other coding agents. The skills act as roles: one challenges a new idea and writes a design doc, others review a diff for production bugs, test in a real browser and open a pull request with the evidence attached. A guard hook warns before destructive commands. Unlike most skill packs, it publishes evals of its own skills against the same model without them, including results that show no gain.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Git and Bun (the README asks for 1.4.2 or later), plus Node.js on Windows. You also need a supported coding agent such as Claude Code or Codex CLI.",
+    "maker": "Garry Tan",
+    "license": "MIT",
+    "highlights": [
+      "65 skills in the repo, with a core set of 10 installed by default",
+      "/review finds production bugs in a diff and fixes the obvious ones",
+      "/qa tests in a real browser, reproduces bugs and re-verifies fixes",
+      "/careful warns before destructive shell commands",
+      "Telemetry is off unless you opt in",
+      "Eval results published in the gstack-evals repository"
+    ],
+    "useCases": [
+      "Challenging a product idea before any code is written",
+      "Reviewing a local diff for production bugs",
+      "Running browser QA on a web app",
+      "Opening pull requests with test and review evidence attached"
+    ],
+    "gettingStarted": [
+      "Install Git and Bun, plus Node.js if you are on Windows.",
+      "Run the setup command on this page to clone gstack into your Claude Code skills folder and run its setup script.",
+      "Open a project in Claude Code and start with /office-hours to pressure-test an idea.",
+      "After coding, run /review on the diff and /qa to test in a browser.",
+      "Use /gstack-ship to run the tests and open a pull request."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex CLI",
+      "Capy"
+    ],
+    "limitations": [
+      "Setup adds a destructive-command guard hook and a cleanup hook to your Claude Code settings by default.",
+      "Second-model reviews are on by default and send code to Codex or Claude Code under your own login.",
+      "The README says its performance figures are self-reported and that plan reviews have not shown a measured gain."
+    ],
+    "links": {
+      "github": "https://github.com/garrytan/gstack"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Leonxlnx/taste-skill": {
+    "summary": "Taste Skill is an open-source Agent Skill by Leon Lin (Leonxlnx) and blueemi that pushes coding agents to build company websites with deliberate art direction instead of generic AI landing pages. Its single skill, design-taste-frontend, classifies the business, deals a palette, a font pairing and one of eleven hero layouts, pulls credited photographs and real brand icons, then checks the page in headless Chrome at several widths before handoff. It needs no API keys. Older skills from the project moved to separate repositories, and a free desktop app called TasteCode builds on it.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Node 22 or later and Chrome, Edge or Chromium. ffmpeg is optional, for WebP output and phone photo crops.",
+    "maker": "Leon Lin (Leonxlnx) and blueemi",
+    "license": "MIT",
+    "highlights": [
+      "One skill, design-taste-frontend, at version 2.5.1",
+      "Deals a palette, a Google Fonts pairing and one of eleven hero layouts",
+      "Checks the page in headless Chrome at desktop, tablet and phone widths",
+      "Bundled Wikimedia Commons photos work offline and carry a credit line",
+      "No API keys needed",
+      "Plugins for Claude Code and Codex, or install with the skills CLI"
+    ],
+    "useCases": [
+      "Building a company website that does not look AI-generated",
+      "Redesigning an existing site with a consistent design system",
+      "Checking a page's layout at phone and tablet widths before handoff"
+    ],
+    "gettingStarted": [
+      "Install Node 22 or later and make sure Chrome, Edge or Chromium is present.",
+      "Run the setup command on this page to add the skill to your agent.",
+      "Ask your agent to build or redesign a company site and describe the business.",
+      "Review the result, which the skill has already checked in a browser at several widths."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Grok Build",
+      "OpenCode",
+      "Antigravity",
+      "Cursor"
+    ],
+    "limitations": [
+      "Seven older skills moved to the taste-skill-classics repository and four image-generation skills moved to imagegen-skills.",
+      "Shader and 3D effects are applied only to software, tech and gaming pages.",
+      "TasteCode, the companion desktop app, is in beta."
+    ],
+    "links": {
+      "website": "https://tasteskill.dev",
+      "github": "https://github.com/Leonxlnx/taste-skill"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/JuliusBrussee/caveman": {
+    "summary": "Caveman is an open-source skill and local proxy for coding agents by Julius Brussee. The skill makes an agent answer in terse language while leaving code, commands and paths exact, with three voice levels: /caveman, /ultracave and /megacave. A separate command-line proxy shrinks logs, diffs and test output before the model reads them, which cuts input tokens as well. The README reports its own measurements candidly: in its test the base voice saved only 3% of output tokens over a plain instruction to answer concisely, and the stronger level saved 35%.",
+    "pricing": "Free and open source under the Apache-2.0 license. The optional Auto model-routing feature needs a free Caveman account.",
+    "requirements": "Node.js 18 or later for the skills and 22.13 or later for the proxy CLI. On Windows, PowerShell 5.1 or later.",
+    "maker": "Julius Brussee",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Three voice levels: /caveman, /ultracave and /megacave",
+      "Proxy trims logs, diffs and test output before the model reads them",
+      "README reports 42.9% cheaper sessions in a 32-task proxy test",
+      "Extra commands for terse commits, reviews and memory-file compression",
+      "README lists more than 30 supported agents",
+      "Version 5.1.0, Apache-2.0 licensed"
+    ],
+    "useCases": [
+      "Cutting output tokens in long agent sessions",
+      "Shrinking logs and test output before the model reads them",
+      "Compressing memory files such as CLAUDE.md",
+      "Writing one-line conventional commit messages"
+    ],
+    "gettingStarted": [
+      "Run one of the setup commands on this page to install the skill or the Claude Code plugin.",
+      "Type /caveman in your agent, or $caveman in Codex, to switch on the terse voice.",
+      "Try /ultracave for stronger compression, and say stop caveman to turn it off.",
+      "To cut input tokens too, install the command-line proxy described in the docs and launch your agent through it."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor",
+      "Windsurf",
+      "Cline",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "The CLI sends usage telemetry by default, which can be switched off.",
+      "The README says shorter answers save nothing on pay-per-request tools such as GitHub Copilot.",
+      "The proxy's newest trimming mode is not available on Bedrock or Vertex."
+    ],
+    "links": {
+      "github": "https://github.com/JuliusBrussee/caveman",
+      "docs": "https://docs.caveman.so/caveman"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/pbakaus/impeccable": {
+    "summary": "Impeccable is a set of frontend design skills for coding agents by Paul Bakaus, which started from Anthropic's frontend-design skill. It adds 24 commands under one /impeccable entry point that steer a design (bolder, quieter, typeset), review it (critique, audit) and finish it (polish, harden, adapt). A companion command-line detector applies 62 deterministic rules to source files or rendered pages without calling a model, and can emit JSON, SARIF or GitHub annotations for CI. The skill is open source and free, and a paid Pro plan adds hosted extras.",
+    "pricing": "The open-source skill is free with no account. Pro costs $20 a month with a 14-day trial, and Team costs $50 per seat a month.",
+    "requirements": "Node.js and npm for the installer, and one of the supported coding agents.",
+    "maker": "Paul Bakaus",
+    "license": "Apache-2.0",
+    "highlights": [
+      "24 commands, including critique, audit, polish and live",
+      "Detector has 62 deterministic rules and needs no LLM or API key",
+      "Detector outputs JSON, SARIF 2.1.0 and GitHub Actions annotations",
+      "README lists 19 supported agents, from Claude Code to Gemini CLI",
+      "Live mode picks elements in the browser and cycles variants",
+      "Free skill needs no account; Pro costs $20 a month"
+    ],
+    "useCases": [
+      "Removing generic AI styling from an existing interface",
+      "Getting a scored UX critique of a page",
+      "Failing a CI build when known design flaws appear",
+      "Writing PRODUCT.md and DESIGN.md context files for an agent"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page from your project root.",
+      "Reload your coding tool and accept the design hook if it asks.",
+      "Run /impeccable init to record your audience and goals in PRODUCT.md.",
+      "Ask for a critique or audit of an existing page, then apply a finishing command such as polish."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex CLI",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "OpenCode",
+      "Grok Build",
+      "Google Antigravity",
+      "Kiro"
+    ],
+    "limitations": [
+      "Telemetry is on by default; the installer asks once and it can be turned off.",
+      "The detector, live mode and edit hook are web-only, although the design commands also cover native apps.",
+      "The README says it is strongest on existing interfaces and that building new pages is the harder mode."
+    ],
+    "links": {
+      "github": "https://github.com/pbakaus/impeccable",
+      "docs": "https://impeccable.style/docs",
+      "pricing": "https://impeccable.style/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/addyosmani/agent-skills": {
+    "summary": "Agent Skills is Addy Osmani's open-source pack of 26 engineering skills for coding agents. Each skill is a Markdown workflow with steps, checkpoints and exit criteria, arranged along a define, plan, build, verify, review and ship lifecycle, so an agent follows the process a senior engineer would instead of jumping straight to code. The pack also includes 10 slash commands and 5 reviewer personas, such as a security auditor and an accessibility auditor. It installs as a Claude Code plugin or through the skills CLI into many other agents.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "A coding agent that supports Agent Skills. The browser-testing skill needs the Chrome DevTools MCP server, and the Claude Code marketplace install uses Git.",
+    "maker": "Addy Osmani",
+    "license": "MIT",
+    "highlights": [
+      "26 skills: 25 lifecycle skills plus a using-agent-skills meta-skill",
+      "10 slash commands, including /spec, /plan, /build, /test and /ship",
+      "5 personas: code, test, security, web performance and accessibility",
+      "Includes test-driven-development and doubt-driven-development skills",
+      "Skills are tested with an eval framework kept in the repo"
+    ],
+    "useCases": [
+      "Turning a vague idea into a spec through one-question-at-a-time interviews",
+      "Enforcing test-driven development in agent sessions",
+      "Running code, security and performance reviews in parallel before shipping",
+      "Auditing a web app for accessibility"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the two setup commands on this page to add the marketplace and install the plugin.",
+      "For other agents, install through the skills CLI or copy the skill folders as the per-tool guides in the repo describe.",
+      "Start a feature with /spec, then move through /plan and /build.",
+      "Finish with /ship, which runs the reviewer personas in parallel."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "Windsurf",
+      "OpenCode",
+      "Kiro"
+    ],
+    "limitations": [
+      "In Claude Code, /review clashes with another command and must be called as /agent-skills:review.",
+      "GitHub Copilot does not show the lifecycle slash commands, so skills are invoked by name there.",
+      "The project website shows older counts (24 skills, 8 commands) than the README."
+    ],
+    "links": {
+      "website": "https://skills.addy.ie",
+      "github": "https://github.com/addyosmani/agent-skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/coreyhaines31/marketingskills": {
+    "summary": "Marketing Skills is Corey Haines' free, open-source library of 53 agent skills for marketing work. Each skill is a folder with a SKILL.md playbook that an agent loads when you ask for help with tasks such as conversion optimization, copywriting, SEO audits, paid ads, cold email, pricing or launch planning. It is aimed at technical marketers and founders who already work in coding agents, and it runs in any agent that reads the Agent Skills format. Skills read a shared product marketing context file, so you describe your product once.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Node.js and npm for the installer, and an agent that supports the Agent Skills format.",
+    "maker": "Corey Haines",
+    "license": "MIT",
+    "highlights": [
+      "53 skills in nine categories, from CRO to sales and RevOps",
+      "Install every skill or pick individual ones",
+      "Also packaged as a Claude Code and Codex plugin",
+      "ZIP downloads for Claude on the web and Perplexity Computer",
+      "Project website lists 16 supported agents",
+      "Version 2 renamed many skills and merged page-cro and form-cro into cro"
+    ],
+    "useCases": [
+      "Auditing a landing page for conversion problems",
+      "Drafting and editing marketing copy",
+      "Running an SEO audit or planning programmatic SEO pages",
+      "Setting up conversion tracking and A/B tests"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the skills into your agent.",
+      "Choose all skills or only the ones you need when the installer asks.",
+      "Fill in the product marketing context file so the skills know your product and audience.",
+      "Ask your agent for marketing help in plain language, and the matching skill loads on its own."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Windsurf",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "OpenCode",
+      "Perplexity Computer"
+    ],
+    "limitations": [
+      "After upgrading from version 1, folders with the old skill names remain and must be deleted by hand.",
+      "The Claude Code plugin route does not work in Claude Code on the web or other non-interactive environments.",
+      "The README promotes the author's paid agency and course and lists sponsoring partners."
+    ],
+    "links": {
+      "website": "https://marketing-skills.com/",
+      "github": "https://github.com/coreyhaines31/marketingskills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/msitarzewski/agency-agents": {
+    "summary": "Agency Agents is an open-source roster of more than 230 specialist agent personas maintained by msitarzewski. Each is a Markdown definition with its own personality, process and deliverables, grouped into 18 divisions such as Engineering, Design, Marketing, Security, Game Development and Healthcare. Install scripts convert and copy the agents into Claude Code, Cursor, Codex, Gemini CLI and other tools, per tool or per division. A free native desktop app browses the roster, installs personas, detects drift and keeps them updated. It only installs agents: your coding tool is what runs them.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "The desktop app runs on macOS 13 or later (Apple Silicon and Intel), Windows (x64 and ARM64) and Linux. You also need at least one supported coding tool.",
+    "maker": "msitarzewski",
+    "license": "MIT",
+    "highlights": [
+      "230+ agent personas in 18 divisions",
+      "Desktop app for macOS 13+, Windows (x64, ARM64) and Linux",
+      "Desktop app has no accounts and no telemetry",
+      "Install scripts can target one tool or one division",
+      "App tracks installs, detects drift and handles updates"
+    ],
+    "useCases": [
+      "Adding specialist subagents to Claude Code in bulk",
+      "Installing one division, such as security, into Cursor or Codex",
+      "Keeping installed agent definitions in sync with the upstream roster",
+      "Reading persona files as a reference when writing your own agents"
+    ],
+    "gettingStarted": [
+      "On macOS, run the Homebrew setup command on this page; on Windows or Linux, download the app from the GitHub releases page.",
+      "Open the app and browse the roster by division.",
+      "Pick the personas you want and the tools to install them into.",
+      "Call an installed agent by name from your coding tool."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode",
+      "Qwen Code",
+      "Windsurf"
+    ],
+    "limitations": [
+      "OpenCode registers only about 119 agents and silently drops the rest because of an upstream bug."
+    ],
+    "links": {
+      "website": "https://agencyagents.app",
+      "github": "https://github.com/msitarzewski/agency-agents"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/thedotmack/claude-mem": {
+    "summary": "claude-mem is an open-source persistent memory layer for coding agents by Alex Newman (thedotmack). Hooks send each tool call to a local worker, where a second observer agent turns the activity into short observations and writes a summary when the session ends. New sessions open with a compact index, and the agent fetches full details only when it needs them, which keeps the context cost low. Data lives in a local SQLite database with keyword search and optional Chroma vector search. It records sessions in Claude Code, Codex, Cursor, OpenCode and several other agents.",
+    "pricing": "Free and open source under the Apache-2.0 license. An optional hosted observer starts with a 30-day trial that asks for a payment method; the README does not state its price.",
+    "requirements": "Node.js 20.19 or later in the 20.x line, or 22.12 or later. Bun and uv are installed automatically if missing.",
+    "maker": "Alex Newman (thedotmack)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Local SQLite store with FTS5 keyword search and Chroma vector search",
+      "MCP tools include search, timeline and get_observations",
+      "Web viewer served by the local worker",
+      "Text in private tags is removed before storage and sync",
+      "Cloud sync is opt-in",
+      "Version 17.3.2, Apache-2.0 licensed"
+    ],
+    "useCases": [
+      "Carrying project context across coding agent sessions",
+      "Searching past sessions to find why a change was made",
+      "Loading knowledge of a repository before starting work on it",
+      "Sharing one memory store between several coding agents"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page; the installer detects your agents and asks which to configure.",
+      "Restart your coding agent.",
+      "Work as usual for one session so that observations are recorded.",
+      "Open a second session in the same project, where the memory index loads automatically.",
+      "Open the local web viewer to browse what was stored."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "Antigravity CLI",
+      "Pi",
+      "OpenClaw",
+      "T3 Code"
+    ],
+    "limitations": [
+      "Anonymous usage analytics are on by default and can be disabled.",
+      "Copilot CLI, Goose, Roo Code, Warp, Zed and Amp can search memory but their sessions are not recorded.",
+      "Memory is injected from the second session in a project onward."
+    ],
+    "links": {
+      "github": "https://github.com/thedotmack/claude-mem",
+      "docs": "https://docs.claude-mem.ai"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/wshobson/agents": {
+    "summary": "wshobson/agents is an open-source catalog of plugins, agents, skills and commands for coding tools, maintained by wshobson. Components are written once in Markdown, in the Claude Code plugin format, and generators adapt them for other harnesses. The catalog holds 93 plugins with 199 agents, 185 skills and 103 commands, covering Python and JavaScript development, code review, testing, infrastructure and security. You install individual plugins instead of the whole set. Supported tools are Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot and Pi.",
+    "pricing": "Free and open source under the MIT license. The maintainer's company, Major7 Apps, runs a waitlist for a separate paid Verified product with no public price.",
+    "requirements": "A supported coding tool. Clone-based installs for OpenCode, Antigravity CLI, Copilot and Pi need uv and Python 3.12 or later, and the GitHub CLI skill installer needs version 2.90 or later.",
+    "maker": "wshobson",
+    "license": "MIT",
+    "highlights": [
+      "93 plugins: 91 local and 2 external",
+      "199 agents, 185 skills and 103 commands",
+      "Claude Code marketplace name: claude-code-workflows",
+      "Single skills install with the GitHub CLI or the skills CLI",
+      "Generators adapt each component for seven harnesses"
+    ],
+    "useCases": [
+      "Adding language-specific agents for Python or TypeScript to Claude Code",
+      "Installing security scanning and code review workflows",
+      "Reusing the same skills across Codex, Cursor and OpenCode",
+      "Installing a single skill without cloning the repository"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the first setup command on this page to add the marketplace.",
+      "Install one plugin with the second setup command, which uses python-development as its example.",
+      "Ask Claude to use the plugin's agents on a task in your project.",
+      "Browse the plugin catalog in the repo's docs folder and add more plugins as needed."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex CLI",
+      "Cursor",
+      "OpenCode",
+      "Antigravity CLI",
+      "GitHub Copilot",
+      "Pi"
+    ],
+    "limitations": [
+      "Which components are available varies by harness and install route.",
+      "The repo's LLM-judge evaluation layers are experimental and not validated against human labels.",
+      "External plugins carry their own licenses."
+    ],
+    "links": {
+      "github": "https://github.com/wshobson/agents"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Yeachan-Heo/oh-my-claudecode": {
+    "summary": "oh-my-claudecode (OMC) is an open-source multi-agent orchestration layer for Claude Code by Yeachan Heo. Installed as a plugin, it adds in-session modes: /team runs a staged plan, build, verify and fix pipeline, /autopilot hands a task to a single lead agent, /ralph keeps going until completion is verified, and /deep-interview clarifies requirements first. A companion omc terminal CLI launches tmux panes of other CLI agents such as Codex, and /ask collects a second opinion from another provider. The docs count 19 specialized agents and 37 skills.",
+    "pricing": "Free and open source under the MIT license. You pay for your own Claude subscription or API usage.",
+    "requirements": "Claude Code with a Claude Pro or Max subscription or an Anthropic API key. Terminal team workers need tmux (psmux on native Windows), and team mode needs Claude Code's experimental agent teams setting switched on.",
+    "maker": "Yeachan Heo",
+    "license": "MIT",
+    "highlights": [
+      "19 specialized agents and 37 skills, per the docs for v5.3.0",
+      "/team runs plan, PRD, exec, verify and fix stages in one session",
+      "omc team launches tmux workers for Codex, Gemini, Grok, Cursor and Claude",
+      "omc wait resumes work after a rate limit",
+      "/ask saves another provider's answer as a Markdown artifact"
+    ],
+    "useCases": [
+      "Running a staged multi-agent pipeline on a large feature",
+      "Letting a task run until it passes verification",
+      "Getting a second opinion from Codex or another provider",
+      "Clarifying vague requirements before any code is written"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the two setup commands on this page to add the marketplace and install the plugin.",
+      "Run /omc-setup to configure hooks, agents and skills.",
+      "Optionally run /omc-doctor to verify the installation.",
+      "Describe a task and start it with /autopilot or /team."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "Antigravity",
+      "Grok Build",
+      "Cursor",
+      "tmux"
+    ],
+    "limitations": [
+      "The CLI's npm package keeps an older name that differs from the project name.",
+      "The swarm keyword was removed in favour of /team, and the Gemini MCP providers were removed in v4.4.0.",
+      "Slash commands need an active Claude Code session, so they are not suited to CI."
+    ],
+    "links": {
+      "github": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+      "docs": "https://oh-my-claudecode.dev/docs/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/davila7/claude-code-templates": {
+    "summary": "Claude Code Templates is an open catalog of components for Claude Code, plus a CLI that installs them, maintained by davila7. Its website counts more than 2,100 components across skills, agents, slash commands, MCP server configurations, settings and hooks, along with newer types such as mods, loops and plugins. Every component is a plain file you can read before installing. The CLI runs without a global install, either as an interactive browser or to add one named component, and each component page on aitmpl.com shows its exact install command. Local dashboards for session analytics and conversation search are included.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Node.js and npm, and Claude Code. Mods need Claude Code 2.1.287 or later and plugins need 2.1.288 or later.",
+    "maker": "davila7",
+    "license": "MIT",
+    "highlights": [
+      "Website counts 2,130+ components",
+      "Types include skills, agents, commands, MCPs, hooks, settings and mods",
+      "Analytics dashboard monitors sessions and usage in real time",
+      "Health check diagnoses a Claude Code installation",
+      "Pull requests are scanned with NVIDIA SkillSpector",
+      "Third-party components keep their original licenses"
+    ],
+    "useCases": [
+      "Installing a single subagent, skill or hook into a project",
+      "Setting up a stack of components for a new repository in one step",
+      "Monitoring Claude Code sessions and usage locally",
+      "Searching past Claude Code conversations in a browser"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to open the interactive installer.",
+      "Browse or search for a component and confirm the install.",
+      "Alternatively, find a component on aitmpl.com and copy the install command shown on its page.",
+      "Open Claude Code in the project and use the new component."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "Components come from many third-party authors and carry their own licenses.",
+      "Component counts differ between the README, the docs and the website.",
+      "The dashboards bind to the local machine, so remote access needs SSH port forwarding."
+    ],
+    "links": {
+      "website": "https://www.aitmpl.com",
+      "github": "https://github.com/davila7/claude-code-templates",
+      "docs": "https://docs.aitmpl.com"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/jarrodwatts/claude-hud": {
+    "summary": "Claude HUD is an open-source Claude Code plugin by jarrodwatts that adds a heads-up display below the input line. By default it shows two lines: the model, project path and git branch, then context window usage in a colour that shifts from green to red, with your subscription rate limits and their reset times. Optional lines list active tool calls, running agents with elapsed time and todo progress. It uses Claude Code's statusline mechanism and runs under Node's permission model with network modules blocked. One /hud command handles setup, changes and undo.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Claude Code 2.1.260 or later and Node.js 22.18 or later.",
+    "maker": "jarrodwatts",
+    "license": "MIT",
+    "highlights": [
+      "Context usage turns green, yellow, then red as the window fills",
+      "Shows subscriber rate limits with reset time",
+      "Optional lines for tools, running agents and todo progress",
+      "Provider label for Bedrock, Vertex and MiniMax sessions",
+      "Runs under Node's permission model with network modules blocked",
+      "About a hundred display options, changed through /hud"
+    ],
+    "useCases": [
+      "Watching how full the context window is during a long session",
+      "Seeing rate-limit headroom before starting a large task",
+      "Tracking which subagents and tools are running"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the two setup commands on this page to add the marketplace and install the plugin.",
+      "Reload plugins.",
+      "Run /hud, which checks the setup and points the status line at the HUD after asking you.",
+      "Ask /hud to add the tools, agents or todo lines if you want them."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "Auto-update is off by default for third-party plugins, so updates must be enabled or run by hand.",
+      "The optional extra-command setting runs a shell command on every refresh and stays disabled unless you allow it."
+    ],
+    "links": {
+      "github": "https://github.com/jarrodwatts/claude-hud"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/VoltAgent/awesome-claude-code-subagents": {
+    "summary": "Awesome Claude Code Subagents is VoltAgent's open-source collection of more than 160 subagent definitions for Claude Code. Each is a Markdown file with frontmatter for name, description, allowed tools and model, followed by a system prompt for one kind of task, such as a language specialist or a security auditor. The agents fall into 10 categories, and each category installs as its own Claude Code plugin, so you add only what you need. Tool permissions follow the role: read-only agents cannot write files. Contributions that mainly promote a product are not accepted.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Claude Code.",
+    "maker": "VoltAgent",
+    "license": "MIT",
+    "highlights": [
+      "161+ subagents in 10 categories",
+      "Each category is a separate plugin, such as voltagent-lang",
+      "Model set per agent: opus, sonnet or haiku",
+      "Read-only agents get only the Read, Grep and Glob tools",
+      "subagent-catalog skill searches and fetches agents",
+      "Interactive installer script can browse, install and uninstall"
+    ],
+    "useCases": [
+      "Adding language specialists to a Claude Code setup",
+      "Installing infrastructure or security review subagents",
+      "Using an agent file as a template for your own subagent"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the marketplace to Claude Code.",
+      "Install one category plugin, for example the language specialists.",
+      "Read the agent files you plan to rely on, since they are not audited.",
+      "Ask Claude Code to use a subagent by name, or let it delegate on its own."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "Agents are provided as is; the maintainers do not audit them for security or correctness.",
+      "Four entries in the Meta and Orchestration category link to external projects.",
+      "The stated count varies across the README, from 100+ to 161+."
+    ],
+    "links": {
+      "github": "https://github.com/VoltAgent/awesome-claude-code-subagents"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://agents.md": {
+    "summary": "AGENTS.md is an open, plain-Markdown format for telling coding agents how to work in a repository: setup and build steps, test commands, code style and conventions, kept apart from the human-facing README. It grew out of work by OpenAI Codex, Amp, Jules from Google, Cursor and Factory, and is now stewarded by the Agentic AI Foundation under the Linux Foundation. The site says more than 60,000 open-source projects use it. There are no required fields, and one file serves many agents in place of a separate rules file for each tool.",
+    "pricing": "Free. The format is open, and the repository behind the site is MIT licensed.",
+    "requirements": "A coding agent that reads AGENTS.md. Aider and Gemini CLI need a small configuration change to load it.",
+    "maker": "Agentic AI Foundation (Linux Foundation)",
+    "license": "MIT",
+    "highlights": [
+      "Plain Markdown with no required fields or schema",
+      "Used by over 60k open-source projects, per the site",
+      "Nested files in subprojects; the nearest file takes precedence",
+      "Explicit chat prompts override anything in the file",
+      "Read by Codex, Cursor, Jules, Gemini CLI, Copilot coding agent, others",
+      "Stewarded by the Agentic AI Foundation under the Linux Foundation"
+    ],
+    "useCases": [
+      "Giving any coding agent your build and test commands",
+      "Replacing several tool-specific rules files with one",
+      "Scoping instructions to each package in a monorepo"
+    ],
+    "gettingStarted": [
+      "Create a file named AGENTS.md at the root of your repository.",
+      "Add sections for the project overview, build and test commands, code style and security notes.",
+      "In a monorepo, add nested AGENTS.md files inside subprojects.",
+      "For Aider or Gemini CLI, point the tool's configuration at the file as the site's FAQ describes."
+    ],
+    "worksWith": [
+      "Codex",
+      "Cursor",
+      "Jules",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "VS Code",
+      "Zed",
+      "Aider"
+    ],
+    "limitations": [
+      "Claude Code reads AGENTS.md by default only when the repository has no CLAUDE.md.",
+      "Aider and Gemini CLI do not load the file until you configure them to."
+    ],
+    "links": {
+      "website": "https://agents.md",
+      "github": "https://github.com/agentsmd/agents.md"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://code.claude.com/docs/en/memory": {
+    "summary": "This is Anthropic's official documentation for how Claude Code keeps instructions between sessions. It covers CLAUDE.md files, which you write at project, user, local and organization scope, and auto memory, where Claude keeps its own notes for each repository. It also explains path-scoped rules in the .claude/rules folder, file imports, and how Claude Code reads an existing AGENTS.md when a repository has no CLAUDE.md. The page gives practical limits, such as keeping each CLAUDE.md under 200 lines, and a troubleshooting section for instructions that are not being followed.",
+    "pricing": "Free documentation. The features it describes are part of Claude Code.",
+    "requirements": "Claude Code. Reading AGENTS.md directly needs v2.1.277 or later.",
+    "maker": "Anthropic",
+    "highlights": [
+      "Scopes: managed policy, user, project and local (CLAUDE.local.md)",
+      "Recommends keeping each CLAUDE.md under 200 lines",
+      "Auto memory loads the first 200 lines or 25KB of MEMORY.md",
+      "Reads AGENTS.md directly from Claude Code v2.1.277",
+      "Imported files can nest up to four hops deep",
+      "Path-scoped rules load only when Claude works with matching files"
+    ],
+    "useCases": [
+      "Writing project instructions that Claude loads in every session",
+      "Sharing one AGENTS.md between Claude Code and other agents",
+      "Scoping rules to specific file types in a large repository",
+      "Deploying organization-wide instructions through managed policy"
+    ],
+    "gettingStarted": [
+      "Run /init in your project, the setup command on this page, to generate a starting CLAUDE.md from the codebase.",
+      "Edit the file to add build commands, conventions and anything Claude cannot work out from the code.",
+      "Move instructions that apply to only part of the codebase into path-scoped rule files.",
+      "Use /memory to see which memory files are loaded and to switch auto memory on or off."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "AGENTS.md"
+    ],
+    "limitations": [
+      "CLAUDE.md is context, not a hard enforcement layer; the docs point to settings for rules that must be enforced.",
+      "By default AGENTS.md is read only when no CLAUDE.md exists in the working directory or above it.",
+      "Auto memory is machine-local and is not shared across machines or cloud environments."
+    ],
+    "links": {
+      "docs": "https://code.claude.com/docs/en/memory"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/multica-ai/andrej-karpathy-skills": {
+    "summary": "This repository holds a single CLAUDE.md file of behavioural guidelines for Claude Code, derived from Andrej Karpathy's public observations about where LLM coding goes wrong. It rests on four principles: think before coding, simplicity first, surgical changes and goal-driven execution. You can drop the file into a project, install it as a Claude Code plugin so it applies everywhere, or use the included Cursor rule. It is not written by Karpathy. The repository now sits under the multica-ai organization, having moved from the forrestchang account, and the README promotes the author's Multica platform.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Claude Code, or Cursor for the bundled rule file.",
+    "maker": "Multica (forrestchang)",
+    "license": "MIT",
+    "highlights": [
+      "Four principles in one short CLAUDE.md file",
+      "Installs per project as a file or globally as a Claude Code plugin",
+      "Includes a Cursor project rule and a CURSOR.md setup guide",
+      "Repo includes an EXAMPLES.md file",
+      "README in English and Simplified Chinese"
+    ],
+    "useCases": [
+      "Stopping an agent from over-engineering simple tasks",
+      "Keeping diffs limited to what was asked",
+      "Seeding a new project's CLAUDE.md with general rules"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page in your project folder to download the CLAUDE.md file.",
+      "If you already have a CLAUDE.md, append the guidelines to it instead of replacing it.",
+      "Add your project-specific instructions alongside the general principles.",
+      "Start a Claude Code session and check that changes stay small and assumptions are stated."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "The README's install paths still point to the old forrestchang account.",
+      "The guidelines favour caution over speed, and the README advises judgment on trivial tasks.",
+      "It is inspired by Karpathy's posts, not written by him."
+    ],
+    "links": {
+      "github": "https://github.com/multica-ai/andrej-karpathy-skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/shanraisshan/claude-code-best-practice": {
+    "summary": "claude-code-best-practice is a reference repository by shanraisshan that collects Claude Code practices in one place, under the tagline from vibe coding to agentic engineering. A concepts table maps each feature, such as subagents, commands, skills, hooks, MCP and memory, to its location and docs. Further sections cover newer and beta features, compare development workflows such as Superpowers, Spec Kit, gstack and BMAD-METHOD, and list 84 tips grouped by topic, many sourced from posts by the Claude Code team. It is reading material with one worked orchestration example, not an installable package.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Nothing to install. Claude Code is needed only to try the example.",
+    "maker": "shanraisshan",
+    "license": "MIT",
+    "highlights": [
+      "84 tips grouped by topic, from prompting to hooks",
+      "Concepts table covering subagents, commands, skills, hooks and MCP",
+      "Compares workflows such as Superpowers, Spec Kit and BMAD-METHOD",
+      "Worked example of a command, agent and skill orchestration",
+      "Section on cross-model tools such as claude-code-router",
+      "MIT licensed"
+    ],
+    "useCases": [
+      "Learning what each Claude Code feature is for",
+      "Choosing between spec-driven workflow frameworks",
+      "Reading tips from the Claude Code team in one place"
+    ],
+    "gettingStarted": [
+      "Open the repository README on GitHub.",
+      "Read the concepts table to see how commands, agents, skills and hooks differ.",
+      "Work through the tips for the area you use most.",
+      "Clone the repository if you want to run its orchestration example in Claude Code."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "It is a community reference, not official Anthropic documentation.",
+      "Many entries describe beta features that may change.",
+      "Star counts and details for third-party projects may be out of date."
+    ],
+    "links": {
+      "github": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/github/awesome-copilot": {
+    "summary": "Awesome GitHub Copilot is a community-created collection of customizations for GitHub Copilot, hosted in GitHub's own organization. It gathers custom agents, instruction files that apply coding standards by file pattern, skills, hooks, agentic workflows and plugins that bundle agents and skills for a workflow. The repository doubles as a plugin marketplace that Copilot CLI and VS Code register by default, so plugins install by name. A companion website adds a directory and a Learning Hub, and an llms.txt index exists for agents. The content comes from third-party contributors.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "GitHub Copilot in Copilot CLI or VS Code.",
+    "maker": "GitHub",
+    "license": "MIT",
+    "highlights": [
+      "Website lists 226 agents, 196 instructions and 475 skills",
+      "265 plugins and 67 extensions listed on the website",
+      "Marketplace is pre-registered in Copilot CLI and VS Code",
+      "Learning Hub with guides on agents and skills",
+      "Cookbook of recipes for working with Copilot APIs",
+      "llms.txt index for agents"
+    ],
+    "useCases": [
+      "Finding a ready-made custom agent for a framework",
+      "Applying coding standards automatically by file pattern",
+      "Installing a plugin bundle into Copilot CLI",
+      "Learning how Copilot customization works"
+    ],
+    "gettingStarted": [
+      "Browse the website or the repository folders to find an agent, instruction, skill or plugin.",
+      "In a recent Copilot CLI or VS Code, install a plugin by name from the built-in Awesome Copilot marketplace.",
+      "On older versions, run the setup command on this page first to register the marketplace.",
+      "Read the files a plugin installs before relying on it."
+    ],
+    "worksWith": [
+      "GitHub Copilot",
+      "Copilot CLI",
+      "VS Code"
+    ],
+    "limitations": [
+      "Customizations come from third-party developers, and the README asks you to inspect each one before installing."
+    ],
+    "links": {
+      "website": "https://awesome-copilot.github.com",
+      "github": "https://github.com/github/awesome-copilot"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/PatrickJS/awesome-cursorrules": {
+    "summary": "awesome-cursorrules is a long-running community collection of project rules for the Cursor editor, maintained by PatrickJS. Rules are Markdown-based .mdc files that live in a project's .cursor/rules folder and tell Cursor how to behave for a framework, language, file type or workflow. The README groups them into 13 categories, including frontend frameworks, backend, mobile, testing, databases, security and documentation, and each entry links to a rule file you can copy. The collection is released under CC0, so rules can be reused and edited freely.",
+    "pricing": "Free. The collection is released under the CC0-1.0 public domain dedication.",
+    "requirements": "The Cursor editor.",
+    "maker": "PatrickJS",
+    "license": "CC0-1.0",
+    "highlights": [
+      "Rules in the .mdc Project Rules format for .cursor/rules",
+      "13 categories, from frontend frameworks to security",
+      "Each rule has frontmatter for description, globs and alwaysApply",
+      "Released under CC0-1.0"
+    ],
+    "useCases": [
+      "Giving Cursor conventions for a specific framework",
+      "Starting a project's rules from a working example",
+      "Contributing your own team's rule file back to the list"
+    ],
+    "gettingStarted": [
+      "Browse the README and pick a rule that matches your stack.",
+      "Create a .cursor/rules folder in your project if it does not exist.",
+      "Copy the chosen .mdc file into that folder.",
+      "Edit the rule so it matches your project's conventions."
+    ],
+    "worksWith": [
+      "Cursor"
+    ],
+    "limitations": [
+      "Rules are community-written and need adapting to each project.",
+      "The README carries sponsor placements and some promotional entries."
+    ],
+    "links": {
+      "github": "https://github.com/PatrickJS/awesome-cursorrules"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ComposioHQ/awesome-claude-skills": {
+    "summary": "awesome-claude-skills is Composio's curated list of Claude Skills, plugins and related resources. The README claims more than 1,000 skills and plugins, grouped by use: document processing, development and code tools, data and analysis, business and marketing, writing, creative media, productivity, collaboration and security. Skills target Claude.ai, Claude Code and the Claude API, and the list says they also work in Codex, Cursor, Gemini CLI, Antigravity and Windsurf. A large share of the page promotes Composio's own products, including a connect-apps plugin and 78 app automation skills.",
+    "pricing": "Free to use. The list is under the Apache-2.0 license, and individual skills may carry different licenses.",
+    "requirements": "Claude.ai, Claude Code or another agent that supports skills. Composio's own plugin needs a Composio API key.",
+    "maker": "Composio",
+    "license": "Apache-2.0",
+    "highlights": [
+      "README claims 1000+ skills and plugins",
+      "Ten categories, from document processing to security",
+      "78 SaaS app automation skills built on Composio's Rube MCP",
+      "Covers using skills in Claude.ai, Claude Code and the API",
+      "Apache-2.0 list; individual skills may use other licenses"
+    ],
+    "useCases": [
+      "Finding a skill for document or spreadsheet work",
+      "Discovering development and code review skills",
+      "Connecting an agent to SaaS apps through Composio"
+    ],
+    "gettingStarted": [
+      "Browse the categories in the README.",
+      "Open the linked repository for a skill and read its SKILL.md file.",
+      "For Claude Code, copy the skill folder into your skills folder; for Claude.ai, upload it as a custom skill.",
+      "Start a session, and the skill loads when it is relevant."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude.ai",
+      "Claude API",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "Antigravity",
+      "Windsurf"
+    ],
+    "limitations": [
+      "Many entries link to third-party repositories that the list does not verify.",
+      "The README heavily promotes Composio's own plugin and MCP Gateway.",
+      "Some usage instructions look dated, such as an API example that names an old model."
+    ],
+    "links": {
+      "github": "https://github.com/ComposioHQ/awesome-claude-skills"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/hesreallyhim/awesome-claude-code": {
+    "summary": "awesome-claude-code is a hand-picked list of resources for Claude Code maintained by hesreallyhim, with no affiliation to Anthropic. It covers skills, status lines, mods, orchestration frameworks, memory systems, observability tools, alternative clients and documentation, in sections that begin with Start Here and From Anthropic. The list is in a new format and is being rebuilt: resources keep being added and older entries are being migrated back, with the legacy list preserved in a separate folder. Unlike most awesome lists, it uses a Creative Commons license that bars commercial use and derivatives.",
+    "pricing": "Free to read. The list is licensed CC BY-NC-ND 4.0, which bars commercial use and modified versions.",
+    "requirements": "Nothing to install. The listed resources target Claude Code.",
+    "maker": "hesreallyhim",
+    "license": "CC BY-NC-ND 4.0",
+    "highlights": [
+      "Sections include Skills, Status Lines, Mods and Agent Orchestration",
+      "Start Here and From Anthropic sections for newcomers",
+      "Covers memory, observability, usage and cost tools",
+      "Being rebuilt; legacy entries kept in README_ALTERNATIVES",
+      "Licensed CC BY-NC-ND 4.0"
+    ],
+    "useCases": [
+      "Discovering Claude Code tooling by category",
+      "Finding a status line or session monitor",
+      "Comparing orchestration frameworks for Claude Code"
+    ],
+    "gettingStarted": [
+      "Open the README on GitHub.",
+      "Begin with the Start Here section.",
+      "Jump to the category you need, such as Skills or Status Lines.",
+      "Follow a link to the project's own repository for install steps."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "The license forbids commercial use and derivative versions of the list.",
+      "The list is mid-rebuild, so some previously featured projects are missing for now."
+    ],
+    "links": {
+      "github": "https://github.com/hesreallyhim/awesome-claude-code"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/VoltAgent/awesome-agent-skills": {
+    "summary": "awesome-agent-skills is VoltAgent's curated list of Agent Skills, which it describes as hand-picked skills written and used by real engineering teams, in contrast to bulk-generated collections. It opens with official skills grouped by publisher, including Anthropic, Vercel, Cloudflare, Stripe, Supabase, Hugging Face, Microsoft, OpenAI and Figma, followed by community skills. The README counts more than 1,000 skills, and its badge shows 1,497. Listed skills are compatible with Claude Code, Codex, Antigravity, Gemini CLI, Cursor, GitHub Copilot, OpenCode and Windsurf.",
+    "pricing": "Free. The list is under the MIT license, and each linked skill has its own license.",
+    "requirements": "A coding agent that supports Agent Skills.",
+    "maker": "VoltAgent",
+    "license": "MIT",
+    "highlights": [
+      "README counts 1000+ skills; its badge shows 1497+",
+      "Official skills grouped by publisher, such as Anthropic and Vercel",
+      "Includes security skills from Trail of Bits",
+      "Community section follows the official publishers",
+      "Sponsor entries are marked in the list"
+    ],
+    "useCases": [
+      "Finding the official skills a vendor publishes for its product",
+      "Discovering community skills by topic",
+      "Checking which agents a skill format works with"
+    ],
+    "gettingStarted": [
+      "Open the README on GitHub.",
+      "Find the publisher or topic you need in the table of contents.",
+      "Follow the entry's link to the skill's source and read it.",
+      "Install the skill with the method your coding agent supports."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Antigravity",
+      "Gemini CLI",
+      "Cursor",
+      "GitHub Copilot",
+      "OpenCode",
+      "Windsurf"
+    ],
+    "limitations": [
+      "Most entries link out to external repositories or a skills directory site, not to files in this repository.",
+      "Some listed publishers are sponsors of the list and are marked as such.",
+      "The skill count differs between the description and the badge."
+    ],
+    "links": {
+      "github": "https://github.com/VoltAgent/awesome-agent-skills"
+    },
+    "checked": "2026-12-10"
+  }
+}

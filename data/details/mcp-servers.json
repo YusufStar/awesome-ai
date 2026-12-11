@@ -1,0 +1,2427 @@
+{
+  "https://modelcontextprotocol.io": {
+    "summary": "The Model Context Protocol (MCP) is an open standard for connecting AI applications to external tools, data sources and workflows. This site is its home: the specification, the documentation, the SDK index and the community and governance pages. The protocol was created by David Soria Parra and Justin Spahr-Summers and is now run as a Linux Foundation project with its own steering group. Client and server authors use the site as the reference, with docs versioned by spec date (2026-07-28 when checked). Unlike a vendor plugin format, one MCP server can serve many clients, including Claude, ChatGPT, VS Code and Cursor.",
+    "pricing": "Free to read and implement. Code and specification are open source under Apache-2.0, with some older contributions still under MIT.",
+    "requirements": "No account is needed to read the docs. Building a server or client needs one of the ten official SDKs or your own implementation of the spec.",
+    "maker": "Model Context Protocol project (a Series of LF Projects, LLC)",
+    "license": "Apache-2.0 (transitioning from MIT; documentation CC-BY-4.0)",
+    "highlights": [
+      "Docs and schema are versioned by spec date; 2026-07-28 is current",
+      "Ten official SDKs, six of them Tier 1 (TypeScript, Python, C#, Go, Rust, Ruby)",
+      "Run as an LF Projects series with lead and core maintainers",
+      "Spec changes go through Specification Enhancement Proposals (SEPs)",
+      "Licensing is moving from MIT to Apache-2.0; docs are CC-BY-4.0",
+      "Guides for building servers, clients and interactive MCP Apps"
+    ],
+    "useCases": [
+      "Building an MCP server that exposes your tools or data",
+      "Adding MCP client support to an AI application",
+      "Checking exact protocol behaviour against the specification",
+      "Following proposed spec changes through working groups and SEPs"
+    ],
+    "gettingStarted": [
+      "Read the introduction and the architecture page to learn the core concepts.",
+      "Pick an official SDK for your language from the SDK page.",
+      "Follow the build-a-server or build-a-client guide for the current spec version.",
+      "Read the security best practices page before exposing a server to other people."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Visual Studio Code",
+      "Cursor",
+      "MCPJam"
+    ],
+    "limitations": [
+      "SDKs adopt new protocol revisions on their own schedules, so support for the newest spec varies by language.",
+      "Only members of the project's GitHub organization can open pull requests on the spec; others file issues or join a working group.",
+      "The license transition is not finished, so some contributions remain under MIT."
+    ],
+    "links": {
+      "website": "https://modelcontextprotocol.io",
+      "github": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "docs": "https://modelcontextprotocol.io/docs/sdk"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/servers": {
+    "summary": "This repository holds the seven reference MCP servers kept by the MCP steering group: Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking and Time. They exist to demonstrate protocol features and SDK usage, and the README calls them educational examples, not production-ready software. People use them to try MCP in a client for the first time and as sample code when writing their own server. Thirteen earlier reference servers, including GitHub, Google Drive, PostgreSQL and SQLite, have moved to a separate archive repository, so this repo is much smaller than it once was.",
+    "pricing": "Free and open source. New contributions are under Apache-2.0 and existing code remains under MIT.",
+    "requirements": "Node.js for the TypeScript servers (the Filesystem, Memory and Sequential Thinking READMEs ask for Node.js 24 or later) or Python with uv or pip for Fetch and Git. No account or token is needed.",
+    "maker": "MCP steering group (Model Context Protocol project)",
+    "license": "Apache-2.0 for new contributions, MIT for existing code",
+    "highlights": [
+      "Seven servers: Everything, Fetch, Filesystem, Git, Memory, Sequential Thinking, Time",
+      "All run locally: TypeScript servers through npx, Python servers through uvx or pip",
+      "Stdio by default; each can also serve Streamable HTTP on localhost",
+      "13 older servers (GitHub, PostgreSQL, SQLite and others) moved to an archive",
+      "README says they are educational examples, not production-ready"
+    ],
+    "useCases": [
+      "Trying MCP in a client with a simple local server",
+      "Reading sample code before writing your own server",
+      "Testing a client against the Everything server",
+      "Giving an assistant basic file, Git, fetch or memory tools"
+    ],
+    "gettingStarted": [
+      "Pick a server from the README and open its folder for the configuration example.",
+      "Install Node.js for the TypeScript servers, or uv for the Python ones.",
+      "Add the server entry to your client's MCP configuration, for example in Claude Desktop.",
+      "Restart the client and ask it to use one of the server's tools."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code",
+      "Zed",
+      "Zencoder",
+      "Codex CLI",
+      "MCP Inspector"
+    ],
+    "limitations": [
+      "The servers are not meant for production, and you must assess security for your own use.",
+      "Former servers such as GitHub, PostgreSQL and Slack are no longer maintained here."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/servers"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/punkpeye/awesome-mcp-servers": {
+    "summary": "awesome-mcp-servers is a community-curated list of MCP servers, started by GitHub user punkpeye and grown through pull requests. It groups servers into more than 50 categories, from browser automation and databases to finance and research, and covers both official vendor servers and experimental community projects. People use it to see what exists before choosing or building a server. The list focuses on servers with a repository that you install and run yourself; hosted servers reached over a URL are kept in a separate companion list. With about 99,000 stars it is one of the largest MCP repositories on GitHub.",
+    "pricing": "Free to use. The list is MIT licensed, and each listed server has its own license and costs.",
+    "requirements": "A web browser. Each listed server has its own runtime and account requirements.",
+    "maker": "punkpeye and contributors",
+    "license": "MIT",
+    "highlights": [
+      "More than 50 categories, from browser automation to finance",
+      "Emoji legend marks official servers, language, cloud or local scope and OS",
+      "Synced with a web directory hosted by Glama",
+      "About 99,000 GitHub stars when checked",
+      "README also available in Thai, Chinese, Japanese, Korean and Portuguese",
+      "Hosted, URL-only servers live in a separate companion list"
+    ],
+    "useCases": [
+      "Seeing which servers exist for a product before building one",
+      "Comparing official and community servers in one category",
+      "Finding local servers by language or operating system",
+      "Submitting your own server through a pull request"
+    ],
+    "gettingStarted": [
+      "Open the README and jump to a category from the index.",
+      "Use the legend to tell official, local and cloud servers apart.",
+      "Follow a server's link to its own repository for install steps.",
+      "Read the contributing guide before proposing a new entry."
+    ],
+    "limitations": [
+      "It is a plain list: there is no API and no install tooling.",
+      "The README runs to more than 5,000 lines, so it is slow to browse on GitHub.",
+      "The top of the README carries a sponsored link."
+    ],
+    "links": {
+      "github": "https://github.com/punkpeye/awesome-mcp-servers"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://registry.modelcontextprotocol.io": {
+    "summary": "The MCP Registry is the official central metadata repository for publicly accessible MCP servers, run by a working group of the Model Context Protocol project and backed by contributors such as Anthropic, GitHub, PulseMCP and Microsoft. Server authors publish a description of their server, and marketplaces and directories read it through a REST API. It stores metadata only: the code stays on package registries such as npm, PyPI and Docker Hub. Publishers must prove they own the GitHub account or domain behind a server name, which is the main difference from community lists. It is still in preview.",
+    "pricing": "Free to query and to publish to. The registry service itself is open source.",
+    "requirements": "No account is needed to read the API. Publishing needs a GitHub account or a domain whose ownership you can prove.",
+    "maker": "MCP Registry working group (Model Context Protocol project)",
+    "license": "Apache-2.0 (transitioning from MIT)",
+    "highlights": [
+      "Stores metadata only; code stays on npm, PyPI, Docker Hub and similar",
+      "Namespaces verified through GitHub login, DNS or HTTP challenges",
+      "Public REST API with an OpenAPI spec other registries can implement",
+      "API v0.1 frozen since October 2025; the service is still in preview",
+      "Accepts open and closed-source servers, but not private ones",
+      "Web page lists recently updated servers and has a search box"
+    ],
+    "useCases": [
+      "Publishing a server so marketplaces and clients can find it",
+      "Pulling server metadata into a directory or marketplace",
+      "Checking that a server name belongs to its claimed owner",
+      "Running a private registry that follows the same API spec"
+    ],
+    "gettingStarted": [
+      "Browse or search the registry site to see how published servers look.",
+      "Read the API reference to query server metadata.",
+      "To publish, describe your server in a server.json file inside your own project.",
+      "Prove ownership of your namespace through GitHub, DNS or HTTP verification with the publisher tool.",
+      "Publish from your project, because pull requests to the registry repository do not list a server."
+    ],
+    "worksWith": [
+      "npm",
+      "PyPI",
+      "Docker Hub",
+      "GitHub"
+    ],
+    "limitations": [
+      "It is in preview, and breaking changes or data resets may happen before general availability.",
+      "The registry does no security scanning of server code and leaves that to package registries and aggregators.",
+      "It is meant for aggregators, not for direct use by host applications, and the codebase is not designed for self-hosting."
+    ],
+    "links": {
+      "website": "https://registry.modelcontextprotocol.io",
+      "github": "https://github.com/modelcontextprotocol/registry",
+      "docs": "https://modelcontextprotocol.io/registry/about"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/mcp": {
+    "summary": "The GitHub MCP Registry is GitHub's curated directory of MCP servers from partners and the community. It listed about 1,170 servers when checked, each with a publisher, a one-line description and an Install button. Developers use it to find a server and add it to GitHub Copilot in their editor without writing configuration by hand. It is a web directory on github.com, not a repository, and it is separate from the official MCP Registry run by the protocol project. GitHub describes it as a public preview that may change.",
+    "pricing": "Free to browse. For Copilot Business and Enterprise, the MCP servers in Copilot policy is off by default and must be enabled by the organization.",
+    "requirements": "A web browser to browse. Installing through an editor needs GitHub Copilot in VS Code, a JetBrains IDE, Xcode or Eclipse.",
+    "maker": "GitHub",
+    "highlights": [
+      "About 1,170 servers listed when checked",
+      "Each listing shows the publisher, a description and an Install button",
+      "Installs into Copilot in VS Code, JetBrains IDEs, Xcode and Eclipse",
+      "In public preview and subject to change",
+      "Search box only, with no category filters"
+    ],
+    "useCases": [
+      "Finding vendor-published servers for GitHub Copilot",
+      "Installing a server into VS Code without editing config files",
+      "Checking who publishes a server before trusting it"
+    ],
+    "gettingStarted": [
+      "Open the registry page and search for a tool or vendor.",
+      "Open a listing to read its description and publisher.",
+      "Use the Install button, or search for the server from the Extensions panel in VS Code.",
+      "Confirm that you trust the server when your editor asks."
+    ],
+    "worksWith": [
+      "GitHub Copilot",
+      "VS Code",
+      "JetBrains IDEs",
+      "Xcode",
+      "Eclipse"
+    ],
+    "limitations": [
+      "It is a public preview and may change.",
+      "GitHub's docs do not explain how a server gets listed.",
+      "The docs give no registry install flow for Visual Studio, where servers are configured by hand."
+    ],
+    "links": {
+      "website": "https://github.com/mcp",
+      "docs": "https://docs.github.com/en/copilot/concepts/context/mcp"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/microsoft/playwright-mcp": {
+    "summary": "Playwright MCP is Microsoft's MCP server for browser automation. It lets a model drive a real browser through Playwright using structured accessibility snapshots of the page, so it needs no screenshots and no vision model. Each element in a snapshot gets a reference that the model uses in later tool calls, which makes actions deterministic. The server runs on your machine and suits exploratory automation, self-healing tests and long-running sessions that keep browser state. For coding agents, the README itself points to the separate Playwright CLI with skills as a lower-token alternative.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Node.js 20 or newer. No account or token is needed, and Docker is optional.",
+    "maker": "Microsoft",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Local server: runs through npx over stdio, or as an HTTP service on a port",
+      "Core tools: navigate, click, type, fill forms, snapshot, screenshot, tabs",
+      "Opt-in tool groups: network, storage, devtools, vision, PDF and testing",
+      "Drives Chrome, Firefox, WebKit and Edge; Docker image is headless Chromium",
+      "Persistent profile by default, plus isolated mode and a browser extension",
+      "Requires Node.js 20 or newer"
+    ],
+    "useCases": [
+      "Letting an agent explore and test a web app it just built",
+      "Automating multi-step tasks on sites that need a login",
+      "Generating locators and checks for Playwright tests",
+      "Scraping pages that need JavaScript to render"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page for your client, or add the standard config entry by hand.",
+      "Ask the agent to open a page, which starts a visible browser window.",
+      "Let it take a snapshot and act on elements by their references.",
+      "Enable extra capability groups such as vision or PDF only when you need them."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Cursor",
+      "Windsurf",
+      "Claude Desktop",
+      "Claude Code",
+      "Goose",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "The README states that Playwright MCP is not a security boundary.",
+      "For coding agents the README suggests the Playwright CLI with skills, which uses fewer tokens.",
+      "Only one browser instance can use a persistent profile at a time."
+    ],
+    "links": {
+      "github": "https://github.com/microsoft/playwright-mcp",
+      "docs": "https://playwright.dev/mcp/introduction"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ChromeDevTools/chrome-devtools-mcp": {
+    "summary": "Chrome DevTools MCP, from Google's Chrome DevTools team, lets a coding agent control and inspect a live Chrome browser. It uses Chrome DevTools to record performance traces and Puppeteer to automate actions, so an agent can check console messages, network requests, memory and page speed, not only click through pages. It ships as an MCP server and as a command-line tool, with bundled skills for tasks such as LCP and memory-leak debugging. Compared with general browser automation servers, its focus is debugging and performance analysis. The GitHub repository is a read-only mirror of code kept in DevTools Frontend.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "A Node.js LTS release with npm and current stable Chrome or newer. No account or token is needed.",
+    "maker": "Google Chrome DevTools team",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Local server run through npx; also ships as a command-line tool",
+      "67 tools in 13 groups, including input, network, performance and memory",
+      "Records performance traces and runs Lighthouse audits",
+      "Slim mode exposes a reduced tool set for basic tasks",
+      "Eight bundled skills, such as LCP and memory-leak debugging",
+      "Needs a Node.js LTS release and current stable Chrome"
+    ],
+    "useCases": [
+      "Checking a page's performance and Core Web Vitals from an agent",
+      "Debugging console errors and failed network requests",
+      "Hunting memory leaks with heap snapshots",
+      "Verifying a front-end change in a real browser"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to register the server with Claude Code.",
+      "Make sure a current stable Chrome and a Node.js LTS release are installed.",
+      "Ask the agent to check the performance of a public page.",
+      "Install the bundled skills if your agent supports them."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Copilot",
+      "Codex",
+      "Gemini CLI",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Usage statistics are collected by default and can be turned off with a flag or an environment variable.",
+      "Only Google Chrome and Chrome for Testing are officially supported.",
+      "Performance tools may send trace URLs to the Chrome UX Report API unless you disable that."
+    ],
+    "links": {
+      "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "docs": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/tool-reference.md"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/firecrawl/firecrawl-mcp-server": {
+    "summary": "Firecrawl MCP is the official MCP server from Firecrawl, a web data API. It gives an agent tools to search the web, scrape a page to Markdown, map and crawl whole sites, parse documents such as PDFs, drive a browser session and run a research agent. You can connect to a hosted endpoint or run the server locally with an API key, and the local server can point at a self-hosted Firecrawl instance. A keyless hosted tier covers search, scrape and parse within daily limits, which lets you try it before creating an account.",
+    "pricing": "The server is free and MIT licensed, and usage is billed in Firecrawl credits. The Free plan includes 1,000 credits a month, and Hobby costs $19 a month for 5,000 credits.",
+    "requirements": "Nothing to install for the hosted endpoint; a Firecrawl account or API key is needed beyond the keyless tier. Local use needs Node.js or Docker and an API key.",
+    "maker": "Firecrawl",
+    "license": "MIT",
+    "highlights": [
+      "Hosted at mcp.firecrawl.dev, or local through npx or Docker",
+      "Keyless hosted tier covers search, scrape and parse within daily limits",
+      "Full profile has 34 tools: scrape, map, crawl, search, agent, monitors",
+      "Sign in with OAuth or send an API key as a bearer token",
+      "Local server can target a self-hosted Firecrawl instance",
+      "Free plan includes 1,000 credits a month"
+    ],
+    "useCases": [
+      "Searching the web and reading results as Markdown",
+      "Crawling a documentation site into an agent's context",
+      "Converting PDFs and Word files to Markdown or JSON",
+      "Monitoring pages for changes on a schedule"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code setup command on this page, or add the hosted endpoint to your client.",
+      "Start with the keyless tier to try search and scrape.",
+      "Sign in with OAuth or create an API key in the Firecrawl dashboard to unlock the other tools.",
+      "Ask the agent to scrape one page, then try a crawl with a small page limit."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf",
+      "VS Code",
+      "ChatGPT",
+      "Codex",
+      "GitHub Copilot CLI"
+    ],
+    "limitations": [
+      "The keyless tier is rate-limited and leaves out most tools.",
+      "Tools consume credits: a search costs 2 credits and an agent run can use up to 2,500 by default.",
+      "The README says the Claude Code web connector route needs a paid claude.ai plan."
+    ],
+    "links": {
+      "github": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "docs": "https://docs.firecrawl.dev/mcp-server",
+      "pricing": "https://www.firecrawl.dev/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch": {
+    "summary": "Fetch is one of the reference MCP servers kept by the MCP steering group. It retrieves a web page and converts the HTML to markdown so a model can read it, and it can return long pages in chunks. It is a simple way to give an assistant access to URLs without a search API or an account. By default it refuses loopback, private and cloud-metadata addresses and checks every redirect hop, which guards against requests to internal systems. It is a reference implementation written in Python, not a hosted service.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.11.5 or newer with uv or pip, or Docker. No account or API key is needed.",
+    "maker": "MCP steering group (Model Context Protocol project)",
+    "license": "MIT",
+    "highlights": [
+      "One tool, fetch, which can page through long documents",
+      "Local Python server: run with uvx, pip or the Docker image",
+      "Blocks loopback, private and cloud-metadata addresses by default",
+      "Obeys robots.txt for model-initiated requests unless told otherwise",
+      "Optional Node.js enables Readability-based content extraction",
+      "Requires Python 3.11.5 or newer"
+    ],
+    "useCases": [
+      "Letting an assistant read a URL you paste",
+      "Pulling documentation pages into context as markdown",
+      "Reading long pages in chunks"
+    ],
+    "gettingStarted": [
+      "Install it with the setup command on this page, or run it through uvx without installing.",
+      "Add the server to your client's MCP configuration.",
+      "Ask the assistant to fetch a URL and summarise it.",
+      "Restrict it to named hosts if you run it somewhere sensitive."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code"
+    ],
+    "limitations": [
+      "It fetches pages but does not search the web.",
+      "Responses are capped at 5 MiB and returned 5,000 characters at a time by default.",
+      "Requests sent through a proxy are an exception to the private-address guard."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/BrowserMCP/mcp": {
+    "summary": "Browser MCP is an open-source MCP server and Chrome extension that lets AI apps use your own browser: your signed-in sites and your profile, in tabs of their own. A small local server forwards the agent's browser tool calls to a daemon, which drives the tabs through the extension. Nothing connects until you approve a one-time pairing code in the extension popup, and everything runs on your computer. Unlike servers that launch a fresh browser, it works where you are already logged in, which suits tasks behind a sign-in.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "A Chromium-based browser with the Browser MCP extension, and Node.js. The docs ask for Node.js 20 or later, while the repository README lists Node.js 24. No account is needed.",
+    "maker": "Browser MCP",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Local server plus a Chrome Web Store extension; nothing is hosted",
+      "One browser tool to open pages, click, fill forms and read the screen",
+      "Uses your existing profile and logins, in tabs of the agent's own",
+      "One-time pairing with a six-digit code before any access",
+      "Works with Chrome, Edge, Brave and other Chromium browsers",
+      "No incognito tabs unless enabled; a Stop control halts the agent"
+    ],
+    "useCases": [
+      "Automating tasks on sites where you are already signed in",
+      "Letting a coding agent check a web app in your real browser",
+      "Filling in forms and reading dashboards behind a login"
+    ],
+    "gettingStarted": [
+      "Install the Browser MCP extension from the Chrome Web Store and pin it.",
+      "Add the server to your AI app with the setup command on this page.",
+      "Restart the app and ask it to open a page in your browser.",
+      "Check that the six-digit code in the app matches the extension popup, then click Allow."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "Claude Desktop",
+      "Gemini CLI",
+      "opencode",
+      "Copilot CLI"
+    ],
+    "limitations": [
+      "Firefox is not supported because it lacks the debugger API the extension relies on.",
+      "The agent acts with your real logins, so it can do what you can on signed-in sites.",
+      "Users of version 1.x need to follow a separate update guide."
+    ],
+    "links": {
+      "github": "https://github.com/BrowserMCP/mcp",
+      "docs": "https://browsermcp.io/docs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/exa-labs/exa-mcp-server": {
+    "summary": "Exa MCP Server is the official server that connects AI agents to Exa's web search service. It offers web search that returns clean, ready-to-use content, a page fetch tool that reads URLs as markdown, and an optional Exa Agent tool for multi-step research with structured output. Most people connect to the hosted endpoint, which works without a key at a free rate limit, and sign in for higher limits. The repository also installs as an agent plugin with bundled search skills. An advanced search tool with domain and date filters can be switched on when needed.",
+    "pricing": "The server is free and MIT licensed, and keyless use is rate-limited. An Exa account on the free Starter plan gets $10 of credits a month; paid search starts at $4 per 1,000 requests.",
+    "requirements": "Nothing to install for the hosted endpoint. An Exa account (OAuth sign-in) or API key is needed for higher limits and the agent tool.",
+    "maker": "Exa",
+    "license": "MIT",
+    "highlights": [
+      "Hosted at mcp.exa.ai; a local npm package also exists",
+      "Default tools: web search and page fetch as clean markdown",
+      "Exa Agent tool for multi-step research needs sign-in or an API key",
+      "Advanced search with domain and date filters is opt-in",
+      "Keyless use works at a free rate limit",
+      "Installs as a plugin with search and agent skills"
+    ],
+    "useCases": [
+      "Giving a coding agent current web search",
+      "Reading the full content of a URL as markdown",
+      "Running multi-step research that returns structured data",
+      "Finding companies, people or papers with filtered search"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the Exa plugin in Claude Code, or add the hosted endpoint to another client.",
+      "Try a web search without signing in.",
+      "Sign in through OAuth or add an API key from the Exa dashboard for higher limits.",
+      "Turn on the agent or advanced search tools through the endpoint's tools parameter if you need them."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "ChatGPT",
+      "Gemini CLI",
+      "Windsurf",
+      "Zed"
+    ],
+    "limitations": [
+      "Keyless access needs a direct IPv4 connection; IPv6 or proxied paths are refused.",
+      "Setting the tools parameter replaces the default list, so every wanted tool must be named.",
+      "Agent runs are billed per request or metered, from $0.012 a run at minimal effort."
+    ],
+    "links": {
+      "github": "https://github.com/exa-labs/exa-mcp-server",
+      "docs": "https://docs.exa.ai/reference/exa-mcp",
+      "pricing": "https://exa.ai/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/perplexityai/modelcontextprotocol": {
+    "summary": "This is the official MCP server for the Perplexity API Platform. It gives an assistant five tools backed by Perplexity's Search, Context and Agent APIs: ranked web search, page fetching by URL, quick answers with live search, step-by-step reasoning and deep multi-step research. Perplexity hosts a remote server, and an open-source local package offers the same tools over stdio. Both bill tool calls to a Perplexity API key or organization at standard API rates. It suits people who already pay for the Perplexity API and want its answers inside a coding agent or chat client.",
+    "pricing": "The server is free and MIT licensed; tool calls are billed at standard Perplexity API rates. Search costs $5 per 1,000 requests and Context costs $1 per 1,000 fetched URLs, and the pricing page lists no free tier.",
+    "requirements": "A Perplexity API key, or admin access to a paying API organization for OAuth sign-in. The local server needs Node.js 18.17 or later.",
+    "maker": "Perplexity",
+    "license": "MIT",
+    "highlights": [
+      "Five tools: search, context (page fetch), ask, reason and research",
+      "Remote server hosted by Perplexity over Streamable HTTP",
+      "Local npm package offers the same tools over stdio",
+      "Auth by API key, or OAuth sign-in on the remote server",
+      "Research tool can run for minutes and reports progress",
+      "Local server needs Node.js 18.17 or later"
+    ],
+    "useCases": [
+      "Answering questions that need current web sources",
+      "Running deep research with citations from inside an agent",
+      "Fetching and reading specific pages by URL",
+      "Getting ranked search results with recency and domain filters"
+    ],
+    "gettingStarted": [
+      "Create an API key on the Perplexity API Platform.",
+      "Run one of the setup commands on this page, for the remote server or the local package.",
+      "Replace the placeholder with your own API key.",
+      "Ask the assistant a question that needs fresh web results."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Claude Desktop",
+      "Google Antigravity",
+      "Windsurf",
+      "Kiro"
+    ],
+    "limitations": [
+      "Every tool call is paid API usage, and the pricing page shows no free allowance.",
+      "OAuth sign-in needs admin access to an API organization that can pay for usage.",
+      "Older strip-thinking and reasoning-effort parameters are now ignored."
+    ],
+    "links": {
+      "github": "https://github.com/perplexityai/modelcontextprotocol",
+      "docs": "https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server",
+      "pricing": "https://docs.perplexity.ai/docs/getting-started/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/tavily-ai/tavily-mcp": {
+    "summary": "Tavily MCP is the official MCP server for the Tavily web search API. It provides tools to search the web in real time, extract content from pages, map a site's structure, crawl a site and, according to the docs, run multi-source research. You can connect to Tavily's remote server with OAuth or an API key, or run the server locally. Keyless access covers Search and Extract, so you can try it without an account. Default search settings can be fixed once so that every call uses them.",
+    "pricing": "The server is free and MIT licensed. Tavily's free Researcher plan includes 1,000 API credits a month; pay-as-you-go costs $0.008 per credit and the Project plan costs $30 a month for 4,000 credits.",
+    "requirements": "Nothing to install for the remote server; a Tavily account or API key is needed beyond keyless Search and Extract. Local use needs Node.js 20 or higher and an API key.",
+    "maker": "Tavily",
+    "license": "MIT",
+    "highlights": [
+      "Tools: search, extract, crawl, map and research",
+      "Remote server at mcp.tavily.com with OAuth or an API key",
+      "Keyless access covers Search and Extract",
+      "Local run through npx needs Node.js 20 or higher",
+      "Default search parameters can be set once for all calls",
+      "Free plan includes 1,000 API credits a month"
+    ],
+    "useCases": [
+      "Giving an agent current web search results",
+      "Extracting clean content from a list of pages",
+      "Mapping or crawling a documentation site",
+      "Running multi-source research on a topic"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code setup command on this page to add the remote server.",
+      "Authenticate through the OAuth prompt, or create a free Tavily account for an API key.",
+      "Ask the agent to search for something recent.",
+      "Use the npx setup command with your API key if you prefer to run the server locally."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Claude Desktop",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "MCP Inspector"
+    ],
+    "limitations": [
+      "The repository README lists four tools; the research tool appears only in the docs.",
+      "Crawl, map and research are not part of keyless access.",
+      "Clients without remote MCP support need the mcp-remote bridge."
+    ],
+    "links": {
+      "github": "https://github.com/tavily-ai/tavily-mcp",
+      "docs": "https://docs.tavily.com/documentation/mcp",
+      "pricing": "https://www.tavily.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/github/github-mcp-server": {
+    "summary": "GitHub MCP Server is GitHub's official MCP server. It lets AI tools read repositories and code, manage issues and pull requests, follow Actions runs and review security findings through GitHub's own APIs. GitHub hosts a remote version, and the same server runs locally as a Docker image or a binary built from the Go source. Tools are grouped into toolsets, so you can expose only what an agent needs, and read-only and lockdown modes reduce the risk from writes and untrusted public content. The local server also works with GitHub Enterprise Server and ghe.com.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "A GitHub account with OAuth sign-in or a personal access token. The local server needs Docker, or Go to build from source; the remote server needs a host with remote MCP support, such as VS Code 1.101 or later.",
+    "maker": "GitHub",
+    "license": "MIT",
+    "highlights": [
+      "Remote server hosted by GitHub, or local through Docker or a Go binary",
+      "Default toolsets: context, repos, issues, pull requests and users",
+      "Over 20 toolsets in total, such as Actions, code security and projects",
+      "Read-only and lockdown modes limit writes and untrusted public content",
+      "Signs in with OAuth or a personal access token",
+      "Local server supports GitHub Enterprise Server and ghe.com"
+    ],
+    "useCases": [
+      "Triaging issues and pull requests from a coding agent",
+      "Reading code and history across repositories",
+      "Checking why an Actions run failed",
+      "Reviewing code scanning and Dependabot alerts"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code setup command on this page for the remote server, or the Docker one for a local server.",
+      "Sign in with OAuth, or create a personal access token with only the scopes you need.",
+      "Ask the agent to list your open pull requests or issues.",
+      "Add extra toolsets or switch on read-only mode once the basics work."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf",
+      "Copilot CLI",
+      "Codex",
+      "Zed"
+    ],
+    "limitations": [
+      "GitHub Enterprise Server cannot use the remote server and needs the local one.",
+      "The README calls lockdown mode a best-effort filter, not an authorization boundary.",
+      "Two toolsets, Copilot Spaces and support docs search, are remote only."
+    ],
+    "links": {
+      "github": "https://github.com/github/github-mcp-server"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/upstash/context7": {
+    "summary": "Context7, from Upstash, pulls up-to-date, version-specific library documentation and code examples into a coding agent's context, so answers do not depend on outdated training data. It works in two ways: as an MCP server with two documentation tools, or as a command-line tool with a skill that needs no MCP at all. Developers mention it in a prompt or add a rule so the agent consults it automatically. The client code is open source, while the documentation index, parser and crawler behind it are a hosted Upstash service with a free plan.",
+    "pricing": "The Free plan includes 1,000 API calls a month. Pro costs $10 per seat a month with 2,000 calls per seat, then $5 per 1,000 extra calls, and adds private repositories.",
+    "requirements": "An MCP client or coding agent. A free API key is recommended for higher rate limits, and the ctx7 CLI needs Node.js 22.13 or newer.",
+    "maker": "Upstash",
+    "license": "MIT",
+    "highlights": [
+      "Two tools: resolve a library name to an ID, then query its docs",
+      "Hosted endpoint at mcp.context7.com, or a local npm package",
+      "Also works without MCP through the ctx7 CLI and a skill",
+      "Free plan includes 1,000 API calls a month",
+      "Setup CLI signs in with OAuth and creates the API key",
+      "Client code is MIT; the backend and crawler are private"
+    ],
+    "useCases": [
+      "Getting current API docs for a fast-moving framework",
+      "Stopping an agent from using deprecated or invented APIs",
+      "Pulling code examples for a specific library version",
+      "Indexing a private repository's docs on a paid plan"
+    ],
+    "gettingStarted": [
+      "Run the npx setup command on this page and choose your agent.",
+      "Sign in when prompted so the tool can create an API key.",
+      "Ask a coding question and add the phrase use context7 to the prompt.",
+      "Add a rule to your agent's instructions file if you want it consulted automatically."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "OpenCode",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "Library docs are community-contributed, and Context7 does not guarantee their accuracy or security.",
+      "The API backend, parsing engine and crawler are not open source.",
+      "Private repositories need a paid plan, with parsing billed at $5 per 1M tokens."
+    ],
+    "links": {
+      "github": "https://github.com/upstash/context7",
+      "pricing": "https://context7.com/plans"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/oraios/serena": {
+    "summary": "Serena, from Oraios AI, is an MCP toolkit that gives coding agents IDE-style tools. Instead of reading whole files and matching text, the agent can find a symbol, list its references, replace a function body or rename something across the project. It gets this from language servers, which cover more than 40 languages, or from an optional paid JetBrains plugin that adds further refactoring and debugging tools. A memory system keeps project knowledge across sessions. It is aimed at large codebases, where symbol-level retrieval saves tokens compared with file-based search.",
+    "pricing": "Free and open source under GPL-3.0-or-later with the language-server backend. The optional JetBrains plugin is paid, with a free trial.",
+    "requirements": "uv, which installs Serena with Python 3.13. Some languages need extra dependencies for their language servers, and no account is needed.",
+    "maker": "Oraios AI",
+    "license": "GPL-3.0-or-later (SolidLSP component: MIT)",
+    "highlights": [
+      "Local server installed with uv; runs alongside your project",
+      "Tools: find symbols and references, symbol-level edits, rename, memory",
+      "Language-server backend covers more than 40 languages",
+      "Paid JetBrains plugin backend adds move, inline and debugging tools",
+      "YAML configuration at global, project, client and mode levels",
+      "Serena is GPL-3.0-or-later; its SolidLSP library is MIT"
+    ],
+    "useCases": [
+      "Navigating a large codebase by symbol instead of text search",
+      "Renaming or replacing functions safely across files",
+      "Cutting token use when an agent explores unfamiliar code",
+      "Keeping project notes that persist between agent sessions"
+    ],
+    "gettingStarted": [
+      "Install uv, then run the uv setup command on this page.",
+      "Run Serena's init step, choosing the JetBrains backend if you use the plugin.",
+      "Register the server with your client, using the Claude Code setup command on this page or the client guide in the docs.",
+      "Open a project and ask the agent to activate it with Serena."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Claude Desktop",
+      "VS Code",
+      "Cursor",
+      "Gemini CLI",
+      "OpenCode",
+      "JetBrains IDEs"
+    ],
+    "limitations": [
+      "Move, inline, unused-code removal and debugging tools work only with the paid JetBrains backend.",
+      "The JetBrains plugin does not support Rider or CLion.",
+      "Distributions that combine Serena and SolidLSP fall under the GPL as a whole."
+    ],
+    "links": {
+      "github": "https://github.com/oraios/serena",
+      "docs": "https://oraios.github.io/serena/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem": {
+    "summary": "Filesystem is the reference MCP server for local files, kept by the MCP steering group. It lets a model read, write and edit files, create and list directories, move, copy and search files and read file metadata. Access is limited to the directories you name when the server starts, and a read-only mode registers only the tools that read and list. It runs on your machine as a Node.js process or a Docker container. Clients without built-in file access, such as desktop chat apps, are the usual place to use it.",
+    "pricing": "Free and open source. New contributions are under Apache-2.0 and some older code remains under MIT.",
+    "requirements": "Node.js 24 or later when run through npx, or Docker. No account or token is needed.",
+    "maker": "MCP steering group (Model Context Protocol project)",
+    "license": "Apache-2.0 (some contributions remain MIT)",
+    "highlights": [
+      "Tools to read, write, edit, move, copy and search files and directories",
+      "Access limited to directories passed at start-up",
+      "Read-only mode for the whole server or for single directories",
+      "Local Node.js server; stdio by default, optional Streamable HTTP",
+      "Docker image available as an alternative to npx",
+      "Needs Node.js 24 or later when run through npx"
+    ],
+    "useCases": [
+      "Letting a desktop assistant read and edit files in a project folder",
+      "Searching a directory tree from a chat client",
+      "Giving a model read-only access to reference documents"
+    ],
+    "gettingStarted": [
+      "Install Node.js 24 or later, or Docker.",
+      "Add the server to your client's MCP configuration using the example in the README.",
+      "List the directories it may access as arguments.",
+      "Restart the client and ask it to list the allowed directories.",
+      "Start in read-only mode if the model only needs to read."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code"
+    ],
+    "limitations": [
+      "Setting directories through MCP Roots is deprecated; pass them as arguments.",
+      "It is a reference implementation, and the repository says these servers are not production-ready."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/servers/tree/main/src/memory": {
+    "summary": "Memory is a reference MCP server, kept by the MCP steering group, that gives an assistant basic persistent memory. It stores what the model learns as a knowledge graph of entities, relations between them and short observations, saved in a local file. Nine tools let the model create, search, read and delete entries, so facts about you can carry over from one chat to the next. Everything stays on your machine in a plain JSONL file that you can inspect or back up. It is a simple example, not a full memory product.",
+    "pricing": "Free and open source. New contributions are under Apache-2.0 and some older code remains under MIT.",
+    "requirements": "Node.js 24 or later when run through npx, or Docker. No account or token is needed.",
+    "maker": "MCP steering group (Model Context Protocol project)",
+    "license": "Apache-2.0 (some contributions remain MIT)",
+    "highlights": [
+      "Nine tools to create, read, search and delete graph entries",
+      "Knowledge graph of entities, relations and observations",
+      "Stored in a local JSONL file whose path you can set",
+      "Atomic writes with a lock file, so clients can share one file",
+      "Local Node.js server through npx or Docker; optional Streamable HTTP",
+      "Needs Node.js 24 or later when run through npx"
+    ],
+    "useCases": [
+      "Remembering user preferences between chats",
+      "Building a small personal knowledge graph through conversation",
+      "Studying how a memory tool can be built on MCP"
+    ],
+    "gettingStarted": [
+      "Add the server to your client using the setup command on this page.",
+      "Set the memory file path to a location you own.",
+      "Add the sample system prompt from the README to your client's custom instructions.",
+      "Tell the assistant a few facts, then ask about them in a new chat."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code"
+    ],
+    "limitations": [
+      "The default file sits inside the package folder and can be lost on npm updates, so set your own path.",
+      "The model uses memory only when prompted to; the README supplies a sample system prompt for this.",
+      "It is a basic reference implementation, not a production memory service."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking": {
+    "summary": "Sequential Thinking is a reference MCP server, kept by the MCP steering group, that offers a single tool for structured reasoning. The model calls it once per thought, numbering each step, and can revise an earlier thought, branch into an alternative line of reasoning or change how many steps it expects to need. It adds no outside knowledge. Its purpose is to make a model plan in explicit, revisable steps, which helps with problems whose scope is unclear at the start. The thought history lives only in the running server and is not saved.",
+    "pricing": "Free and open source. New contributions are under Apache-2.0 and some older code remains under MIT.",
+    "requirements": "Node.js 24 or later when run through npx, or Docker. No account or token is needed.",
+    "maker": "MCP steering group (Model Context Protocol project)",
+    "license": "Apache-2.0 (some contributions remain MIT)",
+    "highlights": [
+      "One tool, sequentialthinking, called once per thought",
+      "Thoughts can be revised, branched and extended along the way",
+      "History kept per connection, capped at 1,000 thoughts by default",
+      "Local Node.js server through npx or Docker; optional Streamable HTTP",
+      "Serves both 2026-07-28 and 2025-era protocol clients",
+      "Needs Node.js 24 or later when run through npx"
+    ],
+    "useCases": [
+      "Planning a multi-step design that may need revision",
+      "Breaking down a problem whose full scope is unclear",
+      "Keeping a model on track across a long analysis"
+    ],
+    "gettingStarted": [
+      "Install Node.js 24 or later, or Docker.",
+      "Add the server to your client's MCP configuration using the example in the README.",
+      "Ask the model to reason through a problem step by step.",
+      "Watch for repeated tool calls with rising thought numbers in your client."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code",
+      "Codex CLI"
+    ],
+    "limitations": [
+      "History is not saved to disk and ends with the connection.",
+      "Over HTTP, every client of one server process shares the same history.",
+      "Each thought is logged to stderr unless you disable logging."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/servers/tree/main/src/git": {
+    "summary": "Git is the reference MCP server for Git, kept by the MCP steering group. It gives a model tools to inspect and change a local repository: status, staged and unstaged diffs, add, commit, reset, log, branches, checkout, merge and show. Two built-in prompts draft a commit message and summarise changes. It runs locally as a Python process and can be confined to a single repository, which the README advises whenever prompts or content are not fully trusted. The README describes the server as early in development, so its tools may change.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python with uv or pip, or Docker, and a local Git repository. No account or token is needed.",
+    "maker": "MCP steering group (Model Context Protocol project)",
+    "license": "MIT",
+    "highlights": [
+      "14 tools, including status, diffs, add, commit, log, branch and merge",
+      "Two prompts: draft a commit message and summarise changes",
+      "Local Python server run with uvx, pip or Docker",
+      "Can be confined to one repository with a start-up option",
+      "Blocks hooks, filters and external diff programs set in repo config",
+      "README marks it as early development"
+    ],
+    "useCases": [
+      "Letting a chat assistant review local changes before a commit",
+      "Drafting commit messages from staged diffs",
+      "Exploring a repository's history and branches"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page, which starts the server without a separate install.",
+      "Add the server to your client's MCP configuration, confined to your repository.",
+      "Ask the assistant for the status and diff of the repository.",
+      "Let it stage and commit a small change once you trust the output."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code",
+      "Zed",
+      "Zencoder"
+    ],
+    "limitations": [
+      "Without the repository option it can reach any repository the process can access.",
+      "The README's tool list has no push or pull tools.",
+      "It is marked as early development, and tools may change."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/servers/tree/main/src/git"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://mcp.sentry.dev": {
+    "summary": "Sentry MCP is Sentry's own MCP server for its error and performance monitoring service. It connects an AI assistant to your Sentry data so it can search errors, analyze performance, triage issues, read Sentry documentation and manage projects. Sentry hosts it as a remote server with OAuth sign-in, and the same server runs locally over stdio through the Sentry CLI, which also covers self-hosted Sentry. It is designed for coding agents with a human in the loop: the agent finds the failing code path in Sentry, then fixes it in your editor. MCP access is part of every Sentry plan.",
+    "pricing": "MCP access is included in every Sentry plan, including the free Developer plan (1 user, 5,000 errors). The Team plan costs $29 a month, or $26 a month billed annually.",
+    "requirements": "A Sentry account and an MCP client that supports remote HTTP servers with OAuth. The local stdio mode needs the Sentry CLI.",
+    "maker": "Sentry",
+    "license": "FSL-1.1-Apache-2.0",
+    "highlights": [
+      "Remote server at mcp.sentry.dev with OAuth sign-in",
+      "Tools search errors, traces, logs and issues, and read Sentry docs",
+      "Endpoint can be scoped to one organization or project",
+      "Local stdio mode through the Sentry CLI, including self-hosted Sentry",
+      "Skills (inspect, triage, seer, project management) can be disabled",
+      "Source available under FSL-1.1-Apache-2.0"
+    ],
+    "useCases": [
+      "Pulling a production error and its stack trace into a coding agent",
+      "Triaging and searching issues in plain language",
+      "Analyzing slow traces while working on a fix",
+      "Looking up Sentry SDK documentation from the editor"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the remote server to Claude Code.",
+      "Complete the OAuth sign-in with your Sentry account on first connection.",
+      "Ask the agent to find recent errors in one of your projects.",
+      "Scope the endpoint to a single project when you can, as Sentry recommends."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Grok Build",
+      "Antigravity",
+      "VS Code",
+      "Codex"
+    ],
+    "limitations": [
+      "The source license is FSL-1.1-Apache-2.0, which is source-available, not an OSI open-source license.",
+      "Run locally, the AI-powered search tools need a key for an LLM provider such as OpenAI or Anthropic.",
+      "Seer is not part of self-hosted Sentry or of the free Developer plan."
+    ],
+    "links": {
+      "website": "https://mcp.sentry.dev",
+      "github": "https://github.com/getsentry/toolkit",
+      "pricing": "https://sentry.io/pricing/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://linear.app/docs/mcp": {
+    "summary": "Linear MCP is the official MCP server for Linear, the issue tracker and project planning tool. Linear hosts it centrally, so there is nothing to install: you add the endpoint to a client and sign in. Through it an AI model or agent can find, create and update issues, projects and comments, and Linear says more functionality is planned. A separate read-only endpoint exposes only the read tools, and at sign-in you can limit access to chosen teams. MCP access is included in every Linear plan, including the free one.",
+    "pricing": "MCP access is included in all Linear plans. The Free plan allows 250 issues and 2 teams, and Basic costs $10 per user a month, billed yearly.",
+    "requirements": "A Linear account and a client with remote MCP support. Clients without it can connect through the mcp-remote bridge, which needs Node.js.",
+    "maker": "Linear",
+    "highlights": [
+      "Hosted at mcp.linear.app, with nothing to install",
+      "Tools find, create and update issues, projects and comments",
+      "Separate read-only endpoint exposes only read tools",
+      "OAuth 2.1 sign-in, or an API key sent as a bearer token",
+      "Access can be limited to chosen teams at sign-in",
+      "MCP access is included in every plan, including Free"
+    ],
+    "useCases": [
+      "Creating issues from a coding agent while you work",
+      "Summarising a cycle or drafting a standup update",
+      "Pulling an issue's details into an implementation plan",
+      "Updating issue status after a fix is merged"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page, or add the endpoint in your client's connector settings.",
+      "Sign in to Linear in the browser and choose which teams to share.",
+      "Ask the agent to list the issues assigned to you.",
+      "Use the read-only endpoint if the agent should not change anything."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Visual Studio Code",
+      "Windsurf",
+      "Zed",
+      "v0"
+    ],
+    "limitations": [
+      "The older SSE endpoint is deprecated.",
+      "Team scoping limits team data only, not workspace-level data.",
+      "OAuth connections have a 25-day refresh window, after which you may need to reconnect."
+    ],
+    "links": {
+      "docs": "https://linear.app/docs/mcp",
+      "pricing": "https://linear.app/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.gitlab.com/user/model_context_protocol/mcp_server/": {
+    "summary": "The GitLab MCP server is built into GitLab itself. AI tools and agents connect to it over HTTP at your GitLab host and work with projects, merge requests, work items, repositories and CI/CD pipelines using the permissions of the signed-in user. It started as an experiment in GitLab 18.3, moved to the Free tier in 19.2 and became generally available in 19.5. It works on GitLab.com, Self-Managed and Dedicated. Because it is part of the product, there is no separate server to deploy, which sets it apart from community GitLab servers.",
+    "pricing": "Included in the Free, Premium and Ultimate tiers. On GitLab.com, Free users get 60 MCP requests a minute; Premium, at $29 per user a month billed annually, gets 600.",
+    "requirements": "A GitLab account on an instance or group where MCP access has been allowed. HTTP clients need nothing else, and stdio clients use the mcp-remote proxy, which needs Node.js 20 or later.",
+    "maker": "GitLab",
+    "highlights": [
+      "Built into GitLab and served from your own GitLab host",
+      "About 70 tools for projects, merge requests, work items, repos and CI",
+      "Toolsets are selectable; wikis, code security and Orbit are opt-in",
+      "Generally available since GitLab 19.5 on Free, Premium and Ultimate",
+      "OAuth with dynamic client registration, or a fine-grained token",
+      "Works on GitLab.com, Self-Managed and Dedicated"
+    ],
+    "useCases": [
+      "Reviewing and creating merge requests from a coding agent",
+      "Checking why a pipeline or job failed",
+      "Searching and updating issues and other work items",
+      "Listing and dismissing vulnerabilities on Ultimate"
+    ],
+    "gettingStarted": [
+      "Ask a top-level group owner or instance administrator to allow access to the MCP server.",
+      "Run the setup command on this page with your GitLab host name in place of the placeholder.",
+      "Authorize the client in the browser when prompted.",
+      "Ask the agent to list your open merge requests."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "GitHub Copilot in VS Code",
+      "Gemini CLI",
+      "OpenAI Codex",
+      "Kiro",
+      "Zed"
+    ],
+    "limitations": [
+      "Legacy personal, project and group access tokens are rejected.",
+      "Code security tools need Ultimate features, and Duo Agent Platform tools need that product to be available.",
+      "The 2026-07-28 protocol version is not served yet: the server answers with 2025-11-25."
+    ],
+    "links": {
+      "docs": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+      "pricing": "https://about.gitlab.com/pricing/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/googleapis/mcp-toolbox": {
+    "summary": "MCP Toolbox for Databases is an open-source MCP server from Google that connects agents, IDEs and applications to databases. It works in two ways. As a ready-made server it offers prebuilt generic tools, such as listing tables and running SQL, for exploring a database from a client. As a framework it lets you define your own restricted, structured tools in a YAML file for production agents. It covers Google Cloud databases and many others, and handles connection pooling, authentication and telemetry. It was first called Gen AI Toolbox for Databases.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "A supported database and credentials for it. The server runs as a prebuilt binary on Linux, macOS or Windows, as a container, or through Node.js.",
+    "maker": "Google",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Self-run server: prebuilt binary, container, Homebrew or npx",
+      "Prebuilt generic tools, such as list tables and execute SQL",
+      "Custom tools, toolsets and prompts defined in a YAML file",
+      "Sources include BigQuery, AlloyDB, Spanner, Postgres, MySQL and MongoDB",
+      "Connection pooling, IAM authentication and OpenTelemetry built in",
+      "Version 1.19.0 when checked; SDKs for Python, JS/TS, Go and Java"
+    ],
+    "useCases": [
+      "Exploring a database schema from an IDE or CLI agent",
+      "Exposing a fixed set of safe queries to a production agent",
+      "Connecting agents to BigQuery, AlloyDB, Spanner or Cloud SQL",
+      "Adding database tools to LangChain, LlamaIndex or Genkit apps"
+    ],
+    "gettingStarted": [
+      "Write a tools.yaml file that names your database source and the tools to expose, or start from a prebuilt configuration.",
+      "Start the server with the setup command on this page.",
+      "Add the running server to your MCP client.",
+      "Ask the agent to list tables, then run a query."
+    ],
+    "worksWith": [
+      "Gemini CLI",
+      "Google Antigravity",
+      "Claude Code",
+      "Codex",
+      "Claude Desktop",
+      "LangChain",
+      "LlamaIndex",
+      "Genkit"
+    ],
+    "limitations": [
+      "It was formerly Gen AI Toolbox for Databases, and the repository was renamed from genai-toolbox.",
+      "Minor releases can include beta features."
+    ],
+    "links": {
+      "github": "https://github.com/googleapis/mcp-toolbox",
+      "docs": "https://mcp-toolbox.dev/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/bytebase/dbhub": {
+    "summary": "DBHub is an open-source database MCP server from Bytebase. One server connects an assistant to PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite or ClickHouse, and it can hold several connections at once. Its design goal is low token use: by default it exposes only two tools, one to run SQL and one to search schema objects, which the project measures at 261 tokens of tool definitions. Guardrails include a read-only mode, row limits and query timeouts. A built-in web workbench lets you run queries and inspect request traces without an MCP client.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Node.js 22.5.0 or later, or Docker, and a connection string for a supported database.",
+    "maker": "Bytebase",
+    "license": "MIT",
+    "highlights": [
+      "Two default tools: execute SQL and search database objects",
+      "Opt-in tools for explain plans and health checks, plus custom SQL tools",
+      "Supports Postgres, MySQL, MariaDB, SQL Server, Oracle, SQLite, ClickHouse",
+      "Local server over stdio or HTTP, through npx or Docker",
+      "Read-only mode, row limits, query timeouts, SSH tunnels and TLS",
+      "Built-in web workbench for queries and request traces"
+    ],
+    "useCases": [
+      "Letting an agent explore an unfamiliar schema",
+      "Running read-only queries against several databases from one server",
+      "Defining reusable parameterized queries as custom tools"
+    ],
+    "gettingStarted": [
+      "Create a least-privilege, read-only database user for the agent.",
+      "Run the setup command on this page with your own connection string.",
+      "Add the server's local HTTP endpoint to your MCP client.",
+      "Ask the agent to search the schema, then run a query.",
+      "Open the workbench in a browser to inspect the requests."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Copilot CLI"
+    ],
+    "limitations": [
+      "Read-only mode is not a permission boundary, so the README advises a least-privilege database user.",
+      "Approval flows and audit logging are left to Bytebase's separate enterprise product."
+    ],
+    "links": {
+      "github": "https://github.com/bytebase/dbhub",
+      "website": "https://dbhub.ai/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/crystaldba/postgres-mcp": {
+    "summary": "Postgres MCP Pro is an open-source MCP server for PostgreSQL from Crystal DBA. Beyond listing schemas and running SQL, it helps an agent tune a database: it reads execution plans, finds the slowest queries, recommends indexes for a workload and runs health checks on caches, connections, vacuum and indexes. It can simulate hypothetical indexes to test a recommendation before anything is created. A restricted mode runs read-only transactions with time limits for production, and an unrestricted mode gives full access for development. It runs locally through Docker or Python.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.12 or higher, or Docker, and a Postgres connection string. Index tuning and query analysis need the pg_stat_statements and hypopg extensions.",
+    "maker": "Crystal DBA",
+    "license": "MIT",
+    "highlights": [
+      "Nine tools: list schemas and objects, run SQL, explain, top queries",
+      "Index recommendations for a whole workload or for specific queries",
+      "Health checks on cache hit rate, connections, vacuum and indexes",
+      "Restricted mode runs read-only transactions with time limits",
+      "Local server through Docker, pipx or uv; stdio, SSE or Streamable HTTP",
+      "Postgres 15 and later supported; Postgres 12 on a best-effort basis"
+    ],
+    "useCases": [
+      "Finding and fixing slow queries with real execution plans",
+      "Getting index recommendations for a production workload",
+      "Running a database health check from an agent",
+      "Exploring a Postgres schema during development"
+    ],
+    "gettingStarted": [
+      "Install the server with the setup command on this page, or pull the Docker image.",
+      "Add it to your client's MCP configuration with your database connection string.",
+      "Choose restricted mode for anything other than a development database.",
+      "Enable the pg_stat_statements and hypopg extensions to use the tuning tools.",
+      "Ask the agent to check database health or list the slowest queries."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf",
+      "Cline",
+      "Goose",
+      "Qodo Gen"
+    ],
+    "limitations": [
+      "The SSE and Streamable HTTP transports have no authentication, so keep the port on loopback or behind a proxy.",
+      "The experimental LLM-based index tuning needs an OpenAI API key.",
+      "The latest tagged release is v0.3.0, so the project is still pre-1.0."
+    ],
+    "links": {
+      "github": "https://github.com/crystaldba/postgres-mcp",
+      "changelog": "https://github.com/crystaldba/postgres-mcp/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/supabase/mcp": {
+    "summary": "Supabase MCP is the official MCP server from Supabase, the hosted Postgres platform. It connects AI assistants to your Supabase projects so they can list tables, run SQL, apply migrations, read logs, deploy Edge Functions, generate TypeScript types and search the Supabase docs. Supabase hosts the server, and you sign in through the browser, so no token has to be pasted into a config file. URL options scope the connection to one project, switch it to read-only or limit it to chosen tool groups. Supabase asks users to read its security guidance before connecting an LLM to real data.",
+    "pricing": "The server is open source under Apache-2.0, and the docs list no separate charge for it. Supabase's Free plan allows 2 active projects, Pro starts at $25 a month, and branching needs a paid plan.",
+    "requirements": "A Supabase account and a client that supports remote HTTP servers with OAuth. There is nothing to install.",
+    "maker": "Supabase",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Hosted at mcp.supabase.com with browser OAuth sign-in",
+      "Tool groups: database, debugging, development, functions, account, docs",
+      "Also branching, feedback and notebooks; storage is off by default",
+      "URL options for read-only mode, single-project scope and tool groups",
+      "Personal access token supported for CI",
+      "Local CLI and self-hosted endpoints offer a limited tool subset"
+    ],
+    "useCases": [
+      "Creating tables and applying migrations from a coding agent",
+      "Debugging with project logs and advisor checks",
+      "Generating TypeScript types from the database schema",
+      "Deploying Edge Functions without leaving the editor"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the hosted server to your project.",
+      "Sign in to Supabase in the browser and pick the organization.",
+      "Scope the connection to one project, and use read-only mode outside a development database.",
+      "Ask the agent to list tables, then run a query."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "ChatGPT",
+      "Windsurf"
+    ],
+    "limitations": [
+      "Supabase warns about prompt injection and says not to give the server to customers or end users.",
+      "Creating projects or branches through the agent can incur charges.",
+      "The older PostgREST server package in the same repository is deprecated."
+    ],
+    "links": {
+      "github": "https://github.com/supabase/mcp",
+      "docs": "https://supabase.com/docs/guides/getting-started/mcp",
+      "pricing": "https://supabase.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/qdrant/mcp-server-qdrant": {
+    "summary": "Qdrant MCP Server is the official Model Context Protocol server from Qdrant, the company behind the open-source vector search engine. It gives an assistant a semantic memory: one tool stores a piece of text with optional metadata, another finds stored entries by meaning. Embeddings are created locally with FastEmbed, so no separate embedding API is needed. It runs on your machine against a Qdrant server, Qdrant Cloud or an embedded local database, and its tool descriptions can be rewritten to turn it into a code-snippet search tool.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python 3.10 or later with uv, or Docker. Needs a reachable Qdrant instance or a local storage path; Qdrant Cloud needs an API key.",
+    "maker": "Qdrant",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Two tools: qdrant-store saves text, qdrant-find searches by meaning",
+      "Local server: stdio by default, SSE and streamable HTTP optional",
+      "Embeddings via FastEmbed, default model all-MiniLM-L6-v2",
+      "Read-only mode removes the store tool",
+      "Works with a Qdrant server, Qdrant Cloud or a local database path",
+      "Network transports do not authenticate clients"
+    ],
+    "useCases": [
+      "Giving an assistant long-term memory across sessions",
+      "Searching a team's code snippets by description",
+      "Retrieving stored notes or documents by meaning"
+    ],
+    "gettingStarted": [
+      "Install uv, which runs the server without a separate install step.",
+      "Add the server to your MCP client configuration as shown in the README, with the Qdrant URL and a collection name set as environment variables.",
+      "Add an API key if you use Qdrant Cloud, or set a local storage path instead of a URL for embedded mode.",
+      "Ask the assistant to store a fact, then ask a related question to check retrieval."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "VS Code",
+      "Qdrant Cloud"
+    ],
+    "limitations": [
+      "Only FastEmbed embedding models are supported.",
+      "The SSE and HTTP transports do not authenticate clients, so they should stay on localhost or behind an authenticating proxy.",
+      "Stored text is passed to the model, so a collection that others can write to may carry prompt injection."
+    ],
+    "links": {
+      "github": "https://github.com/qdrant/mcp-server-qdrant",
+      "website": "https://qdrant.tech/",
+      "changelog": "https://github.com/qdrant/mcp-server-qdrant/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/mongodb-js/mongodb-mcp-server": {
+    "summary": "MongoDB MCP Server is MongoDB's official server for working with MongoDB databases and MongoDB Atlas from an AI client. Run locally, it connects to any deployment with a connection string and exposes tools to query, aggregate, inspect schemas and indexes and, if allowed, write data. With Atlas service account credentials it also manages projects, clusters, users and access lists. MongoDB additionally hosts a remote Atlas MCP server with OAuth, installed through its agent plugins. Compared with generic database servers it adds Atlas administration, performance advisor output and a search of MongoDB's own knowledge base.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Node.js 22.13 or later (Node 20 support is deprecated), or Docker. Needs a MongoDB connection string, or Atlas service account credentials for the Atlas tools.",
+    "maker": "MongoDB",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Database tools: find, aggregate, explain, collection-schema, insert-many",
+      "Atlas tools create and inspect clusters, projects, users, access lists",
+      "Local server on Node.js or Docker; hosted Atlas server uses OAuth",
+      "Read-only mode keeps only read, connect and metadata tools",
+      "Knowledge tools search MongoDB's official documentation",
+      "Individual tools can be disabled or set to require confirmation"
+    ],
+    "useCases": [
+      "Exploring collections and schemas in an unfamiliar database",
+      "Running and explaining queries and aggregations",
+      "Creating Atlas clusters and database users from a chat",
+      "Reviewing performance advisor index suggestions"
+    ],
+    "gettingStarted": [
+      "Install Node.js 22.13 or later.",
+      "Run the setup command on this page and follow the interactive prompts for your connection string or Atlas credentials.",
+      "Keep read-only mode on for a first session.",
+      "Ask the assistant to list databases and describe a collection's schema."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "Gemini CLI",
+      "GitHub Copilot CLI",
+      "Devin"
+    ],
+    "limitations": [
+      "The local command-line server is meant for single-user, localhost use and should not be exposed to a network without your own authentication layer.",
+      "The hosted Atlas server cannot be reached with a static API key over HTTP; it needs OAuth or the bundled stdio bridge.",
+      "Usage telemetry is sent to MongoDB unless you turn it off."
+    ],
+    "links": {
+      "github": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "docs": "https://www.mongodb.com/docs/mcp-server/get-started/",
+      "changelog": "https://github.com/mongodb-js/mongodb-mcp-server/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/redis/mcp-redis": {
+    "summary": "Redis MCP Server is the official server from Redis that lets agents manage and search data in a Redis database through natural-language requests. It exposes tools for the main Redis data types (strings, hashes, lists, sets, sorted sets, streams and JSON), plus pub/sub, vector index management and vector search. An agent can cache values, keep sessions with an expiry, log a conversation to a stream or query embeddings. It runs locally and connects with a standard Redis URL, including TLS connections to Redis Cloud and Entra ID sign-in for Azure Managed Redis.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.10 or later (per the package metadata) with uv, or Docker. Needs network access to a Redis database and its credentials.",
+    "maker": "Redis",
+    "license": "MIT",
+    "highlights": [
+      "Tools for strings, hashes, lists, sets, sorted sets, streams and JSON",
+      "Query engine tools manage vector indexes and run vector search",
+      "Docs tool searches Redis documentation in natural language",
+      "Local server: stdio by default, streamable HTTP for remote use",
+      "An allow-list setting limits which tools are exposed",
+      "Entra ID authentication for Azure Managed Redis"
+    ],
+    "useCases": [
+      "Caching results and session data with an expiry",
+      "Storing conversation history in a stream",
+      "Indexing and searching vector embeddings",
+      "Inspecting keys and server information while debugging"
+    ],
+    "gettingStarted": [
+      "Install uv and make sure you can reach a Redis database.",
+      "Run the setup command on this page with your Redis URL, or add the same command to your MCP client configuration.",
+      "Use a TLS URL for Redis Cloud or any other encrypted connection.",
+      "Ask the agent to set a key with an expiry and read it back."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code",
+      "GitHub Copilot",
+      "OpenAI Agents SDK",
+      "Augment",
+      "Redis Cloud",
+      "Azure Managed Redis"
+    ],
+    "limitations": [
+      "Every tool is exposed by default, including write and delete operations, unless you set the allow-list.",
+      "Redis ACLs block commands but do not hide tools, so a rejected call comes back as a tool error."
+    ],
+    "links": {
+      "github": "https://github.com/redis/mcp-redis",
+      "changelog": "https://github.com/redis/mcp-redis/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/motherduckdb/mcp-server-motherduck": {
+    "summary": "This is MotherDuck's open-source local MCP server for DuckDB and MotherDuck. It lets an assistant run SQL in the DuckDB dialect against local database files, in-memory databases, databases stored on S3 and MotherDuck cloud databases, and browse their catalogs. Because it runs on your machine, it can read and write local files and query across local and remote data, which the hosted alternative cannot. MotherDuck also offers a separate, fully managed remote MCP server; this repository is the self-hosted option.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.10 or later with uv. A MotherDuck access token is needed only for MotherDuck databases, and AWS credentials only for databases on S3.",
+    "maker": "MotherDuck",
+    "license": "MIT",
+    "highlights": [
+      "Tools: execute_query, list_databases, list_tables, list_columns",
+      "Optional tool switches the database connection mid-session",
+      "Read-only by default; write access needs an explicit flag",
+      "Local server over stdio, or streamable HTTP for self-hosting",
+      "Results capped at 1,024 rows and 50,000 characters by default",
+      "Connects to local files, in-memory, S3 and MotherDuck databases"
+    ],
+    "useCases": [
+      "Querying local DuckDB files with SQL from a chat",
+      "Exploring tables and columns in a MotherDuck account",
+      "Joining local data with cloud databases",
+      "Loading local data into MotherDuck"
+    ],
+    "gettingStarted": [
+      "Install uv.",
+      "Run the setup command on this page, which starts an in-memory DuckDB with write access and database switching.",
+      "To use a database file or MotherDuck instead, change the database path and supply a MotherDuck token where needed.",
+      "Ask the assistant to list the tables and run a first query."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Codex CLI",
+      "Gemini CLI",
+      "Cursor",
+      "VS Code",
+      "Kiro"
+    ],
+    "limitations": [
+      "Read-only mode still allows local file access and settings changes, so MotherDuck advises against giving third parties access to a self-hosted server.",
+      "The managed remote MotherDuck server is a separate product with its own documentation."
+    ],
+    "links": {
+      "github": "https://github.com/motherduckdb/mcp-server-motherduck",
+      "docs": "https://motherduck.com/docs/sql-reference/mcp/",
+      "changelog": "https://github.com/motherduckdb/mcp-server-motherduck/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/awslabs/mcp": {
+    "summary": "AWS MCP Servers is AWS Labs' open-source collection of specialised MCP servers, one per AWS area: the AWS API, documentation, pricing, infrastructure as code, serverless, containers, databases, monitoring and more. Each is a separate Python package that runs locally over stdio with your AWS credentials. The README also points to AWS-managed remote servers such as AWS Knowledge. AWS now names the Agent Toolkit for AWS as the successor and recommends it for production work. This repository still works and accepts contributions, and its most useful projects are expected to move into the toolkit over time.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "uv and Python 3.10 or later, plus AWS credentials with permissions for the services used. Individual servers list their own extra requirements.",
+    "maker": "AWS Labs",
+    "license": "Apache-2.0",
+    "highlights": [
+      "More than 50 servers, each covering one AWS service or task",
+      "Covers the AWS API, docs, pricing, IaC, EKS, ECS, DynamoDB, CloudWatch",
+      "Local servers, stdio only; SSE support was removed in May 2025",
+      "Each server is a separate Python package run with uvx",
+      "AWS Knowledge server is remote and fully managed by AWS",
+      "Agent Toolkit for AWS is the named successor"
+    ],
+    "useCases": [
+      "Looking up current AWS documentation while coding",
+      "Running AWS API calls from an agent under your IAM permissions",
+      "Estimating costs with the pricing server",
+      "Writing and checking infrastructure as code"
+    ],
+    "gettingStarted": [
+      "Install uv and a supported Python version.",
+      "Configure AWS credentials with access to the services you plan to use.",
+      "Run the setup command on this page to add the AWS API server, or pick another server from the README list.",
+      "Ask the agent a question that needs that server, such as listing resources in a region."
+    ],
+    "worksWith": [
+      "Kiro",
+      "Cline",
+      "Cursor",
+      "Windsurf",
+      "VS Code",
+      "Claude Code",
+      "Claude Desktop",
+      "Strands Agents"
+    ],
+    "limitations": [
+      "AWS recommends the Agent Toolkit for AWS for production use and plans to move the most useful projects there.",
+      "Servers in the repository support stdio only.",
+      "Each server is installed and configured separately."
+    ],
+    "links": {
+      "github": "https://github.com/awslabs/mcp",
+      "docs": "https://awslabs.github.io/mcp/",
+      "changelog": "https://github.com/awslabs/mcp/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/cloudflare/mcp-server-cloudflare": {
+    "summary": "Cloudflare MCP Servers is Cloudflare's repository of product-specific remote MCP servers, each hosted at its own address and reached over streamable HTTP. Active servers cover documentation search, sandbox containers, Browser Run page fetching and screenshots, Digital Experience Monitoring, the Cloudflare One CASB and the Cloudflare blog. For broad access, Cloudflare recommends its separate API MCP Server, which reaches the whole Cloudflare API through code execution with a handful of tools. Ten older product servers, including Workers Bindings, Observability and Radar, are marked deprecated in favour of that API server.",
+    "pricing": "The servers are open source under the Apache-2.0 license and use your Cloudflare account. Some features may require a paid Workers plan.",
+    "requirements": "A Cloudflare account and an MCP client that supports remote servers. Automation can use a Cloudflare API token instead of the OAuth sign-in.",
+    "maker": "Cloudflare",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Remote servers hosted by Cloudflare; nothing to install locally",
+      "Active servers: docs, containers, Browser Run, DEX, CASB and blog",
+      "Sign in with OAuth, or send a Cloudflare API token as a bearer token",
+      "Recommended API server covers over 2,500 endpoints via Code Mode",
+      "Ten older servers, such as Radar and Workers Builds, are deprecated",
+      "The old SSE addresses are retired and return 410 Gone"
+    ],
+    "useCases": [
+      "Searching current Cloudflare documentation from an agent",
+      "Fetching web pages as markdown or screenshots with Browser Run",
+      "Spinning up a sandbox container for development",
+      "Checking SaaS security misconfigurations with the CASB server"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the recommended Cloudflare API server to your client.",
+      "Sign in to Cloudflare in the browser and choose the permissions to grant.",
+      "Add a product-specific server from the README table if you want its typed tools.",
+      "Ask the agent a question about your account or the documentation."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "OpenCode",
+      "OpenAI Codex",
+      "Cloudflare AI Playground",
+      "OpenAI Responses API"
+    ],
+    "limitations": [
+      "Ten servers in this repository are deprecated, and Cloudflare asks users to migrate to the API MCP Server.",
+      "The recommended API server is maintained in a different repository.",
+      "Servers that chain many tool calls, such as observability, can exhaust a client's context window."
+    ],
+    "links": {
+      "github": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "docs": "https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/microsoft/mcp": {
+    "summary": "Azure MCP Server is Microsoft's official MCP server for Azure, built from the Microsoft MCP repository that also produces the Microsoft Fabric MCP Server. It puts tools for more than 45 Azure service areas in one local server, so an agent can query and manage resources such as Storage, Cosmos DB, Key Vault, AKS, Monitor and SQL using your own Azure permissions. It ships as a VS Code extension and as packages for Node.js, Python and .NET, and can be self-hosted as a remote endpoint on Azure Container Apps. It works alone or with GitHub Copilot for Azure.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "An Azure account, signed in before the server starts. Needs Node.js LTS, uv or the .NET 10 SDK, depending on how you run it.",
+    "maker": "Microsoft",
+    "license": "MIT",
+    "highlights": [
+      "Tools for 45+ Azure service areas in a single server",
+      "Runs locally; can be self-hosted remotely on Azure Container Apps",
+      "Packages on npm, PyPI and NuGet, plus Docker and IDE extensions",
+      "Acts with your Azure sign-in and RBAC permissions",
+      "Supports Azure Public, China and US Government clouds",
+      "Changelog lists 3.0.0 from October 2026, with 4.0 in beta"
+    ],
+    "useCases": [
+      "Listing and inspecting Azure resources from an editor",
+      "Querying Azure Monitor logs and Data Explorer with KQL",
+      "Managing Key Vault secrets, storage and databases",
+      "Getting Azure best-practice, Bicep and Terraform guidance"
+    ],
+    "gettingStarted": [
+      "Sign in to Azure before starting the server, for example through the Azure CLI or the Azure sign-in in VS Code.",
+      "Run the setup command on this page, or install the Azure MCP Server extension in VS Code.",
+      "Open your agent, refresh the tool list and confirm the Azure tools appear.",
+      "Try a prompt such as asking for a list of your storage containers."
+    ],
+    "worksWith": [
+      "VS Code",
+      "GitHub Copilot",
+      "Visual Studio",
+      "IntelliJ IDEA",
+      "Eclipse",
+      "Claude Code",
+      "Google Antigravity",
+      "GitHub Copilot CLI"
+    ],
+    "limitations": [
+      "The agent can do anything your Azure role allows, including destructive actions, so Microsoft advises least-privilege roles.",
+      "Telemetry is on by default and can be turned off.",
+      "The README still announces version 2.0, while the changelog lists 3.0.0 and 4.0 betas."
+    ],
+    "links": {
+      "github": "https://github.com/microsoft/mcp",
+      "docs": "https://learn.microsoft.com/azure/developer/azure-mcp-server/",
+      "changelog": "https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/CHANGELOG.md"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/grafana/mcp-grafana": {
+    "summary": "Grafana MCP is Grafana Labs' open-source MCP server for a Grafana instance and the data sources behind it. An assistant can search and edit dashboards, query Prometheus, Loki, SQL, CloudWatch, Elasticsearch and other sources, and work with alerting, incidents, OnCall and annotations. It runs locally or as a shared HTTP service and connects with a Grafana URL and a service account token, for both self-hosted Grafana and Grafana Cloud. Because queries go through Grafana, it reuses the data sources and permissions already set up there instead of needing one server per backend.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "uv, Docker or the prebuilt binary, plus a Grafana 9.0 or later instance and a service account token.",
+    "maker": "Grafana Labs",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Dashboard tools: search, summarise, patch, create and update",
+      "Queries Prometheus, Loki, SQL, CloudWatch, Elasticsearch and more",
+      "Alerting, incident, OnCall and annotation tools",
+      "Local server: stdio, SSE or streamable HTTP",
+      "Read-only mode disables write tools",
+      "Needs Grafana 9.0 or later for full functionality"
+    ],
+    "useCases": [
+      "Investigating an incident by querying metrics and logs from chat",
+      "Finding and summarising dashboards",
+      "Editing a dashboard panel without sending the full JSON",
+      "Checking alert rules and on-call schedules"
+    ],
+    "gettingStarted": [
+      "Create a service account in Grafana and generate a token with the permissions you want the agent to have.",
+      "Run one of the setup commands on this page, passing the Grafana URL and the token as environment variables.",
+      "For Grafana Cloud, use your instance URL in place of the local one.",
+      "Ask the assistant to search your dashboards or run a Prometheus query."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Cursor",
+      "Grafana Cloud",
+      "Prometheus",
+      "Loki",
+      "CloudWatch",
+      "Elasticsearch",
+      "InfluxDB"
+    ],
+    "limitations": [
+      "Some tool groups, such as notebooks and panel query runs, are disabled by default.",
+      "Fetching a full dashboard as JSON can use a large share of the context window.",
+      "Anonymous usage statistics are reported to Grafana Labs by default and can be turned off."
+    ],
+    "links": {
+      "github": "https://github.com/grafana/mcp-grafana",
+      "changelog": "https://github.com/grafana/mcp-grafana/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://vercel.com/docs/mcp/vercel-mcp": {
+    "summary": "Vercel MCP is Vercel's official hosted MCP server. After an OAuth sign-in, an AI client can search Vercel's documentation, list teams and projects, inspect deployments, read runtime logs and errors, and query Web Analytics, all within the permissions of your Vercel account. Its tool catalog spans many areas of the platform, from domains and environment variables to sandboxes and storage. Only clients that Vercel has reviewed, or that identify themselves with a client ID metadata document, can connect. It is available on every Vercel plan.",
+    "pricing": "Vercel MCP is available on all Vercel plans. Hobby costs $0 a month and Pro costs $20 a month.",
+    "requirements": "A Vercel account and a supported MCP client that can connect to remote servers with OAuth.",
+    "maker": "Vercel",
+    "highlights": [
+      "Remote server hosted by Vercel, streamable HTTP with OAuth",
+      "Tools include list_deployments, get_runtime_logs and list_projects",
+      "Catalog covers domains, env variables, storage, sandboxes, analytics",
+      "Available on all plans, including the free Hobby plan",
+      "Claude Team and Enterprise admins can connect a whole organization",
+      "Docs now live in the agent-resources section of Vercel's site"
+    ],
+    "useCases": [
+      "Debugging a failed deployment from logs and runtime errors",
+      "Searching Vercel documentation inside an editor",
+      "Checking project configuration and domains",
+      "Querying visitor and page-view data"
+    ],
+    "gettingStarted": [
+      "Run one of the setup commands on this page to add the server to your client.",
+      "Complete the Vercel sign-in in your browser and grant access to the teams you want.",
+      "Ask the assistant to list your teams and projects to confirm access.",
+      "Ask it to find the latest deployment of a project and check its runtime errors."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "ChatGPT",
+      "Codex CLI",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Only clients reviewed by Vercel, or ones that use a client ID metadata document, can connect.",
+      "The connected AI tool gets the same access as your Vercel user account.",
+      "The tools on offer vary by client, team and project scope."
+    ],
+    "links": {
+      "docs": "https://vercel.com/docs/agent-resources/vercel-mcp",
+      "pricing": "https://vercel.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/Flux159/mcp-server-kubernetes": {
+    "summary": "MCP Server Kubernetes is a community MCP server by Suyog Sonwalkar (Flux159) that lets an agent inspect and manage a Kubernetes cluster. It wraps kubectl and Helm, so it works with any cluster your kubeconfig can already reach, such as minikube, Rancher Desktop or GKE. Tools cover getting, describing, creating, applying, patching, scaling and deleting resources, reading logs, port forwarding, rollouts and Helm chart installs. A non-destructive mode limits it to read and create or update operations, and secret values are masked in output. It is not part of the Kubernetes project.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Node.js 18 or later, kubectl on your PATH and a valid kubeconfig with access to a cluster. Helm v3 is optional.",
+    "maker": "Suyog Sonwalkar (Flux159)",
+    "license": "MIT",
+    "highlights": [
+      "Tools: kubectl_get, kubectl_apply, kubectl_logs, kubectl_scale and more",
+      "Helm install, upgrade and uninstall, plus port forwarding",
+      "Local server on Node.js over stdio; optional streamable HTTP mode",
+      "Non-destructive mode allows only read and create or update",
+      "Masks secret values in kubectl output",
+      "Includes a guided pod troubleshooting prompt"
+    ],
+    "useCases": [
+      "Diagnosing failing pods from logs and resource descriptions",
+      "Applying manifests and scaling deployments from chat",
+      "Installing or upgrading Helm charts",
+      "Cordoning and draining nodes for maintenance"
+    ],
+    "gettingStarted": [
+      "Install kubectl and confirm it can reach your cluster.",
+      "Install Helm v3 if you plan to manage charts.",
+      "Run one of the setup commands on this page to add the server to your client.",
+      "Ask the assistant to list the pods in a namespace."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex CLI",
+      "VS Code",
+      "Cursor",
+      "Muse Code",
+      "Helm"
+    ],
+    "limitations": [
+      "Unless you turn on non-destructive mode, the agent can delete resources with your cluster credentials.",
+      "The HTTP transport is labelled unsafe and has to be enabled explicitly.",
+      "It is a community project, not an official Kubernetes release."
+    ],
+    "links": {
+      "github": "https://github.com/Flux159/mcp-server-kubernetes",
+      "changelog": "https://github.com/Flux159/mcp-server-kubernetes/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/hashicorp/terraform-mcp-server": {
+    "summary": "Terraform MCP Server is HashiCorp's official MCP server for infrastructure as code. Without any credentials it searches the public Terraform Registry for providers, modules and policies, so an agent can check current provider documentation while it writes configuration. With an API token it also works with HCP Terraform and Terraform Enterprise: private registry lookups, workspaces, variables, runs, plans and state versions. It runs locally in Docker or as a binary, or as a shared streamable HTTP service. Destructive operations stay disabled until an operator turns them on.",
+    "pricing": "Free and open source under the MPL-2.0 license.",
+    "requirements": "Docker, or a downloaded binary. An HCP Terraform or Terraform Enterprise API token is needed only for the private registry and workspace tools.",
+    "maker": "HashiCorp",
+    "license": "MPL-2.0",
+    "highlights": [
+      "Registry toolset: search providers, modules and policies, no token",
+      "Terraform toolset: workspaces, runs, plans, variables, state versions",
+      "Reference docs list 61 tools across the toolsets",
+      "Local via Docker or binary; streamable HTTP for shared use",
+      "Delete, unlock and run-action tools need an explicit opt-in",
+      "Toolsets and individual tools can be filtered at startup"
+    ],
+    "useCases": [
+      "Looking up provider resource documentation while writing Terraform",
+      "Finding and comparing registry modules",
+      "Listing workspaces and reviewing run and plan output",
+      "Managing workspace variables and tags in HCP Terraform"
+    ],
+    "gettingStarted": [
+      "Install Docker and make sure it is running.",
+      "Run the setup command on this page to add the server to your client.",
+      "Ask the agent to find the latest version of a provider and its documentation.",
+      "Add an HCP Terraform or Terraform Enterprise API token to enable the workspace tools."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Cursor",
+      "Claude Desktop",
+      "Claude Code",
+      "Codex CLI",
+      "Gemini CLI",
+      "Amazon Q Developer",
+      "Kiro CLI"
+    ],
+    "limitations": [
+      "Only the public registry toolset is enabled by default.",
+      "HashiCorp warns against using it with untrusted MCP clients or models, because Terraform data may be exposed to them."
+    ],
+    "links": {
+      "github": "https://github.com/hashicorp/terraform-mcp-server",
+      "docs": "https://developer.hashicorp.com/terraform/mcp-server",
+      "changelog": "https://github.com/hashicorp/terraform-mcp-server/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://developers.notion.com/docs/mcp": {
+    "summary": "Notion MCP is Notion's hosted MCP server. It lets AI assistants such as Claude, ChatGPT and Cursor search a workspace, read and edit pages, create and query databases, comment, upload files and use connected calendars, all under the signed-in user's own Notion permissions. Access is granted through a browser OAuth flow, so there is nothing to install or host. It replaces Notion's older open-source local server, which ran with an integration token and is no longer actively maintained. Business and Enterprise workspaces can also issue MCP tokens for headless use.",
+    "pricing": "Core Notion MCP access is included on all Notion plans. MCP tokens, some search filters and higher rate limits need a Business or Enterprise plan.",
+    "requirements": "A Notion account that is a member of the workspace, and an MCP client that supports remote servers. Clients limited to stdio can connect through a local bridge.",
+    "maker": "Notion",
+    "highlights": [
+      "Remote server hosted by Notion, streamable HTTP with OAuth",
+      "Tools include notion-search, notion-fetch and notion-create-pages",
+      "Covers pages, databases, views, comments, files and calendars",
+      "Core access on all plans; MCP tokens need Business or Enterprise",
+      "Legacy SSE endpoint will be retired on February 23, 2027",
+      "Enterprise admins can restrict which MCP clients connect"
+    ],
+    "useCases": [
+      "Searching a workspace for context while coding",
+      "Drafting and updating pages from an assistant",
+      "Creating trackers and updating database properties",
+      "Summarising meeting notes"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the server to your client.",
+      "Start the client's MCP sign-in and approve access in the browser with your Notion account.",
+      "Ask the assistant to search your workspace for a page you know exists.",
+      "Try a small edit, such as adding a note to a test page."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Cursor",
+      "Claude Code",
+      "Codex",
+      "VS Code",
+      "Devin",
+      "Gemini"
+    ],
+    "limitations": [
+      "Workspace guests cannot connect; only members can.",
+      "OAuth needs a person to sign in, and headless use needs an MCP token that only Business and Enterprise workspace owners can create.",
+      "File uploads are limited to 20 MiB."
+    ],
+    "links": {
+      "docs": "https://developers.notion.com/docs/mcp",
+      "pricing": "https://www.notion.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/atlassian/atlassian-mcp-server": {
+    "summary": "The Atlassian MCP Server is Atlassian's official cloud-hosted MCP server. It connects AI tools to an Atlassian Cloud site so they can search, summarise, create and update content in Jira, Confluence, Jira Service Management, Bitbucket, Compass and Loom, plus platform data such as Goals, Projects and Teams. Users sign in with OAuth 2.1 or an API token, and every call respects their existing permissions. To save context, the server shows clients a small set of primary tools and lets them discover the rest on demand. The GitHub repository holds the plugin packaging and skills; the server itself runs at Atlassian.",
+    "pricing": "No separate price is listed for the server, which works with an existing Atlassian Cloud site. Enriched Teamwork Graph calls consume Rovo credits.",
+    "requirements": "An Atlassian Cloud site and a browser for the OAuth sign-in, or an API token. Clients without remote server support need Node.js 18 or later for a local proxy.",
+    "maker": "Atlassian",
+    "highlights": [
+      "Remote server hosted by Atlassian; the v2 endpoint is recommended",
+      "Tool groups for Jira, Confluence, Bitbucket, JSM, Compass and Loom",
+      "OAuth 2.1 sign-in, or an API token for headless use",
+      "Admins grant or revoke access per permission group",
+      "Jira delete and manage tools stay off until an admin enables them",
+      "Support for the legacy SSE endpoint ended after 30 June 2026"
+    ],
+    "useCases": [
+      "Searching Jira and Confluence without leaving the editor",
+      "Creating work items from meeting notes or specs",
+      "Updating Confluence pages from an assistant",
+      "Reviewing pull requests and deployments linked to a work item"
+    ],
+    "gettingStarted": [
+      "Check that you have an Atlassian Cloud site with at least one supported product.",
+      "Run the setup command on this page, or use the one-click install for your client in the README.",
+      "Complete the OAuth sign-in in your browser.",
+      "Ask the assistant to find your open Jira work items."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "GitHub Copilot CLI",
+      "Gemini CLI",
+      "Windsurf"
+    ],
+    "limitations": [
+      "It needs an Atlassian Cloud site.",
+      "Jira Service Management tools work only with API token authentication, which an organization admin must enable.",
+      "Some Atlassian support pages still use the Rovo MCP Server name."
+    ],
+    "links": {
+      "github": "https://github.com/atlassian/atlassian-mcp-server",
+      "docs": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/taylorwilsdon/google_workspace_mcp": {
+    "summary": "Google Workspace MCP is a community MCP server by Taylor Wilsdon that connects assistants to Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts, Chat, Custom Search and Apps Script. It puts more than 120 tools behind one server, grouped into three tiers so a client can load only what it needs. You supply your own Google Cloud OAuth client, so data goes only to Google's APIs with no third-party service in between. It runs locally over stdio or as a self-hosted streamable HTTP service with OAuth 2.1 multi-user sign-in. It is not affiliated with Google.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.11 or later with uv, and a Google Cloud project with an OAuth client. Google Chat tools need a Workspace account.",
+    "maker": "Taylor Wilsdon",
+    "license": "MIT",
+    "highlights": [
+      "120+ tools across twelve Google Workspace services",
+      "Three tool tiers: core, extended and complete",
+      "Local stdio or self-hosted streamable HTTP; no hosted service",
+      "OAuth 2.1 multi-user auth with your own Google OAuth client",
+      "Read-only mode and per-service permission settings",
+      "Includes a command-line tool for calling tools from scripts"
+    ],
+    "useCases": [
+      "Searching and drafting Gmail messages from an assistant",
+      "Creating and editing Docs, Sheets and Slides",
+      "Scheduling events and checking free and busy times",
+      "Self-hosting Workspace access for a whole team"
+    ],
+    "gettingStarted": [
+      "Create an OAuth client in Google Cloud Console and enable the APIs for the services you want.",
+      "Set the client ID and secret as environment variables.",
+      "Run the setup command on this page to start the server with the core tool tier.",
+      "Connect your MCP client and complete the Google sign-in.",
+      "Ask the assistant to list unread email or today's events."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "ChatGPT",
+      "VS Code",
+      "LM Studio",
+      "Open WebUI",
+      "Codex"
+    ],
+    "limitations": [
+      "You must create and configure your own Google Cloud OAuth client before first use.",
+      "Google Chat needs a one-time Chat app setup and a Workspace account.",
+      "It is an independent project, not affiliated with or endorsed by Google."
+    ],
+    "links": {
+      "github": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "website": "https://workspacemcp.com/",
+      "changelog": "https://github.com/taylorwilsdon/google_workspace_mcp/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://docs.slack.dev/ai/slack-mcp-server/": {
+    "summary": "The Slack MCP Server is Slack's official hosted MCP server. It lets approved AI apps act in a workspace on a user's behalf: searching messages, files, users and channels, reading channel history and threads, sending or scheduling messages, and working with canvases, lists and to-dos. Unlike many remote servers, it does not accept dynamic client registration. Each MCP client must be backed by a registered Slack app, either listed in the Slack Marketplace or internal to the organization, and workspace admins approve it through the usual app approval process.",
+    "requirements": "A Slack workspace and an MCP client backed by a registered Slack app, either a Marketplace app or an internal one.",
+    "maker": "Slack",
+    "highlights": [
+      "Remote server hosted by Slack, streamable HTTP only, no SSE",
+      "Tools search messages, files, users, channels and custom emoji",
+      "Send, schedule and draft messages; read history and threads",
+      "Canvas, list, to-do and file upload tools",
+      "OAuth with a registered Slack app; no dynamic client registration",
+      "Rate limits match the equivalent Slack Web API methods"
+    ],
+    "useCases": [
+      "Searching workspace conversations for context from an assistant",
+      "Drafting and sending messages or thread replies",
+      "Creating and updating canvases from generated content",
+      "Tracking to-dos and list records"
+    ],
+    "gettingStarted": [
+      "Use a partner client that already supports Slack, or register a Slack app for your own MCP client.",
+      "Ask a workspace admin to approve the app if your workspace requires approval.",
+      "Point the client at Slack's MCP endpoint from the docs and complete the OAuth sign-in.",
+      "Ask the assistant to search a channel or summarise a thread."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Cursor",
+      "Perplexity",
+      "Devin",
+      "Notion",
+      "Dropbox",
+      "Guru"
+    ],
+    "limitations": [
+      "Unlisted Slack apps cannot use the server; only Marketplace and internal apps can.",
+      "Dynamic client registration and SSE connections are not supported.",
+      "Workspace admins control which MCP clients are allowed."
+    ],
+    "links": {
+      "docs": "https://docs.slack.dev/ai/slack-mcp-server/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/MarkusPfundstein/mcp-obsidian": {
+    "summary": "MCP server for Obsidian is a community project by Markus Pfundstein that lets an assistant work with an Obsidian vault. It talks to the Local REST API community plugin running inside Obsidian, so the app must be open while you use it. Seven tools list files, read a note, search the vault, append to a note, insert content relative to a heading or block, and delete files. It is a small, focused option for summarising or updating notes from a chat, and it is not made by Obsidian.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.11 or later with uv, or Docker. Obsidian must be running with the Local REST API plugin enabled, and you need that plugin's API key.",
+    "maker": "Markus Pfundstein",
+    "license": "MIT",
+    "highlights": [
+      "Seven tools: list, read, search, append, patch and delete notes",
+      "Local server over stdio, run with uv or Docker",
+      "Talks to the Obsidian Local REST API community plugin",
+      "Patch tool inserts text at a heading, block or frontmatter field",
+      "Requires Python 3.11 or later"
+    ],
+    "useCases": [
+      "Summarising meeting notes into a new note",
+      "Searching a vault for mentions of a topic",
+      "Appending generated text to an existing note"
+    ],
+    "gettingStarted": [
+      "Install and enable the Local REST API community plugin in Obsidian and copy its API key.",
+      "Install uv.",
+      "Add the server to your MCP client configuration as shown in the README, with the API key as an environment variable.",
+      "Keep Obsidian open and ask the assistant to list the files in your vault."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Obsidian"
+    ],
+    "limitations": [
+      "Obsidian has to be running with the plugin enabled for any tool to work.",
+      "It is pinned to version 1.x of the MCP Python SDK, because it uses an API that version 2 removed.",
+      "It is a community project, not from Obsidian."
+    ],
+    "links": {
+      "github": "https://github.com/MarkusPfundstein/mcp-obsidian"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/todoist/todoist-mcp": {
+    "summary": "Todoist MCP is the official set of AI tools from Doist, the company behind Todoist, for reading and changing a Todoist account on a user's behalf. Most people use the hosted MCP server: add it to a client, sign in with a Todoist account in the browser, and the assistant can find, add and update tasks and projects. The same tools can run locally or be imported as a library into other AI apps. The design favours a small set of workflow-level tools over one tool per API call, and the server also publishes skills such as planning the day.",
+    "pricing": "Free and open source under the MIT license. The hosted server needs a Todoist account.",
+    "requirements": "A Todoist account and an MCP client that supports remote servers. Running the server locally needs Node.js 24 or later.",
+    "maker": "Doist",
+    "license": "MIT",
+    "highlights": [
+      "Remote server hosted by Todoist with OAuth sign-in",
+      "Tools find, add and update tasks, projects and sections",
+      "Can also run locally or be imported as a TypeScript library",
+      "Publishes skills for daily planning, reviews and filter queries",
+      "Includes search and fetch tools for OpenAI clients",
+      "Official plugins for Claude Code and Gemini CLI"
+    ],
+    "useCases": [
+      "Adding tasks from a conversation or meeting notes",
+      "Reviewing what is due today or this week",
+      "Reorganising projects and sections in bulk",
+      "Building Todoist tools into your own AI app"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the hosted server to your client.",
+      "Open the client's MCP menu and sign in with your Todoist account in the browser.",
+      "Ask the assistant what is due today.",
+      "Ask it to add a task with a due date to check write access."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI",
+      "VS Code",
+      "Vercel AI SDK"
+    ],
+    "limitations": [
+      "The README describes the project as being in its early stages, with more tools planned.",
+      "The npm package was renamed, moving from the Doist scope to the Todoist scope."
+    ],
+    "links": {
+      "github": "https://github.com/todoist/todoist-mcp",
+      "changelog": "https://github.com/todoist/todoist-mcp/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/figma/mcp-server-guide": {
+    "summary": "The Figma MCP Server is Figma's official server for giving coding agents design context from Figma files. Paste a link to a frame and the agent receives layout, variables, components and a React and Tailwind representation that it can translate into your framework. With Code Connect it reuses your real components. The recommended remote server can also write to the canvas, creating and editing frames, components and variables, while a desktop server runs through the Figma app. This repository is the setup guide plus agent skills, not the server's source code.",
+    "pricing": "Starter plans and View or Collab seats get up to 6 tool calls a month. Dev or Full seats on Professional, Organization or Enterprise plans get per-minute limits, and write to canvas is free during its beta.",
+    "requirements": "A Figma account and an MCP client that supports streamable HTTP. The desktop server needs the Figma desktop app and a Dev or Full seat on a paid plan.",
+    "maker": "Figma",
+    "highlights": [
+      "Remote server hosted by Figma; desktop server runs via the Figma app",
+      "Tools include get_design_context and get_variable_defs",
+      "Write to canvas on the remote server, free during the beta",
+      "Starter plan and View or Collab seats: 6 tool calls a month",
+      "Dev and Full seats on paid plans get per-minute rate limits",
+      "Code Connect maps designs to your existing code components"
+    ],
+    "useCases": [
+      "Turning a selected frame into framework code",
+      "Pulling design tokens and variables into a codebase",
+      "Building or updating Figma frames from an agent",
+      "Bringing Figma Make prototype code into a production codebase"
+    ],
+    "gettingStarted": [
+      "Run one of the setup commands on this page to add the server or the Figma plugin to your client.",
+      "Authenticate with your Figma account when the client prompts you.",
+      "Copy the link to a frame or layer in Figma.",
+      "Ask the agent to implement the design at that link in your framework."
+    ],
+    "worksWith": [
+      "VS Code",
+      "Cursor",
+      "Claude Code",
+      "Gemini CLI",
+      "Codex",
+      "Claude Desktop",
+      "Kiro",
+      "Xcode"
+    ],
+    "limitations": [
+      "Starter accounts and View or Collab seats are limited to 6 read tool calls a month.",
+      "Figma says write to canvas will become a usage-based paid feature after the beta.",
+      "Large selections can be slow or return incomplete results."
+    ],
+    "links": {
+      "github": "https://github.com/figma/mcp-server-guide",
+      "docs": "https://developers.figma.com/docs/figma-mcp-server/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/GLips/Figma-Context-MCP": {
+    "summary": "Framelink MCP for Figma is an open-source community MCP server by Graham Lipsman that gives coding agents access to Figma design data. You paste a link to a file, frame or group, and the server fetches it through the Figma API, then trims the response to the layout and styling details a model needs. The project says this reduction makes one-pass implementations more accurate than pasting screenshots. It was built with Cursor in mind, runs locally with a Figma personal access token, and is separate from Figma's official MCP server.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Node.js 20.20 or later (Bun or Deno also work) and a Figma personal access token.",
+    "maker": "Graham Lipsman (Framelink)",
+    "license": "MIT",
+    "highlights": [
+      "Main tool get_figma_data returns simplified layout and styling data",
+      "Local server on Node.js, authenticated with a Figma access token",
+      "Docs say responses are compressed by almost 90 percent",
+      "Reads files, frames and groups from a pasted Figma link",
+      "MIT licensed; the repository is still named Figma-Context-MCP"
+    ],
+    "useCases": [
+      "Implementing a Figma frame as code in one pass",
+      "Giving an agent exact spacing, colours and typography",
+      "Working through a large design one frame at a time"
+    ],
+    "gettingStarted": [
+      "Create a personal access token in Figma's account settings with the scopes listed in the Framelink docs.",
+      "Add the server to your MCP client configuration as shown in the README, passing the token.",
+      "Paste a link to a Figma frame or group into your agent's chat.",
+      "Ask the agent to implement that design."
+    ],
+    "worksWith": [
+      "Cursor",
+      "Claude Code",
+      "VS Code",
+      "Codex",
+      "Windsurf",
+      "Cline",
+      "Gemini CLI",
+      "Zed"
+    ],
+    "limitations": [
+      "Complex designs can overwhelm an agent, so the docs advise working one frame or group at a time.",
+      "The default token scopes are not enough; several extra scopes must be ticked when creating the token.",
+      "It is a community project, separate from Figma's official MCP server."
+    ],
+    "links": {
+      "github": "https://github.com/GLips/Figma-Context-MCP",
+      "website": "https://www.framelink.ai/",
+      "docs": "https://docs.framelink.ai/quickstart",
+      "changelog": "https://github.com/GLips/Figma-Context-MCP/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/huggingface/hf-mcp-server": {
+    "summary": "The Hugging Face MCP Server is Hugging Face's official server for connecting an assistant to the Hub. It can search and explore models, datasets, Spaces and papers, search the documentation in natural language and, with a signed-in account, create repositories and run Jobs and sandboxes. Its distinctive feature is that MCP-compatible Gradio apps on Spaces can be added as tools, so community apps for tasks such as image generation or transcription become callable from chat. Most people use the hosted endpoint with a Hugging Face login; the same server can run locally through Node.js or Docker.",
+    "pricing": "Free and open source under the MIT license. Anonymous use is limited to read-only discovery tools.",
+    "requirements": "An MCP client that supports remote servers, and a Hugging Face account for write, Jobs and sandbox tools. Running it locally needs Node.js or Docker.",
+    "maker": "Hugging Face",
+    "license": "MIT",
+    "highlights": [
+      "Remote endpoint hosted by Hugging Face; local stdio and HTTP modes",
+      "Searches models, datasets, Spaces, papers and documentation",
+      "Gradio apps on Spaces can be added as callable tools",
+      "Optional tools for repos, Jobs and sandboxes when signed in",
+      "Anonymous callers get read-only discovery tools",
+      "Tool selection is managed in your Hugging Face MCP settings"
+    ],
+    "useCases": [
+      "Finding models or datasets for a task from an editor",
+      "Calling a community Gradio Space as a tool",
+      "Searching Hugging Face docs with natural-language questions",
+      "Running and monitoring Jobs on Hugging Face infrastructure"
+    ],
+    "gettingStarted": [
+      "Run one of the setup commands on this page to add the hosted server to your client.",
+      "Sign in with your Hugging Face account when the client prompts you.",
+      "Open the MCP settings page on Hugging Face to pick built-in tools and add Spaces.",
+      "Ask the assistant to search for a model or find a Space for a task."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Gemini CLI",
+      "VS Code",
+      "Cursor",
+      "ChatGPT",
+      "Zed",
+      "Codex"
+    ],
+    "limitations": [
+      "Write, Jobs and sandbox tools need an authenticated token with the right scopes.",
+      "Experimental tools are added and changed from time to time."
+    ],
+    "links": {
+      "github": "https://github.com/huggingface/hf-mcp-server",
+      "docs": "https://huggingface.co/docs/hub/agents-mcp",
+      "website": "https://huggingface.co/mcp",
+      "changelog": "https://github.com/huggingface/hf-mcp-server/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://replicate.com/docs/reference/mcp": {
+    "summary": "Replicate MCP is Replicate's official MCP server for its HTTP API. It lets an assistant search the model catalogue, read model metadata, create predictions and fetch their results, so you can run hosted models from a chat or an editor. Replicate hosts a remote server that stays in step with the API, and publishes a local npm package that does the same with an API token. An experimental code mode replaces the per-endpoint tools with two tools, a docs search and a TypeScript runner, to cut context use on multi-step workflows.",
+    "pricing": "Replicate bills model runs to your account: most public models by the second of hardware time, others per output, such as $0.04 per image for FLUX 1.1 Pro. The pricing page does not mention a free tier.",
+    "requirements": "A Replicate account and API token. The local server needs Node.js, and code mode also needs Deno.",
+    "maker": "Replicate",
+    "highlights": [
+      "Remote server hosted by Replicate; local npm package also available",
+      "Tools mirror the API: models.search, predictions.create and more",
+      "Web sign-in flow for remote use; API token for local use",
+      "Experimental code mode runs TypeScript in a Deno sandbox",
+      "Model runs are billed to your Replicate account"
+    ],
+    "useCases": [
+      "Finding and comparing models for a task",
+      "Generating images or other outputs from a prompt in chat",
+      "Checking a model's metadata before coding against it",
+      "Chaining several model runs in one workflow"
+    ],
+    "gettingStarted": [
+      "Create a Replicate account and an API token.",
+      "Run one of the setup commands on this page to add the remote or the local server.",
+      "Complete the web authentication flow, or set the token for the local server.",
+      "Ask the assistant to search for a model and run it."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "GitHub Copilot",
+      "Codex CLI",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Code mode is experimental and runs only locally.",
+      "The claude.ai web app needs the remote server; the local server works only in Claude Desktop.",
+      "Every prediction the agent starts is charged to your account."
+    ],
+    "links": {
+      "docs": "https://replicate.com/docs/reference/mcp",
+      "website": "https://mcp.replicate.com/",
+      "pricing": "https://replicate.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/PrefectHQ/fastmcp": {
+    "summary": "FastMCP is an open-source Python framework from Prefect for building MCP servers, clients and interactive apps. A server is ordinary Python functions marked with a decorator; the framework generates schemas, validation and documentation and handles transports, authentication and the protocol lifecycle. Its first version was folded into the official MCP Python SDK in 2024, and the standalone project has continued with a larger feature set, now at version 4. The same team maintains a TypeScript counterpart and offers FastMCP Gateway for enterprise deployment and governance.",
+    "pricing": "Free and open source under the Apache-2.0 license. FastMCP Gateway is a separate enterprise product from Prefect.",
+    "requirements": "Python 3.11 or later. uv is the recommended installer, and pip also works.",
+    "maker": "Prefect",
+    "license": "Apache-2.0",
+    "highlights": [
+      "A decorator turns plain Python functions into MCP tools",
+      "Three parts: servers, clients and in-chat apps",
+      "Major version 4; requires Python 3.11 or later",
+      "Official TypeScript counterpart from the same team",
+      "Docs published in llms.txt format for coding agents",
+      "Breaking changes can land in minor releases"
+    ],
+    "useCases": [
+      "Building a custom MCP server around internal APIs",
+      "Writing a client to test or script any MCP server",
+      "Adding interactive UI to tool results",
+      "Migrating a server from the FastMCP built into the official SDK"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add FastMCP to a Python project.",
+      "Create a server object and mark a function as a tool with the decorator.",
+      "Run the server and connect to it from an MCP client or the FastMCP client.",
+      "Pin the exact version for production, as the docs advise."
+    ],
+    "worksWith": [
+      "Python",
+      "uv",
+      "pip",
+      "MCP Python SDK",
+      "FastMCP Gateway"
+    ],
+    "limitations": [
+      "Minor releases may include breaking changes, so the docs recommend pinning an exact version.",
+      "Upgrading from version 2 or 3 can need code changes; upgrade guides are provided.",
+      "The FastMCP bundled in the official SDK is the older 1.0 line, not this project."
+    ],
+    "links": {
+      "github": "https://github.com/PrefectHQ/fastmcp",
+      "website": "https://gofastmcp.com/",
+      "docs": "https://gofastmcp.com/getting-started/installation",
+      "changelog": "https://gofastmcp.com/docs/changelog"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/python-sdk": {
+    "summary": "The MCP Python SDK is the official Python implementation of the Model Context Protocol, maintained by the MCP project. Developers use it to build servers that expose tools, resources and prompts, and clients that connect to any MCP server over stdio, streamable HTTP or SSE. Tools are declared as type-hinted functions, and the SDK derives the schema and handles validation and protocol details. The current line is version 2, which comes with a migration guide from version 1. An optional command-line extra adds commands to run, inspect and install servers during development.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Python 3.11 or later.",
+    "maker": "Model Context Protocol project",
+    "license": "MIT",
+    "highlights": [
+      "Builds both MCP servers and MCP clients",
+      "Transports: stdio, streamable HTTP and SSE",
+      "Type hints become the tool schema, no hand-written JSON Schema",
+      "Version 2 is current, with a migration guide from v1",
+      "Optional CLI extra adds dev, run and install commands",
+      "Requires Python 3.11 or later"
+    ],
+    "useCases": [
+      "Writing an MCP server for an internal service",
+      "Building a client that calls tools on any MCP server",
+      "Testing a server locally with the MCP Inspector"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the SDK and its CLI to a project.",
+      "Write a server file with one type-hinted function registered as a tool.",
+      "Open it in the MCP Inspector with the CLI's dev command and call the tool.",
+      "Serve it over streamable HTTP when you are ready to connect real clients."
+    ],
+    "worksWith": [
+      "MCP Inspector",
+      "uv",
+      "pip"
+    ],
+    "limitations": [
+      "Version 2 changed the API, so version 1 code needs the migration guide.",
+      "It is a library for writing servers and clients, not a ready-made server."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/python-sdk",
+      "docs": "https://py.sdk.modelcontextprotocol.io/",
+      "changelog": "https://github.com/modelcontextprotocol/python-sdk/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/typescript-sdk": {
+    "summary": "The MCP TypeScript SDK is the official TypeScript implementation of the Model Context Protocol. Version 2, on the main branch, splits the SDK into separate server and client packages and implements the 2026-07-28 specification. It runs on Node.js, Bun and Deno, with thin optional adapters for Express, Fastify, Hono and Node's HTTP server. Tool and prompt schemas use Standard Schema, so Zod v4, Valibot or ArkType all work. The earlier single-package version 1 stays on its own branch, with bug and security fixes for at least six months after the v2 release.",
+    "pricing": "Free and open source. New contributions are under Apache-2.0 and existing code is under MIT.",
+    "requirements": "Node.js 20 or later, or Bun or Deno.",
+    "maker": "Model Context Protocol project",
+    "license": "Apache-2.0 for new contributions, MIT for existing code",
+    "highlights": [
+      "Separate server and client packages in version 2",
+      "Implements the 2026-07-28 MCP specification",
+      "Runs on Node.js, Bun and Deno",
+      "Adapters for Express, Fastify, Hono and Node HTTP",
+      "Schemas via Standard Schema: Zod v4, Valibot or ArkType",
+      "The v1 branch keeps receiving bug and security fixes"
+    ],
+    "useCases": [
+      "Building an MCP server in a Node.js, Bun or Deno project",
+      "Adding MCP client support to an AI application",
+      "Serving tools over streamable HTTP from an Express or Hono app"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the server package.",
+      "Create a server, register a tool with a schema and connect a stdio transport.",
+      "Follow the first-server tutorial in the docs for a full working example.",
+      "Install the client package if you also need to connect to servers."
+    ],
+    "worksWith": [
+      "Node.js",
+      "Bun",
+      "Deno",
+      "Express",
+      "Fastify",
+      "Hono",
+      "Zod"
+    ],
+    "limitations": [
+      "Version 1 code needs the migration guide to move to the v2 packages.",
+      "Version 1 is in maintenance, with fixes promised for at least six months after the v2 release on 2026-07-27."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "docs": "https://ts.sdk.modelcontextprotocol.io/v2/",
+      "changelog": "https://github.com/modelcontextprotocol/typescript-sdk/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/modelcontextprotocol/inspector": {
+    "summary": "MCP Inspector is the official developer tool for inspecting and testing MCP servers, maintained by the MCP project. One npm package provides a web UI, a scriptable CLI for automation and CI, an interactive terminal UI and an experimental connection CLI that keeps a named connection open across commands. Server authors use it to connect to a server, list its tools, resources and prompts, call them and check the results. This is the version 2 line of the Inspector; version 1 receives security fixes only.",
+    "pricing": "Free and open source. New code is under Apache-2.0 as the MCP project moves away from MIT.",
+    "requirements": "Node.js 22.23.4 or later on the 22 line, 24.22.1 or later on the 24 line, or 26.12.1 and above.",
+    "maker": "Model Context Protocol project",
+    "license": "Apache-2.0 for new contributions, MIT for older code",
+    "highlights": [
+      "Web UI, CLI and terminal UI in one package",
+      "CLI can output JSON for smoke tests in CI",
+      "Experimental mcpdo CLI reuses one named connection",
+      "Stores OAuth tokens and secrets in the OS keychain by default",
+      "Runs on demand through Node.js, no global install needed",
+      "The v1 line gets security fixes only"
+    ],
+    "useCases": [
+      "Debugging a server's tools during development",
+      "Smoke-testing an MCP server in a CI job",
+      "Checking OAuth and transport behaviour before release",
+      "Reviewing an MCP App's tool output"
+    ],
+    "gettingStarted": [
+      "Install a supported Node.js version.",
+      "Run the setup command on this page to open the web UI.",
+      "Enter the command or URL of the server you want to inspect and connect.",
+      "List the tools and call one to check its response."
+    ],
+    "worksWith": [
+      "Node.js",
+      "Docker"
+    ],
+    "limitations": [
+      "It needs a recent patched Node.js release, which may be newer than your installed version.",
+      "On machines without an OS keychain, secrets are saved to a file in the home directory.",
+      "External contributions are accepted as issues, not pull requests."
+    ],
+    "links": {
+      "github": "https://github.com/modelcontextprotocol/inspector",
+      "changelog": "https://github.com/modelcontextprotocol/inspector/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/IBM/mcp-context-forge": {
+    "summary": "ContextForge is IBM's open-source registry and proxy that federates MCP servers, A2A agents and REST or gRPC APIs behind one endpoint for AI clients. Platform teams use it to register tools once, apply authentication, rate limits and retries centrally, and observe traffic through OpenTelemetry. It can wrap plain REST and gRPC services as MCP tools, so existing APIs become usable by agents without new server code. It runs as an MCP server itself, installs from PyPI or a container image, includes an admin UI, and scales on Kubernetes with Redis-backed federation and caching.",
+    "pricing": "Free and open source under the Apache-2.0 license.",
+    "requirements": "Python 3.12 to 3.14 per the package metadata (the README says 3.11 or later), or Docker or Podman. Production setups use PostgreSQL and Redis.",
+    "maker": "IBM",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Federates MCP, A2A, REST and gRPC behind one endpoint",
+      "Turns REST and gRPC services into MCP tools",
+      "Built-in auth, rate limiting and retries",
+      "Admin UI with a live log viewer",
+      "OpenTelemetry tracing to Phoenix, Jaeger, Zipkin and others",
+      "40+ plugins; PostgreSQL for production, SQLite for development"
+    ],
+    "useCases": [
+      "Giving many teams one governed endpoint for approved tools",
+      "Exposing an existing REST API to agents as MCP tools",
+      "Tracing tool calls across several servers",
+      "Routing requests to external A2A agents"
+    ],
+    "gettingStarted": [
+      "Install Python and generate the two required secret keys as the README describes.",
+      "Run the setup command on this page to install the gateway, or pull the container image.",
+      "Start the gateway and open the admin UI.",
+      "Register an MCP server or REST API, then connect your client to the gateway endpoint."
+    ],
+    "worksWith": [
+      "Docker",
+      "Podman",
+      "Kubernetes",
+      "Redis",
+      "PostgreSQL",
+      "Jaeger",
+      "Zipkin",
+      "Phoenix"
+    ],
+    "limitations": [
+      "The gateway will not start without two secret keys set, even for local development.",
+      "The production container image does not support arm64, so Apple Silicon users run it under Rosetta or install from PyPI."
+    ],
+    "links": {
+      "github": "https://github.com/IBM/mcp-context-forge",
+      "docs": "https://ibm.github.io/mcp-context-forge/",
+      "changelog": "https://github.com/IBM/mcp-context-forge/releases"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/docker/mcp-gateway": {
+    "summary": "Docker MCP Gateway is the open-source Docker CLI plugin that powers the MCP Toolkit in Docker Desktop. Its main feature is a gateway that runs MCP servers from the Docker MCP Catalog as isolated containers and presents them to every AI client through one connection. Servers are grouped into profiles that can be connected to clients, exported and shared through OCI registries. Secrets and OAuth flows are handled through Docker Desktop instead of environment variables. It ships with recent Docker Desktop versions and can also be used independently of it.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Docker Desktop 4.59 or later with the MCP Toolkit enabled, per the README. Outside Docker Desktop, the profiles feature has to be enabled by hand.",
+    "maker": "Docker",
+    "license": "MIT",
+    "highlights": [
+      "Runs each MCP server in its own isolated container",
+      "One gateway connection shared by all your MCP clients",
+      "Profiles group servers and can be shared via OCI registries",
+      "Secrets and OAuth handled through Docker Desktop",
+      "Per-profile tool allow-lists",
+      "Stdio by default; SSE and streaming transports serve many clients"
+    ],
+    "useCases": [
+      "Running third-party MCP servers without installing their runtimes",
+      "Sharing one server setup across Claude, Cursor and VS Code",
+      "Keeping API keys out of client configuration files",
+      "Distributing a team's approved server profile"
+    ],
+    "gettingStarted": [
+      "Install a recent Docker Desktop and enable the MCP Toolkit.",
+      "Add servers from the Docker MCP Catalog to a profile.",
+      "Connect your AI client to the gateway from the Toolkit or the command line.",
+      "Run the setup command on this page when you want to start the gateway yourself."
+    ],
+    "worksWith": [
+      "Docker Desktop",
+      "VS Code",
+      "Cursor",
+      "Claude Desktop",
+      "Claude Code"
+    ],
+    "limitations": [
+      "Outside Docker Desktop, for example on Docker CE or WSL2, extra settings are needed before it runs.",
+      "Docker's docs say each tool container is limited to 1 CPU and 2 GB of memory.",
+      "The Toolkit docs assume Docker Desktop 4.62 or later, newer than the README's minimum."
+    ],
+    "links": {
+      "github": "https://github.com/docker/mcp-gateway",
+      "docs": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/"
+    },
+    "checked": "2026-12-10"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "https://www.perplexity.ai": {
+    "summary": "Perplexity is an AI answer engine: for each question it searches the web and writes a conversational answer with citations and links to the original sources. Instead of relying on one in-house model, it lets paying users choose among models from OpenAI, Anthropic, Google and others. Beyond search it offers Research for longer reports, a Create files and apps feature, the Comet browser assistant and Perplexity Computer. A free tier covers basic search, with Pro, Max, Education and Enterprise plans above it.",
+    "pricing": "Free tier with 3 Pro Searches a day and limited file uploads. Paid plans are Pro, Max ($200 a month or $2,000 a year), Education Pro ($10 a month) and Enterprise Pro (from $40 per seat a month).",
+    "requirements": "A web browser. An account is needed for paid plans.",
+    "maker": "Perplexity",
+    "highlights": [
+      "Answers cite and link their sources",
+      "Free tier: 3 Pro Searches a day and 1 Research query a month",
+      "Pro models include GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 4 Neon",
+      "Max costs $200 a month or $2,000 a year",
+      "Education Pro is $10 a month with student verification",
+      "Enterprise Pro starts at $40 per seat a month"
+    ],
+    "useCases": [
+      "Getting a sourced answer instead of a list of links",
+      "Producing a longer research report on a topic",
+      "Checking where a claim comes from",
+      "Creating files, dashboards and small apps from a prompt"
+    ],
+    "gettingStarted": [
+      "Open the Perplexity website and type a question.",
+      "Read the answer and open the numbered citations to check the sources.",
+      "Ask a follow-up in the same thread to narrow the answer.",
+      "Create an account and try a Research query for a longer report."
+    ],
+    "worksWith": [
+      "GPT-6.2 Sol",
+      "Claude Sonnet 5.5",
+      "Gemini 4 Neon",
+      "Grok 4.7",
+      "Comet"
+    ],
+    "limitations": [
+      "The free tier has no advanced models and allows one Research query a month.",
+      "Annual billing for Max is only sold on the web.",
+      "Pro and Max limits are described as weekly and monthly allowances, not fixed counts."
+    ],
+    "links": {
+      "website": "https://www.perplexity.ai",
+      "docs": "https://www.perplexity.ai/help-center/en/collections/18799292-subscription-plans-billing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://kagi.com": {
+    "summary": "Kagi is a paid, ad-free search engine funded entirely by its members. Results can be shaped with lenses and by boosting, lowering, pinning or blocking specific sites. Its AI features are optional layers on top of search: Quick Answer writes a sourced summary when a query ends with a question mark, and Kagi Assistant offers chat with models from many labs, grounded in Kagi Search when you want it. The company also makes Translate, News, Maps, Mail and the Orion browser.",
+    "pricing": "The trial of 100 searches is free. Starter costs $5 a month for 300 searches, Professional $10 for unlimited searches and Ultimate $25 with premium AI models; annual billing is 10% off.",
+    "requirements": "A web browser and a Kagi account.",
+    "maker": "Kagi",
+    "highlights": [
+      "No ads; 100% funded by members",
+      "100 trial searches free, then plans from $5 a month",
+      "Professional ($10 a month) has unlimited searches",
+      "Ultimate ($25 a month) adds flagship models and Research mode",
+      "Assistant threads are deleted after 24 hours by default",
+      "Privacy Pass verifies membership without linking searches"
+    ],
+    "useCases": [
+      "Searching the web without ads or sponsored results",
+      "Blocking or boosting sites to tune your own results",
+      "Getting a sourced summary by ending a query with a question mark",
+      "Chatting with several AI models through one subscription"
+    ],
+    "gettingStarted": [
+      "Create a Kagi account and start the 100-search trial.",
+      "Run a search, then use the result menu to boost or block a site.",
+      "End a query with a question mark to get a Quick Answer with sources.",
+      "Open Kagi Assistant to chat with a model, with web access on or off."
+    ],
+    "worksWith": [
+      "Orion Browser",
+      "Claude",
+      "GPT",
+      "Gemini",
+      "Grok",
+      "Mistral",
+      "DeepSeek",
+      "Qwen"
+    ],
+    "limitations": [
+      "There is no free tier beyond the 100-search trial.",
+      "AI use has a monthly fair-use allowance equal to the plan price, and AI features pause when it runs out.",
+      "Flagship models in Assistant need the Ultimate plan."
+    ],
+    "links": {
+      "website": "https://kagi.com",
+      "docs": "https://help.kagi.com/kagi/",
+      "pricing": "https://kagi.com/pricing"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://notebooklm.google": {
+    "summary": "Gemini Notebook, called NotebookLM until July 2026, is Google's research notebook that works from the sources you add instead of the open web. Students, researchers and teams use it to summarise documents and find connections across them. It turns a set of sources into Audio and Video Overviews, mind maps, reports, slide decks, infographics, data tables, flashcards and quizzes. Because answers stay tied to your own material, it is easier to check than a general chatbot, and higher limits come with Google AI plans.",
+    "pricing": "Free with a Google account, limited to 100 notebooks and 50 sources per notebook. Limits rise with Google AI Plus ($4.99 a month in the US), Pro ($19.99) and Ultra.",
+    "requirements": "A Google account and a web browser; a mobile app is available in supported countries.",
+    "maker": "Google",
+    "highlights": [
+      "Renamed from NotebookLM in July 2026",
+      "Answers are grounded in the sources you add",
+      "Audio and Video Overviews, mind maps and slide decks",
+      "Flashcards, quizzes, infographics and data tables",
+      "Free: 100 notebooks, 50 sources per notebook",
+      "Google AI Pro: 500 notebooks, 300 sources per notebook"
+    ],
+    "useCases": [
+      "Summarising a stack of papers or reports",
+      "Turning course material into flashcards and quizzes",
+      "Listening to an audio overview of long documents",
+      "Building a slide deck or report from your own sources"
+    ],
+    "gettingStarted": [
+      "Open Gemini Notebook in a browser and sign in with a Google account.",
+      "Create a notebook and add a few sources.",
+      "Ask a question and check the answer against the cited passages.",
+      "Generate an Audio Overview, mind map or study guide from the same sources."
+    ],
+    "limitations": [
+      "Old notebooklm.google links now redirect to notebook.google.",
+      "Removing the watermark from generated content needs Google AI Pro or Ultra.",
+      "Google marks the per-plan limits as subject to change."
+    ],
+    "links": {
+      "website": "https://notebook.google/",
+      "docs": "https://support.google.com/gemininotebook/",
+      "pricing": "https://gemini.google/subscriptions/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://elicit.com": {
+    "summary": "Elicit is an AI research platform for scientific evidence, used by academic researchers and by teams in pharma, medical devices and the public sector. Its agents search the literature, screen papers for systematic reviews, extract structured data and compile reports, with answers built to be checked against the underlying papers. Routines keep agents working on a topic over time. Compared with general chatbots, it is built around systematic review workflows and publishes accuracy figures for its screening.",
+    "pricing": "Basic is free, with unlimited paper search and limited use of Research Agent and reports. Pro is $588 per user a year ($49 a month) and Scale is $2,748 per user a year ($229 a month).",
+    "requirements": "A web browser and an Elicit account.",
+    "maker": "Elicit",
+    "highlights": [
+      "Search across 138M+ papers, unlimited on the free plan",
+      "Pro systematic review workflow screens 5,000 papers",
+      "Reports 99.5% full-text screening sensitivity",
+      "Routines keep agents running on a topic",
+      "API included from the Pro plan",
+      "Site reports 8.9M researchers using it"
+    ],
+    "useCases": [
+      "Finding and summarising papers on a research question",
+      "Screening studies for a systematic review",
+      "Extracting data from papers into a table",
+      "Producing a research report with sources"
+    ],
+    "gettingStarted": [
+      "Create a free account on the Elicit website.",
+      "Enter a research question in Paper Search.",
+      "Open a paper to read its summary or chat with it.",
+      "Run a Research Report to see a synthesis across papers."
+    ],
+    "limitations": [
+      "Systematic review, Routines and the API are not part of the free plan.",
+      "The free plan limits Research Agent and Research Report usage.",
+      "Pro and Scale prices are quoted on annual billing."
+    ],
+    "links": {
+      "website": "https://elicit.com",
+      "pricing": "https://elicit.com/pricing",
+      "docs": "https://support.elicit.com/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://consensus.app": {
+    "summary": "Consensus is an academic search engine that answers research questions from peer-reviewed literature, drawing on an index of more than 400 million scientific papers. It returns synthesised answers with adjustable effort levels, per-study snapshots of findings and methods, and a chat with any single paper. Its Consensus Meter shows how far studies agree on a yes or no question. Unlike a general web answer engine, it restricts itself to scientific sources, and it adds a citation graph, collections and reference export.",
+    "pricing": "Free to use, with paid individual, team and enterprise plans billed monthly or annually.",
+    "requirements": "A modern browser (Chrome, Safari, Firefox or Edge) with JavaScript enabled.",
+    "maker": "Consensus",
+    "highlights": [
+      "Searches 400M+ scientific papers",
+      "Consensus Meter shows agreement on yes/no questions",
+      "Ask Paper lets you chat with a single study",
+      "Study Snapshots summarise findings and methods",
+      "Citation export in RIS, BibTeX and CSV",
+      "Site reports over 5 million users"
+    ],
+    "useCases": [
+      "Checking what the research says on a yes or no question",
+      "Finding peer-reviewed sources for an essay or review",
+      "Skimming study designs and key findings quickly",
+      "Organising papers into collections and exporting citations"
+    ],
+    "gettingStarted": [
+      "Open the Consensus website and type a research question.",
+      "Read the synthesised answer and the Consensus Meter if one appears.",
+      "Open a study to see its snapshot or ask the paper a question.",
+      "Create a free account to save papers to a collection and export citations."
+    ],
+    "limitations": [
+      "It covers scientific literature only, not general web results.",
+      "It is a web app; the site does not mention native apps."
+    ],
+    "links": {
+      "website": "https://consensus.app",
+      "pricing": "https://consensus.app/pricing/"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/ItzCrazyKns/Vane": {
+    "summary": "Vane, formerly Perplexica, is a self-hosted AI answer engine by ItzCrazyKns that runs on your own hardware and returns answers with cited sources. It pairs web search through SearxNG with local models via Ollama or cloud providers such as OpenAI, Claude, Groq and Google Gemini. You choose between Speed, Balanced and Quality modes and can search the web, discussions or academic papers. Search history stays on your machine, and the recommended Docker image bundles SearxNG so one container is enough to start.",
+    "pricing": "Free and open source under the MIT license.",
+    "requirements": "Docker is recommended; without it you need Node.js and your own SearxNG instance. Local models need Ollama, Lemonade or another OpenAI-compatible server.",
+    "maker": "ItzCrazyKns",
+    "license": "MIT",
+    "highlights": [
+      "Speed, Balanced and Quality search modes",
+      "Sources: web, discussions and academic papers",
+      "File uploads (PDF, text, images), image and video search",
+      "Widgets for weather, calculations and stock prices",
+      "Docker image bundles SearxNG; slim image uses your own",
+      "Search API for developers"
+    ],
+    "useCases": [
+      "Running a private alternative to hosted answer engines",
+      "Searching with a local model through Ollama",
+      "Limiting a search to specific domains",
+      "Calling cited search from your own code through the API"
+    ],
+    "gettingStarted": [
+      "Install Docker and start the official Vane image as described in the README.",
+      "Open the web interface on port 3000.",
+      "Enter API keys for a cloud provider or the address of a local Ollama server.",
+      "Ask a question and choose Speed, Balanced or Quality mode."
+    ],
+    "worksWith": [
+      "Ollama",
+      "Lemonade",
+      "OpenAI",
+      "Claude",
+      "Groq",
+      "Google Gemini",
+      "SearxNG"
+    ],
+    "limitations": [
+      "SearxNG is the only search backend; Tavily and Exa support is listed as coming soon.",
+      "Deploy templates and older guides still use the Perplexica name."
+    ],
+    "links": {
+      "github": "https://github.com/ItzCrazyKns/Vane",
+      "docs": "https://github.com/ItzCrazyKns/Vane/tree/master/docs"
+    },
+    "checked": "2026-12-10"
+  },
+  "https://github.com/assafelovic/gpt-researcher": {
+    "summary": "GPT Researcher is an open-source deep research agent by Assaf Elovic that investigates a topic across the web and local documents and writes a report with citations. Planner agents split a task into research questions, execution agents gather and filter sources for each one, and a publisher step aggregates the findings. Developers use it as a Python package, a web app with two frontends, or a Claude skill. A recursive Deep Research mode explores a topic as a tree with configurable depth and breadth.",
+    "pricing": "Free and open source under the Apache-2.0 license. Model API costs are extra: the README estimates about $0.08 per standard report and about $1.30 per Deep Research run.",
+    "requirements": "Python 3.12 or later, an LLM API key (OpenAI by default) and a search API key such as Tavily. Docker is optional.",
+    "maker": "Assaf Elovic",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Reports of 2,000+ words drawing on more than 20 sources",
+      "Deep Research mode takes about 7 to 12 minutes per run",
+      "README estimates about $0.08 per standard report",
+      "Reads local PDF, Word, Excel, CSV, Markdown and PowerPoint",
+      "MCP client for GitHub and other custom sources",
+      "Multi-agent variant built on LangGraph and AG2"
+    ],
+    "useCases": [
+      "Generating a cited research report on a topic",
+      "Researching across a folder of local documents",
+      "Adding a research step to your own Python application",
+      "Running deeper, tree-style exploration of a question"
+    ],
+    "gettingStarted": [
+      "Install Python 3.12 or later and get the project from GitHub or as the Python package.",
+      "Set your LLM and search API keys as environment variables.",
+      "Start the local server, or use Docker Compose to run the server and web app together.",
+      "Open the web interface, enter a topic and wait for the report."
+    ],
+    "worksWith": [
+      "OpenAI",
+      "Tavily",
+      "LangGraph",
+      "AG2",
+      "MCP",
+      "Google Gemini",
+      "Claude"
+    ],
+    "limitations": [
+      "The default setup depends on paid OpenAI and Tavily API keys.",
+      "The MCP server moved to a separate repository, gptr-mcp.",
+      "Deep Research runs take several minutes and cost more than a standard report."
+    ],
+    "links": {
+      "website": "https://gptr.dev",
+      "github": "https://github.com/assafelovic/gpt-researcher",
+      "docs": "https://docs.gptr.dev"
+    },
+    "checked": "2026-12-10"
+  }
+}
