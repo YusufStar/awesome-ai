@@ -3513,5 +3513,54 @@
       "pricing": "https://posthog.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.semgrep.dev/semgrep-guardian/overview": {
+    "summary": "Semgrep Guardian is Semgrep's packaging of its official MCP server together with hooks and skills for AI coding agents. After an agent writes or edits a file, a hook or MCP tool call scans it with Semgrep Code, Supply Chain and Secrets, and the findings go back to the agent so it can regenerate the code. The recommended Claude Code, Codex and GitHub Copilot plugins use Semgrep's hosted server with OAuth and need no local CLI. Other agents run the MCP server through the Semgrep CLI's mcp subcommand over stdio or streamable HTTP. It runs at authoring time on the developer's machine and complements, rather than replaces, CI scans.",
+    "pricing": "Guardian starts with a 30-day free trial with no credit card. Semgrep's Free edition covers up to 10 contributors, and the Teams plan starts at $30 a month per contributor for Code or Supply Chain.",
+    "requirements": "A Semgrep account and a supported coding agent. Agents other than the Claude Code, Codex and GitHub Copilot plugins need the Semgrep CLI installed and signed in.",
+    "maker": "Semgrep",
+    "license": "LGPL-2.1",
+    "highlights": [
+      "Scans every file an agent writes before it is committed",
+      "Covers code vulnerabilities, vulnerable dependencies and hardcoded secrets",
+      "Hosted server with OAuth for Claude Code, Codex and GitHub Copilot",
+      "Local MCP server through the Semgrep CLI for other agents",
+      "Customizable guardian-default ruleset through Guardian Policies",
+      "Native Windows shells supported for the Claude Code and Codex plugins"
+    ],
+    "useCases": [
+      "Catching injection and other vulnerable patterns in generated code",
+      "Stopping agents from committing hardcoded secrets",
+      "Flagging vulnerable dependencies an agent adds",
+      "Rolling out security checks for coding agents across a team"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page to install the plugin.",
+      "Start a new Claude Code session and sign in to Semgrep in the browser.",
+      "Let the agent write or edit a file and review any findings it reports.",
+      "For other agents, install the Semgrep CLI and add its MCP server to the client."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Kiro",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Guardian stops scanning when the 30-day trial ends unless a license is purchased, according to Semgrep's FAQ.",
+      "The local CLI path does not support Guardian-specific policies and uses the rules enabled in your Semgrep policies.",
+      "The GitHub Copilot plugin does not support Windows yet."
+    ],
+    "links": {
+      "website": "https://semgrep.dev",
+      "github": "https://github.com/semgrep/semgrep/tree/develop/cli/src/semgrep/mcp",
+      "docs": "https://docs.semgrep.dev/semgrep-guardian/overview",
+      "pricing": "https://semgrep.dev/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

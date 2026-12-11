@@ -338,6 +338,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http posthog https://mcp.posthog.com/mcp -s user`
   - Codex: `codex mcp add posthog --url https://mcp.posthog.com/mcp`
   - npx: `npx @posthog/wizard mcp add`
+- [Semgrep Guardian](https://docs.semgrep.dev/semgrep-guardian/overview) - Semgrep's official MCP server, hooks and skills that security-scan code written by coding agents. `Freemium`
+  - Claude Code: `claude plugin install semgrep@claude-plugins-official`
+  - Docker: `docker run -i --rm semgrep/semgrep semgrep mcp -t stdio`
 
 ### Databases & Data
 

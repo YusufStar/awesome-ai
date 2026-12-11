@@ -598,6 +598,20 @@
         }
       ]
     },
+    "https://docs.semgrep.dev/semgrep-guardian/overview": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install semgrep@claude-plugins-official",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Docker",
+          "command": "docker run -i --rm semgrep/semgrep semgrep mcp -t stdio",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
