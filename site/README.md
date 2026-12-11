@@ -15,24 +15,19 @@ npm run preview   # the built site and the MCP server on http://localhost:8788
 
 ## Deploy to Cloudflare Pages
 
-The project name and output folder are in `wrangler.toml`.
+The site is deployed by Cloudflare Pages' Git integration: every push to `main` is built and goes live by itself, so the weekly list update needs no extra step. The project (`awesome-ai-tr`) uses these build settings (Workers & Pages → the project → Settings → Build):
 
-First time only:
+| Setting | Value |
+|---|---|
+| Root directory | `site` |
+| Build command | `npm run build` |
+| Build output directory | `out` |
 
-```bash
-npx wrangler login
-npx wrangler pages project create awesome-ai-tr --production-branch main
-```
+Cloudflare clones the whole repository, so the build can read `../README.md`, `../data` and `../scripts`. `functions/` (the MCP server) is deployed with the site. Node comes from `.nvmrc`.
 
-Every deploy:
+The site is served on the custom domain `https://awesome-ai.yusufstar.com` (the project → Custom domains). Keep a custom domain: `*.pages.dev` is blocked by some networks, including ISPs in Türkiye.
 
-```bash
-npm run deploy
-```
-
-That builds the site and uploads `out/` together with `functions/`. The live site is served on the custom domain `https://awesome-ai.yusufstar.com` (Cloudflare Pages → Custom domains). Use a custom domain: `*.pages.dev` is blocked by some networks, including ISPs in Türkiye.
-
-If the address or the repository is different from the defaults, set them before building (or change the defaults in `src/lib/site.ts`):
+If the address or the repository is different from the defaults, set them as environment variables in the project settings (or change the defaults in `src/lib/site.ts`):
 
 | Name | Default |
 |---|---|
@@ -41,14 +36,12 @@ If the address or the repository is different from the defaults, set them before
 
 The same address appears in the repository `README.md` (the MCP setup commands at the top). Update it there too.
 
-## Deploy on every push
+To deploy by hand from your machine instead (project name and output folder are in `wrangler.toml`):
 
-`.github/workflows/deploy.yml` runs `npm run deploy` on each push to `main`, so the weekly list update goes live by itself. It stays idle until the repository has these two secrets (Settings → Secrets and variables → Actions):
-
-| Secret | Where to find it |
-|---|---|
-| `CLOUDFLARE_API_TOKEN` | Cloudflare dashboard → My Profile → API Tokens → Create Token → "Cloudflare Pages: Edit" |
-| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare dashboard → Workers & Pages, right-hand column |
+```bash
+npx wrangler login
+npm run deploy
+```
 
 ## The MCP server
 
