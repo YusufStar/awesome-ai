@@ -354,6 +354,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npx: `npx -y convex@latest mcp start`
   - Claude Code: `claude plugin marketplace add convex/convex-backend-skill`
   - Claude Code: `claude plugin install convex@convex`
+- [dbt MCP](https://github.com/dbt-labs/dbt-mcp) - dbt Labs' official server that gives agents dbt project context, lineage, Semantic Layer queries and dbt commands. `OSS`
+  - uvx: `uvx dbt-mcp`
 
 ### Cloud & Infrastructure
 

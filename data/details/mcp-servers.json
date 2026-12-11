@@ -3376,5 +3376,50 @@
       "pricing": "https://brightdata.com/pricing/mcp-server"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/dbt-labs/dbt-mcp": {
+    "summary": "dbt MCP is dbt Labs' official MCP server for dbt projects on dbt Core, dbt Fusion and the dbt platform. It gives agents tools for model and source metadata, lineage, model health, Semantic Layer metrics, SQL execution and text-to-SQL, Admin API job runs, code generation and dbt documentation search. The local server also runs dbt CLI commands such as build, run, test and compile against your project. dbt Labs also hosts a remote version on the dbt platform for read-oriented uses such as querying metrics and exploring metadata. The local server works with or without a dbt platform account.",
+    "pricing": "The server is free and open source. Platform-backed tools need a dbt platform account: the Developer plan is free for one seat, Starter costs $100 per user a month, and Enterprise plans are custom priced.",
+    "requirements": "uv (for uvx) to run the local server, plus a local dbt project and dbt executable for CLI tools. The remote server, Semantic Layer, Discovery and Admin API tools need a dbt platform account; remote OAuth sign-in needs a Starter or higher plan.",
+    "maker": "dbt Labs",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Local server for dbt Core, Fusion and the dbt platform",
+      "Hosted remote server on the dbt platform",
+      "Semantic Layer metric queries",
+      "Lineage, model health and node details",
+      "dbt CLI commands such as build, run and test",
+      "Codegen tools for model YAML and staging models"
+    ],
+    "useCases": [
+      "Letting a coding agent understand models and lineage before editing them",
+      "Answering business questions from governed Semantic Layer metrics",
+      "Debugging failed dbt platform job runs",
+      "Generating staging models and YAML from sources"
+    ],
+    "gettingStarted": [
+      "For local use, install uv and add the server to your MCP client with your dbt project directory and dbt path as environment variables.",
+      "For the remote server, find your MCP endpoint URL in dbt platform account settings and run the Claude Code command on this page with your host.",
+      "Sign in through OAuth on first connection, or configure token headers if your plan or client lacks OAuth.",
+      "Ask the agent to list your models or show a model's lineage."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "The dbt CLI tools can change models and warehouse objects, so they should only be enabled for trusted clients.",
+      "The remote server does not support dbt CLI commands or codegen tools, and the tools available depend on the dbt platform plan.",
+      "Several older discovery tools are deprecated in favor of newer ones."
+    ],
+    "links": {
+      "website": "https://www.getdbt.com",
+      "github": "https://github.com/dbt-labs/dbt-mcp",
+      "docs": "https://docs.getdbt.com/docs/dbt-ai/about-mcp",
+      "pricing": "https://www.getdbt.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

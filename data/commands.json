@@ -655,6 +655,15 @@
         }
       ]
     },
+    "https://github.com/dbt-labs/dbt-mcp": {
+      "commands": [
+        {
+          "label": "uvx",
+          "command": "uvx dbt-mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {
