@@ -504,6 +504,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add blader/humanizer`
   - Claude Code: `/plugin install humanizer@humanizer`
   - Codex: `npx skills add blader/humanizer --global --agent codex`
+- [Planning with Files](https://github.com/OthmanAdi/planning-with-files) - Skill and hooks that keep an agent's plan, findings and progress in Markdown files to survive /clear and compaction. `OSS`
+  - Claude Code: `/plugin marketplace add OthmanAdi/planning-with-files`
+  - Claude Code: `/plugin install planning-with-files@planning-with-files`
+  - npx: `npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g`
 
 ### Claude Code Plugins, Subagents & Hooks
 

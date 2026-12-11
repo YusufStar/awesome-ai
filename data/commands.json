@@ -1202,6 +1202,25 @@
         }
       ]
     },
+    "https://github.com/OthmanAdi/planning-with-files": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add OthmanAdi/planning-with-files",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install planning-with-files@planning-with-files",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/msitarzewski/agency-agents": {
       "commands": [
         {

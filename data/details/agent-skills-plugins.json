@@ -2224,5 +2224,51 @@
       "github": "https://github.com/blader/humanizer"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/OthmanAdi/planning-with-files": {
+    "summary": "Planning with Files is a skill by Othman Adi that makes a coding agent keep its plan in three Markdown files: task_plan.md, findings.md and progress.md. Lifecycle hooks re-inject the current plan each turn, remind the agent to log progress after writes and restore the active phase after /clear, a crash or context compaction. Optional modes add a stop gate that keeps the agent working while a phase is in progress, SHA-256 attestation that refuses a tampered plan, a run ledger and parallel plan isolation. It ships native integrations for Claude Code, Codex CLI, OpenCode, Pi, Hermes Agent and other hosts, and works as a plain skill elsewhere.",
+    "pricing": "Free and open source.",
+    "requirements": "A supported agent such as Claude Code or Codex. The hooks need Python 3 on the machine; the Claude Code plugin route is needed for slash commands and the full hook set.",
+    "maker": "Othman Adi",
+    "license": "MIT",
+    "highlights": [
+      "Three plain Markdown files as the agent's working memory",
+      "Hooks re-inject the plan every turn and after compaction",
+      "Optional stop gate against declaring work done early",
+      "SHA-256 plan attestation against silent rewrites",
+      "Plan-doctor command that checks the install and hooks",
+      "Translations in Arabic, German, Spanish and Chinese"
+    ],
+    "useCases": [
+      "Keeping long multi-step coding tasks on track",
+      "Resuming work after /clear or a crashed session",
+      "Sharing one plan between an orchestrator and worker agents",
+      "Running autonomous loops without losing the goal"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the plugin, which ships the skill, hooks and slash commands.",
+      "Start a task with the plan command, or ask the agent to plan the task.",
+      "Watch the three planning files appear in the project as the agent works.",
+      "Run the plan-doctor command if the hooks do not seem to fire."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "OpenCode",
+      "Kiro"
+    ],
+    "limitations": [
+      "Installs through the skills CLI can end up without hooks, which are the main mechanism, so the plugin route is recommended.",
+      "Hook support and behavior differ by host, and some hosts get only the skill without lifecycle automation."
+    ],
+    "links": {
+      "website": "https://planningwithfiles.tech",
+      "github": "https://github.com/OthmanAdi/planning-with-files",
+      "docs": "https://github.com/OthmanAdi/planning-with-files/blob/master/docs/installation.md"
+    },
+    "checked": "2026-12-12"
   }
 }
