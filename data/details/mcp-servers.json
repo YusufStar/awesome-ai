@@ -3058,5 +3058,50 @@
       "pricing": "https://lightpanda.io/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/brave/brave-search-mcp-server": {
+    "summary": "The Brave Search MCP Server is Brave's official MCP server for the Brave Search API, which runs on Brave's own independent web index. It offers tools for web, local business, place, image, video and news search, an LLM context tool that returns content prepared for models, and a grounded Answers tool with optional citations. The server runs over stdio by default and can also serve over HTTP. Tools can be enabled or disabled individually, and the API key can be read from a file for Docker secrets.",
+    "pricing": "The server is free and open source. The Search API plan costs $5 per 1,000 requests and the Answers plan $4 per 1,000 requests plus $5 per million tokens; both include $5 of free credits each month.",
+    "requirements": "A Brave Search API account and API key. Node.js with npx, or Docker.",
+    "maker": "Brave",
+    "license": "MIT",
+    "highlights": [
+      "Results from Brave's independent search index",
+      "Web, news, image, video, local and place search tools",
+      "Grounded Answers with optional citations",
+      "LLM context tool for model-ready page content",
+      "stdio and HTTP transports",
+      "Tool allow and block lists"
+    ],
+    "useCases": [
+      "Giving a coding agent current web search results",
+      "Researching news or finding local businesses from a chat",
+      "Getting cited, web-grounded answers to questions",
+      "Self-hosting a search server for an agent platform"
+    ],
+    "gettingStarted": [
+      "Sign up for a Brave Search API account and choose the Search or Answers plan.",
+      "Generate an API key in the developer dashboard.",
+      "Add the server to your MCP client configuration with npx or Docker, passing the key as an environment variable.",
+      "Ask the agent to search the web to confirm it works."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code",
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "Every query bills against a paid API plan once the monthly free credits are used.",
+      "Answers needs a separate Answers plan, and some search options such as extra snippets need higher plans.",
+      "The HTTP mode is unauthenticated, so it should only be exposed on a trusted network."
+    ],
+    "links": {
+      "website": "https://brave.com/search/api/",
+      "github": "https://github.com/brave/brave-search-mcp-server",
+      "docs": "https://api-dashboard.search.brave.com/documentation",
+      "pricing": "https://brave.com/search/api/"
+    },
+    "checked": "2026-12-12"
   }
 }
