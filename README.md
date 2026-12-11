@@ -323,6 +323,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http crowdin https://mcp.crowdin.com/v2/mcp`
 - [iOS Simulator MCP](https://github.com/joshuayoes/ios-simulator-mcp) - Lets agents inspect and control iOS simulators: tap, type, swipe, take screenshots, record video and manage apps. `OSS`
   - Claude Code: `claude mcp add ios-simulator npx ios-simulator-mcp`
+- [agent-device](https://github.com/callstack/agent-device) - Callstack's CLI and MCP server for agents to inspect, control and verify apps on mobile, TV, web and desktop devices. `OSS`
+  - npm: `npm install -g agent-device@latest`
+  - Claude Code: `claude mcp add --transport stdio --scope user agent-device -- agent-device mcp`
 
 ### Databases & Data
 

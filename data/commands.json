@@ -522,6 +522,20 @@
         }
       ]
     },
+    "https://github.com/callstack/agent-device": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g agent-device@latest",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport stdio --scope user agent-device -- agent-device mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

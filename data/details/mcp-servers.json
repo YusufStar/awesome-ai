@@ -3237,5 +3237,52 @@
       "github": "https://github.com/joshuayoes/ios-simulator-mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/callstack/agent-device": {
+    "summary": "agent-device is an open-source device layer for AI coding agents made by Callstack. It lets agents inspect and control apps on iOS, Android and HarmonyOS simulators, emulators and physical devices, plus TV platforms, web, macOS and Linux, through a CLI, a built-in stdio MCP server or a typed Node.js API. Agents read compact accessibility snapshots, act on elements by refs and selectors, and save screenshots, video, logs and performance data as evidence. Working steps can be saved as replay scripts for CI or exported as Maestro YAML. It coordinates device access across parallel agent worktrees and can connect to device clouds such as BrowserStack and AWS Device Farm.",
+    "pricing": "Free and open source. DeviceRouter, Callstack's hosted cloud devices, is in paid early access and bills each provider's per-minute list price from a prepaid balance.",
+    "requirements": "Node.js 22.12 or later (24 or later for web automation), plus the platform tools for each target, such as Xcode for iOS or the Android SDK for Android.",
+    "maker": "Callstack",
+    "license": "MIT",
+    "highlights": [
+      "CLI, MCP server and Node.js API share one runtime",
+      "iOS, Android, HarmonyOS, TV, web, macOS and Linux targets",
+      "Token-efficient accessibility snapshots with refs",
+      "Screenshots, video, logs and React Native render profiling",
+      "Replay scripts for CI and Maestro YAML export",
+      "Device claims for parallel agent worktrees"
+    ],
+    "useCases": [
+      "Having a coding agent verify its change in the running mobile app",
+      "Reproducing a crash and capturing logs as evidence",
+      "Finding unnecessary React Native re-renders",
+      "Turning an exploratory run into a CI replay test"
+    ],
+    "gettingStarted": [
+      "Install the CLI globally with the npm command on this page.",
+      "Run the doctor command yourself to check simulator and device setup before handing the tool to an agent.",
+      "Add the MCP server to Claude Code with the command on this page, or let the agent use the CLI directly.",
+      "Ask the agent to open an app on a simulator and describe what it sees."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Windsurf",
+      "Cline",
+      "Goose"
+    ],
+    "limitations": [
+      "Support depth varies by target, and backends such as HarmonyOS and Vega OS cover only a subset of commands.",
+      "Snapshot quality depends on the app's accessibility labels and test IDs.",
+      "Hosted DeviceRouter sessions bill until disconnected and offer only simulators and emulators."
+    ],
+    "links": {
+      "website": "https://agent-device.dev",
+      "github": "https://github.com/callstack/agent-device",
+      "docs": "https://agent-device.dev/docs/agent-setup",
+      "pricing": "https://agent-device.dev/router"
+    },
+    "checked": "2026-12-12"
   }
 }
