@@ -3,11 +3,11 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, weekly-updated list of AI tools, MCP servers, agent skills and open models, sorted by category.**
-438 entries in 15 categories, 315 with a copy-paste setup command.
+480 entries in 15 categories, 400 with a copy-paste setup command.
 
 [**Browse the website**](https://awesome-ai.yusufstar.com) · [Connect your AI](#use-this-list-from-your-ai) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
-<sub>Last updated: 2026-12-11 · Every link checked by hand and by a weekly link checker.</sub>
+<sub>Last updated: 2026-12-12 · Every link checked by hand and by a weekly link checker.</sub>
 
 </div>
 
