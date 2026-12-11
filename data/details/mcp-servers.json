@@ -2832,5 +2832,50 @@
       "pricing": "https://hindsight.ai/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/haris-musa/excel-mcp-server": {
+    "summary": "Excel MCP Server is an open-source MCP server by Haris Musa that lets AI clients create, read and edit Excel files. It is built on openpyxl, needs no copy of Microsoft Excel and runs on Windows, macOS and Linux. Tools cover cells, sheets, tables, formatting, conditional formatting, data validation, charts, PivotTables, slicers, sparklines, defined names, notes, images and CSV import and export. A built-in calculation engine with 479 functions computes formula results, traces precedents and runs Goal Seek. It supports stdio and Streamable HTTP, with folder confinement, read-only mode and an opt-in switch for writing VBA macros.",
+    "pricing": "Free and open source.",
+    "requirements": "uv to run the server with uvx. Works with .xlsx, .xlsm, .xltx and .xltm files.",
+    "maker": "Haris Musa",
+    "license": "MIT",
+    "highlights": [
+      "Charts, PivotTables, slicers and sparklines",
+      "Built-in formula calculator with 479 functions",
+      "Formula tracing and Goal Seek",
+      "Streaming reads for very large sheets",
+      "Folder confinement, read-only mode and formula safety checks",
+      "Tool areas can be limited to save context"
+    ],
+    "useCases": [
+      "Building a report workbook with charts from raw data",
+      "Debugging why a spreadsheet total is wrong",
+      "Cleaning, sorting and reformatting large sheets",
+      "Converting CSV exports into formatted Excel files"
+    ],
+    "gettingStarted": [
+      "Install uv, then run the Claude Code or Codex command on this page with your workbook folder.",
+      "For Claude Desktop, download the .mcpb bundle from the latest release and open it.",
+      "Ask the agent to describe a workbook or create a new one.",
+      "Add the read-only flag when the agent should only inspect files."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Legacy .xls files are not supported.",
+      "Formulas the built-in calculator cannot reproduce are returned without a value until Excel recalculates the file.",
+      "VBA writing is off by default and macros written by an agent should be reviewed before enabling them."
+    ],
+    "links": {
+      "website": "https://excelmcpserver.com",
+      "github": "https://github.com/haris-musa/excel-mcp-server"
+    },
+    "checked": "2026-12-12"
   }
 }

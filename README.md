@@ -380,6 +380,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Hindsight](https://github.com/hindsightai/hindsight) - Agent memory server whose built-in MCP endpoint lets agents retain, recall and reflect on long-term memories per memory bank. `OSS`
   - pip: `pip install hindsight-api`
   - npx: `npx @vectorize-io/hindsight-coding-agents install claude-code`
+- [Excel MCP Server](https://github.com/haris-musa/excel-mcp-server) - Community server that edits Excel workbooks, including formulas, charts and PivotTables, without Excel installed. `OSS`
+  - Claude Code: `claude mcp add excel --scope user -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks`
+  - Codex: `codex mcp add excel -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks`
 
 ### Design & Creative
 

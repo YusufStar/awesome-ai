@@ -744,6 +744,20 @@
         }
       ]
     },
+    "https://github.com/haris-musa/excel-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add excel --scope user -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add excel -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"
