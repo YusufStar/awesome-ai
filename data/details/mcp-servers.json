@@ -3699,5 +3699,49 @@
       "github": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/eyaltoledano/claude-task-master": {
+    "summary": "Task Master is a task management system for AI-driven development by Eyal Toledano and Ralph Khreish, now maintained under Hamster. It parses a product requirements document into tasks with dependencies, then lets the agent pick the next task, expand it into subtasks, track status and run research queries. It runs as an MCP server inside editors and agents or as a standalone CLI. AI-backed commands use a configurable main, research and fallback model from many providers, or Claude Code and Codex without a separate API key. The tool set can be trimmed from 36 tools to a core set of 7 to save context.",
+    "pricing": "Free to use; you pay only for the AI provider API calls it makes, unless you route them through Claude Code or Codex subscriptions.",
+    "requirements": "Node.js and at least one AI provider API key, such as Anthropic, OpenAI, Google or Perplexity, or the Claude Code or Codex CLI.",
+    "maker": "Eyal Toledano and Ralph Khreish (Hamster)",
+    "highlights": [
+      "Parses a PRD into tasks with dependencies",
+      "Next-task, expand and status tools for agent workflows",
+      "Research model for up-to-date answers",
+      "Works with many model providers, including Claude Code without an API key",
+      "Selectable tool sets from 7 to 36 tools",
+      "Tags for separate workstreams"
+    ],
+    "useCases": [
+      "Breaking a new project spec into an ordered task list",
+      "Keeping a coding agent focused on one task at a time",
+      "Tracking progress across a long multi-session build"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page and add your API keys to the MCP config or the project's environment file.",
+      "Ask the agent to initialize Task Master in your project.",
+      "Write a PRD in the Task Master docs folder and ask the agent to parse it.",
+      "Ask for the next task and work through the list."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "VS Code",
+      "Amazon Q Developer CLI",
+      "Codex"
+    ],
+    "limitations": [
+      "Licensed as MIT with the Commons Clause, so it is source-available and may not be sold or offered as a paid service.",
+      "AI commands need a model provider key or a supported CLI subscription.",
+      "Loading all tools uses around 21,000 tokens of context unless a smaller tool set is chosen."
+    ],
+    "links": {
+      "website": "https://tryhamster.com/product/taskmaster",
+      "github": "https://github.com/eyaltoledano/claude-task-master",
+      "docs": "https://tryhamster.com/docs/taskmaster"
+    },
+    "checked": "2026-12-12"
   }
 }

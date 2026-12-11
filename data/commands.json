@@ -650,6 +650,20 @@
         }
       ]
     },
+    "https://github.com/eyaltoledano/claude-task-master": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add taskmaster-ai -- npx -y task-master-ai",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npm",
+          "command": "npm install -g task-master-ai",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

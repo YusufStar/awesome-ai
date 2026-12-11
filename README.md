@@ -349,6 +349,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest`
   - Codex: `codex mcp add desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest`
   - npx: `npx @wonderwhy-er/desktop-commander@latest setup`
+- [Task Master](https://github.com/eyaltoledano/claude-task-master) - MCP server and CLI that turns a product requirements document into dependency-aware tasks that coding agents work through. `Free`
+  - Claude Code: `claude mcp add taskmaster-ai -- npx -y task-master-ai`
+  - npm: `npm install -g task-master-ai`
 
 ### Databases & Data
 
