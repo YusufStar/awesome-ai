@@ -2658,5 +2658,44 @@
       "pricing": "https://www.twelvelabs.io/pricing"
     },
     "checked": "2026-12-11"
+  },
+  "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp": {
+    "summary": "MarkItDown MCP is the MCP server package of MarkItDown, Microsoft's Python utility for converting files to Markdown for LLM pipelines, built by the AutoGen team. It exposes a single tool, convert_to_markdown, which accepts an http, https, file or data URI and returns Markdown that keeps headings, lists, tables and links. MarkItDown handles PDF, PowerPoint, Word, Excel, images, audio, HTML, CSV, JSON, XML, ZIP archives, YouTube URLs and EPUB. The server runs over stdio by default and can also serve Streamable HTTP and SSE, bound to localhost. A Dockerfile is provided for running it in a container with a mounted folder.",
+    "pricing": "Free and open source.",
+    "requirements": "Python 3.10 to 3.14, or Docker. Image captioning and speech transcription rely on web-hosted services.",
+    "maker": "Microsoft",
+    "license": "MIT",
+    "highlights": [
+      "One tool: convert_to_markdown for http, https, file and data URIs",
+      "PDF, Word, PowerPoint, Excel, HTML, EPUB, ZIP and more",
+      "Stdio, Streamable HTTP and SSE transports",
+      "HTTP modes bind to localhost by default",
+      "Dockerfile for container use with a mounted folder"
+    ],
+    "useCases": [
+      "Giving an agent the text of a PDF or Office document",
+      "Turning a web page into clean Markdown for summarizing",
+      "Converting spreadsheets and slides into context for an LLM"
+    ],
+    "gettingStarted": [
+      "Install the package with the pip command on this page.",
+      "Register the markitdown-mcp command as a stdio server in your MCP client.",
+      "Ask the agent to convert a file path or URL to Markdown.",
+      "For Claude Desktop, Microsoft recommends building and running the provided Docker image."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "The server has no authentication and can read any file or network resource its user can reach, so it is meant for local, trusted agents only.",
+      "Output targets text analysis rather than high-fidelity conversion, and the Docker image must be built locally."
+    ],
+    "links": {
+      "github": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp"
+    },
+    "checked": "2026-12-12"
   }
 }

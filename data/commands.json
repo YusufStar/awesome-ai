@@ -693,6 +693,15 @@
         }
       ]
     },
+    "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install markitdown-mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

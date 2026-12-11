@@ -369,6 +369,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian) - Community server that reads, searches and edits an Obsidian vault through the Local REST API plugin. `OSS`
 - [Todoist MCP](https://github.com/todoist/todoist-mcp) - Official server that lets agents read and modify a Todoist account. `OSS`
   - Claude Code: `claude mcp add --transport http todoist https://ai.todoist.net/mcp`
+- [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) - Microsoft's server that converts PDFs, Office files, web pages and other URIs to Markdown. `OSS`
+  - pip: `pip install markitdown-mcp`
 
 ### Design & Creative
 
