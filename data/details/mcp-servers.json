@@ -3651,5 +3651,53 @@
       "docs": "https://ui.shadcn.com/docs/mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/wonderwhy-er/DesktopCommanderMCP": {
+    "summary": "Desktop Commander is an MCP server by Eduard Ruzga that lets an AI client run terminal commands and work with files on your computer. It builds on the reference filesystem server and adds long-running process sessions, interactive processes such as SSH or database shells, ripgrep-based search and surgical search-and-replace edits. It also reads and writes Excel, PDF and Word files and can run Python, Node.js or R code in memory. A hosted Remote MCP option lets web clients such as ChatGPT and Claude on the web reach a connected machine.",
+    "pricing": "The local server is free and open source. The hosted Remote MCP has a free plan with 10,000 tool calls a month and a Pro plan at $20 a month with unlimited tool calls.",
+    "requirements": "Node.js for the npx install, or Docker for the containerized option. An MCP client such as Claude Desktop or Claude Code.",
+    "maker": "Eduard Ruzga",
+    "license": "MIT",
+    "highlights": [
+      "Terminal commands with streaming output and background sessions",
+      "Interactive process control for SSH, databases and dev servers",
+      "Surgical text replacement and full-file edits",
+      "Native Excel, PDF and DOCX reading and writing",
+      "Local tool-call history and audit logs",
+      "Optional Docker install for isolation"
+    ],
+    "useCases": [
+      "Letting Claude Desktop work on code and run builds",
+      "Analyzing CSV, JSON or Excel files from a chat",
+      "Managing long-running processes from an AI client",
+      "Automating file and system tasks across projects"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or the setup command for Claude Desktop.",
+      "Restart the client so it loads the server.",
+      "Set allowed directories and blocked commands in the server configuration.",
+      "Turn off telemetry in the configuration if you do not want it."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Windsurf",
+      "VS Code",
+      "Cline",
+      "Kiro",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "It runs commands with your user's permissions; the project says its guardrails are not a sandbox.",
+      "Collects pseudonymous telemetry by default, which can be turned off.",
+      "Remote access from web clients is a hosted service with a monthly tool-call limit on the free plan."
+    ],
+    "links": {
+      "website": "https://desktopcommander.app",
+      "github": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+    },
+    "checked": "2026-12-12"
   }
 }

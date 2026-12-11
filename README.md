@@ -345,6 +345,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add next-devtools npx next-devtools-mcp@latest`
   - Codex: `codex mcp add next-devtools -- npx next-devtools-mcp@latest`
   - npx: `npx add-mcp next-devtools-mcp@latest`
+- [Desktop Commander MCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) - Server that gives AI clients terminal control, process management, file search and diff-based edits. `OSS`
+  - Claude Code: `claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest`
+  - Codex: `codex mcp add desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest`
+  - npx: `npx @wonderwhy-er/desktop-commander@latest setup`
 
 ### Databases & Data
 

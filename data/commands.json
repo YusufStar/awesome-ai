@@ -631,6 +631,25 @@
         }
       ]
     },
+    "https://github.com/wonderwhy-er/DesktopCommanderMCP": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx @wonderwhy-er/desktop-commander@latest setup",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
