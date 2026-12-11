@@ -2314,5 +2314,52 @@
       "website": "https://www.productcompass.pm"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/DietrichGebert/ponytail": {
+    "summary": "Ponytail is a skill and plugin by Dietrich Gebert that tells a coding agent to write only the code a task needs. Before writing anything it climbs a fixed ladder: does the code need to exist, is it already in the codebase, does the standard library or a native platform feature cover it, does an installed dependency solve it, and only then the minimum code that works. It explicitly keeps input validation, error handling, security and accessibility, and asks for one small test when logic has a branch, loop, parser or money or security path. The core is a single SKILL.md prompt plus a compact AGENTS.md; the Claude Code and Codex plugins add review, audit and technical-debt commands. In Claude Code it also shows a status band with task cost, tokens, agent time and test status, and a local board of past sessions.",
+    "pricing": "Free and open source.",
+    "requirements": "A skill-capable coding agent such as Claude Code or Codex. The status band needs Claude Code 2.1.290 or later in the terminal or desktop app.",
+    "maker": "Dietrich Gebert",
+    "license": "MIT",
+    "highlights": [
+      "Seven-step reuse-first ladder before any new code",
+      "Never cuts validation, error handling, security or accessibility",
+      "Review and whole-repo audit commands",
+      "Ledger of deferred shortcuts through a debt command",
+      "Lite, full and ultra intensity levels",
+      "Cost, token and test status band in Claude Code"
+    ],
+    "useCases": [
+      "Keeping agent-written changes small in an existing codebase",
+      "Reviewing a diff for bugs, security and code to cut",
+      "Auditing a repository for over-engineering",
+      "Tracking agent cost and time per task in Claude Code"
+    ],
+    "gettingStarted": [
+      "Run the two setup commands on this page in Claude Code as separate prompts.",
+      "Ponytail is active in every session at the full level by default; switch levels or turn it off with its slash command.",
+      "Use the review command on a diff or the audit command on the whole repository.",
+      "For Codex, add the repository as a plugin marketplace, install the plugin and trust its two lifecycle hooks."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "OpenCode",
+      "Gemini CLI",
+      "Windsurf",
+      "Cline"
+    ],
+    "limitations": [
+      "The benchmark figures in the README come from the author's own tests.",
+      "Instruction-only adapters such as Cursor rules, Windsurf and Copilot get the always-on rules but not the commands.",
+      "The status band does not show in the VS Code chat panel, cloud sessions or non-interactive runs."
+    ],
+    "links": {
+      "website": "https://ponytail.dev",
+      "github": "https://github.com/DietrichGebert/ponytail"
+    },
+    "checked": "2026-12-12"
   }
 }

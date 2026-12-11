@@ -1318,6 +1318,20 @@
         }
       ]
     },
+    "https://github.com/DietrichGebert/ponytail": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add DietrichGebert/ponytail",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install ponytail@ponytail",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://code.claude.com/docs/en/memory": {
       "commands": [
         {

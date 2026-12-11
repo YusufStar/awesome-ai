@@ -532,6 +532,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin install claude-hud`
 - [Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) - VoltAgent's collection of specialized Claude Code subagents across 10 categories, packaged as installable plugins. `OSS`
   - Claude Code: `claude plugin marketplace add VoltAgent/awesome-claude-code-subagents`
+- [Ponytail](https://github.com/DietrichGebert/ponytail) - Skill and plugin that makes coding agents reuse existing code, the standard library and native features before writing new code. `OSS`
+  - Claude Code: `/plugin marketplace add DietrichGebert/ponytail`
+  - Claude Code: `/plugin install ponytail@ponytail`
 
 ### Rules & Instruction Files
 
