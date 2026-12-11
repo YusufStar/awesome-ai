@@ -374,6 +374,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Cognee](https://github.com/topoteretes/cognee) - Open-source memory engine that builds a knowledge graph from documents, code and conversations, with an MCP server for recall. `OSS`
   - Docker: `docker run -e TRANSPORT_MODE=http --env-file ./.env -p 8000:8000 --rm -it cognee/cognee-mcp:main`
   - Claude Code: `claude mcp add cognee-http -t http http://localhost:8000/mcp`
+- [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first server that stores AI and human notes as linked Markdown files and serves them as a searchable knowledge graph. `OSS`
+  - Claude Code: `claude mcp add basic-memory -- uvx basic-memory mcp`
+  - uv: `uv tool install basic-memory`
 
 ### Design & Creative
 

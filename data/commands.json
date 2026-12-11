@@ -716,6 +716,20 @@
         }
       ]
     },
+    "https://github.com/basicmachines-co/basic-memory": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add basic-memory -- uvx basic-memory mcp",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "uv",
+          "command": "uv tool install basic-memory",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

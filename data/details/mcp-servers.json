@@ -2742,5 +2742,50 @@
       "pricing": "https://www.cognee.ai/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/basicmachines-co/basic-memory": {
+    "summary": "Basic Memory is an MCP server from Basic Machines that gives AI assistants persistent memory stored as plain Markdown files on your disk. The AI and the user read and write the same files, and observations and wikilinks inside notes form a knowledge graph the assistant can follow. A local SQLite index provides full-text and semantic search, with optional cross-encoder reranking. Tools cover writing, reading, editing, moving and deleting notes, search, graph context, projects and schema checks, each annotated with read-only or destructive hints. A paid hosted version adds cross-device sync, mobile access, backups and team workspaces on the same open-source engine.",
+    "pricing": "The local version is free and open source. Basic Memory Cloud costs $19 a month (up to 2 members), Pro $99 a month (10 members) and Business $249 a month (25 members), with a 7-day free trial.",
+    "requirements": "Python with uv for the local install. The hosted version needs a Basic Memory Cloud account.",
+    "maker": "Basic Machines",
+    "license": "AGPL-3.0",
+    "highlights": [
+      "Notes stored as plain Markdown files you own",
+      "Knowledge graph from observations and wikilinks",
+      "Full-text and semantic search with optional reranking",
+      "Read-only mode for secondary clients",
+      "Works alongside Obsidian on the same folder",
+      "Claude Code plugin with session briefings and checkpoints"
+    ],
+    "useCases": [
+      "Keeping project context between Claude or Codex sessions",
+      "Building a personal knowledge base the AI can write to",
+      "Sharing one Markdown vault between Obsidian and an agent"
+    ],
+    "gettingStarted": [
+      "Install uv, then run the Claude Code command on this page.",
+      "Ask the assistant to make a note about the topic you are discussing.",
+      "Open the generated Markdown files in any editor or Obsidian.",
+      "Optionally install the Claude Code plugin for session-start briefings."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "Cross-device sync and mobile access require the paid cloud plan; local users sync files themselves.",
+      "The AGPL-3.0 license has obligations for anyone offering a modified version as a network service.",
+      "The CLI sends minimal anonymous telemetry about cloud promotions, which can be opted out of."
+    ],
+    "links": {
+      "website": "https://basicmemory.com",
+      "github": "https://github.com/basicmachines-co/basic-memory",
+      "pricing": "https://basicmemory.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
