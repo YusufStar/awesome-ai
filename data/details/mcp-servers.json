@@ -2969,5 +2969,50 @@
       "pricing": "https://21st.dev/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/samuelgursky/davinci-resolve-mcp": {
+    "summary": "DaVinci Resolve MCP is an open-source server by Samuel Gursky that lets AI assistants control DaVinci Resolve through Blackmagic's official scripting API. It covers all 361 API methods and adds guarded workflow helpers for timelines, media pool organization, multicam prep, review markers, color grading, Fusion, Fairlight audio and render setup. The default compound mode groups operations into 37 tools to save context, while a granular mode offers 390 tools, one per API method. An optional second server reads and edits Resolve project, timeline and grade files offline without Resolve running. Source media is treated as immutable, and destructive actions follow a plan, review and confirm flow.",
+    "pricing": "Free and open source. Full external scripting requires DaVinci Resolve Studio, which is a paid Blackmagic Design product.",
+    "requirements": "DaVinci Resolve 18.5 or later with external scripting set to Local (Studio), Python 3.10 or later, and Node.js for the setup script. The free edition works only through an in-app bridge script on Resolve versions up to 21.",
+    "maker": "Samuel Gursky",
+    "license": "MIT",
+    "highlights": [
+      "Full coverage of the Resolve scripting API",
+      "37 compound tools or 390 granular tools",
+      "Offline server for .drp, .drt and .drx files",
+      "Source-safe media analysis with sync detection",
+      "Installer that configures many MCP clients",
+      "Local browser control panel"
+    ],
+    "useCases": [
+      "Building assembly or multicam prep timelines from bins",
+      "Organizing and tagging imported media",
+      "Setting up and validating render jobs",
+      "Copying grades, markers and review notes"
+    ],
+    "gettingStarted": [
+      "Open DaVinci Resolve Studio and set external scripting to Local in the general preferences.",
+      "Run the setup command on this page and pick the MCP clients to configure.",
+      "Restart the client and ask the agent to list your Resolve projects.",
+      "Use the doctor check from the docs if the server cannot connect."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Windsurf"
+    ],
+    "limitations": [
+      "External scripting is limited to the paid Studio edition; the free-edition bridge stopped working for Python scripts in Resolve 21.1.",
+      "It produces first-pass assemblies and cannot judge which take or cut is best.",
+      "Some Resolve 21 AI actions need a separately downloaded AI Extras pack."
+    ],
+    "links": {
+      "github": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "docs": "https://github.com/samuelgursky/davinci-resolve-mcp/blob/main/docs/install.md"
+    },
+    "checked": "2026-12-12"
   }
 }

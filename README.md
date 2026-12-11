@@ -405,6 +405,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [21st.dev MCP](https://21st.dev/mcp) - 21st.dev's hosted server, formerly Magic MCP, for searching React and Tailwind components and generating UI from prompts. `Freemium`
   - Claude Code: `/plugin install 21st --marketplace 21st-dev/magic-mcp`
   - npx: `npx @21st-dev/cli@latest init --client cursor`
+- [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) - Community server that drives DaVinci Resolve's scripting API for editing, media management, grading and rendering. `OSS`
+  - npx: `npx davinci-resolve-mcp setup`
 
 ### MCP Tooling
 
