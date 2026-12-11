@@ -371,6 +371,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http todoist https://ai.todoist.net/mcp`
 - [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) - Microsoft's server that converts PDFs, Office files, web pages and other URIs to Markdown. `OSS`
   - pip: `pip install markitdown-mcp`
+- [Cognee](https://github.com/topoteretes/cognee) - Open-source memory engine that builds a knowledge graph from documents, code and conversations, with an MCP server for recall. `OSS`
+  - Docker: `docker run -e TRANSPORT_MODE=http --env-file ./.env -p 8000:8000 --rm -it cognee/cognee-mcp:main`
+  - Claude Code: `claude mcp add cognee-http -t http http://localhost:8000/mcp`
 
 ### Design & Creative
 

@@ -702,6 +702,20 @@
         }
       ]
     },
+    "https://github.com/topoteretes/cognee": {
+      "commands": [
+        {
+          "label": "Docker",
+          "command": "docker run -e TRANSPORT_MODE=http --env-file ./.env -p 8000:8000 --rm -it cognee/cognee-mcp:main",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add cognee-http -t http http://localhost:8000/mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

@@ -2697,5 +2697,50 @@
       "github": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/topoteretes/cognee": {
+    "summary": "Cognee is an open-source memory platform for AI agents made by Topoteretes. It ingests documents, code, conversations and database records into a self-hosted knowledge graph with vector search, and its API has four operations: remember, recall, forget and improve. The improve step distills what happened in a session into permanent memory so the next session starts from it. The cognee-mcp server exposes remember, recall and forget to MCP clients, plus code graph search over indexed code and background-ingestion status. It runs in direct mode against local databases, in API mode against a running Cognee server, or in cloud mode against Cognee Cloud.",
+    "pricing": "The open-source engine is free to self-host. Cognee Cloud has a free Standard plan with $10 of starting credit, Premium at $99 a month and Business at $499 a month, with usage billed at $0.10 per million tokens.",
+    "requirements": "Python 3.10 to 3.14 or Docker, and an LLM API key (OpenAI by default; Anthropic, Gemini, Ollama and other providers work). Without a key it can run small local models for extraction and retrieval only.",
+    "maker": "Topoteretes",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Knowledge graph plus vector memory from text, code and conversations",
+      "MCP tools for remember, recall and forget, with session memory",
+      "Code graph search over symbols, dependencies and change impact",
+      "Stdio, SSE and Streamable HTTP transports",
+      "Local, API and Cognee Cloud connection modes",
+      "Claude Code and Codex memory plugins"
+    ],
+    "useCases": [
+      "Persistent project memory for a coding agent across sessions",
+      "A shared company knowledge base built from docs, tickets and code",
+      "Domain-grounded retrieval with custom ontologies"
+    ],
+    "gettingStarted": [
+      "Create a .env file with your LLM API key.",
+      "Start the MCP server with the Docker command on this page.",
+      "Add it to Claude Code with the HTTP command on this page.",
+      "Ask the agent to remember facts or documents, then recall them in a later session."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Cline",
+      "Claude Desktop"
+    ],
+    "limitations": [
+      "Generated answers and media ingestion need an LLM key; the keyless mode returns matching passages only.",
+      "Using Postgres as the graph store is a demo feature, with the production version sold as a licensed product.",
+      "Claude Code does not grant MCP sampling, so the key-free sampling mode does not work there."
+    ],
+    "links": {
+      "website": "https://www.cognee.ai",
+      "github": "https://github.com/topoteretes/cognee",
+      "docs": "https://docs.cognee.ai/cognee-mcp/mcp-overview",
+      "pricing": "https://www.cognee.ai/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
