@@ -464,6 +464,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npm: `npm i -g clawhub`
 - [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) - Python CLI and MCP server that turns documentation sites, GitHub repos, PDFs, videos and other sources into Claude skills or RAG-ready data. `OSS`
   - pip: `pip install skill-seekers`
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector) - NVIDIA's security scanner that checks agent skills for prompt injection, data exfiltration, malicious code and supply-chain risks before installation. `OSS`
+  - pip: `python -m pip install --upgrade skillspector`
+  - uv: `uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git`
 
 ### Community Skill Packs
 

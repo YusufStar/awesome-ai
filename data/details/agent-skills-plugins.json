@@ -2638,5 +2638,49 @@
       "github": "https://github.com/yusufkaraaslan/Skill_Seekers"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/NVIDIA/SkillSpector": {
+    "summary": "SkillSpector is NVIDIA's open-source security scanner for AI agent skills, used in the NVIDIA Verified Skills pipeline that scans and signs skills before they are published to NVIDIA's skills catalog. It scans a local folder, a single SKILL.md, a Git repository or a zip file against 71 vulnerability patterns in 17 categories, including prompt injection, data exfiltration, privilege escalation, supply-chain risks, tool poisoning and dangerous code. A fast static stage can be followed by an optional LLM review using OpenAI, Anthropic, Bedrock, Gemini, NVIDIA build, a local Ollama model or a local agent CLI. Each scan gives a 0 to 100 risk score with a recommendation, in terminal, JSON, Markdown or SARIF format. An optional MCP server lets an agent scan a skill and gate the install on the result.",
+    "pricing": "Free and open source. The optional LLM analysis is billed by the model provider you choose, or runs on a local model.",
+    "requirements": "Python 3.12 or 3.13 (prebuilt YARA wheels), or Docker. An LLM provider key or local model is optional, for semantic analysis.",
+    "maker": "NVIDIA",
+    "license": "Apache-2.0",
+    "highlights": [
+      "71 patterns across 17 vulnerability categories",
+      "Static analysis plus optional LLM review",
+      "Live dependency vulnerability lookups through OSV.dev",
+      "Terminal, JSON, Markdown and SARIF reports",
+      "Baselines to suppress accepted findings",
+      "MCP server for gating installs from an agent"
+    ],
+    "useCases": [
+      "Vetting a third-party skill before installing it",
+      "Scanning skills in CI with SARIF output",
+      "Auditing a folder or registry of skills in batch",
+      "Letting an agent check a skill before it installs one"
+    ],
+    "gettingStarted": [
+      "Install with the pip or uv command on this page, or build the Docker image from the repository.",
+      "Scan a skill folder, a SKILL.md file, a Git URL or a zip with the scan command.",
+      "Set a provider and API key, or point it at a local model, to add the LLM review stage.",
+      "For agent use, install the MCP extra and register the server with the Claude Code command on this page."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Pi"
+    ],
+    "limitations": [
+      "A static-only scan can miss issues that the LLM stage would catch.",
+      "The HTTP MCP transport has no authentication and is limited to loopback addresses.",
+      "Newer Python versions may lack prebuilt wheels for the YARA dependency."
+    ],
+    "links": {
+      "github": "https://github.com/NVIDIA/SkillSpector",
+      "docs": "https://docs.nvidia.com/skills/scanning-agent-skills"
+    },
+    "checked": "2026-12-12"
   }
 }

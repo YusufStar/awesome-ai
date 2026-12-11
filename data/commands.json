@@ -1031,6 +1031,20 @@
         }
       ]
     },
+    "https://github.com/NVIDIA/SkillSpector": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "python -m pip install --upgrade skillspector",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "uv",
+          "command": "uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/mattpocock/skills": {
       "commands": [
         {
