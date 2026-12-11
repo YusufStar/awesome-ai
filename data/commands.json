@@ -834,6 +834,20 @@
         }
       ]
     },
+    "https://21st.dev/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install 21st --marketplace 21st-dev/magic-mcp",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx @21st-dev/cli@latest init --client cursor",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {

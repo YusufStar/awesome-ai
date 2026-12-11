@@ -402,6 +402,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --scope user drawio -- npx @next-ai-drawio/mcp-server@latest`
   - Claude Code: `/plugin install next-ai-drawio --marketplace anthropics/claude-plugins-community`
   - Codex: `codex mcp add drawio -- npx @next-ai-drawio/mcp-server@latest`
+- [21st.dev MCP](https://21st.dev/mcp) - 21st.dev's hosted server, formerly Magic MCP, for searching React and Tailwind components and generating UI from prompts. `Freemium`
+  - Claude Code: `/plugin install 21st --marketplace 21st-dev/magic-mcp`
+  - npx: `npx @21st-dev/cli@latest init --client cursor`
 
 ### MCP Tooling
 

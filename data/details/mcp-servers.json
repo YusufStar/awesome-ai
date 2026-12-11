@@ -2922,5 +2922,52 @@
       "docs": "https://next-ai-drawio.jiang.jp/en/mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://21st.dev/mcp": {
+    "summary": "The 21st MCP is 21st.dev's official MCP server for its marketplace of React and Tailwind UI components, themes and templates. It replaced the earlier Magic MCP, whose npm package now remains as a small compatibility proxy that forwards old configurations to the new server. The server is a hosted HTTP endpoint with OAuth sign-in, set up through the 21st CLI or as a plugin bundled with nine 21st.dev skills. Its tools search the catalog and return component code, present options for the user to choose from, review UI files against design rules, and, with AI access enabled, generate and iterate on new components. Legacy Magic tool names are still accepted and translated.",
+    "pricing": "The free Hobby plan allows browsing plus 2 free copies a day. Builder costs $6 a month billed yearly with unlimited MCP component retrieval, and Builder + AI starts at $15 a month for 500 AI credits.",
+    "requirements": "A 21st.dev account. Clients without OAuth support need a 21st.dev API key in a header.",
+    "maker": "21st.dev",
+    "license": "ISC",
+    "highlights": [
+      "Search across components, themes and templates",
+      "Component code returned straight into the editor",
+      "AI generation of new components with variants",
+      "Design-rule review of existing UI files",
+      "OAuth sign-in with no key to paste",
+      "Plugin bundles nine 21st.dev skills"
+    ],
+    "useCases": [
+      "Adding a ready-made React component to a project",
+      "Generating a landing page section from a description",
+      "Finding brand logos as SVG",
+      "Reviewing UI code against design rules"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code plugin command on this page, or use the 21st CLI for another client.",
+      "Approve the 21st.dev sign-in page that opens on first use.",
+      "Ask the agent to search 21st.dev for a component, such as a pricing table.",
+      "Enable AI access on a paid plan to use the generate tools."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "VS Code",
+      "Windsurf",
+      "Grok Build"
+    ],
+    "limitations": [
+      "AI generation needs a paid plan with AI credits; Builder alone does not include it.",
+      "On the free plan, copying component code is limited to 2 copies a day.",
+      "Old Magic MCP API keys were reset and must be replaced with new ones."
+    ],
+    "links": {
+      "website": "https://21st.dev",
+      "github": "https://github.com/21st-dev/magic-mcp",
+      "docs": "https://21st.dev/mcp",
+      "pricing": "https://21st.dev/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
