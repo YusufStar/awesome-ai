@@ -1183,6 +1183,25 @@
         }
       ]
     },
+    "https://github.com/blader/humanizer": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add blader/humanizer",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install humanizer@humanizer",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "npx skills add blader/humanizer --global --agent codex",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/msitarzewski/agency-agents": {
       "commands": [
         {

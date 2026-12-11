@@ -2183,5 +2183,46 @@
       "github": "https://github.com/emilkowalski/skills"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/blader/humanizer": {
+    "summary": "Humanizer is an agent skill by blader that edits AI-written text so it reads as if a person wrote it, without changing what it says. It is built on Wikipedia's Signs of AI writing guide and checks for 26 numbered patterns, from 'not X but Y' constructions and one-line closers to forced triads and repeated sentence openings. It marks the tells it finds, drafts a rewrite, checks the draft against the patterns and the original claims, then writes the final version. Given a writing sample it matches the writer's voice, and on files it edits only prose, leaving code, data and frontmatter alone.",
+    "pricing": "Free and open source.",
+    "requirements": "Claude Code 2.1.142 or newer for the plugin, or any agent supported by the skills CLI.",
+    "maker": "blader",
+    "license": "MIT",
+    "highlights": [
+      "26 patterns ranked from strongest to weakest",
+      "Based on Wikipedia's Signs of AI writing guide",
+      "Voice matching from a pasted writing sample",
+      "Edits only prose when pointed at a file",
+      "Shows the first draft and remaining tells before the final text"
+    ],
+    "useCases": [
+      "Cleaning up AI-drafted announcements and blog posts",
+      "Editing documentation written by a coding agent",
+      "Rewriting text in your own voice from a sample"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the plugin in Claude Code, or use the skills CLI for other agents.",
+      "Run the humanizer skill and paste your text, or ask the agent to humanize a file.",
+      "Include two or three paragraphs of your own writing to match your voice.",
+      "On Claude.ai, download the repository as a ZIP and upload it as a skill in Settings."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Claude",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "Windsurf"
+    ],
+    "limitations": [
+      "It edits for human readers and does not try to get past AI detectors, which still flag most of its output.",
+      "Informal text such as chat messages is left mostly unchanged by design."
+    ],
+    "links": {
+      "github": "https://github.com/blader/humanizer"
+    },
+    "checked": "2026-12-12"
   }
 }

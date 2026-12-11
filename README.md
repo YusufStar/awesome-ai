@@ -500,6 +500,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills@latest add emilkowalski/skills`
   - Claude Code: `/plugin marketplace add emilkowalski/skills`
   - Claude Code: `/plugin install emil@emilkowalski`
+- [Humanizer](https://github.com/blader/humanizer) - Agent skill that rewrites text to remove 26 common signs of AI-generated writing, based on Wikipedia's guide. `OSS`
+  - Claude Code: `/plugin marketplace add blader/humanizer`
+  - Claude Code: `/plugin install humanizer@humanizer`
+  - Codex: `npx skills add blader/humanizer --global --agent codex`
 
 ### Claude Code Plugins, Subagents & Hooks
 
