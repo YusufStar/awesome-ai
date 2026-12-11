@@ -579,6 +579,25 @@
         }
       ]
     },
+    "https://docs.convex.dev/ai/convex-mcp-server": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx -y convex@latest mcp start",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add convex/convex-backend-skill",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install convex@convex",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {

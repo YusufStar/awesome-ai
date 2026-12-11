@@ -339,6 +339,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - uvx: `uvx --from git+https://github.com/redis/mcp-redis.git redis-mcp-server --url redis://localhost:6379/0`
 - [DuckDB / MotherDuck MCP Server](https://github.com/motherduckdb/mcp-server-motherduck) - SQL analytics over local DuckDB files, in-memory databases or MotherDuck. `OSS`
   - Claude Code: `claude mcp add --scope user duckdb --transport stdio -- uvx mcp-server-motherduck --db-path :memory: --read-write --allow-switch-databases`
+- [Convex MCP](https://docs.convex.dev/ai/convex-mcp-server) - Convex's official server, built into its CLI, for reading tables, running functions and checking logs. `OSS`
+  - npx: `npx -y convex@latest mcp start`
+  - Claude Code: `claude plugin marketplace add convex/convex-backend-skill`
+  - Claude Code: `claude plugin install convex@convex`
 
 ### Cloud & Infrastructure
 

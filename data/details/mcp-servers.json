@@ -3103,5 +3103,51 @@
       "pricing": "https://brave.com/search/api/"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.convex.dev/ai/convex-mcp-server": {
+    "summary": "Convex MCP is the MCP server built into the Convex CLI, made by Convex, the reactive TypeScript backend and database. It lets agents find deployments, list tables and schemas, page through documents, run sandboxed read-only queries, describe and run deployed functions, read logs, check health insights and manage environment variables. By default it works against the development deployment, and production access is limited to non-sensitive read-only tools unless explicitly enabled with a flag. A deploy key can restrict it to a single deployment. For Claude Code, Convex recommends its plugin, which starts the MCP server and adds hooks, skills and subagents.",
+    "pricing": "The CLI and MCP server are free. Convex's Free & Starter plan is $0 for 1 to 6 developers with 1M function calls, 0.5 GB database storage and 1 GB file storage a month; Professional costs $25 per developer a month.",
+    "requirements": "A Convex project and account (or a local backend), Node.js with npx, and a login through the Convex CLI or a deploy key.",
+    "maker": "Convex",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Built into the Convex CLI, no separate install",
+      "Tools for tables, data, functions, logs and insights",
+      "Development deployment by default",
+      "Production access is read-only and PII-safe unless a flag allows more",
+      "Individual tools can be disabled",
+      "Claude Code and Codex plugins that start the server"
+    ],
+    "useCases": [
+      "Letting a coding agent inspect real data while building a Convex app",
+      "Running functions to test changes against a dev deployment",
+      "Reading recent logs and insights to debug errors",
+      "Managing deployment environment variables from the agent"
+    ],
+    "gettingStarted": [
+      "In Claude Code, run the two plugin commands on this page in order to add the Convex marketplace and install the plugin.",
+      "In other clients, add the npx command on this page to the MCP server configuration.",
+      "Log in with the Convex CLI or set a deploy key to choose which deployments the agent can reach.",
+      "Ask the agent to list the tables in your dev deployment."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Conductor"
+    ],
+    "limitations": [
+      "Without a deploy key the server uses your global login and can reach every project you have access to.",
+      "Enabling production access allows writes there, so the dangerous flag should be used with care.",
+      "The insights tool is not available when the server is limited to one deployment with a deploy key."
+    ],
+    "links": {
+      "website": "https://www.convex.dev",
+      "github": "https://github.com/convex/convex-js",
+      "docs": "https://docs.convex.dev/ai/convex-mcp-server",
+      "pricing": "https://www.convex.dev/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
