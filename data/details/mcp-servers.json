@@ -3421,5 +3421,49 @@
       "pricing": "https://www.getdbt.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://storybook.js.org/docs/ai/reference/mcp-server": {
+    "summary": "Storybook MCP is the official MCP server from the Storybook team, shipped as the addon-mcp package. It runs inside the Storybook dev server and exposes an HTTP endpoint that coding agents connect to. Its tools list and show component documentation from the components manifest, preview stories, find the stories affected by uncommitted changes, run story tests with accessibility checks and publish an agentic UI review. The code now lives in the main Storybook monorepo, and a standalone library can serve component docs from a self-hosted or Chromatic-published Storybook. Storybook currently recommends its repository skills for most agents and offers the MCP server as the alternative for agents that should call Storybook through MCP tools.",
+    "pricing": "Free and open source.",
+    "requirements": "A Storybook project on a supported renderer (React, Vue, Angular, Svelte, Web Components or SolidJS) with the dev server running. The docs tools need a components manifest and the test tool needs the Vitest addon.",
+    "maker": "Storybook",
+    "license": "MIT",
+    "highlights": [
+      "Runs inside the Storybook dev server at the mcp path",
+      "Component docs tools read the components manifest",
+      "Finds stories affected by uncommitted changes",
+      "Runs story tests with accessibility checks",
+      "Publishes an agentic UI review of a change",
+      "Published Storybooks can serve the docs tools remotely"
+    ],
+    "useCases": [
+      "Reusing existing design-system components instead of generating new ones",
+      "Writing and testing stories for a UI change",
+      "Reviewing the components an agent changed",
+      "Giving agents prop and usage docs for a shared component library"
+    ],
+    "gettingStarted": [
+      "Run the addon command on this page in your Storybook project.",
+      "Start Storybook and open the MCP page of the dev server to see the available tools.",
+      "Add the server to your agent with the second command on this page, adjusting the port if needed.",
+      "Ask the agent to list all documented components to confirm the connection."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Gemini CLI",
+      "VS Code"
+    ],
+    "limitations": [
+      "Storybook must be running for the agent to use the server, and the agent still needs shell access for the workflow steps.",
+      "Storybook now recommends its repository skills over the MCP server for most setups.",
+      "Not available for renderers outside the supported list."
+    ],
+    "links": {
+      "website": "https://storybook.js.org",
+      "github": "https://github.com/storybookjs/storybook/tree/next/code/addons/mcp",
+      "docs": "https://storybook.js.org/docs/ai/reference/mcp-server"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -570,6 +570,15 @@
         }
       ]
     },
+    "https://storybook.js.org/docs/ai/reference/mcp-server": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx storybook add @storybook/addon-mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

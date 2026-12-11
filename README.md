@@ -332,6 +332,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [agent-device](https://github.com/callstack/agent-device) - Callstack's CLI and MCP server for agents to inspect, control and verify apps on mobile, TV, web and desktop devices. `OSS`
   - npm: `npm install -g agent-device@latest`
   - Claude Code: `claude mcp add --transport stdio --scope user agent-device -- agent-device mcp`
+- [Storybook MCP](https://storybook.js.org/docs/ai/reference/mcp-server) - Storybook's official addon that lets agents look up components, write and test stories, and create UI reviews. `OSS`
+  - npx: `npx storybook add @storybook/addon-mcp`
 
 ### Databases & Data
 
