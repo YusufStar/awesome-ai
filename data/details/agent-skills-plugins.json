@@ -2546,5 +2546,52 @@
       "pricing": "https://hyperframes.studio/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/Egonex-AI/Understand-Anything": {
+    "summary": "Understand Anything is a Claude Code plugin that analyzes a project and builds a knowledge graph of its files, functions, classes and dependencies. Tree-sitter extracts structural facts deterministically, and LLM agents add plain-English summaries, architectural layers, business-domain flows and guided tours. Five agents run the main analysis, with extra agents for business domains and for Karpathy-style Markdown wikis. The graph is saved as JSON in the project, updates incrementally, and opens in an interactive local dashboard with search, diff impact analysis and chat. It is maintained by Egonex AI and released under the MIT license.",
+    "pricing": "Free and open source. Analysis uses your agent's model, so token costs depend on your plan or provider.",
+    "requirements": "Claude Code or another supported agent with model access. Viewing a committed graph without an agent needs Node.js 18 or later.",
+    "maker": "Egonex AI (Yuxiang Lin and Infinite Universe, Inc.)",
+    "license": "MIT",
+    "highlights": [
+      "Knowledge graph of files, functions, classes and dependencies",
+      "Tree-sitter parsing combined with LLM summaries",
+      "Interactive dashboard with search and guided tours",
+      "Diff impact analysis and onboarding guides",
+      "Incremental updates and an optional post-commit hook",
+      "Graph JSON can be committed and shared with a team"
+    ],
+    "useCases": [
+      "Onboarding onto a large unfamiliar codebase",
+      "Checking the impact of a change before review",
+      "Mapping business domains and flows in code",
+      "Exploring a Markdown knowledge base as a graph"
+    ],
+    "gettingStarted": [
+      "Run the two Claude Code commands on this page to add the marketplace and install the plugin.",
+      "Run the understand command in your project to build the graph.",
+      "Open the dashboard command to explore the graph, or ask questions with the chat command.",
+      "Commit the generated graph folder so teammates can view it without rerunning the analysis."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "OpenCode",
+      "Devin",
+      "Kiro"
+    ],
+    "limitations": [
+      "The first full analysis can use a large number of tokens on big projects.",
+      "Installation for most non-Claude platforms relies on a shell installer script piped from the web.",
+      "Semantic summaries come from an LLM and can be inaccurate."
+    ],
+    "links": {
+      "website": "https://understand-anything.com",
+      "github": "https://github.com/Egonex-AI/Understand-Anything"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -548,6 +548,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Skill and plugin that makes coding agents reuse existing code, the standard library and native features before writing new code. `OSS`
   - Claude Code: `/plugin marketplace add DietrichGebert/ponytail`
   - Claude Code: `/plugin install ponytail@ponytail`
+- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) - Claude Code plugin that builds an explorable knowledge graph of a codebase with a multi-agent pipeline and a local dashboard. `OSS`
+  - Claude Code: `/plugin marketplace add Egonex-AI/Understand-Anything`
+  - Claude Code: `/plugin install understand-anything`
+  - Copilot CLI: `copilot plugin install Egonex-AI/Understand-Anything:understand-anything-plugin`
 
 ### Rules & Instruction Files
 

@@ -1389,6 +1389,25 @@
         }
       ]
     },
+    "https://github.com/Egonex-AI/Understand-Anything": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add Egonex-AI/Understand-Anything",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install understand-anything",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Copilot CLI",
+          "command": "copilot plugin install Egonex-AI/Understand-Anything:understand-anything-plugin",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://code.claude.com/docs/en/memory": {
       "commands": [
         {
