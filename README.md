@@ -334,6 +334,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport stdio --scope user agent-device -- agent-device mcp`
 - [Storybook MCP](https://storybook.js.org/docs/ai/reference/mcp-server) - Storybook's official addon that lets agents look up components, write and test stories, and create UI reviews. `OSS`
   - npx: `npx storybook add @storybook/addon-mcp`
+- [PostHog MCP](https://posthog.com/docs/model-context-protocol) - PostHog's official hosted server for analytics queries, feature flags, experiments, error tracking and surveys. `Freemium`
+  - Claude Code: `claude mcp add --transport http posthog https://mcp.posthog.com/mcp -s user`
+  - Codex: `codex mcp add posthog --url https://mcp.posthog.com/mcp`
+  - npx: `npx @posthog/wizard mcp add`
 
 ### Databases & Data
 

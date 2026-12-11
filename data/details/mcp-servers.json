@@ -3465,5 +3465,53 @@
       "docs": "https://storybook.js.org/docs/ai/reference/mcp-server"
     },
     "checked": "2026-12-12"
+  },
+  "https://posthog.com/docs/model-context-protocol": {
+    "summary": "PostHog MCP is PostHog's official MCP server, run by PostHog as a hosted endpoint with OAuth sign-in. It gives an agent read and write access across PostHog products: product and web analytics, SQL queries, dashboards and insights, feature flags, experiments, error tracking, session replay, logs, surveys, LLM observability and data warehouse. The sign-in routes to the right US or EU data region automatically. Tools can be limited by feature group or by name through query parameters on the server URL. The source lives in the PostHog monorepo, and self-hosted PostHog instances can run it locally with a custom base URL.",
+    "pricing": "Connecting to the MCP server and calling its tools is free; some tools use LLMs internally and count as PostHog AI spend. PostHog's free tier includes 1 million analytics events, 5,000 session recordings and 1 million feature flag requests a month, with usage-based pricing above that.",
+    "requirements": "A PostHog Cloud account (US or EU) and an MCP client that supports remote HTTP servers with OAuth, or a personal API key for header-based auth.",
+    "maker": "PostHog",
+    "license": "MIT",
+    "highlights": [
+      "Hosted remote server with OAuth and automatic US or EU routing",
+      "Covers analytics, flags, experiments, errors, replays, surveys and logs",
+      "Runs SQL queries against PostHog data",
+      "Tools can be filtered by feature group or tool name",
+      "Setup wizard configures several clients at once",
+      "Claude Code plugin available as an alternative install"
+    ],
+    "useCases": [
+      "Creating and rolling out a feature flag from the editor",
+      "Triaging top errors and reading stack traces while fixing code",
+      "Answering product analytics questions in plain language",
+      "Checking traffic or experiment results after a deploy"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or use the PostHog wizard to configure several clients.",
+      "Sign in to PostHog in the browser when the server first connects.",
+      "Ask the agent for the top errors in your project this week.",
+      "Limit the server to the feature groups you need to keep the tool list small."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Claude Desktop",
+      "VS Code",
+      "Zed",
+      "Grok Build"
+    ],
+    "limitations": [
+      "AI-powered tools only appear when AI data processing is enabled in the organization and may be billed as PostHog AI spend.",
+      "The agent can make write changes such as creating flags, so prompt injection from untrusted data is a risk PostHog warns about.",
+      "Self-hosted PostHog requires running the server yourself with a custom base URL."
+    ],
+    "links": {
+      "website": "https://posthog.com",
+      "github": "https://github.com/PostHog/posthog/tree/master/services/mcp",
+      "docs": "https://posthog.com/docs/model-context-protocol",
+      "pricing": "https://posthog.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
