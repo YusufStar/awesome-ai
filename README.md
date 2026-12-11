@@ -377,6 +377,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first server that stores AI and human notes as linked Markdown files and serves them as a searchable knowledge graph. `OSS`
   - Claude Code: `claude mcp add basic-memory -- uvx basic-memory mcp`
   - uv: `uv tool install basic-memory`
+- [Hindsight](https://github.com/hindsightai/hindsight) - Agent memory server whose built-in MCP endpoint lets agents retain, recall and reflect on long-term memories per memory bank. `OSS`
+  - pip: `pip install hindsight-api`
+  - npx: `npx @vectorize-io/hindsight-coding-agents install claude-code`
 
 ### Design & Creative
 

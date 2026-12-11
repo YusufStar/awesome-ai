@@ -2787,5 +2787,50 @@
       "pricing": "https://basicmemory.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/hindsightai/hindsight": {
+    "summary": "Hindsight is an open-source agent memory system from Hindsight AI, the company formerly called Vectorize. It stores memories in isolated banks as world facts, experiences, observations and mental models, extracting entities, relationships and timestamps with an LLM. Recall runs semantic, keyword, graph and temporal retrieval in parallel and reranks the merged results, while reflect reasons over stored memories to answer deeper questions. Every Hindsight server ships an MCP endpoint, one per bank, that exposes retain, recall and reflect along with tools for mental models, pages, documents and banks. A separate package wires per-repository memory into coding agents such as Claude Code, Codex and Cursor.",
+    "pricing": "Self-hosting is free under the MIT license. Hindsight Cloud is pay as you go with $5 of free credit, for example $10 per million tokens retained and $0.75 per million tokens recalled, with no monthly fee.",
+    "requirements": "Docker or Python, and an API key for one of 25+ LLM providers (local Ollama, LM Studio and llama.cpp also work). Hindsight Cloud needs an account and API key.",
+    "maker": "Hindsight AI (formerly Vectorize)",
+    "license": "MIT",
+    "highlights": [
+      "Retain, recall and reflect operations over memory banks",
+      "Built-in MCP endpoint per bank, plus a multi-bank mode",
+      "Parallel semantic, keyword, graph and temporal retrieval",
+      "Observations and mental models consolidated in the background",
+      "Coding-agent package that builds memory from git history",
+      "Optional opt-in secret and PII redaction on retain"
+    ],
+    "useCases": [
+      "Long-term memory for chat assistants and support agents",
+      "Per-repository project memory for coding agents",
+      "Agents that adapt to user feedback over time"
+    ],
+    "gettingStarted": [
+      "Start a server with Docker or the pip package on this page, setting your LLM API key.",
+      "Point your MCP client at the server's per-bank MCP endpoint on port 8888.",
+      "Or run the coding-agents command on this page to wire memory into Claude Code.",
+      "Enable API key authentication before exposing the server beyond your machine."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "opencode"
+    ],
+    "limitations": [
+      "Retain uses an LLM for extraction, so self-hosting still incurs model costs.",
+      "The MCP endpoint is open by default until API key authentication is configured.",
+      "File uploads, image or video search and page export are available over HTTP only, not MCP."
+    ],
+    "links": {
+      "website": "https://hindsight.ai",
+      "github": "https://github.com/hindsightai/hindsight",
+      "docs": "https://hindsight.ai/oss/developer/mcp-server",
+      "pricing": "https://hindsight.ai/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

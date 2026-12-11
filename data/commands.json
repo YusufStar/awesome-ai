@@ -730,6 +730,20 @@
         }
       ]
     },
+    "https://github.com/hindsightai/hindsight": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install hindsight-api",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx @vectorize-io/hindsight-coding-agents install claude-code",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"
