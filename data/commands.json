@@ -373,6 +373,23 @@
         }
       ]
     },
+    "https://github.com/apify/apify-mcp-server": {
+      "hosts": [
+        "apify.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add apify \"https://mcp.apify.com\" -t http",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx @apify/actors-mcp-server",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"

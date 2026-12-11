@@ -286,6 +286,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Lightpanda](https://github.com/lightpanda-io/browser) - Headless browser written in Zig for agents and automation, with a built-in MCP server alongside CDP and a page fetch mode. `OSS`
   - Homebrew: `brew install lightpanda-io/browser/lightpanda`
 - [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) - Brave's official server for web, news, image, video and local search and grounded answers. `OSS`
+- [Apify MCP Server](https://github.com/apify/apify-mcp-server) - Apify's official server that lets agents find and run thousands of ready-made scrapers and automation Actors from Apify Store. `OSS`
+  - Claude Code: `claude mcp add apify "https://mcp.apify.com" -t http`
+  - npx: `npx @apify/actors-mcp-server`
 
 ### Developer Tools & Git
 

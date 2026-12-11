@@ -3284,5 +3284,52 @@
       "pricing": "https://agent-device.dev/router"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/apify/apify-mcp-server": {
+    "summary": "The Apify MCP Server is Apify's official MCP server for its web scraping and automation platform. Instead of installing a separate server per website, the agent searches Apify Store, reads an Actor's input schema and pricing, runs it, and reads the structured results. Actors cover jobs such as web search and fetch, Google Maps, e-commerce and social media scraping, and lead enrichment. Apify hosts the server with OAuth sign-in, and the same open-source package runs locally over stdio. Tools can be limited by category, tool name or Actor through a URL parameter or command-line flag.",
+    "pricing": "Connecting is free, and Actor runs bill to your Apify account at each Actor's price. The Free plan includes $5 of monthly platform usage; paid plans start at $19 a month (Starter), then $199 (Scale) and $999 (Business).",
+    "requirements": "An Apify account for running Actors (a few discovery tools work without one). The local server needs Node.js 22 or later and an Apify API token or Apify CLI login.",
+    "maker": "Apify",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server at mcp.apify.com with OAuth sign-in",
+      "Access to thousands of Actors from Apify Store",
+      "Shows Actor pricing before a run and supports spend caps",
+      "Tool selection by category, tool or Actor",
+      "Local stdio mode through the npm package",
+      "Search of Apify documentation and API reference"
+    ],
+    "useCases": [
+      "Pulling structured data from e-commerce, maps or social sites into an agent",
+      "Web search and page fetching for research",
+      "Lead generation and enrichment workflows",
+      "Scheduling recurring scraping runs from a chat"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page to add the hosted server.",
+      "Sign in to Apify in the browser window that opens on first use.",
+      "Ask the agent for data, for example places from Google Maps, and let it pick and run a suitable Actor.",
+      "Use the configurator at mcp.apify.com to load only the tools you need."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Actor runs are billed per Actor, so costs depend on the scrapers the agent chooses.",
+      "Search only returns free and pay-per-event Actors that pass safety filters, so rental and pay-per-result Actors are not found by the agent.",
+      "Telemetry is on by default and must be disabled with a flag or URL parameter."
+    ],
+    "links": {
+      "website": "https://mcp.apify.com",
+      "github": "https://github.com/apify/apify-mcp-server",
+      "docs": "https://docs.apify.com",
+      "pricing": "https://apify.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
