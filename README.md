@@ -363,6 +363,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npx: `npx mcp-server-kubernetes`
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - HashiCorp's server for the Terraform Registry and HCP Terraform workspaces. `OSS`
   - Claude Code: `claude mcp add terraform -s user -t stdio -- docker run -i --rm hashicorp/terraform-mcp-server`
+- [Netdata MCP](https://learn.netdata.cloud/docs/netdata-ai/mcp) - Netdata's server, built into its Agent and hosted in Netdata Cloud, for querying metrics, alerts and logs. `OSS`
 
 ### Productivity & Knowledge
 

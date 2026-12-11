@@ -3149,5 +3149,53 @@
       "pricing": "https://www.convex.dev/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://learn.netdata.cloud/docs/netdata-ai/mcp": {
+    "summary": "Netdata MCP is Netdata's official MCP server for its open-source observability platform. It is built into every Netdata Agent and Parent from version 2.6.0, and Netdata Cloud also hosts a single endpoint that covers all claimed nodes. Assistants can discover nodes and metrics, run metric queries, score metrics for root-cause analysis, read alerts and alert history, and on Parents execute live functions such as process lists and explore logs. The data is queried where it lives on Agents and Parents rather than copied elsewhere. Local Agents speak WebSocket, HTTP and SSE, with a bridge for stdio-only clients.",
+    "pricing": "The Agent and its built-in MCP server are free and open source. The hosted Netdata Cloud MCP endpoint needs a paid Business plan, which starts at $7 per node a month billed annually; the free Community plan covers up to 5 nodes but does not include Cloud MCP.",
+    "requirements": "A Netdata Agent or Parent at version 2.6.0 or later (2.7.2 or later for HTTP and SSE), reachable from the client, and its MCP API key for sensitive operations. The Cloud endpoint needs a paid Netdata Cloud plan, an API token with the mcp scope and nodes claimed to Cloud.",
+    "maker": "Netdata",
+    "license": "GPL-3.0",
+    "highlights": [
+      "Built into every Netdata Agent and Parent",
+      "Hosted Netdata Cloud endpoint across all nodes",
+      "Metric queries and correlation scoring for root-cause analysis",
+      "Alerts, alert history and live functions",
+      "WebSocket, HTTP and SSE transports with a stdio bridge",
+      "Separate MCP access control list in the Agent configuration"
+    ],
+    "useCases": [
+      "Asking an assistant why a server is slow and letting it correlate metrics",
+      "Investigating active alerts across an infrastructure",
+      "Checking processes and network connections on a node during an incident",
+      "Exploring logs through a Netdata Parent"
+    ],
+    "gettingStarted": [
+      "Install or update a Netdata Agent to version 2.6.0 or later, or use a paid Netdata Cloud space.",
+      "For a local Agent, read the generated MCP API key on the Netdata server; for Cloud, create an API token with the mcp scope.",
+      "Add the Agent's MCP address or the Cloud endpoint to your client as an HTTP server with the key or token as a bearer header, following the per-client guides in the docs.",
+      "Ask the assistant which alerts are currently raised on your nodes."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "Gemini CLI",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "The Agent accepts its MCP API key only while it is claimed to Netdata Cloud, and logs and live functions need the key.",
+      "The hosted Cloud endpoint is not available on the free Community plan.",
+      "Connecting to a remote Agent over plain HTTP sends traffic unencrypted, so it should stay on trusted networks."
+    ],
+    "links": {
+      "website": "https://www.netdata.cloud",
+      "github": "https://github.com/netdata/netdata",
+      "docs": "https://learn.netdata.cloud/docs/netdata-ai/mcp",
+      "pricing": "https://www.netdata.cloud/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }
