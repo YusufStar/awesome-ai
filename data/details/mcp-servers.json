@@ -3197,5 +3197,45 @@
       "pricing": "https://www.netdata.cloud/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/joshuayoes/ios-simulator-mcp": {
+    "summary": "iOS Simulator MCP is an open-source MCP server by Joshua Yoes for driving iOS simulators from an AI agent. It reads the simulator's accessibility information for the whole screen or a point, finds elements, and performs taps, typing, swipes and pastes. It can also take screenshots, record video, install, launch and terminate apps, open URLs and list installed apps. It works through Apple's simctl and Meta's IDB tool. It was mentioned in Anthropic's original Claude Code best practices article.",
+    "pricing": "Free and open source.",
+    "requirements": "macOS with Xcode and iOS simulators installed, Node.js, and Meta's IDB (the idb_companion binary and the fb-idb Python client).",
+    "maker": "Joshua Yoes",
+    "license": "MIT",
+    "highlights": [
+      "Accessibility tree descriptions of the screen",
+      "Tap, type, paste and swipe tools",
+      "Screenshots and video recording",
+      "Install, launch and terminate apps",
+      "Open URLs and deep links",
+      "Configurable output and IDB paths"
+    ],
+    "useCases": [
+      "Letting a coding agent verify a UI change in the simulator",
+      "Running a QA pass after implementing a feature",
+      "Capturing screenshots or video as evidence",
+      "Jumping to a screen through a deep link"
+    ],
+    "gettingStarted": [
+      "Install Xcode, the iOS simulators and IDB on your Mac.",
+      "Run the Claude Code command on this page to add the server.",
+      "Boot a simulator and ask the agent to describe what is on screen.",
+      "Ask the agent to tap through a flow and take a screenshot of the result."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "Works only on macOS and only with simulators, not physical devices or Android.",
+      "Depends on IDB, which must be installed separately and kept up to date for some features.",
+      "Versions before 1.3.3 had command injection vulnerabilities, so older installs should be updated."
+    ],
+    "links": {
+      "github": "https://github.com/joshuayoes/ios-simulator-mcp"
+    },
+    "checked": "2026-12-12"
   }
 }

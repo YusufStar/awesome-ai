@@ -321,6 +321,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add lingo --transport http https://mcp.lingo.dev/mcp --scope user`
 - [Crowdin MCP Server](https://support.crowdin.com/developer/crowdin-mcp-server/) - Crowdin's hosted server that gives AI agents access to Crowdin projects and the localization workflow through the Crowdin API, with OAuth sign-in. `Freemium`
   - Claude Code: `claude mcp add --transport http crowdin https://mcp.crowdin.com/v2/mcp`
+- [iOS Simulator MCP](https://github.com/joshuayoes/ios-simulator-mcp) - Lets agents inspect and control iOS simulators: tap, type, swipe, take screenshots, record video and manage apps. `OSS`
+  - Claude Code: `claude mcp add ios-simulator npx ios-simulator-mcp`
 
 ### Databases & Data
 

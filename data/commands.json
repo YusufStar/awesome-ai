@@ -513,6 +513,15 @@
         }
       ]
     },
+    "https://github.com/joshuayoes/ios-simulator-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add ios-simulator npx ios-simulator-mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
