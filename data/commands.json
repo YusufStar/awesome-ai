@@ -815,6 +815,25 @@
         }
       ]
     },
+    "https://github.com/DayuanJiang/next-ai-draw-io": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --scope user drawio -- npx @next-ai-drawio/mcp-server@latest",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install next-ai-drawio --marketplace anthropics/claude-plugins-community",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add drawio -- npx @next-ai-drawio/mcp-server@latest",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {

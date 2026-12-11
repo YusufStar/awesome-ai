@@ -2877,5 +2877,50 @@
       "github": "https://github.com/haris-musa/excel-mcp-server"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/DayuanJiang/next-ai-draw-io": {
+    "summary": "Next AI Draw.io is an open-source project by Dayuan Jiang for drawing and editing draw.io diagrams by chatting with an AI. It comes as a web app, a desktop app for Windows, macOS and Linux, and an MCP server published on npm. The MCP server opens a draw.io canvas in the browser that the user and the agent share, so the agent sees shapes the user selects and edits made by hand. It includes AWS, Azure, GCP and Kubernetes icon libraries, a screenshot tool for checking the rendered diagram, version history, multiple pages and export to drawio, PNG and SVG. The draw.io editor ships inside the package, so the preview works offline.",
+    "pricing": "Free and open source. The hosted web demo has a usage limit that is lifted by entering your own model provider API key.",
+    "requirements": "Node.js with npx for the MCP server. The MCP server uses the calling agent's model; the web app needs a model provider API key.",
+    "maker": "Dayuan Jiang",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Shared live canvas between user and agent",
+      "Agent reads the user's shape selection",
+      "AWS, Azure, GCP and Kubernetes icon libraries",
+      "Screenshot tool for self-checking diagrams",
+      "Version history with one-step undo of AI changes",
+      "Export to drawio, PNG and SVG"
+    ],
+    "useCases": [
+      "Cloud architecture diagrams from a text description",
+      "Flowcharts, ER diagrams and BPMN processes",
+      "Redrawing a screenshot or sketch as an editable diagram",
+      "Iterating on a diagram by hand and by chat together"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or install the plugin from the community marketplace.",
+      "Ask the agent for a diagram, such as a flowchart of a login flow.",
+      "Watch the diagram being drawn in the browser window that opens.",
+      "Select shapes and ask for changes, then export the result."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Small models tend to produce broken diagrams, because the output is long draw.io XML.",
+      "Codex asks for approval before each diagram-changing tool call unless approval modes are configured.",
+      "The plugin route needs Claude Code 2.1.275 or later."
+    ],
+    "links": {
+      "website": "https://next-ai-drawio.jiang.jp",
+      "github": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "docs": "https://next-ai-drawio.jiang.jp/en/mcp"
+    },
+    "checked": "2026-12-12"
   }
 }

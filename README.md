@@ -398,6 +398,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npx: `npx -y replicate-mcp`
 - [TwelveLabs Jockey MCP](https://docs.twelvelabs.io/docs/advanced/model-context-protocol) - TwelveLabs' hosted video-understanding server that indexes videos from URLs, searches across them and answers questions with cited clips. `Freemium`
   - Claude Code: `claude mcp add --transport http --scope user jockey https://mcp.twelvelabs.io/jockey/mcp`
+- [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) - Web app and MCP server that let an AI draw and edit draw.io diagrams on a live canvas shared with the user. `OSS`
+  - Claude Code: `claude mcp add --scope user drawio -- npx @next-ai-drawio/mcp-server@latest`
+  - Claude Code: `/plugin install next-ai-drawio --marketplace anthropics/claude-plugins-community`
+  - Codex: `codex mcp add drawio -- npx @next-ai-drawio/mcp-server@latest`
 
 ### MCP Tooling
 
