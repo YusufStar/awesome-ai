@@ -512,6 +512,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin marketplace add phuryn/pm-skills`
   - Claude Code: `claude plugin install pm-product-discovery@pm-skills`
   - Codex: `codex plugin marketplace add phuryn/pm-skills`
+- [last30days](https://github.com/mvanhorn/last30days-skill) - Agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and other sources from the last 30 days and writes one brief. `OSS`
+  - Claude Code: `/plugin marketplace add mvanhorn/last30days-skill`
+  - Claude Code: `/plugin install last30days`
+  - npx: `npx skills add mvanhorn/last30days-skill -g`
 
 ### Claude Code Plugins, Subagents & Hooks
 

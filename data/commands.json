@@ -1240,6 +1240,25 @@
         }
       ]
     },
+    "https://github.com/mvanhorn/last30days-skill": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add mvanhorn/last30days-skill",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install last30days",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add mvanhorn/last30days-skill -g",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/msitarzewski/agency-agents": {
       "commands": [
         {

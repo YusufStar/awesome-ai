@@ -2361,5 +2361,51 @@
       "github": "https://github.com/DietrichGebert/ponytail"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/mvanhorn/last30days-skill": {
+    "summary": "last30days is an agent skill by Matt Van Horn that researches a person, company or topic using what was posted in the last 30 days. It searches sources such as Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, arXiv and the web in parallel, scores results by engagement such as upvotes, likes, views and market odds, and has the agent synthesize one brief. Reddit, Hacker News, Polymarket and GitHub work without keys; a setup wizard and your own API keys or browser sessions unlock more sources. For company topics it also reads new patent filings and the company's careers page. The engine is Python and runs locally, saving briefs to a local folder that can be searched later.",
+    "pricing": "Free and open source. Some optional sources use paid third-party APIs, such as ScrapeCreators (10,000 free calls, then pay as you go) or Perplexity.",
+    "requirements": "Python 3.12 or later and a skill-capable agent. Optional API keys or logged-in browser sessions for sources such as X, TikTok, Instagram and Perplexity; yt-dlp for YouTube.",
+    "maker": "Matt Van Horn",
+    "license": "MIT",
+    "highlights": [
+      "Searches 20+ social, news and market sources in parallel",
+      "Ranks results by real engagement rather than editorial placement",
+      "Several sources work with no API key",
+      "Patent and careers-page signals for company topics",
+      "Local library of saved briefs with offline search",
+      "JSON output for scripts and workflows"
+    ],
+    "useCases": [
+      "Preparing for a meeting with a person or company",
+      "Comparing tools by what users say about them",
+      "Finding trending topics in a field",
+      "Catching up on a news story"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page in Claude Code, or the npx command for other agents.",
+      "Run the skill once on a topic; the first run starts a setup wizard for extra sources.",
+      "Add API keys only for the sources you want; keys can be stored in the macOS Keychain.",
+      "Ask for JSON output when you need the brief in a script or workflow."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Gemini CLI",
+      "Grok Build",
+      "Claude Desktop",
+      "OpenClaw"
+    ],
+    "limitations": [
+      "Coverage depends on which keys, installed tools and browser sessions are available.",
+      "Some sources rely on browser cookies or third-party scraping services, which may conflict with platform terms.",
+      "When an LLM key is present in the shell, the engine sends the topic and shortlisted results to that provider for reranking."
+    ],
+    "links": {
+      "github": "https://github.com/mvanhorn/last30days-skill"
+    },
+    "checked": "2026-12-12"
   }
 }
