@@ -364,6 +364,15 @@
         }
       ]
     },
+    "https://github.com/lightpanda-io/browser": {
+      "commands": [
+        {
+          "label": "Homebrew",
+          "command": "brew install lightpanda-io/browser/lightpanda",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"

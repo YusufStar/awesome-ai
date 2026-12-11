@@ -3014,5 +3014,49 @@
       "docs": "https://github.com/samuelgursky/davinci-resolve-mcp/blob/main/docs/install.md"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/lightpanda-io/browser": {
+    "summary": "Lightpanda is a headless browser built from scratch in Zig for AI agents and automation; it is not a Chromium fork or a WebKit patch. It runs JavaScript with V8 and exposes a Chrome DevTools Protocol server, so Puppeteer and Playwright scripts can drive it. Running it in MCP mode starts a native MCP server over stdio, or over HTTP with isolated per-agent browsing sessions. The tools cover navigation, reading pages as Markdown or an accessibility-style tree, clicking, filling forms, evaluating JavaScript and running PandaScript scripts. Its own benchmark reports about 16 times less memory and 9 times faster execution than headless Chrome on a 100-page crawl.",
+    "pricing": "The browser is free and open source under AGPL-3.0. Lightpanda Cloud has a free Explorer plan with 10 browser hours a month, and a Builder plan at $19 a month with 300 browser hours, then $0.08 an hour; a commercial licence without AGPL obligations is sold separately.",
+    "requirements": "Linux or macOS on x86_64 or aarch64 (Windows only through WSL2). Linux binaries need glibc. The hosted cloud endpoint needs a Lightpanda Cloud token.",
+    "maker": "Lightpanda",
+    "license": "AGPL-3.0",
+    "highlights": [
+      "Native MCP server over stdio or HTTP",
+      "Separate browsing sessions per agent in HTTP mode",
+      "Tool list can be trimmed to keep client context small",
+      "CDP server for Puppeteer and Playwright",
+      "Page dumps as HTML, Markdown, PNG, PDF or structured data",
+      "Optional robots.txt compliance"
+    ],
+    "useCases": [
+      "Giving a coding agent a lightweight browser for reading and testing pages",
+      "Running many concurrent agent browsing sessions on one machine",
+      "Crawling and extracting page content as Markdown",
+      "Replacing headless Chrome in existing Puppeteer or Playwright scripts"
+    ],
+    "gettingStarted": [
+      "Install the binary with the Homebrew command on this page, or download a nightly build for Linux or macOS.",
+      "Add Lightpanda to your MCP client configuration with the mcp argument so the client starts it over stdio.",
+      "Optionally expose only the tools you need to keep the tool definitions short.",
+      "For several agents at once, start the MCP server on an HTTP port so each agent gets its own session."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "limitations": [
+      "Web platform coverage is still incomplete compared with Chromium, so some sites may not render or behave correctly.",
+      "There is no native Windows build, and usage telemetry is on by default until disabled with an environment variable.",
+      "The AGPL-3.0 license has obligations for network use and embedding; a commercial licence is needed to avoid them."
+    ],
+    "links": {
+      "website": "https://lightpanda.io",
+      "github": "https://github.com/lightpanda-io/browser",
+      "docs": "https://lightpanda.io/docs/usage/mcp",
+      "pricing": "https://lightpanda.io/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

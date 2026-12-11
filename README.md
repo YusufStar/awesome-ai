@@ -283,6 +283,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) - Web search, extract, map, crawl and research tools backed by the Tavily API. `OSS`
   - Claude Code: `claude mcp add --transport http tavily https://mcp.tavily.com/mcp`
   - npx: `npx -y tavily-mcp@latest`
+- [Lightpanda](https://github.com/lightpanda-io/browser) - Headless browser written in Zig for agents and automation, with a built-in MCP server alongside CDP and a page fetch mode. `OSS`
+  - Homebrew: `brew install lightpanda-io/browser/lightpanda`
 
 ### Developer Tools & Git
 
