@@ -1022,6 +1022,15 @@
         }
       ]
     },
+    "https://github.com/yusufkaraaslan/Skill_Seekers": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "pip install skill-seekers",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/mattpocock/skills": {
       "commands": [
         {

@@ -462,6 +462,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Claude Marketplace Plugins](https://claude.com/plugins) - Anthropic's web catalog of plugins for Claude and Claude Code that bundle tools, skills and integrations. `Free`
 - [ClawHub](https://clawhub.ai) - Public registry for publishing, versioning and installing skills and plugins for OpenClaw agents. `OSS`
   - npm: `npm i -g clawhub`
+- [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) - Python CLI and MCP server that turns documentation sites, GitHub repos, PDFs, videos and other sources into Claude skills or RAG-ready data. `OSS`
+  - pip: `pip install skill-seekers`
 
 ### Community Skill Packs
 

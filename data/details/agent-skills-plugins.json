@@ -2593,5 +2593,50 @@
       "github": "https://github.com/Egonex-AI/Understand-Anything"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/yusufkaraaslan/Skill_Seekers": {
+    "summary": "Skill Seekers is a Python command-line tool that converts documentation websites, GitHub repositories, local codebases, PDFs, videos, notebooks, wikis and other sources (18 types in all) into structured knowledge assets. Its main output is a SKILL.md with reference files that can be packaged for Claude, Gemini, OpenAI and other LLM platforms, and the same scrape can be exported to RAG frameworks and vector databases such as LangChain, LlamaIndex, Chroma and Qdrant. It can combine several sources into one skill with conflict detection, and enhance the result with an LLM through an API or a local coding agent. An MCP server with 40 tools lets assistants run the same workflow.",
+    "pricing": "Free and open source. Optional AI enhancement through a hosted API is billed by that provider.",
+    "requirements": "Python 3.10 or later and Git. Optional extras add MCP, video, Notion, Confluence and other sources; API mode needs an LLM provider key.",
+    "maker": "Yusuf Karaaslan",
+    "license": "MIT",
+    "highlights": [
+      "18 source types including docs sites, repos, PDFs and videos",
+      "22 export targets across LLM platforms and vector databases",
+      "Multi-source skills with conflict detection",
+      "Enhancement through an API or a local coding agent",
+      "MCP server with 40 tools",
+      "Quality scoring with a threshold gate"
+    ],
+    "useCases": [
+      "Turning a framework's documentation into a Claude skill",
+      "Building a skill from a codebase for a coding agent",
+      "Preparing chunked documents for a RAG pipeline",
+      "Keeping skills updated when documentation changes"
+    ],
+    "gettingStarted": [
+      "Run the pip command on this page.",
+      "Create a skill by pointing the tool at a documentation site, repository or file.",
+      "Package the output for your target platform, such as a Claude skill ZIP.",
+      "Run the setup wizard if you are unsure which optional extras you need."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "Cline",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Large documentation sets can take a long time to scrape.",
+      "Many source types need separate optional extras.",
+      "Generated skills still need review, since content comes from scraping and AI enhancement."
+    ],
+    "links": {
+      "website": "https://skillseekersweb.com",
+      "github": "https://github.com/yusufkaraaslan/Skill_Seekers"
+    },
+    "checked": "2026-12-12"
   }
 }
