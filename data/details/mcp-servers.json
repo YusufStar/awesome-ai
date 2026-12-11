@@ -2423,5 +2423,240 @@
       "docs": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/"
     },
     "checked": "2026-12-10"
+  },
+  "https://docs.expo.dev/eas/ai/mcp/": {
+    "summary": "Expo MCP Server is Expo's own remote MCP server for Expo and React Native projects. Signed in with an Expo account, a coding agent can ask about Expo and EAS, run builds and workflows, and interact with an iOS Simulator. Adding the expo-mcp package to the app turns on local capabilities against a running development server: simulator screenshots, tapping views and finding them by testID, app logs, React Native DevTools and an Expo Router sitemap. That makes it a first step for agent-driven checks of an Expo app before a full end-to-end suite.",
+    "pricing": "Included on the free Expo plan with fair-use limits and on paid plans from Starter ($19 a month plus usage). The documentation search tool needs a paid plan, and some tools start billable resources such as cloud simulators.",
+    "requirements": "An Expo account and an MCP client that supports remote HTTP servers with OAuth. Local capabilities need the expo-mcp package, SDK 54 or later and a running dev server; iOS automation runs on the Simulator on macOS.",
+    "maker": "Expo",
+    "highlights": [
+      "Remote server at mcp.expo.dev with OAuth sign-in",
+      "Local tools for screenshots, taps by testID and app logs",
+      "Expo Router sitemap and React Native DevTools from the agent",
+      "EAS builds and workflows from a conversation",
+      "Registered automatically by the Expo Claude Code plugin"
+    ],
+    "useCases": [
+      "Letting a coding agent check an Expo screen it just changed",
+      "Running quick UI smoke checks on the iOS Simulator",
+      "Reading app logs while debugging with an agent",
+      "Starting EAS builds and workflows from the editor"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the server to Claude Code.",
+      "Run /mcp in Claude Code and sign in with your Expo account.",
+      "For local tools, add expo-mcp as a dev dependency and start the dev server with the MCP flag from the docs.",
+      "Reconnect the MCP client after the dev server starts so the local tools appear."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Codex"
+    ],
+    "limitations": [
+      "Local capabilities need SDK 54 or later.",
+      "The local tools work only while the development server runs.",
+      "Some tools need a paid plan or use billable resources."
+    ],
+    "links": {
+      "website": "https://docs.expo.dev/eas/ai/mcp/",
+      "pricing": "https://expo.dev/pricing"
+    },
+    "checked": "2026-12-11"
+  },
+  "https://docs.maestro.dev/get-started/maestro-mcp": {
+    "summary": "Maestro is an open-source end-to-end UI testing framework for mobile and web apps, with tests written as YAML flows. Its MCP server ships inside the Maestro CLI, so there is nothing extra to install: a coding agent can list devices, inspect the screen, take screenshots and write, run and debug flows on a local simulator or emulator. Optional cloud tools run the same flows on Maestro Cloud devices. It is a common choice for testing React Native and Expo apps end to end.",
+    "pricing": "The CLI and the MCP server are free and open source. Maestro Cloud, used by the cloud tools, is a paid service.",
+    "requirements": "The Maestro CLI and Java 17 or later, plus an iOS Simulator or Android emulator. The cloud tools need a Maestro login or API key.",
+    "maker": "mobile.dev",
+    "license": "Apache-2.0",
+    "highlights": [
+      "MCP server built into the Maestro CLI",
+      "Tools to list devices, inspect the screen, take screenshots and run flows",
+      "Tests are readable YAML flows",
+      "Works for iOS, Android, React Native, Expo and web apps",
+      "Optional runs on Maestro Cloud devices"
+    ],
+    "useCases": [
+      "Having a coding agent write and fix end-to-end tests for a mobile app",
+      "Checking a user flow on a simulator after a change",
+      "Moving end-to-end tests to CI with readable flows"
+    ],
+    "gettingStarted": [
+      "Install the Maestro CLI as described in its documentation.",
+      "Run the setup command on this page for Claude Code or Codex.",
+      "Boot a simulator or emulator with your app installed.",
+      "Ask the agent to inspect the screen and write a flow for one user journey."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Needs Java 17 or later on the machine.",
+      "Cloud tools need a paid Maestro Cloud account."
+    ],
+    "links": {
+      "website": "https://maestro.dev",
+      "github": "https://github.com/mobile-dev-inc/maestro",
+      "docs": "https://docs.maestro.dev/get-started/maestro-mcp"
+    },
+    "checked": "2026-12-11"
+  },
+  "https://github.com/mobile-next/mobile-mcp": {
+    "summary": "Mobile MCP is an open-source MCP server from Mobile Next that lets AI agents drive iOS and Android apps on simulators, emulators and real devices. The agent reads the screen through structured accessibility snapshots, or taps by coordinates from screenshots when no accessibility data is available. On iOS it uses native accessibility and WebDriverAgent; on Android it uses ADB and UI Automator. It works with Claude Code, Codex, Cursor and other MCP clients, and is a framework-neutral way to exercise a React Native or native app from an agent.",
+    "pricing": "Free and open source. Mobile Next also sells cloud iOS and Android devices.",
+    "requirements": "Node.js. For iOS, Xcode with a booted simulator, or go-ios and WebDriverAgent for real devices. For Android, the Android SDK with an emulator, or adb with USB debugging for real devices.",
+    "maker": "Mobile Next",
+    "license": "Apache-2.0",
+    "highlights": [
+      "iOS and Android, on simulators, emulators and real devices",
+      "Accessibility snapshots, with screenshot taps as a fallback",
+      "Claude Code plugin plus a plain MCP install",
+      "Runs over stdio, with an optional server mode"
+    ],
+    "useCases": [
+      "Letting an agent walk through an app to reproduce a bug",
+      "Exploratory testing of a React Native or native build",
+      "Checking a screen on both platforms after a change"
+    ],
+    "gettingStarted": [
+      "Start a simulator or emulator, or connect a device.",
+      "Run the setup command on this page to add the server to Claude Code.",
+      "Ask the agent to open your app and describe the current screen."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Real iOS devices need extra setup with go-ios and WebDriverAgent.",
+      "It drives the UI but does not produce a test suite by itself."
+    ],
+    "links": {
+      "github": "https://github.com/mobile-next/mobile-mcp"
+    },
+    "checked": "2026-12-11"
+  },
+  "https://lingo.dev/en/docs/mcp/setup": {
+    "summary": "Lingo.dev is a localization platform for developers. Its hosted MCP server lets a coding agent create a localization engine, add glossary terms, tune translation rules and compare engines from the conversation. The open-source Lingo.dev CLI then pushes source files and pulls translations from a terminal or CI, across formats such as JSON, YAML, Markdown, CSV and PO. Together they cover setting up i18n and keeping translations in step with code changes.",
+    "pricing": "Free Sandbox plan ($0 plus usage, 100K output tokens a day), with MCP included. Production costs $99 a month plus usage. Usage is billed per output token and per engine.",
+    "requirements": "A Lingo.dev account and an MCP client that supports remote HTTP servers with OAuth. The CLI needs Node.js.",
+    "maker": "Lingo.dev",
+    "license": "Apache-2.0 (CLI)",
+    "highlights": [
+      "Remote server with OAuth sign-in, no API key to paste",
+      "Create and compare localization engines from the agent",
+      "Glossary terms and translation rules",
+      "Open-source CLI for terminal and CI translation",
+      "Eighteen file formats in the CLI"
+    ],
+    "useCases": [
+      "Adding i18n to an app with a coding agent",
+      "Keeping a glossary consistent across languages",
+      "Translating new strings in CI on every change"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the server to Claude Code.",
+      "Sign in through the browser when the client asks.",
+      "Ask the agent to create a localization engine for your project.",
+      "Install the CLI and run it in your repository to translate files."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Sandbox data is kept for 7 days.",
+      "Translation usage is billed on top of the plan."
+    ],
+    "links": {
+      "website": "https://lingo.dev",
+      "github": "https://github.com/lingodotdev/lingo.dev",
+      "pricing": "https://lingo.dev/en/pricing"
+    },
+    "checked": "2026-12-11"
+  },
+  "https://support.crowdin.com/developer/crowdin-mcp-server/": {
+    "summary": "The Crowdin MCP Server is Crowdin's hosted MCP server for its localization platform. It connects an AI agent to Crowdin through the Crowdin API, so the agent can work with projects, files, strings and translations as part of the localization workflow. It signs in with OAuth in the browser, or with a personal access token, and Crowdin Enterprise has its own endpoint per organization.",
+    "pricing": "Crowdin has a free plan for public projects (up to 40K hosted words and one private project). Pro starts at $75 a month, billed annually.",
+    "requirements": "A Crowdin account and an MCP client that supports remote HTTP servers.",
+    "maker": "Crowdin",
+    "highlights": [
+      "Remote server at mcp.crowdin.com",
+      "OAuth sign-in or a personal access token",
+      "Separate endpoint for Crowdin Enterprise organizations",
+      "Works through the Crowdin API"
+    ],
+    "useCases": [
+      "Checking translation progress from a coding agent",
+      "Uploading new source strings after a code change",
+      "Pulling finished translations into a repository"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the server to Claude Code.",
+      "Sign in with your Crowdin account when the client asks.",
+      "Ask the agent to list your Crowdin projects."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "The older V1 endpoint is deprecated; use the v2 address.",
+      "Enterprise organizations must use their own endpoint."
+    ],
+    "links": {
+      "website": "https://crowdin.com",
+      "docs": "https://support.crowdin.com/developer/crowdin-mcp-server/",
+      "pricing": "https://crowdin.com/pricing"
+    },
+    "checked": "2026-12-11"
+  },
+  "https://docs.twelvelabs.io/docs/advanced/model-context-protocol": {
+    "summary": "TwelveLabs makes video-understanding models: Marengo for video embeddings and search, and Pegasus for turning video into text. Its Jockey MCP server brings them to AI agents: it keeps knowledge stores of videos added from URLs, reports indexing status, searches across videos and answers questions with citations to the matching clips. A separate TwelveLabs server handles single-video search, analysis and embeddings. Sign-in is OAuth with a TwelveLabs account.",
+    "pricing": "Free plan for exploring the APIs with 3 GB of storage. Plus costs $29 a month and Pro $99 a month.",
+    "requirements": "A TwelveLabs account and an MCP client that supports remote HTTP servers with OAuth.",
+    "maker": "TwelveLabs",
+    "highlights": [
+      "Search across a collection of videos in plain language",
+      "Answers cite the matching clips",
+      "Videos are added from URLs",
+      "OAuth sign-in, no API key to paste",
+      "Separate server for single-video analysis and embeddings"
+    ],
+    "useCases": [
+      "Finding the moments in long videos that match a description",
+      "Summarizing a collection of videos",
+      "Reviewing video content against a checklist with cited clips"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the server to Claude Code.",
+      "Run /mcp, choose jockey and sign in with your TwelveLabs account.",
+      "Add a video by URL and ask a question about it."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor"
+    ],
+    "limitations": [
+      "Videos are uploaded to TwelveLabs for indexing.",
+      "The free plan's storage is limited."
+    ],
+    "links": {
+      "website": "https://www.twelvelabs.io",
+      "docs": "https://docs.twelvelabs.io/docs/advanced/model-context-protocol",
+      "pricing": "https://www.twelvelabs.io/pricing"
+    },
+    "checked": "2026-12-11"
   }
 }

@@ -3,11 +3,11 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, weekly-updated list of AI tools, MCP servers, agent skills and open models, sorted by category.**
-429 entries in 15 categories, 304 with a copy-paste setup command.
+438 entries in 15 categories, 315 with a copy-paste setup command.
 
 [**Browse the website**](https://awesome-ai.yusufstar.com) · [Connect your AI](#use-this-list-from-your-ai) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
-<sub>Last updated: 2026-12-10 · Every link checked by hand and by a weekly link checker.</sub>
+<sub>Last updated: 2026-12-11 · Every link checked by hand and by a weekly link checker.</sub>
 
 </div>
 
@@ -307,6 +307,17 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http linear-server https://mcp.linear.app/mcp`
 - [GitLab MCP Server](https://docs.gitlab.com/user/model_context_protocol/mcp_server/) - Built-in GitLab server that lets AI tools work with projects, issues, merge requests and pipelines. `Freemium`
   - Claude Code: `claude mcp add -s user --transport http GitLab https://<gitlab.example.com>/api/v4/mcp`
+- [Expo MCP Server](https://docs.expo.dev/eas/ai/mcp/) - Expo's hosted server for Expo and React Native projects; with the expo-mcp package in the app it also takes simulator screenshots, taps views by testID and reads app logs. `Freemium`
+  - Claude Code: `claude mcp add --transport http expo https://mcp.expo.dev/mcp`
+- [Maestro MCP](https://docs.maestro.dev/get-started/maestro-mcp) - Server built into the Maestro CLI that lets coding agents inspect screens and write, run and debug end-to-end UI tests for mobile and web apps. `OSS`
+  - Claude Code: `claude mcp add maestro -- maestro mcp`
+  - Codex: `codex mcp add maestro -- maestro mcp`
+- [Mobile MCP](https://github.com/mobile-next/mobile-mcp) - Lets agents drive iOS and Android simulators, emulators and real devices through accessibility snapshots or screenshots, for testing apps from a coding agent. `OSS`
+  - Claude Code: `claude mcp add mobile-mcp -- npx -y @mobilenext/mobile-mcp@latest`
+- [Lingo.dev MCP](https://lingo.dev/en/docs/mcp/setup) - Lingo.dev's hosted server that lets a coding agent create and tune a localization engine with glossary terms and rules; its open-source CLI translates i18n files from a terminal or CI. `Freemium`
+  - Claude Code: `claude mcp add lingo --transport http https://mcp.lingo.dev/mcp --scope user`
+- [Crowdin MCP Server](https://support.crowdin.com/developer/crowdin-mcp-server/) - Crowdin's hosted server that gives AI agents access to Crowdin projects and the localization workflow through the Crowdin API, with OAuth sign-in. `Freemium`
+  - Claude Code: `claude mcp add --transport http crowdin https://mcp.crowdin.com/v2/mcp`
 
 ### Databases & Data
 
@@ -371,6 +382,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Replicate MCP](https://replicate.com/docs/reference/mcp) - Replicate's server for searching hosted models, running predictions and fetching model metadata through its HTTP API. `Paid`
   - Claude Code: `claude mcp add replicate https://mcp.replicate.com/sse --transport sse --scope user`
   - npx: `npx -y replicate-mcp`
+- [TwelveLabs Jockey MCP](https://docs.twelvelabs.io/docs/advanced/model-context-protocol) - TwelveLabs' hosted video-understanding server that indexes videos from URLs, searches across them and answers questions with cited clips. `Freemium`
+  - Claude Code: `claude mcp add --transport http --scope user jockey https://mcp.twelvelabs.io/jockey/mcp`
 
 ### MCP Tooling
 
@@ -419,6 +432,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Stripe AI](https://github.com/stripe/ai) - Stripe's agent plugins and skills for building Stripe integrations with current best practices. `OSS`
   - Claude Code: `claude plugin install stripe@claude-plugins-official`
   - Codex: `codex plugin add stripe@openai-curated`
+- [Expo Skills](https://github.com/expo/skills) - The Expo team's official agent skills for Expo Router, native UI, SDK upgrades and EAS builds, updates and workflows; the Claude Code plugin also adds the Expo MCP server. `OSS`
+  - Claude Code: `claude plugin install expo@claude-plugins-official`
+  - npx: `npx skills@latest add expo/skills --skill '*'`
 
 ### Skill Managers & Directories
 
@@ -459,6 +475,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin install agent-skills@addy-agent-skills`
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Corey Haines' skills for marketing work such as conversion optimization, copywriting, SEO and analytics. `OSS`
   - npx: `npx skills add coreyhaines31/marketingskills`
+- [Callstack React Native Skills](https://github.com/callstackincubator/agent-skills) - Callstack's React Native skills for performance, React Navigation, upgrades, library creation and brownfield migration. `OSS`
+  - npx: `npx skills@latest add callstackincubator/agent-skills --skill react-native-best-practices`
+- [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local FFmpeg toolkit for coding agents, as a skill or MCP server: probes media, finds scene changes, silence and black or frozen frames, builds contact sheets and checks its own edits. `OSS`
+  - npx: `npx ffmpeg-skill`
 
 ### Claude Code Plugins, Subagents & Hooks
 

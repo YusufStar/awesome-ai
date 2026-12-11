@@ -454,6 +454,56 @@
         }
       ]
     },
+    "https://docs.expo.dev/eas/ai/mcp/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http expo https://mcp.expo.dev/mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
+    "https://docs.maestro.dev/get-started/maestro-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add maestro -- maestro mcp",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add maestro -- maestro mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
+    "https://github.com/mobile-next/mobile-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add mobile-mcp -- npx -y @mobilenext/mobile-mcp@latest",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
+    "https://lingo.dev/en/docs/mcp/setup": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add lingo --transport http https://mcp.lingo.dev/mcp --scope user",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
+    "https://support.crowdin.com/developer/crowdin-mcp-server/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http crowdin https://mcp.crowdin.com/v2/mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
@@ -691,6 +741,15 @@
         }
       ]
     },
+    "https://docs.twelvelabs.io/docs/advanced/model-context-protocol": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http --scope user jockey https://mcp.twelvelabs.io/jockey/mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {
@@ -846,6 +905,20 @@
         }
       ]
     },
+    "https://github.com/expo/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install expo@claude-plugins-official",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills@latest add expo/skills --skill '*'",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
@@ -990,6 +1063,24 @@
           "label": "npx",
           "command": "npx skills add coreyhaines31/marketingskills",
           "approved": "2026-12-10"
+        }
+      ]
+    },
+    "https://github.com/callstackincubator/agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills@latest add callstackincubator/agent-skills --skill react-native-best-practices",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
+    "https://github.com/kajisho5/ffmpeg-skill": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx ffmpeg-skill",
+          "approved": "2026-12-11"
         }
       ]
     },

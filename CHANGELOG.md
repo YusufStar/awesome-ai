@@ -2,6 +2,13 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-11
+
+- Added mobile testing for Expo and React Native: Expo MCP Server, Maestro MCP and Mobile MCP (MCP Servers), Expo Skills and Callstack React Native Skills (Agent Skills).
+- Added localization: Lingo.dev MCP and Crowdin MCP Server (MCP Servers).
+- Added video analysis: TwelveLabs Jockey MCP (MCP Servers) and ffmpeg-skill (Agent Skills).
+- The website and MCP server moved to awesome-ai.yusufstar.com.
+
 ## 2026-12-10
 
 - First release: 429 entries in 15 categories, every link checked by hand.

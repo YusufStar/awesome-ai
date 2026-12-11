@@ -1816,5 +1816,111 @@
       "github": "https://github.com/VoltAgent/awesome-agent-skills"
     },
     "checked": "2026-12-10"
+  },
+  "https://github.com/expo/skills": {
+    "summary": "Expo Skills is the Expo team's official collection of agent skills for Expo projects and Expo Application Services. The framework skills cover Expo Router, animation, native UI and SDK upgrades; the EAS skills cover builds, workflows, updates, app store submission, hosting and observability. Installed as a Claude Code plugin, it also registers the Expo MCP server.",
+    "pricing": "Free and open source. EAS services used by some skills have their own free and paid plans.",
+    "requirements": "Claude Code or another agent that supports skills. EAS skills need an Expo account.",
+    "maker": "Expo",
+    "license": "MIT",
+    "highlights": [
+      "Official skills from the Expo team",
+      "Expo Router, native UI and SDK upgrade skills",
+      "EAS build, update, workflow and store skills",
+      "Claude Code plugin that also adds the Expo MCP server",
+      "Installable for other agents with the skills CLI"
+    ],
+    "useCases": [
+      "Upgrading an Expo app to a new SDK with an agent",
+      "Building screens that follow Expo Router conventions",
+      "Setting up EAS builds and updates"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code setup command on this page, or the npx command for other agents.",
+      "Restart the agent so it loads the skills.",
+      "Ask for an Expo task, such as an SDK upgrade, and let the matching skill load."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "limitations": [
+      "Some skills depend on paid EAS services."
+    ],
+    "links": {
+      "github": "https://github.com/expo/skills",
+      "website": "https://expo.dev"
+    },
+    "checked": "2026-12-11"
+  },
+  "https://github.com/callstackincubator/agent-skills": {
+    "summary": "Callstack's agent skills are a collection of React Native skills for AI coding assistants, from one of the main React Native consultancies. They cover performance best practices, React Navigation, React Native upgrades, creating libraries, TV apps and assessing or carrying out brownfield migrations, with testing skills that point to Callstack's separate testing tools.",
+    "pricing": "Free and open source.",
+    "requirements": "An agent that supports skills, such as Claude Code, and Node.js for the skills CLI.",
+    "maker": "Callstack",
+    "license": "MIT",
+    "highlights": [
+      "React Native performance best practices",
+      "React Navigation and upgrade skills",
+      "Library creation and brownfield migration skills",
+      "Install one skill or the whole set"
+    ],
+    "useCases": [
+      "Finding performance problems in a React Native app",
+      "Upgrading React Native with an agent",
+      "Planning a migration of a native app to React Native"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the best-practices skill.",
+      "Install the other skills the same way by name.",
+      "Ask the agent to review a slow screen."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "links": {
+      "github": "https://github.com/callstackincubator/agent-skills"
+    },
+    "checked": "2026-12-11"
+  },
+  "https://github.com/kajisho5/ffmpeg-skill": {
+    "summary": "ffmpeg-skill gives a coding agent a local video toolkit built on FFmpeg, usable as an agent skill or an MCP server. It probes media (duration, frame rate, codecs, HDR, audio streams), finds scene changes, audio peaks and silence, builds contact sheets and frames, detects letterboxing and checks for black or frozen frames. For edits it follows probe, edit, verify: the agent checks its own output, and a local review page shows each step. Nothing is uploaded and no API key is needed.",
+    "pricing": "Free and open source.",
+    "requirements": "Node.js 16 or later, Python 3.10 or later and FFmpeg.",
+    "maker": "kajisho5",
+    "license": "MIT",
+    "highlights": [
+      "Media probing, scene, silence and black-frame detection",
+      "Contact sheets and frame extraction for visual review",
+      "Works as a skill or an MCP server",
+      "Agent verifies its own edits",
+      "Runs locally with no account or API key"
+    ],
+    "useCases": [
+      "Analyzing a video before review or moderation",
+      "Cutting and captioning clips with an agent",
+      "Checking exports for dead air or frozen frames"
+    ],
+    "gettingStarted": [
+      "Install FFmpeg if it is not already on the machine.",
+      "Run the setup command on this page to install the skill.",
+      "Run its doctor command to check the environment.",
+      "Ask the agent to probe a video and describe its scenes."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Analysis is signal-based; understanding what is said or shown needs a transcription or vision model alongside it."
+    ],
+    "links": {
+      "github": "https://github.com/kajisho5/ffmpeg-skill"
+    },
+    "checked": "2026-12-11"
   }
 }
