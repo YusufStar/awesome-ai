@@ -435,6 +435,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Expo Skills](https://github.com/expo/skills) - The Expo team's official agent skills for Expo Router, native UI, SDK upgrades and EAS builds, updates and workflows; the Claude Code plugin also adds the Expo MCP server. `OSS`
   - Claude Code: `claude plugin install expo@claude-plugins-official`
   - npx: `npx skills@latest add expo/skills --skill '*'`
+- [Remotion Skills](https://github.com/remotion-dev/skills) - Remotion's official Agent Skills for creating, editing and rendering videos written in React with Remotion. `Freemium`
+  - npx: `npx skills add remotion-dev/skills`
+  - npx: `npx remotion skills add`
 
 ### Skill Managers & Directories
 

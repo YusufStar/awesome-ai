@@ -919,6 +919,20 @@
         }
       ]
     },
+    "https://github.com/remotion-dev/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add remotion-dev/skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx remotion skills add",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

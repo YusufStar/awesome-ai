@@ -1922,5 +1922,50 @@
       "github": "https://github.com/kajisho5/ffmpeg-skill"
     },
     "checked": "2026-12-11"
+  },
+  "https://github.com/remotion-dev/skills": {
+    "summary": "Remotion Skills is the official set of Agent Skills maintained by Remotion, the framework for making videos programmatically with React. The skills teach a coding agent Remotion's best practices for compositions, animation, layout, typography, audio, captions and timing. Separate skills cover creating a project, launching the Studio preview, rendering videos or stills, map animations, reusable Elements, Mediabunny multimedia handling, upgrades and license questions. A docs skill searches the Remotion documentation and fetches pages as Markdown so the agent works from current API references. The repository is generated from the Remotion monorepo and follows the open Agent Skills format.",
+    "pricing": "The skills cost nothing to install. Remotion itself is free for individuals and companies of up to 3 people; larger companies need a company license, such as Remotion for Creators at $25 per seat per month or Remotion for Automators at $0.01 per render with a $100 monthly minimum.",
+    "requirements": "A Remotion project (or Node.js to create one) and an agent that supports Agent Skills, such as Claude Code, Codex or Cursor.",
+    "maker": "Remotion",
+    "highlights": [
+      "Umbrella best-practices skill that covers all the others",
+      "Skills to create projects, preview in Studio and render videos",
+      "Map animations, captions and reusable Elements",
+      "Documentation search that returns pages as Markdown",
+      "Upgrade skill for Remotion packages and installed skills",
+      "Offered automatically when creating a new Remotion project"
+    ],
+    "useCases": [
+      "Generating a promo or explainer video from a prompt",
+      "Animating maps, routes and title cards in React",
+      "Adding captions and subtitles to a video project",
+      "Building a SaaS product that renders videos with Remotion"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page inside a Remotion project, or use the skills CLI command if Remotion is not installed yet.",
+      "New projects created with the Remotion project generator can add the skills during setup.",
+      "Use the best-practices skill when you are not sure which specific skill applies.",
+      "Ask the agent to launch the Studio to preview the result, then render it."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "Kimi Code",
+      "Grok Build"
+    ],
+    "limitations": [
+      "The skills repository has no license file of its own, and Remotion is source-available under the Remotion License rather than open source.",
+      "Companies with more than 3 people need a paid Remotion company license to use Remotion itself."
+    ],
+    "links": {
+      "website": "https://www.remotion.dev",
+      "github": "https://github.com/remotion-dev/skills",
+      "docs": "https://www.remotion.dev/docs/agents/skills",
+      "pricing": "https://www.remotion.dev/docs/license/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
