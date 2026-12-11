@@ -289,6 +289,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server) - Apify's official server that lets agents find and run thousands of ready-made scrapers and automation Actors from Apify Store. `OSS`
   - Claude Code: `claude mcp add apify "https://mcp.apify.com" -t http`
   - npx: `npx @apify/actors-mcp-server`
+- [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) - Bright Data's official server for web search, page scraping, pre-built scrapers and remote browser automation. `OSS`
+  - Claude Code: `claude mcp add --transport http brightdata "https://mcp.brightdata.com/mcp?token=YOUR_API_TOKEN"`
+  - npx: `npx @brightdata/mcp`
 
 ### Developer Tools & Git
 

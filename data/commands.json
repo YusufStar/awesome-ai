@@ -390,6 +390,23 @@
         }
       ]
     },
+    "https://github.com/brightdata/brightdata-mcp": {
+      "hosts": [
+        "brightdata.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http brightdata \"https://mcp.brightdata.com/mcp?token=YOUR_API_TOKEN\"",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx @brightdata/mcp",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"

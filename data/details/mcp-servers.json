@@ -3331,5 +3331,50 @@
       "pricing": "https://apify.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/brightdata/brightdata-mcp": {
+    "summary": "Bright Data MCP is Bright Data's official MCP server for public web data. It exposes 33 tools for Google and Bing search, fetching any page as Markdown, text, HTML or JSON-LD, running more than 1,200 pre-built scrapers for sites such as Amazon, LinkedIn and YouTube, and driving a remote browser. It also offers company and people search, filtered queries over Bright Data's pre-collected datasets, and collecting answers from ChatGPT. Requests go through Bright Data's proxy and unblocking infrastructure. It runs as a hosted server or locally over stdio, and tools can be limited by group or name.",
+    "pricing": "Every account gets 5,000 free requests a month with no credit card. After that, pay as you go costs $1.50 per 1,000 results for search and scraping and $8 per GB for browser navigation, with spend caps available.",
+    "requirements": "A Bright Data account and API token. The local server needs Node.js and npx.",
+    "maker": "Bright Data",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server or local stdio package",
+      "33 tools for search, scraping, structured data and browser control",
+      "More than 1,200 pre-built scrapers returning JSON",
+      "Tool groups and per-tool selection to reduce context",
+      "Geo-targeting included in the free tier",
+      "Optional rate limiting and timeouts"
+    ],
+    "useCases": [
+      "Answering questions from live search results instead of training data",
+      "Extracting product, profile or listing data as clean JSON",
+      "Reading pages that block simple scrapers",
+      "Automating multi-step browsing in a remote browser"
+    ],
+    "gettingStarted": [
+      "Create a Bright Data account and copy an API token from the account settings.",
+      "Run the Claude Code command on this page with your token in place of the placeholder.",
+      "Ask the agent to search the web or fetch a page to confirm the connection.",
+      "Limit the server to the tool groups you need with the groups or tools URL parameter."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "The hosted URL carries the API token as a query parameter, so treat the configured URL as a secret.",
+      "Usage beyond the free tier is billed per result or per GB, and dataset and scraper runs bill per record.",
+      "Large scraper results can fill an agent's context unless limits are kept low."
+    ],
+    "links": {
+      "website": "https://brightdata.com/ai/mcp-server",
+      "github": "https://github.com/brightdata/brightdata-mcp",
+      "pricing": "https://brightdata.com/pricing/mcp-server"
+    },
+    "checked": "2026-12-12"
   }
 }
