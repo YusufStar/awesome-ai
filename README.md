@@ -438,6 +438,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Remotion Skills](https://github.com/remotion-dev/skills) - Remotion's official Agent Skills for creating, editing and rendering videos written in React with Remotion. `Freemium`
   - npx: `npx skills add remotion-dev/skills`
   - npx: `npx remotion skills add`
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) - Obsidian's official Agent Skills for working with Obsidian Markdown, Bases, JSON Canvas, the Obsidian CLI and vaults. `OSS`
+  - Claude Code: `claude plugin marketplace add obsidianmd/obsidian-skills`
+  - Claude Code: `claude plugin install obsidian@obsidian-skills`
+  - npx: `npx skills add https://github.com/obsidianmd/obsidian-skills`
 
 ### Skill Managers & Directories
 

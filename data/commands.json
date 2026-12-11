@@ -933,6 +933,25 @@
         }
       ]
     },
+    "https://github.com/obsidianmd/obsidian-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add obsidianmd/obsidian-skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install obsidian@obsidian-skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add https://github.com/obsidianmd/obsidian-skills",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

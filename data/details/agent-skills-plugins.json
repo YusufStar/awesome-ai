@@ -1967,5 +1967,53 @@
       "pricing": "https://www.remotion.dev/docs/license/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/obsidianmd/obsidian-skills": {
+    "summary": "Obsidian Skills is the official skill pack from Obsidian that teaches AI agents to work with Obsidian vaults and the open formats Obsidian uses. It includes skills for Obsidian Flavored Markdown (wikilinks, embeds, callouts, properties), Obsidian Bases files, JSON Canvas files, the Obsidian CLI and Obsidian Headless. Two further skills cover Defuddle, which extracts clean Markdown from web pages, and Knap, which renders Markdown templates from JSON or CSV data. The skills follow the Agent Skills specification and ship as a plugin listed in the official directories of Claude, ChatGPT, Cursor and other agents.",
+    "pricing": "Free and open source.",
+    "requirements": "An agent that supports Agent Skills or plugins. The CLI and headless skills need the Obsidian CLI or Obsidian Headless, and the headless skill is meant for vaults that use Obsidian Sync or Publish.",
+    "maker": "Obsidian",
+    "license": "MIT",
+    "highlights": [
+      "Official plugin in the Claude, ChatGPT and Cursor plugin directories",
+      "Covers Obsidian Markdown, Bases and JSON Canvas files",
+      "Obsidian CLI skill, including plugin and theme development",
+      "Headless sync and publish without the desktop app",
+      "Defuddle web clipping and Knap template rendering"
+    ],
+    "useCases": [
+      "Letting an agent write notes with correct wikilinks and properties",
+      "Creating and editing Bases views and Canvas boards",
+      "Saving clean Markdown versions of web pages into a vault",
+      "Developing Obsidian plugins and themes with an agent"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the plugin in Claude Code.",
+      "Other agents can install the plugin from their own plugin directory or with the skills CLI.",
+      "Open your vault folder in the agent and ask it to create or edit notes, Bases or Canvas files.",
+      "Run the plugin update command later to get new skills."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Antigravity",
+      "Kiro",
+      "Hermes Agent",
+      "OpenCode"
+    ],
+    "limitations": [
+      "The skills teach formats and tools; they do not add a live connection to a running Obsidian app beyond what the Obsidian CLI offers.",
+      "The obsidian-cli skill does not work in cloud-hosted agents such as Muse."
+    ],
+    "links": {
+      "website": "https://obsidian.md",
+      "github": "https://github.com/obsidianmd/obsidian-skills",
+      "docs": "https://help.obsidian.md/cli"
+    },
+    "checked": "2026-12-12"
   }
 }
