@@ -521,6 +521,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add cathrynlavery/diagram-design`
   - Claude Code: `/plugin marketplace add cathrynlavery/diagram-design`
   - Claude Code: `/plugin install diagram-design@diagram-design`
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - HeyGen's open-source framework and agent skills for making and editing videos as HTML and rendering them to MP4. `OSS`
+  - npx: `npx skills add heygen-com/hyperframes`
+  - Claude Code: `claude plugin marketplace add heygen-com/hyperframes`
+  - Claude Code: `claude plugin install hyperframes@hyperframes`
 
 ### Claude Code Plugins, Subagents & Hooks
 

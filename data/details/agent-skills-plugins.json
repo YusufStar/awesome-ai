@@ -2499,5 +2499,52 @@
       "github": "https://github.com/cathrynlavery/diagram-design"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/heygen-com/hyperframes": {
+    "summary": "HyperFrames is HeyGen's open-source framework for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos, together with agent skills that teach coding agents to use it. A video is defined as HTML with data attributes for timing and tracks, animated with GSAP, CSS, Lottie, Three.js or similar, then previewed and rendered with the hyperframes CLI. Nine skills cover the production loop, a registry of about 450 ready-made blocks, media sourcing, rebuilding an existing video as an editable project, slideshows, Figma import and porting Remotion projects. The same engine powers HyperFrames Studio, a hosted browser and desktop editor with its own agent.",
+    "pricing": "The framework, CLI and skills are free and open source. HyperFrames Studio has a free plan (a new web account gets up to 20,000 credits once) and a Pro plan at $25 a month with 25,000 credits a month.",
+    "requirements": "Node.js 22.19 or later and FFmpeg for local rendering, plus a skill-capable coding agent. Studio and cloud features need a HeyGen account.",
+    "maker": "HeyGen",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Videos written as HTML and rendered to MP4",
+      "Nine agent skills covering planning to rendering",
+      "About 450 reusable blocks for captions, charts, maps and transitions",
+      "Rebuilds an existing video as an editable project",
+      "Local, cloud or AWS Lambda rendering",
+      "Optional hosted Studio editor"
+    ],
+    "useCases": [
+      "Product demos and launch videos from a website",
+      "Social videos with kinetic captions",
+      "Changelog and PR walkthrough videos",
+      "Data visualizations and chart animations"
+    ],
+    "gettingStarted": [
+      "Run the npx command on this page and pick the Core Skills group, or add the Claude Code plugin with the two plugin commands.",
+      "Install Node.js and FFmpeg so the CLI can preview and render locally.",
+      "Ask your agent to make a short video with the hyperframes skill.",
+      "Preview the result in the browser and render it to MP4."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "GitHub Copilot",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Higher-end generation models in Studio need the paid Pro plan.",
+      "Skills installed through the skills registry can lag the main branch by hours.",
+      "Some media skills use HeyGen services, which need an account."
+    ],
+    "links": {
+      "website": "https://hyperframes.studio",
+      "github": "https://github.com/heygen-com/hyperframes",
+      "docs": "https://hyperframes.heygen.com",
+      "pricing": "https://hyperframes.studio/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
