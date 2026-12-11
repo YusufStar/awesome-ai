@@ -2407,5 +2407,50 @@
       "github": "https://github.com/mvanhorn/last30days-skill"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/tt-a1i/archify": {
+    "summary": "Archify is an open-source Agent Skill that turns an idea, plan or repository into an interactive diagram delivered as one self-contained HTML file. The agent writes a typed JSON description, and bundled Node.js validators check schema, layout and routes before a diagram replaces the last good output. It covers ten diagram types (architecture, workflow, sequence, data flow, lifecycle, ERD, class, tree, timeline and waterfall), plus one-page explainers and a built-in Architecture Diagnosis of dependency cycles, coupling and hotspots. A companion archify-pr skill marks changes on a diagram for pull requests, and diagrams can be exported as images or as a 1080p story video.",
+    "pricing": "Free and open source.",
+    "requirements": "A skill-capable coding agent with Node.js available for the bundled renderer and validators.",
+    "maker": "tt-a1i",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Ten diagram types from plain-language requests",
+      "Validation of schema, layout and routes before delivery",
+      "Self-contained HTML output with light and dark themes",
+      "Architecture Diagnosis for cycles, coupling and hotspots",
+      "PR walkthroughs marked on the diagram",
+      "Story mode with 1080p video export"
+    ],
+    "useCases": [
+      "Mapping the architecture of an unfamiliar repository",
+      "Explaining a request flow or cache path",
+      "Walking reviewers through a pull request",
+      "Writing a one-page technical explainer"
+    ],
+    "gettingStarted": [
+      "Run one of the install commands on this page; the longer one installs for Cursor, Codex, Claude Code, OpenCode, GitHub Copilot and Devin at once.",
+      "Ask your agent to use Archify to draw a system from a short description.",
+      "Refine the diagram in chat, for example by adding a component or highlighting a path.",
+      "Open the resulting HTML file in a browser and export images or video from its menu."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "GitHub Copilot",
+      "Devin"
+    ],
+    "limitations": [
+      "Mermaid parsing, hosted sharing and WYSIWYG editing are out of scope.",
+      "Installed copies may contact the project site about once a day to check for a newer release.",
+      "On claude.ai, the full workflow depends on Node.js access in the sandbox."
+    ],
+    "links": {
+      "website": "https://archify.si",
+      "github": "https://github.com/tt-a1i/archify"
+    },
+    "checked": "2026-12-12"
   }
 }

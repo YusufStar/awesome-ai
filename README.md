@@ -516,6 +516,7 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add mvanhorn/last30days-skill`
   - Claude Code: `/plugin install last30days`
   - npx: `npx skills add mvanhorn/last30days-skill -g`
+- [Archify](https://github.com/tt-a1i/archify) - Agent skill that turns a description or a codebase into validated interactive HTML diagrams, one-page explainers and PR walkthroughs. `OSS`
 
 ### Claude Code Plugins, Subagents & Hooks
 
