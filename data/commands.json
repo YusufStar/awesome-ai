@@ -1221,6 +1221,25 @@
         }
       ]
     },
+    "https://github.com/phuryn/pm-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add phuryn/pm-skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install pm-product-discovery@pm-skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add phuryn/pm-skills",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/msitarzewski/agency-agents": {
       "commands": [
         {

@@ -508,6 +508,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add OthmanAdi/planning-with-files`
   - Claude Code: `/plugin install planning-with-files@planning-with-files`
   - npx: `npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g`
+- [PM Skills](https://github.com/phuryn/pm-skills) - Plugin marketplace of product management skills and chained workflows for discovery, strategy, PRDs, launches and growth. `OSS`
+  - Claude Code: `claude plugin marketplace add phuryn/pm-skills`
+  - Claude Code: `claude plugin install pm-product-discovery@pm-skills`
+  - Codex: `codex plugin marketplace add phuryn/pm-skills`
 
 ### Claude Code Plugins, Subagents & Hooks
 

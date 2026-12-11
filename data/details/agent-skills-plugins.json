@@ -2270,5 +2270,49 @@
       "docs": "https://github.com/OthmanAdi/planning-with-files/blob/master/docs/installation.md"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/phuryn/pm-skills": {
+    "summary": "PM Skills is a plugin marketplace for product managers curated by Paweł Huryn of The Product Compass newsletter. It packages about 70 skills and 40 commands into plugins for product discovery, strategy, execution, market research, data analytics, go-to-market, marketing and growth, plus a toolkit for tasks such as resume review and proofreading. Skills encode frameworks from authors such as Teresa Torres, Marty Cagan and Alberto Savoia, and load automatically when relevant. Commands such as discover, strategy, write-prd and plan-launch chain several skills into a guided workflow and suggest the next command when they finish.",
+    "pricing": "Free and open source.",
+    "requirements": "Claude Code or Claude Cowork for the full skills and commands. Codex and other agents get the skills only.",
+    "maker": "Paweł Huryn",
+    "license": "MIT",
+    "highlights": [
+      "Eight active plugins grouped by PM domain",
+      "Commands that chain skills into end-to-end workflows",
+      "Opportunity solution trees, assumption mapping and experiments",
+      "PRD, OKR, roadmap and release note workflows",
+      "Installs from GitHub in Claude Cowork for non-developers"
+    ],
+    "useCases": [
+      "Running product discovery on a new idea",
+      "Writing a PRD or planning a launch",
+      "Sizing a market and mapping competitors",
+      "Defining a North Star metric and growth loops"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install a plugin in Claude Code; install the other plugins the same way.",
+      "In Claude Cowork, add the marketplace from GitHub under Customize and all plugins install automatically.",
+      "Start with a command such as discover for a new idea or write-prd for a spec.",
+      "Follow the suggested next command after each workflow finishes."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Cowork",
+      "Codex",
+      "Gemini CLI",
+      "OpenCode",
+      "Cursor",
+      "Kiro"
+    ],
+    "limitations": [
+      "Slash commands are Claude-specific; in Codex and other agents only the skills work, and non-Claude agents need a manual copy.",
+      "The AI shipping plugin has moved to a separate repository and only points there."
+    ],
+    "links": {
+      "github": "https://github.com/phuryn/pm-skills",
+      "website": "https://www.productcompass.pm"
+    },
+    "checked": "2026-12-12"
   }
 }
