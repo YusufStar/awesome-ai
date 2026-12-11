@@ -1150,6 +1150,20 @@
         }
       ]
     },
+    "https://github.com/K-Dense-AI/scientific-agent-skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add K-Dense-AI/scientific-agent-skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "GitHub CLI",
+          "command": "gh skill install K-Dense-AI/scientific-agent-skills --agent claude-code",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/msitarzewski/agency-agents": {
       "commands": [
         {

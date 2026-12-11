@@ -2099,5 +2099,49 @@
       "docs": "https://github.com/google/elephant-goldfish-model/blob/main/docs/getting_started.md"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/K-Dense-AI/scientific-agent-skills": {
+    "summary": "Scientific Agent Skills, formerly Claude Scientific Skills, is a collection of 177 research skills for AI agents made by K-Dense. Each skill gives version-scoped guidance for a scientific Python package, data source or workflow, including the conventions and validation checks the field expects. Coverage spans bioinformatics, cheminformatics and drug discovery, proteomics, clinical research, imaging, neuroscience, materials science, physics, engineering, data analysis and scientific writing. A database lookup skill documents 80 databases such as PubChem, ChEMBL, UniProt and ClinicalTrials.gov, and other skills add more. The collection follows the Agent Skills standard and is also an Agent Plugins package, and it is described in an arXiv paper.",
+    "pricing": "Free and open source.",
+    "requirements": "An agent that supports Agent Skills, plus uv for installing each skill's Python dependencies. Runs on macOS, Linux or Windows with WSL2; some skills need API keys or registered access to external services.",
+    "maker": "K-Dense",
+    "license": "MIT",
+    "highlights": [
+      "177 skills across more than 20 scientific domains",
+      "Guidance for over 70 Python packages such as RDKit, Scanpy and Qiskit",
+      "Database lookup skill covering 80 scientific and financial databases",
+      "Weekly LLM-based security scans with a published report",
+      "Installable as skills or as a single Agent Plugins package"
+    ],
+    "useCases": [
+      "Running a single-cell RNA-seq analysis with an agent",
+      "Virtual screening and ADMET analysis in drug discovery",
+      "Querying scientific databases from a research agent",
+      "Producing publication-quality figures and scientific slides"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page, which installs into supported hosts such as Claude Code, Codex, Cursor and Gemini CLI.",
+      "Install only the skills relevant to your work instead of the whole collection, as the maintainers recommend.",
+      "Read each skill's SKILL.md and set up its Python dependencies with uv in a separate environment.",
+      "Ask the agent for a research task and it will pick up matching skills, or name a skill directly."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "Antigravity",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Many skills are community contributions that the maintainers say they could not review as thoroughly as their own.",
+      "Individual skills can carry their own licenses, and installing skills does not install their scientific dependencies.",
+      "Clinical and imaging skills are for research and are not meant for patient-specific decisions."
+    ],
+    "links": {
+      "website": "https://k-dense.ai",
+      "github": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    "checked": "2026-12-12"
   }
 }

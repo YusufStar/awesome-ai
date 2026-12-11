@@ -493,6 +493,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills@latest add callstackincubator/agent-skills --skill react-native-best-practices`
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local FFmpeg toolkit for coding agents, as a skill or MCP server: probes media, finds scene changes, silence and black or frozen frames, builds contact sheets and checks its own edits. `OSS`
   - npx: `npx ffmpeg-skill`
+- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - K-Dense's collection of 177 Agent Skills for scientific libraries, databases and research workflows. `OSS`
+  - npx: `npx skills add K-Dense-AI/scientific-agent-skills`
+  - GitHub CLI: `gh skill install K-Dense-AI/scientific-agent-skills --agent claude-code`
 
 ### Claude Code Plugins, Subagents & Hooks
 
