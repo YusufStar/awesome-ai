@@ -952,6 +952,20 @@
         }
       ]
     },
+    "https://github.com/trailofbits/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add trailofbits/skills",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add trailofbits/skills",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

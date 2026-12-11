@@ -442,6 +442,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin marketplace add obsidianmd/obsidian-skills`
   - Claude Code: `claude plugin install obsidian@obsidian-skills`
   - npx: `npx skills add https://github.com/obsidianmd/obsidian-skills`
+- [Trail of Bits Skills](https://github.com/trailofbits/skills) - Trail of Bits' plugin marketplace of security auditing, vulnerability research and verification skills for Claude Code and Codex. `OSS`
+  - Claude Code: `/plugin marketplace add trailofbits/skills`
+  - Codex: `codex plugin marketplace add trailofbits/skills`
 
 ### Skill Managers & Directories
 

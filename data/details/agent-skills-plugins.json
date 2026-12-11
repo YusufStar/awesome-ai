@@ -2015,5 +2015,46 @@
       "docs": "https://help.obsidian.md/cli"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/trailofbits/skills": {
+    "summary": "Trail of Bits Skills is a plugin marketplace from the security firm Trail of Bits, with around 48 plugins for AI-assisted security analysis, testing and development. Plugins cover smart contract security, C/C++ and Rust security review, static analysis with CodeQL and Semgrep, Semgrep rule writing, supply chain risk audits, YARA rule authoring, constant-time and zeroization checks, mutation and property-based testing, and DWARF debug info analysis. Other plugins handle development chores such as devcontainer setup, modern Python and C++ practices, Git cleanup and GitHub triage. You add the marketplace once and pick individual plugins from it. The repository keeps a trophy case of real bugs found with the skills.",
+    "pricing": "Free and open source.",
+    "requirements": "Claude Code or Codex. Some plugins rely on external tools such as Semgrep, CodeQL or language toolchains.",
+    "maker": "Trail of Bits",
+    "license": "CC-BY-SA-4.0",
+    "highlights": [
+      "About 48 plugins grouped by security domain",
+      "Smart contract scanners for six blockchains",
+      "Static analysis with CodeQL, Semgrep and SARIF parsing",
+      "Supply chain audits for npm, PyPI and Go dependencies",
+      "Verification plugins for constant-time code and secret zeroization",
+      "Also importable into a ChatGPT workspace marketplace"
+    ],
+    "useCases": [
+      "Running a security review of C, C++ or Rust code",
+      "Auditing smart contracts before deployment",
+      "Writing custom Semgrep or YARA rules",
+      "Checking a project's dependencies for supply chain risk"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to add the marketplace in Claude Code or Codex.",
+      "Open the plugin menu and install only the plugins you need.",
+      "Start a new session and ask for a task that matches a plugin, such as a differential security review.",
+      "Report bugs you find with the skills to the project's trophy case."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "The skills are licensed under CC-BY-SA-4.0, a share-alike content license, not an OSI software license.",
+      "Findings still need human review, and some plugins need extra tools installed locally."
+    ],
+    "links": {
+      "website": "https://www.trailofbits.com",
+      "github": "https://github.com/trailofbits/skills"
+    },
+    "checked": "2026-12-12"
   }
 }
