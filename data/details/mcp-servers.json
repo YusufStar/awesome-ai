@@ -3609,5 +3609,47 @@
       "docs": "https://nextjs.org/docs/app/guides/mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://ui.shadcn.com/docs/mcp": {
+    "summary": "The shadcn MCP Server is the official MCP server built into the shadcn CLI. It lets an agent list, search and install items such as components, blocks and templates from the shadcn/ui registry and from any shadcn-compatible registry. Registries, including private company libraries and namespaced third-party ones, are configured in the project's components.json, with environment variables for authenticated registries. The CLI can write the client configuration for Claude Code, Cursor, VS Code and OpenCode.",
+    "pricing": "Free and open source.",
+    "requirements": "Node.js and a project set up with shadcn and a components.json file. Private registries need their tokens set as environment variables.",
+    "maker": "shadcn",
+    "license": "MIT",
+    "highlights": [
+      "Built into the shadcn CLI",
+      "Works with any shadcn-compatible registry",
+      "Supports private and namespaced registries",
+      "Installs components with natural-language requests",
+      "Setup command writes client config for several agents"
+    ],
+    "useCases": [
+      "Adding shadcn/ui components to a project from a prompt",
+      "Building pages from a company's private component registry",
+      "Finding a specific block, such as a login form, across registries"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page in your project.",
+      "Restart Claude Code and check the server with the mcp command.",
+      "Ask the agent to show all available components in the shadcn registry.",
+      "Add other registries to components.json to make them available."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Codex needs the configuration added to its config file by hand.",
+      "Only works with registries that follow the shadcn registry format."
+    ],
+    "links": {
+      "website": "https://ui.shadcn.com",
+      "github": "https://github.com/shadcn-ui/ui",
+      "docs": "https://ui.shadcn.com/docs/mcp"
+    },
+    "checked": "2026-12-12"
   }
 }

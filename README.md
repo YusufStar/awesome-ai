@@ -441,6 +441,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npx: `npx @21st-dev/cli@latest init --client cursor`
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) - Community server that drives DaVinci Resolve's scripting API for editing, media management, grading and rendering. `OSS`
   - npx: `npx davinci-resolve-mcp setup`
+- [shadcn MCP Server](https://ui.shadcn.com/docs/mcp) - shadcn/ui's official server for browsing, searching and installing components from shadcn and custom registries. `OSS`
+  - Claude Code: `npx shadcn@latest mcp init --client claude`
+  - Cursor: `npx shadcn@latest mcp init --client cursor`
+  - VS Code: `npx shadcn@latest mcp init --client vscode`
 
 ### MCP Tooling
 

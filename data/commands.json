@@ -1012,6 +1012,25 @@
         }
       ]
     },
+    "https://ui.shadcn.com/docs/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "npx shadcn@latest mcp init --client claude",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Cursor",
+          "command": "npx shadcn@latest mcp init --client cursor",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "VS Code",
+          "command": "npx shadcn@latest mcp init --client vscode",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {
