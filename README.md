@@ -352,6 +352,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Task Master](https://github.com/eyaltoledano/claude-task-master) - MCP server and CLI that turns a product requirements document into dependency-aware tasks that coding agents work through. `Free`
   - Claude Code: `claude mcp add taskmaster-ai -- npx -y task-master-ai`
   - npm: `npm install -g task-master-ai`
+- [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) - Local server that indexes code, docs and infrastructure into a persistent knowledge graph for agents. `OSS`
 
 ### Databases & Data
 

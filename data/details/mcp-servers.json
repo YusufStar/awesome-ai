@@ -3743,5 +3743,50 @@
       "docs": "https://tryhamster.com/docs/taskmaster"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/DeusData/codebase-memory-mcp": {
+    "summary": "Codebase Memory MCP is an open-source MCP server written in C by Martin Vogel (DeusData). It parses a repository with bundled grammars and builds a persistent local knowledge graph of symbols, calls, documentation, configuration and infrastructure such as Docker, Kubernetes, Terraform and CI files. Agents use its 17 tools for structural, text and semantic search, call path tracing, read-only Cypher queries, impact analysis and index coverage checks. Its installer configures many coding agents with the server, skills, subagent profiles and context hooks. An optional browser UI, CBM Lens, is in open beta for visual exploration.",
+    "pricing": "Free and open source.",
+    "requirements": "macOS, Linux or Windows. The native binary needs no language runtime; the npm, PyPI and Go packages use their respective runtimes.",
+    "maker": "DeusData (Martin Vogel)",
+    "license": "MIT",
+    "highlights": [
+      "Native C binary with no runtime dependency",
+      "Persistent local graph of code, docs and infrastructure",
+      "Call path tracing and read-only Cypher queries",
+      "Hybrid LSP type resolution for supported languages",
+      "Installer sets up skills and hooks for many agents",
+      "No telemetry and no background network requests"
+    ],
+    "useCases": [
+      "Finding where an unfamiliar feature is implemented",
+      "Tracing callers and dependencies before a change",
+      "Following a request across services and deployment config",
+      "Reducing repeated file reads in large repositories"
+    ],
+    "gettingStarted": [
+      "Install a release binary or package as described in the project's README, which offers prebuilt archives, npm, PyPI, Homebrew, Scoop, AUR and Nix.",
+      "Let the installer configure your coding agents, then restart the agent.",
+      "Ask the agent to index the project.",
+      "Ask questions such as what calls a given function."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "OpenCode",
+      "Cursor",
+      "VS Code",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "The graph is built from static analysis, so call paths show possible relationships, not recorded execution.",
+      "The CBM Lens interface is an early open beta.",
+      "Very large repositories may need the asynchronous indexing mode to avoid client time-outs."
+    ],
+    "links": {
+      "website": "https://deusdata.github.io/codebase-memory-mcp/",
+      "github": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    "checked": "2026-12-12"
   }
 }
