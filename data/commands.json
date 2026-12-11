@@ -966,6 +966,25 @@
         }
       ]
     },
+    "https://github.com/google/elephant-goldfish-model": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add google/elephant-goldfish-model",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install egm@egm",
+          "approved": "2026-12-11"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add google/elephant-goldfish-model",
+          "approved": "2026-12-11"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

@@ -2056,5 +2056,48 @@
       "github": "https://github.com/trailofbits/skills"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/google/elephant-goldfish-model": {
+    "summary": "The Elephant-Goldfish Model (EGM) is an open-source plugin from Google's GitHub organization for designing and reviewing software with AI agents. The elephant agent holds your project context and drafts a specification, while goldfish reviewers are fresh subagents that read only the document and its referenced source, without the earlier conversation, to expose unstated assumptions and gaps. You make the trade-offs and approve the design before implementation. Skills cover brainstorming, drafting, staged design review, resolving findings, a lightweight mode for small changes, bootstrapping docs for an existing codebase and drift reports that compare documents with current code. It is based on an essay by Dave Rensin.",
+    "pricing": "Free and open source.",
+    "requirements": "A supported coding agent that can create fresh subagent contexts, such as Claude Code, Codex or the Antigravity CLI.",
+    "maker": "Google",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Drafting agent with context, reviewers without it",
+      "Five-stage design review that writes a report per stage",
+      "Drift reports comparing design docs with the current code",
+      "Bootstrap skill that documents an existing codebase",
+      "Configurable reviewer groups for non-software documents"
+    ],
+    "useCases": [
+      "Writing a design document for a new feature before coding",
+      "Reviewing an existing design doc or PR plan against the code",
+      "Finding where documentation has drifted from the implementation",
+      "Creating documentation for an undocumented codebase"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the plugin, then start a new session.",
+      "To review something you already have, run the review skill on a design document, README or PR plan.",
+      "To start from an idea, use the brainstorm skill, then the draft skill, then the review skill.",
+      "Read each stage report and decide which findings to address before continuing."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Antigravity",
+      "ChatGPT",
+      "Claude Cowork"
+    ],
+    "limitations": [
+      "Reviews stop if the agent cannot create fresh subagents, and the README says a review does not replace code review or tests.",
+      "The repository states it is not an officially supported Google product."
+    ],
+    "links": {
+      "website": "https://egm.dev",
+      "github": "https://github.com/google/elephant-goldfish-model",
+      "docs": "https://github.com/google/elephant-goldfish-model/blob/main/docs/getting_started.md"
+    },
+    "checked": "2026-12-12"
   }
 }

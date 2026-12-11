@@ -445,6 +445,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Trail of Bits' plugin marketplace of security auditing, vulnerability research and verification skills for Claude Code and Codex. `OSS`
   - Claude Code: `/plugin marketplace add trailofbits/skills`
   - Codex: `codex plugin marketplace add trailofbits/skills`
+- [Elephant-Goldfish Model](https://github.com/google/elephant-goldfish-model) - Google plugin that drafts software designs with project context and reviews them with fresh-context subagents. `OSS`
+  - Claude Code: `claude plugin marketplace add google/elephant-goldfish-model`
+  - Claude Code: `claude plugin install egm@egm`
+  - Codex: `codex plugin marketplace add google/elephant-goldfish-model`
 
 ### Skill Managers & Directories
 
