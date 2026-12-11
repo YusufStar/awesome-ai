@@ -5,7 +5,7 @@
 **A curated, weekly-updated list of AI tools, MCP servers, agent skills and open models, sorted by category.**
 429 entries in 15 categories, 304 with a copy-paste setup command.
 
-[**Browse the website**](https://awesome-ai-tr.pages.dev) · [Connect your AI](#use-this-list-from-your-ai) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+[**Browse the website**](https://awesome-ai.yusufstar.com) · [Connect your AI](#use-this-list-from-your-ai) · [Changelog](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
 <sub>Last updated: 2026-12-10 · Every link checked by hand and by a weekly link checker.</sub>
 
@@ -18,19 +18,19 @@ This list is also an MCP server. Add it once, and your agent can search the list
 **Claude Code**
 
 ```bash
-claude mcp add --transport http awesome-ai https://awesome-ai-tr.pages.dev/mcp
+claude mcp add --transport http awesome-ai https://awesome-ai.yusufstar.com/mcp
 ```
 
 **Codex**
 
 ```bash
-codex mcp add awesome-ai --url https://awesome-ai-tr.pages.dev/mcp
+codex mcp add awesome-ai --url https://awesome-ai.yusufstar.com/mcp
 ```
 
 **VS Code**
 
 ```bash
-code --add-mcp '{"name":"awesome-ai","type":"http","url":"https://awesome-ai-tr.pages.dev/mcp"}'
+code --add-mcp '{"name":"awesome-ai","type":"http","url":"https://awesome-ai.yusufstar.com/mcp"}'
 ```
 
 <details>
@@ -42,7 +42,7 @@ Cursor: add this to `~/.cursor/mcp.json` (every project) or `.cursor/mcp.json` (
 {
   "mcpServers": {
     "awesome-ai": {
-      "url": "https://awesome-ai-tr.pages.dev/mcp"
+      "url": "https://awesome-ai.yusufstar.com/mcp"
     }
   }
 }
@@ -55,7 +55,7 @@ Any other client that supports remote MCP servers: add the same address as a Str
   "mcpServers": {
     "awesome-ai": {
       "type": "http",
-      "url": "https://awesome-ai-tr.pages.dev/mcp"
+      "url": "https://awesome-ai.yusufstar.com/mcp"
     }
   }
 }
@@ -63,7 +63,7 @@ Any other client that supports remote MCP servers: add the same address as a Str
 
 </details>
 
-No account, no API key. One-click install links for VS Code and Cursor are on the [Connect page](https://awesome-ai-tr.pages.dev/connect).
+No account, no API key. One-click install links for VS Code and Cursor are on the [Connect page](https://awesome-ai.yusufstar.com/connect).
 
 Then ask things like:
 

@@ -30,13 +30,13 @@ Every deploy:
 npm run deploy
 ```
 
-That builds the site and uploads `out/` together with `functions/`. Cloudflare prints the address when it finishes: `https://awesome-ai-tr.pages.dev` if the name was free, otherwise the name you were given.
+That builds the site and uploads `out/` together with `functions/`. The live site is served on the custom domain `https://awesome-ai.yusufstar.com` (Cloudflare Pages → Custom domains). Use a custom domain: `*.pages.dev` is blocked by some networks, including ISPs in Türkiye.
 
 If the address or the repository is different from the defaults, set them before building (or change the defaults in `src/lib/site.ts`):
 
 | Name | Default |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | `https://awesome-ai-tr.pages.dev` |
+| `NEXT_PUBLIC_SITE_URL` | `https://awesome-ai.yusufstar.com` |
 | `NEXT_PUBLIC_GITHUB_REPO` | `YusufStar/awesome-ai` |
 
 The same address appears in the repository `README.md` (the MCP setup commands at the top). Update it there too.
