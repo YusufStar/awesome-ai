@@ -397,6 +397,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [ClickHouse MCP Server](https://github.com/ClickHouse/mcp-clickhouse) - ClickHouse's official server for listing databases and tables and running read-only SQL on ClickHouse or embedded chDB. `OSS`
   - pip: `python3 -m pip install mcp-clickhouse`
 - [Elastic Agent Builder MCP Server](https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server) - Elastic's official MCP endpoint, built into Kibana, that exposes Agent Builder tools such as ES|QL search to external agents. `Paid`
+- [Neon MCP Server](https://neon.com/docs/ai/neon-mcp-server) - Neon's official hosted server for managing Neon Postgres projects and branches and running SQL. `Freemium`
+  - Claude Code: `claude mcp add --transport http neon https://mcp.neon.tech/mcp`
+  - npx: `npx neon@latest mcp`
 
 ### Cloud & Infrastructure
 

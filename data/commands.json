@@ -832,6 +832,23 @@
         }
       ]
     },
+    "https://neon.com/docs/ai/neon-mcp-server": {
+      "hosts": [
+        "neon.tech"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http neon https://mcp.neon.tech/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx neon@latest mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {

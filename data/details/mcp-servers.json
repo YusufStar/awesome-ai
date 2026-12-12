@@ -5008,5 +5008,54 @@
       "pricing": "https://monday.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://neon.com/docs/ai/neon-mcp-server": {
+    "summary": "Neon MCP Server is Neon's official MCP server for its serverless Postgres platform. Neon runs it as a hosted Streamable HTTP endpoint with OAuth or API key sign-in, so nothing runs locally. An agent can manage projects, branches and computes, run SQL and transactions, inspect and compare schemas, take snapshots and configure Neon Auth, the Data API and other Neon services. Schema migrations are applied on a temporary branch first so they can be checked before reaching the main branch. Access can be narrowed with URL parameters for read-only mode, a single project, a pinned Postgres role, tool categories and whether secrets appear in results.",
+    "pricing": "The MCP server is free to use with any Neon plan. Neon's Free plan costs $0 a month with 100 projects and 100 CU-hours of compute per project; the Launch and Scale plans are pay-as-you-go, with compute at $0.106 and $0.222 per CU-hour and storage at $0.35 per GB-month.",
+    "requirements": "A Neon account and an MCP client that supports remote HTTP servers with OAuth, or a Neon API key sent as a header. The Neon CLI setup path needs Node.js 20.19 or later.",
+    "maker": "Neon",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server at mcp.neon.tech with OAuth or API key auth",
+      "Migrations tested on a temporary branch before applying",
+      "Read-only, project-scoped and Postgres-role-pinned modes",
+      "Tool categories can be filtered to save agent context",
+      "Option to hide connection strings and other secrets from results",
+      "Neon CLI command writes the config for several agents"
+    ],
+    "useCases": [
+      "Creating a Postgres database and connection string for a new app",
+      "Running and explaining SQL queries from the editor",
+      "Developing schema changes on a branch before merging",
+      "Setting up Neon Auth for an application"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or use the Neon CLI command to configure several agents at once.",
+      "Start a new session and complete the OAuth sign-in in the browser.",
+      "Ask the agent to list your Neon projects or create a new database.",
+      "Add read-only mode or category filters to the server URL to limit what the agent can do."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Claude Desktop",
+      "Windsurf",
+      "Zed",
+      "Cline"
+    ],
+    "limitations": [
+      "Neon warns that the server grants broad database management powers, so every action should be reviewed before it runs.",
+      "With OAuth the server works on your personal account by default; organization projects need an explicit org or project ID, or an API key.",
+      "With every category enabled it exposes well over a hundred tools, which uses a lot of agent context."
+    ],
+    "links": {
+      "website": "https://neon.com",
+      "github": "https://github.com/neondatabase/mcp-server-neon",
+      "docs": "https://neon.com/docs/ai/neon-mcp-server",
+      "pricing": "https://neon.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
