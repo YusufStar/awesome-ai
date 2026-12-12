@@ -6062,5 +6062,49 @@
       "pricing": "https://www.mintlify.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://gitbook.com/docs/docs-as-code/gitbook-mcp": {
+    "summary": "GitBook MCP is GitBook's own hosted MCP server that lets AI tools work on content in a GitBook organization through the GitBook API. An agent can create and configure docs sites, open change requests, draft and edit pages, and restructure documentation. Clients sign in with OAuth, or send a personal access token for scripted setups. It is separate from GitBook's read-only MCP servers for published docs, which every published site gets automatically for its readers.",
+    "pricing": "GitBook MCP has no plan-based quota, including on the Free plan, but the GitBook API limit of 5,000 requests per hour per token applies. Paid plans start at $65 per site a month billed annually for Essential, plus $12 per extra user a month.",
+    "requirements": "A GitBook account and an MCP client that supports streamable HTTP with OAuth, or a GitBook personal access token.",
+    "maker": "GitBook",
+    "highlights": [
+      "Hosted server with OAuth or personal access token",
+      "Creates and configures docs sites",
+      "Drafts content in change requests for review",
+      "Moves, renames and restructures pages",
+      "Official plugins for Claude, ChatGPT and Grok Build"
+    ],
+    "useCases": [
+      "Setting up a new docs site from a folder or repository",
+      "Drafting new pages in a change request without editing live docs",
+      "Reorganizing a docs site's page structure",
+      "Updating docs alongside code changes in a coding agent"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code or Codex command on this page, or install GitBook's plugin for your client.",
+      "Finish the browser sign-in when the client first connects.",
+      "Ask the agent to list your organizations and sites.",
+      "Have it draft changes in a change request and review them in GitBook before merging."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "Codex",
+      "ChatGPT",
+      "Grok Build",
+      "VS Code"
+    ],
+    "limitations": [
+      "Only streamable HTTP is supported, not stdio or SSE.",
+      "Plan features still apply, so calls that need a feature your plan lacks are refused.",
+      "API rate limits apply, and one tool call can use several API requests."
+    ],
+    "links": {
+      "website": "https://www.gitbook.com",
+      "docs": "https://gitbook.com/docs/docs-as-code/gitbook-mcp",
+      "pricing": "https://www.gitbook.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

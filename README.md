@@ -544,6 +544,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - pip: `pip install zotero-mcp-server`
 - [Mintlify Docs MCP](https://www.mintlify.com/docs/ai/model-context-protocol) - Mintlify's built-in feature that gives every Mintlify docs site a hosted MCP server for searching its pages. `Freemium`
   - Claude Code: `claude mcp add --transport http Mintlify https://mintlify.com/docs/mcp`
+- [GitBook MCP](https://gitbook.com/docs/docs-as-code/gitbook-mcp) - GitBook's official hosted server for creating sites, opening change requests and editing pages in GitBook. `Freemium`
+  - Claude Code: `claude mcp add --transport http gitbook https://mcp.gitbook.com/mcp`
+  - Codex: `codex mcp add gitbook --url https://mcp.gitbook.com/mcp`
 
 ### Design & Creative
 
