@@ -930,6 +930,18 @@
         }
       ]
     },
+    "https://github.com/datalayer/jupyter-mcp-server": {
+      "hosts": [
+        "datalayer.run"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add datalayer --transport http https://mcp.datalayer.run/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {

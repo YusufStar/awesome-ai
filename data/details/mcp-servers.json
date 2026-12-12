@@ -5602,5 +5602,51 @@
       "docs": "https://github.com/54yyyu/zotero-mcp/blob/main/docs/getting-started.md"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/datalayer/jupyter-mcp-server": {
+    "summary": "Jupyter MCP Server is an open-source MCP server, built by Datalayer, that connects AI agents to Jupyter notebooks in real time. Agents can browse the Jupyter file system, open, create and switch notebooks, insert, edit, move and delete cells, and execute cells with multimodal output such as images and plots. It works with any Jupyter deployment, including local JupyterLab and JupyterHub, and in JupyterLab mode exposes JupyterLab commands as extra tools. Optional sandbox variants run code on remote backends, and Datalayer also hosts the server with OAuth sign-in for its own cloud notebooks.",
+    "pricing": "Free and open source. Datalayer's hosted endpoint requires a Datalayer account.",
+    "requirements": "Python with a running JupyterLab (with jupyter-collaboration) or JupyterHub, plus uv or Docker to run the server from an MCP client. The hosted option needs a Datalayer account.",
+    "maker": "Datalayer",
+    "license": "BSD-3-Clause",
+    "highlights": [
+      "Real-time notebook editing visible in JupyterLab",
+      "Cell insert, edit, move, delete and execute tools",
+      "Multimodal outputs including images and plots",
+      "Works with local JupyterLab and JupyterHub",
+      "OpenTelemetry hooks for tracing tool calls",
+      "Optional hosted endpoint with OAuth"
+    ],
+    "useCases": [
+      "Having an agent build and run a data analysis notebook",
+      "Debugging failing notebook cells from their outputs",
+      "Exploring a dataset interactively with an AI assistant",
+      "Running notebook code on remote or GPU sandboxes"
+    ],
+    "gettingStarted": [
+      "Install JupyterLab with the collaboration extension and start it with a token.",
+      "Add the server to your MCP client through uvx or Docker, pointing it at your Jupyter URL and token.",
+      "Alternatively, add Datalayer's hosted endpoint with the Claude Code command on this page and sign in.",
+      "Ask the agent to open a notebook and run its cells."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Cline"
+    ],
+    "limitations": [
+      "Real-time editing needs JupyterLab's collaboration extension.",
+      "The jupyter-mcp-server and code-sandboxes package versions must match, or execution fails.",
+      "The hosted endpoint only reaches notebooks in Datalayer, not your own Jupyter server."
+    ],
+    "links": {
+      "website": "https://datalayer.ai",
+      "github": "https://github.com/datalayer/jupyter-mcp-server",
+      "docs": "https://jupyter-mcp-server.datalayer.tech"
+    },
+    "checked": "2026-12-12"
   }
 }

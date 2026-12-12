@@ -417,6 +417,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http prisma https://mcp.prisma.io/mcp`
   - Codex: `codex plugin marketplace add prisma/codex-plugin`
 - [Snowflake-managed MCP Server](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp) - Snowflake's official hosted server that exposes Cortex Agents, Cortex Analyst, Cortex Search and SQL as tools. `Paid`
+- [Jupyter MCP Server](https://github.com/datalayer/jupyter-mcp-server) - Datalayer's server that lets agents edit and run Jupyter notebook cells in real time. `OSS`
+  - Claude Code: `claude mcp add datalayer --transport http https://mcp.datalayer.run/mcp`
 
 ### Cloud & Infrastructure
 
