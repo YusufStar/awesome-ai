@@ -4729,5 +4729,53 @@
       "pricing": "https://firebase.google.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/heroku/heroku-mcp-server": {
+    "summary": "Heroku Platform MCP Server is Heroku's official, open-source MCP server for the Heroku platform. It runs locally over stdio and executes actions through the Heroku CLI, which it keeps open in REPL mode so repeated tool calls do not start a new CLI process each time. An agent can create, deploy and rename apps, scale and restart dynos, manage add-ons, pipelines and maintenance mode, read recent logs and run Postgres diagnostics and queries. With the Heroku AI CLI plugin installed it can also provision and call Heroku Managed Inference models. Launching it with the Heroku CLI reuses your existing CLI login, so no API key has to be stored in the client config.",
+    "pricing": "The server is free and open source under Apache-2.0; actions it takes are billed to your Heroku account. Heroku has no free dyno tier: Eco dynos cost $5 a month and Basic dynos $7 a month, and add-ons and one-off dynos it creates are billed separately.",
+    "requirements": "A Heroku account and the Heroku CLI version 10.8.1 or later installed globally and logged in. The npx variant needs Node.js and a Heroku API key in the environment instead.",
+    "maker": "Heroku (Salesforce)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Runs through the Heroku CLI in REPL mode for faster tool calls",
+      "Reuses the Heroku CLI login, no API key in the config",
+      "App deploys, dyno scaling, add-ons, pipelines and maintenance mode",
+      "Postgres tools for queries, locks, outliers, backups and upgrades",
+      "Optional Managed Inference tools via the Heroku AI CLI plugin",
+      "Works on Common Runtime, Private Spaces and Shield Spaces"
+    ],
+    "useCases": [
+      "Deploying code to a new or existing Heroku app from an agent",
+      "Reading recent logs and restarting dynos during an incident",
+      "Finding slow or locking Postgres queries",
+      "Promoting a release through a pipeline"
+    ],
+    "gettingStarted": [
+      "Install the Heroku CLI version 10.8.1 or later and log in.",
+      "Add a stdio server to your MCP client that runs the Heroku CLI's MCP start subcommand, as shown in the README's client examples.",
+      "Restart the client and ask the agent to list your Heroku apps.",
+      "Install the Heroku AI CLI plugin and restart the client if you want the inference tools."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Zed",
+      "Cline",
+      "Trae"
+    ],
+    "limitations": [
+      "Heroku describes the server as being in early development, so tools may change.",
+      "Several tools create billable resources (add-ons, one-off dynos, AI models) or interrupt running apps.",
+      "The docs show JSON client configs only, with no one-line install command for Claude Code or Codex."
+    ],
+    "links": {
+      "website": "https://www.heroku.com",
+      "github": "https://github.com/heroku/heroku-mcp-server",
+      "docs": "https://devcenter.heroku.com/articles/heroku-mcp-server",
+      "pricing": "https://www.heroku.com/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -432,6 +432,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Firebase MCP Server](https://firebase.google.com/docs/ai-assistance/mcp-server) - Firebase's official local server, part of the Firebase CLI, for projects, Auth, Firestore, rules and deploys. `Freemium`
   - Claude Code: `claude mcp add firebase -- npx -y firebase-tools@latest mcp`
   - Codex: `codex mcp add firebase -- npx -y firebase-tools@latest mcp`
+- [Heroku MCP Server](https://github.com/heroku/heroku-mcp-server) - Heroku's official server for deploying and scaling apps, add-ons, logs and Postgres via the Heroku CLI. `Paid`
 
 ### Productivity & Knowledge
 
