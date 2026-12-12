@@ -518,6 +518,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin marketplace add google/elephant-goldfish-model`
   - Claude Code: `claude plugin install egm@egm`
   - Codex: `codex plugin marketplace add google/elephant-goldfish-model`
+- [Angular Skills](https://github.com/angular/skills) - The Angular team's Agent Skills for generating idiomatic modern Angular code and scaffolding new Angular apps with the Angular CLI. `OSS`
+  - npx: `npx skills add https://github.com/angular/skills`
 
 ### Skill Managers & Directories
 

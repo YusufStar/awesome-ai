@@ -2682,5 +2682,41 @@
       "docs": "https://docs.nvidia.com/skills/scanning-agent-skills"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/angular/skills": {
+    "summary": "Angular Skills is the Angular team's official set of Agent Skills for coding agents. The angular-developer skill generates Angular code and gives architectural guidance on components, services, HTTP, signals and resources, forms, dependency injection, routing, SSR, accessibility, animations, styling, testing and CLI tooling. The angular-new-app skill creates a new application with the Angular CLI using current setup and structure guidelines. The skills are developed inside the main angular/angular repository and published to this repository by Angular's infrastructure. They aim to keep agents aligned with the latest Angular versions and features.",
+    "pricing": "Free and open source.",
+    "requirements": "A coding agent that supports Agent Skills, plus Node.js and the Angular CLI for new projects.",
+    "maker": "Google (Angular team)",
+    "license": "MIT",
+    "highlights": [
+      "Two skills: angular-developer and angular-new-app",
+      "Covers signals, resource and httpResource",
+      "Guidance on SSR, accessibility and testing",
+      "Maintained in the main Angular repository",
+      "Works with Gemini CLI, Antigravity and other skill-aware agents"
+    ],
+    "useCases": [
+      "Scaffolding a new Angular app with current conventions",
+      "Writing components and services with signals",
+      "Migrating code to newer Angular APIs",
+      "Getting architecture advice for an Angular project"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the skills.",
+      "Ask the agent to create a new Angular app or add a feature to an existing one.",
+      "Report problems in the angular/angular issue tracker."
+    ],
+    "worksWith": [
+      "Gemini CLI",
+      "Antigravity",
+      "Claude Code",
+      "Cursor"
+    ],
+    "limitations": [
+      "Only two broad skills are included.",
+      "Changes must be contributed to the angular/angular repository rather than this one."
+    ],
+    "checked": "2026-12-12"
   }
 }

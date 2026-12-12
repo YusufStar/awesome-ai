@@ -1299,6 +1299,15 @@
         }
       ]
     },
+    "https://github.com/angular/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add https://github.com/angular/skills",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
