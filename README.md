@@ -451,6 +451,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [New Relic MCP Server](https://docs.newrelic.com/docs/agentic-ai/mcp/overview) - New Relic's official hosted server for NRQL queries, alerts, incidents, logs and deployment analysis from AI agents. `Paid`
   - Claude Code: `claude mcp add --transport http --scope user newrelic https://mcp.newrelic.com/mcp/`
   - Codex: `codex mcp add newrelic --url https://mcp.newrelic.com/mcp/`
+- [PagerDuty MCP Server](https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server) - PagerDuty's official hosted server for managing incidents, services, schedules, on-call and event orchestration from AI agents. `Paid`
+  - Claude Code: `claude mcp add --transport http pagerduty "https://mcp.pagerduty.com/mcp?tool_groups=full-tools,ai-agents"`
 
 ### Productivity & Knowledge
 

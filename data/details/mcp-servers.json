@@ -5195,5 +5195,46 @@
       "pricing": "https://www.comet.com/site/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server": {
+    "summary": "The PagerDuty MCP Server is PagerDuty's own hosted MCP server that connects AI agents to a PagerDuty account, acting with the permissions of the signed-in user. Its tools cover incidents, alerts, notes, change events, services, schedules, teams, escalation policies, users, event orchestration, status pages and activity logs. Tools are grouped and selected with a URL parameter, including a read-only group that disables all changes, and individual tools can be skipped. An optional group exposes PagerDuty's own AI agents. It replaces PagerDuty's earlier self-hosted local server, which is now archived.",
+    "pricing": "MCP Integration is included on the Professional plan, $21 per user per month billed annually or $25 monthly, and on all PagerDuty Reliability Platform tiers; it is not on the Free plan. The AI agent tools need PagerDuty Advance, the Reliability Platform or AI Actions.",
+    "requirements": "A PagerDuty account on a plan that includes MCP Integration, an MCP client that supports remote HTTP servers with OAuth 2.1, and for some clients an OAuth app registered in PagerDuty. EU accounts use a separate EU endpoint.",
+    "maker": "PagerDuty",
+    "highlights": [
+      "Hosted server with US and EU endpoints",
+      "OAuth 2.1 sign-in acting as the PagerDuty user",
+      "Tool groups selected per connection, including read-only",
+      "Covers incidents, on-call schedules, services and event orchestration",
+      "Optional access to PagerDuty's SRE, Insights and Shift agents"
+    ],
+    "useCases": [
+      "Acknowledging and annotating incidents from a coding agent",
+      "Checking who is on call before escalating",
+      "Correlating recent change events with an outage",
+      "Reviewing services and escalation policies in plain language"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or use the read-only tool group if you only want to browse.",
+      "Sign in to PagerDuty in the browser when the server first connects; an admin may need to approve the client app first.",
+      "Ask the agent for your open incidents and who is on call.",
+      "Switch to the EU endpoint if your account is hosted in the EU region."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "It is not available on PagerDuty's Free plan.",
+      "Per-user rate limits are shared across all of a user's MCP clients, and a fair-use policy applies.",
+      "Cursor and other clients without Client ID Metadata Document support need a self-registered OAuth app."
+    ],
+    "links": {
+      "website": "https://www.pagerduty.com",
+      "docs": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server",
+      "pricing": "https://www.pagerduty.com/pricing/incident-management/"
+    },
+    "checked": "2026-12-12"
   }
 }

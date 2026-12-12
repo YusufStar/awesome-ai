@@ -1064,6 +1064,15 @@
         }
       ]
     },
+    "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http pagerduty \"https://mcp.pagerduty.com/mcp?tool_groups=full-tools,ai-agents\"",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {
