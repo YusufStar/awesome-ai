@@ -452,6 +452,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add screenpipe -- npx -y screenpipe-mcp@latest`
   - npx: `npx screenpipe record`
   - npx: `npx screenpipe setup`
+- [Asana MCP Server](https://developers.asana.com/docs/using-asanas-mcp-server) - Asana's hosted server for reading and managing tasks, projects and reports in an Asana workspace. `Freemium`
 
 ### Design & Creative
 

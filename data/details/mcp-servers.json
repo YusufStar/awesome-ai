@@ -4234,5 +4234,51 @@
       "docs": "https://github.com/containers/kubernetes-mcp-server/tree/main/docs"
     },
     "checked": "2026-12-12"
+  },
+  "https://developers.asana.com/docs/using-asanas-mcp-server": {
+    "summary": "Asana MCP Server is Asana's official hosted MCP server, which gives AI assistants access to the Asana Work Graph. An agent can find and create tasks, list project sections, check project status and generate reports in natural language. The current V2 server uses Streamable HTTP and OAuth, and acts within the signed-in user's Asana permissions. Asana provides built-in apps for Claude and ChatGPT, while coding clients such as Claude Code, Cursor and VS Code connect with a pre-registered Asana MCP app. Enterprise+ admins can allow or block individual MCP clients through app management.",
+    "pricing": "Asana has a free Personal plan for up to 2 users; Starter costs $10.99 per user a month billed annually ($13.49 monthly) and Advanced $24.99 billed annually ($30.49 monthly). Asana's MCP docs do not state plan restrictions for the server.",
+    "requirements": "An Asana account, an MCP client with Streamable HTTP and OAuth support, and for coding clients an MCP app registered in the Asana developer console to get a client ID and secret.",
+    "maker": "Asana",
+    "highlights": [
+      "Hosted V2 server with OAuth",
+      "Creates and updates tasks and projects in natural language",
+      "Respects the user's existing Asana permissions",
+      "Admin controls to allow or block MCP clients",
+      "Built-in apps for Claude and ChatGPT"
+    ],
+    "useCases": [
+      "Listing incomplete tasks due this week",
+      "Creating tasks from a coding session or meeting notes",
+      "Checking project status and generating reports",
+      "Organizing project sections from a chat"
+    ],
+    "gettingStarted": [
+      "Register an MCP app in the Asana developer console and note its client ID and secret.",
+      "Set the redirect URL in the app to match your client, as described in Asana's client guide.",
+      "Add the V2 server to your client with the client ID and secret, then sign in to Asana when prompted.",
+      "Ask the agent to list your open tasks to confirm the connection."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "Windsurf",
+      "Kiro"
+    ],
+    "limitations": [
+      "Coding clients need a pre-registered app with a client ID and secret because the V2 server does not support dynamic client registration.",
+      "Codex, Windsurf and Kiro connect through mcp-remote, which Asana calls experimental and unsupported.",
+      "The beta V1 server was retired on May 11, 2026, so older configurations stop working."
+    ],
+    "links": {
+      "website": "https://asana.com",
+      "docs": "https://developers.asana.com/docs/using-asanas-mcp-server",
+      "pricing": "https://asana.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
