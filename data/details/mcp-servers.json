@@ -5696,5 +5696,51 @@
       "pricing": "https://railway.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.stripe.com/mcp": {
+    "summary": "Stripe MCP is Stripe's own remote MCP server, hosted by Stripe at mcp.stripe.com. It gives an agent generic read and write tools that reach a large set of Stripe API methods, plus tools to search the API, search Stripe documentation and support articles, plan a Stripe integration and query analytics. Clients sign in with OAuth and can be granted access to live mode accounts or sandboxes with separate permissions, or authenticate with an agent API key for autonomous use. Some sensitive actions, such as refunds and Treasury transfers, require a human to approve the request in the Stripe Dashboard before the agent can complete it. The older local npm server is deprecated in favor of this hosted server.",
+    "pricing": "The MCP server has no separate charge; Stripe bills per transaction, with standard US online card payments at 2.9% + $0.30 per successful domestic card transaction and no setup fees.",
+    "requirements": "A Stripe account and an MCP client that supports remote HTTP servers with OAuth, or an agent API key for clients that cannot use OAuth.",
+    "maker": "Stripe",
+    "highlights": [
+      "Hosted remote server with OAuth sign-in per account and environment",
+      "Generic API read and write tools cover many Stripe API methods",
+      "Search over Stripe docs and support articles",
+      "Human confirmation in the Dashboard for refunds and money movement",
+      "Connected-account calls for Connect platforms with an agent API key",
+      "Admins can turn MCP access on or off and revoke sessions"
+    ],
+    "useCases": [
+      "Creating products, prices and payment links from a coding agent",
+      "Looking up customers, invoices and disputes in plain language",
+      "Answering Stripe API questions while building an integration",
+      "Querying subscription and revenue metrics"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code or Codex command on this page to add the hosted server.",
+      "Sign in with your Stripe account when the client starts the OAuth flow and choose a sandbox for testing.",
+      "Turn on your client's tool-approval setting so you review each call before it runs.",
+      "Ask the agent to list recent payments or create a test product."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Claude Desktop",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "The hosted server is not open source, and the earlier local npm package is deprecated with no further updates.",
+      "OAuth sessions expire 14 days after authorization and must be reconnected; from January 11, 2027 full-access secret keys and non-agent restricted keys stop working.",
+      "OAuth cannot act on behalf of Connect connected accounts, which need an agent API key."
+    ],
+    "links": {
+      "website": "https://stripe.com",
+      "docs": "https://docs.stripe.com/mcp",
+      "github": "https://github.com/stripe/ai",
+      "pricing": "https://stripe.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

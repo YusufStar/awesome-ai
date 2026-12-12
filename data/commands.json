@@ -787,6 +787,20 @@
         }
       ]
     },
+    "https://docs.stripe.com/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http stripe https://mcp.stripe.com/",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add stripe --url https://mcp.stripe.com",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
