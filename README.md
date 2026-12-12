@@ -429,6 +429,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Codex: `codex mcp add digitalocean --url https://mcp.digitalocean.com/mcp`
 - [Dynatrace MCP Server](https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server) - Dynatrace's official remote server for DQL queries, problems, vulnerabilities, logs and anomaly detection from AI agents. `Paid`
   - Claude Code: `claude plugin install dynatrace@claude-plugins-official`
+- [Firebase MCP Server](https://firebase.google.com/docs/ai-assistance/mcp-server) - Firebase's official local server, part of the Firebase CLI, for projects, Auth, Firestore, rules and deploys. `Freemium`
+  - Claude Code: `claude mcp add firebase -- npx -y firebase-tools@latest mcp`
+  - Codex: `codex mcp add firebase -- npx -y firebase-tools@latest mcp`
 
 ### Productivity & Knowledge
 

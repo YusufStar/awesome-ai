@@ -4680,5 +4680,54 @@
       "pricing": "https://www.elastic.co/pricing/serverless-search"
     },
     "checked": "2026-12-12"
+  },
+  "https://firebase.google.com/docs/ai-assistance/mcp-server": {
+    "summary": "Firebase MCP Server is Google's official MCP server for Firebase, shipped inside the open-source Firebase CLI (firebase-tools). It runs locally over stdio and uses the same credentials as the Firebase CLI, either a logged-in user or Application Default Credentials. Its tools create and manage Firebase projects and apps, manage Authentication users, read and write Cloud Firestore and Realtime Database data, work with SQL Connect schemas, validate security rules, send Cloud Messaging messages, read Crashlytics data and App Hosting logs, and deploy. It also ships slash-command prompts such as init, deploy and security rule generation, plus documentation resources for agents. Feature groups can be limited so only the tools you use are exposed.",
+    "pricing": "The MCP server is free and open source as part of the Firebase CLI. Firebase's Spark plan has no-cost usage limits, and the Blaze plan is pay as you go above those limits.",
+    "requirements": "Node.js and npm, a Google account with access to a Firebase project, and a Firebase CLI login or Application Default Credentials.",
+    "maker": "Google (Firebase)",
+    "license": "MIT",
+    "highlights": [
+      "Ships in the Firebase CLI, runs locally over stdio",
+      "Reuses Firebase CLI credentials",
+      "Tools for Auth, Firestore, Realtime Database, SQL Connect, Storage rules and Messaging",
+      "Crashlytics and App Hosting log access",
+      "Built-in prompts for init, deploy and security rule generation",
+      "Feature groups can be limited to cut the tool list"
+    ],
+    "useCases": [
+      "Setting up Firebase services in a new app",
+      "Querying and editing Firestore documents during development",
+      "Generating and validating Firestore and Storage security rules",
+      "Investigating Crashlytics issues from the editor"
+    ],
+    "gettingStarted": [
+      "Install Node.js and log in to the Firebase CLI.",
+      "Run the Claude Code command on this page in your project directory, or install the Firebase plugin to also get Firebase agent skills.",
+      "Check that the server shows as connected in the client's MCP list.",
+      "Run the Firebase init prompt or ask the agent to list your Firebase projects."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Claude Desktop",
+      "Cursor",
+      "Antigravity",
+      "VS Code",
+      "Windsurf",
+      "Cline"
+    ],
+    "limitations": [
+      "It acts with your full Firebase CLI credentials, so tool calls can change live project data and rules.",
+      "Although it runs locally, some tools proxy requests to remote Google services.",
+      "Some Firebase products need the pay-as-you-go Blaze plan."
+    ],
+    "links": {
+      "website": "https://firebase.google.com",
+      "github": "https://github.com/firebase/firebase-tools",
+      "docs": "https://firebase.google.com/docs/ai-assistance/mcp-server",
+      "pricing": "https://firebase.google.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

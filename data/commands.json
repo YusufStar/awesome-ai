@@ -959,6 +959,20 @@
         }
       ]
     },
+    "https://firebase.google.com/docs/ai-assistance/mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add firebase -- npx -y firebase-tools@latest mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add firebase -- npx -y firebase-tools@latest mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {
