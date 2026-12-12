@@ -5785,5 +5785,51 @@
       "github": "https://github.com/Shopify/Shopify-AI-Toolkit"
     },
     "checked": "2026-12-12"
+  },
+  "https://developer.squareup.com/docs/mcp": {
+    "summary": "Square MCP is Square's own MCP server, built by Block, for the Square API. It uses three generic tools to discover services, read parameter requirements and make API requests, which together reach Square's catalog, orders, payments, customers, inventory, invoices, bookings, loyalty, gift cards and more. Square hosts a remote server with OAuth sign-in and scope selection, and recommends it for most people. The open-source local server runs on your machine with an access token, can target the sandbox and can be restricted to read-only operations.",
+    "pricing": "The MCP server is free; Square's Free plan has no monthly fee, with US card processing at 2.6% + 15 cents in person and 3.3% + 30 cents online.",
+    "requirements": "A Square account and an MCP client. The remote server uses OAuth; the local server needs Node.js and a Square access token.",
+    "maker": "Square (Block)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Hosted remote server with OAuth and scope selection",
+      "Three generic tools covering the Square API",
+      "Local server can target the sandbox",
+      "Read-only mode for the local server",
+      "Setup guides for Claude, ChatGPT, Goose, Cursor and Windsurf"
+    ],
+    "useCases": [
+      "Updating catalog items and inventory in plain language",
+      "Looking up orders, payments and customers",
+      "Creating invoices or bookings from an agent",
+      "Testing Square API calls in the sandbox while building an integration"
+    ],
+    "gettingStarted": [
+      "Use the remote setup command on this page, or your client's own connector setup, to reach the hosted server.",
+      "Sign in with your Square account and grant only the scopes you need.",
+      "For testing, run the local server with a sandbox access token instead, since the remote server only reaches production.",
+      "Ask the agent to list your locations or recent orders."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude.ai",
+      "ChatGPT",
+      "Goose",
+      "Cursor",
+      "Windsurf"
+    ],
+    "limitations": [
+      "The server is in beta.",
+      "The remote server only reaches production data; sandbox testing needs the local server and a sandbox token.",
+      "Remote OAuth client registration uses an allowlist, so unlisted clients must request access."
+    ],
+    "links": {
+      "website": "https://squareup.com",
+      "docs": "https://developer.squareup.com/docs/mcp",
+      "github": "https://github.com/square/square-mcp-server",
+      "pricing": "https://squareup.com/us/en/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -820,6 +820,20 @@
         }
       ]
     },
+    "https://developer.squareup.com/docs/mcp": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx mcp-remote https://mcp.squareup.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx square-mcp-server start",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

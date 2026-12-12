@@ -386,6 +386,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport stdio shopify-dev-mcp -- npx -y @shopify/dev-mcp@latest`
   - Claude Code: `claude plugin install shopify-ai-toolkit@claude-plugins-official`
   - Codex: `codex plugin add shopify@openai-curated`
+- [Square MCP](https://developer.squareup.com/docs/mcp) - Square's official server for the Square API, hosted with OAuth sign-in or run locally with an access token. `OSS`
+  - npx: `npx mcp-remote https://mcp.squareup.com/mcp`
+  - npx: `npx square-mcp-server start`
 
 ### Databases & Data
 
