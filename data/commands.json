@@ -950,6 +950,15 @@
         }
       ]
     },
+    "https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install dynatrace@claude-plugins-official",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {

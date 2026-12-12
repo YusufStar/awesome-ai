@@ -426,6 +426,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [DigitalOcean MCP Server](https://docs.digitalocean.com/reference/mcp/configure-mcp/) - DigitalOcean's official hosted servers for Droplets, App Platform, Kubernetes, databases and more. `Paid`
   - Claude Code: `claude mcp add --transport http digitalocean --scope user https://mcp.digitalocean.com/mcp`
   - Codex: `codex mcp add digitalocean --url https://mcp.digitalocean.com/mcp`
+- [Dynatrace MCP Server](https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server) - Dynatrace's official remote server for DQL queries, problems, vulnerabilities, logs and anomaly detection from AI agents. `Paid`
+  - Claude Code: `claude plugin install dynatrace@claude-plugins-official`
 
 ### Productivity & Knowledge
 

@@ -4596,5 +4596,48 @@
       "pricing": "https://www.dropbox.com/plans"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server": {
+    "summary": "The Dynatrace MCP Server is a remote MCP server that Dynatrace hosts on each Dynatrace environment through its MCP gateway. It offers about 25 tools to generate, explain and run DQL queries, list and inspect problems, read Kubernetes events, forecast time series and detect anomalies, look up entities, review vulnerabilities and security events, extract log patterns and search Dynatrace documents and support resources. Clients authenticate with a Dynatrace platform token or a confidential OAuth client, and each tool needs its own scopes, so agents see only what the user can see. It replaces the open-source local server in dynatrace-oss, which is now deprecated.",
+    "pricing": "LLM-based tools consume AI units, billed at $0.10 per unit, other tools count as standard function calls, and data scanned by queries is billed under the matching query capability, all within a Dynatrace Platform Subscription. Dynatrace offers a 15-day free trial.",
+    "requirements": "A Dynatrace environment on the Dynatrace platform, a platform token or confidential OAuth client with the MCP gateway scopes plus each tool's scopes, and an MCP client that supports remote HTTP servers. The Claude Code plugin reads the environment name and token from environment variables.",
+    "maker": "Dynatrace",
+    "highlights": [
+      "Hosted per Dynatrace environment, no local install",
+      "Generates, explains and runs DQL queries",
+      "Problems, Kubernetes events, logs and security findings",
+      "Time-series forecasting and anomaly detection tools",
+      "Per-tool scopes enforced on top of user permissions",
+      "Claude Code and Cursor plugins"
+    ],
+    "useCases": [
+      "Investigating a production problem from a coding agent",
+      "Writing DQL queries in plain language",
+      "Checking vulnerabilities affecting a service before release",
+      "Spotting anomalies in a metric after a deploy"
+    ],
+    "gettingStarted": [
+      "Create a platform token with the MCP gateway scopes and the scopes for the tools you want.",
+      "Run the Claude Code command on this page to install the Dynatrace plugin.",
+      "Set your Dynatrace environment name and platform token as environment variables before starting a session.",
+      "Ask the agent to list recent problems in your environment."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "VS Code",
+      "GitHub Copilot",
+      "Cursor"
+    ],
+    "limitations": [
+      "Tool calls that use LLMs or scan data are billed against your Dynatrace subscription.",
+      "OAuth needs a confidential client with a secret; public clients and dynamic client registration are not supported.",
+      "Query results are capped at 1,000 records and problem lists at 200."
+    ],
+    "links": {
+      "website": "https://www.dynatrace.com/hub/detail/dynatrace-mcp-server/",
+      "docs": "https://docs.dynatrace.com/docs/shortlink/dynatrace-mcp-server",
+      "pricing": "https://www.dynatrace.com/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }
