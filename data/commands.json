@@ -801,6 +801,25 @@
         }
       ]
     },
+    "https://shopify.dev/docs/api/ai-toolkit": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport stdio shopify-dev-mcp -- npx -y @shopify/dev-mcp@latest",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install shopify-ai-toolkit@claude-plugins-official",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin add shopify@openai-curated",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

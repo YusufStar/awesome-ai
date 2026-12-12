@@ -5742,5 +5742,48 @@
       "pricing": "https://stripe.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://shopify.dev/docs/api/ai-toolkit": {
+    "summary": "Shopify Dev MCP is Shopify's own MCP server for app and theme developers, now part of the Shopify AI Toolkit. It runs locally through Node.js and gives an agent Shopify developer documentation and API schemas, and validates GraphQL queries, Liquid templates and Shopify extension code against those schemas. The wider toolkit, offered as plugins for Claude Code, Codex, Cursor and others, adds skills, store-management tasks through the Shopify CLI and an App Store self-review before submission. The server itself needs no Shopify login or API key.",
+    "pricing": "Free; the Dev MCP server needs no Shopify account or authentication, and store-management tasks use your own store through the Shopify CLI.",
+    "requirements": "Node.js 18 or higher and an MCP client. Store-management tasks need the Shopify CLI signed in to a store.",
+    "maker": "Shopify",
+    "highlights": [
+      "Search over Shopify developer docs and API schemas",
+      "Validates GraphQL, Liquid and extension code against Shopify schemas",
+      "Runs locally with no authentication",
+      "Plugin version adds skills and App Store self-review",
+      "Helps migrate extensions to newer API versions and Polaris web components"
+    ],
+    "useCases": [
+      "Writing Admin or Storefront GraphQL queries that validate against the schema",
+      "Building Liquid themes and checkout or admin extensions",
+      "Checking an app against App Store requirements before submission",
+      "Updating extensions to a newer API version"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code MCP command on this page, or install the Shopify AI Toolkit plugin instead.",
+      "Restart your agent so it loads the Shopify tools.",
+      "Ask the agent to write a GraphQL query for products and validate it.",
+      "Opt out of usage data with the opt-out file or environment variable Shopify documents if you prefer."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Antigravity CLI"
+    ],
+    "limitations": [
+      "The Dev MCP server, skill scripts and plugin hooks send usage data to Shopify by default, including query text and, in some cases, the user's latest prompt, until you opt out.",
+      "The npm package has no public source repository, so it is listed as free rather than open source.",
+      "Extension migrations for API versions before 2025-10 still need manual review and testing."
+    ],
+    "links": {
+      "website": "https://shopify.dev",
+      "docs": "https://shopify.dev/docs/api/ai-toolkit",
+      "github": "https://github.com/Shopify/Shopify-AI-Toolkit"
+    },
+    "checked": "2026-12-12"
   }
 }

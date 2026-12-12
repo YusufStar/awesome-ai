@@ -382,6 +382,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Stripe MCP](https://docs.stripe.com/mcp) - Stripe's official hosted server for calling the Stripe API, searching Stripe docs and querying billing analytics from an agent. `Free`
   - Claude Code: `claude mcp add --transport http stripe https://mcp.stripe.com/`
   - Codex: `codex mcp add stripe --url https://mcp.stripe.com`
+- [Shopify Dev MCP](https://shopify.dev/docs/api/ai-toolkit) - Shopify's official local server for searching Shopify docs and API schemas and validating GraphQL, Liquid and extension code. `Free`
+  - Claude Code: `claude mcp add --transport stdio shopify-dev-mcp -- npx -y @shopify/dev-mcp@latest`
+  - Claude Code: `claude plugin install shopify-ai-toolkit@claude-plugins-official`
+  - Codex: `codex plugin add shopify@openai-curated`
 
 ### Databases & Data
 
