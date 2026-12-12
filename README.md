@@ -508,6 +508,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `npx shadcn@latest mcp init --client claude`
   - Cursor: `npx shadcn@latest mcp init --client cursor`
   - VS Code: `npx shadcn@latest mcp init --client vscode`
+- [Miro MCP Server](https://github.com/miroapp/miro-ai) - Miro's hosted beta server and plugins that let agents read boards and create diagrams, docs and tables on them. `Freemium`
+  - Claude Code: `claude mcp add --transport http miro https://mcp.miro.com`
+  - Claude Code: `/plugin marketplace add miroapp/miro-ai`
+  - Claude Code: `/plugin install miro@miro-ai`
 
 ### MCP Tooling
 

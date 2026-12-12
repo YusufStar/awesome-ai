@@ -4910,5 +4910,54 @@
       "pricing": "https://www.intercom.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/miroapp/miro-ai": {
+    "summary": "Miro MCP Server is Miro's official hosted MCP server, in public beta, which connects AI agents to Miro boards. Agents can summarize and search boards, build boards, generate diagrams, docs and tables, and act on comments, all within the user's existing board permissions. The miroapp/miro-ai repository packages the server with a Claude Code plugin, a Gemini CLI extension, Codex plugins, a Kiro power and agent skills for tasks such as code review and turning designs into code specs. Sign-in uses OAuth 2.1 with dynamic client registration.",
+    "pricing": "The server works on all Miro plans, including the free plan with 3 editable boards. Starter costs $8 and Business $20 per member a month billed yearly.",
+    "requirements": "A Miro account and an MCP client with OAuth support. On Miro Enterprise, an admin must enable the MCP server first.",
+    "maker": "Miro",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with OAuth 2.1 sign-in",
+      "Creates diagrams, docs and tables on boards",
+      "Claude Code plugin bundling the server and skills",
+      "Gemini CLI extension, Codex plugins and Kiro power",
+      "Respects existing board permissions"
+    ],
+    "useCases": [
+      "Turning a board's notes into a summary or spec",
+      "Drawing architecture or flow diagrams from code",
+      "Generating code from designs on a board",
+      "Posting a code review onto a board"
+    ],
+    "gettingStarted": [
+      "Install the Miro plugin with the two plugin commands on this page, or add the server directly with the Claude Code command.",
+      "Use only one of the two methods, since each creates its own connection and sign-in.",
+      "Restart Claude Code and complete the Miro OAuth sign-in.",
+      "Ask the agent to summarize a board or draw a diagram on it."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "Codex",
+      "ChatGPT",
+      "Cursor",
+      "Gemini CLI",
+      "VS Code",
+      "Windsurf",
+      "Kiro"
+    ],
+    "limitations": [
+      "The server is in public beta and features may change.",
+      "It is subject to Miro's API request and daily limits.",
+      "The free plan allows only 3 editable boards."
+    ],
+    "links": {
+      "website": "https://miro.com/ai/mcp/",
+      "github": "https://github.com/miroapp/miro-ai",
+      "docs": "https://developers.miro.com/docs/mcp-intro",
+      "pricing": "https://miro.com/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }

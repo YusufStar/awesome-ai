@@ -1278,6 +1278,28 @@
         }
       ]
     },
+    "https://github.com/miroapp/miro-ai": {
+      "hosts": [
+        "miro.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http miro https://mcp.miro.com",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add miroapp/miro-ai",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install miro@miro-ai",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {
