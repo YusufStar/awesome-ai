@@ -5421,5 +5421,47 @@
       "pricing": "https://www.pulumi.com/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp": {
+    "summary": "The Snowflake-managed MCP server is an MCP server that Snowflake runs inside your Snowflake account, so there is no separate infrastructure to deploy. You define a server object in SQL with a specification that lists the tools to expose: Cortex Agents, Cortex Analyst on semantic views, Cortex Search services, SQL execution, a Cortex coding agent and custom functions or procedures. MCP clients connect to the server's account URL over HTTP and authenticate with Snowflake OAuth, an external identity provider, or a programmatic access token. Every call runs under Snowflake's role-based access control, so agents see only what the connecting role can see. It replaces the community Snowflake-Labs server, which is now deprecated.",
+    "pricing": "Snowflake states that the managed MCP server needs no additional compute and carries no separate charge; the warehouses, Cortex services and agents it calls are billed at normal Snowflake rates.",
+    "requirements": "A Snowflake account (not available in the People's Republic of China), a role that can create the MCP server object and grant USAGE on it and on each underlying tool, an OAuth security integration or a programmatic access token, and an MCP client that supports remote HTTP servers.",
+    "maker": "Snowflake",
+    "highlights": [
+      "Runs inside the Snowflake account with no extra infrastructure",
+      "Tools defined in SQL: Cortex Agents, Analyst, Search, SQL and custom functions",
+      "Snowflake OAuth, external OAuth or programmatic access tokens",
+      "Access governed by Snowflake roles and grants",
+      "Read-only SQL mode and per-tool warehouse settings",
+      "Up to 50 tools per server"
+    ],
+    "useCases": [
+      "Letting Claude or ChatGPT answer business questions through a governed Cortex Agent",
+      "Searching unstructured documents stored in Snowflake",
+      "Running read-only SQL from a coding agent",
+      "Exposing selected stored procedures to external agents"
+    ],
+    "gettingStarted": [
+      "Create an MCP server object in a Snowflake database and schema, listing the tools it should expose.",
+      "Set up an OAuth security integration for your client, or create a programmatic access token restricted to a least-privileged role.",
+      "Grant USAGE on the server and on each underlying resource to the roles that will connect.",
+      "Add the server's account URL to your client as a remote MCP server or custom connector."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Desktop",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "limitations": [
+      "There is no one-line client install; each server must be created in SQL and wired to an OAuth integration or token first.",
+      "The server supports tools only, not MCP resources or prompts, and dynamic client registration is not supported.",
+      "Tool calls time out after 15 minutes and large tool responses are truncated."
+    ],
+    "links": {
+      "website": "https://www.snowflake.com",
+      "docs": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
+    },
+    "checked": "2026-12-12"
   }
 }
