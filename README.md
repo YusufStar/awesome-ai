@@ -422,6 +422,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Kubernetes MCP Server (containers)](https://github.com/containers/kubernetes-mcp-server) - Go server for Kubernetes and OpenShift that calls the API directly, with optional Helm and Tekton tools. `OSS`
 - [Datadog MCP Server](https://docs.datadoghq.com/mcp_server/) - Datadog's official hosted server for querying logs, metrics, traces, incidents and monitors from AI agents. `Paid`
   - Claude Code: `claude mcp add --transport http datadog https://mcp.datadoghq.com/v1/mcp`
+- [DigitalOcean MCP Server](https://docs.digitalocean.com/reference/mcp/configure-mcp/) - DigitalOcean's official hosted servers for Droplets, App Platform, Kubernetes, databases and more. `Paid`
+  - Claude Code: `claude mcp add --transport http digitalocean --scope user https://mcp.digitalocean.com/mcp`
+  - Codex: `codex mcp add digitalocean --url https://mcp.digitalocean.com/mcp`
 
 ### Productivity & Knowledge
 

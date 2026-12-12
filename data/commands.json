@@ -936,6 +936,20 @@
         }
       ]
     },
+    "https://docs.digitalocean.com/reference/mcp/configure-mcp/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http digitalocean --scope user https://mcp.digitalocean.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add digitalocean --url https://mcp.digitalocean.com/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {

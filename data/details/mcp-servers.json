@@ -4462,5 +4462,52 @@
       "pricing": "https://www.datadoghq.com/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.digitalocean.com/reference/mcp/configure-mcp/": {
+    "summary": "DigitalOcean MCP Server is DigitalOcean's official set of MCP servers for managing its cloud through the DigitalOcean API. DigitalOcean hosts them as remote servers with OAuth or API token sign-in, either as one endpoint per service or behind a single MCP Router. The router exposes only three tools (find a tool, get its schema, run it), so the agent discovers tools on demand instead of loading every service at once. Services cover Droplets, App Platform, Kubernetes, managed and vector databases, networking, Spaces, volumes, functions, container registry, monitoring and several GenAI and inference products, plus a documentation search that needs no token. The same open-source Go code can also run locally with a personal access token.",
+    "pricing": "The MCP servers are free to use; the resources they create are billed by DigitalOcean. Droplets start at $4 a month, Kubernetes at $12 a month, and App Platform has a $0 starting tier.",
+    "requirements": "A DigitalOcean account and an MCP client that supports remote HTTP servers with OAuth, or a DigitalOcean personal access token. Running locally needs Node.js and an API token.",
+    "maker": "DigitalOcean",
+    "license": "MIT",
+    "highlights": [
+      "Hosted MCP Router at mcp.digitalocean.com with OAuth sign-in",
+      "Router exposes three tools and finds the rest on demand",
+      "Per-service endpoints for over twenty DigitalOcean products",
+      "Documentation search service needs no API token",
+      "Local mode can be limited to selected services",
+      "Agent Toolkit plugin adds DigitalOcean skills in Claude Code"
+    ],
+    "useCases": [
+      "Deploying a repository to App Platform from an agent",
+      "Creating a Kubernetes cluster and fetching its kubeconfig",
+      "Listing Droplets and finding ones that are powered off",
+      "Checking managed database configuration and backups"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page to add the MCP Router for all your projects.",
+      "Open the MCP menu in Claude Code, select the DigitalOcean server and sign in with your DigitalOcean account.",
+      "Ask the agent to list your Droplets in a region.",
+      "Add individual service endpoints instead of the router if you only need a few services."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Devin"
+    ],
+    "limitations": [
+      "Agents can create billable resources and change live infrastructure on your account.",
+      "API token setups put a long-lived credential in the client config, which DigitalOcean warns must not be committed.",
+      "The project lives in the digitalocean-labs GitHub organization rather than the main digitalocean one."
+    ],
+    "links": {
+      "website": "https://www.digitalocean.com",
+      "github": "https://github.com/digitalocean-labs/mcp-digitalocean",
+      "docs": "https://docs.digitalocean.com/reference/mcp/",
+      "pricing": "https://www.digitalocean.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
