@@ -515,6 +515,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [monday.com MCP](https://github.com/mondaycom/mcp) - monday.com's official server, hosted or local, for managing boards, items, columns, users and forms. `Freemium`
   - Gemini CLI: `gemini mcp add -t http monday https://mcp.monday.com/mcp`
   - Gemini CLI: `gemini extensions install https://github.com/mondaycom/mcp`
+- [Zapier MCP](https://docs.zapier.com/mcp/home) - Zapier's hosted server that lets an agent run actions across thousands of apps connected to a Zapier account. `Freemium`
+  - Claude Code: `claude mcp add --transport http "Zapier-MCP" https://mcp.zapier.com/api/v1/connect`
+  - Claude Code: `/plugin install zapier@claude-plugins-official`
 
 ### Design & Creative
 

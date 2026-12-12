@@ -5505,5 +5505,54 @@
       "docs": "https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.zapier.com/mcp/home": {
+    "summary": "Zapier MCP is Zapier's official MCP server, hosted by Zapier at a single endpoint with OAuth sign-in. It exposes actions from the apps connected to your Zapier account, such as sending a Slack message, creating a task or updating a CRM record, as tools an agent can call. Zapier says it covers more than 10,000 apps and 90,000 triggers and actions. In agentic mode the AI finds and adds actions during the conversation; in managed mode you pick a fixed set of actions. Zapier handles the app credentials, OAuth and rate limiting, and also publishes a Claude Code plugin with a guided first run and skills.",
+    "pricing": "Zapier MCP is included on every plan, including the Free plan with 100 tasks a month; Professional starts at $19.99 a month billed annually for 750 tasks. Successful tool calls use no tasks until January 5, 2027, and one task each after that.",
+    "requirements": "A Zapier account and an MCP client that supports Streamable HTTP with OAuth. SSE-only clients are not supported.",
+    "maker": "Zapier",
+    "highlights": [
+      "Hosted server with OAuth sign-in, no local install",
+      "Actions across more than 10,000 connected apps",
+      "Agentic mode or a fixed, managed set of actions",
+      "Uses the same app connections as your Zaps",
+      "Official Claude Code plugin with onboarding skills",
+      "SOC 2 Type II certified service"
+    ],
+    "useCases": [
+      "Sending messages or creating tasks in other apps from a chat",
+      "Combining several apps in one request",
+      "Triggering multi-step Zaps from an agent",
+      "Giving an agent governed access to business tools"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or install the Zapier plugin from Anthropic's official marketplace.",
+      "Restart Claude Code, open the MCP list and choose to authenticate the Zapier server.",
+      "Sign in to Zapier in the browser and approve access; Zapier connects your default server.",
+      "Ask the agent to perform a simple action in one of your connected apps."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Gemini CLI",
+      "Windsurf",
+      "Zed"
+    ],
+    "limitations": [
+      "After January 5, 2027, each successful tool call uses one task from your Zapier plan.",
+      "Sharing a whole server with teammates requires a Team or Enterprise plan.",
+      "The server itself is closed source; only the client plugin is published on GitHub."
+    ],
+    "links": {
+      "website": "https://zapier.com/mcp",
+      "github": "https://github.com/zapier/zapier-mcp",
+      "docs": "https://docs.zapier.com/mcp/home",
+      "pricing": "https://zapier.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

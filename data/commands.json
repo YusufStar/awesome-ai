@@ -1331,6 +1331,20 @@
         }
       ]
     },
+    "https://docs.zapier.com/mcp/home": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http \"Zapier-MCP\" https://mcp.zapier.com/api/v1/connect",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install zapier@claude-plugins-official",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"
