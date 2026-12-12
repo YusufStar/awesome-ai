@@ -4509,5 +4509,49 @@
       "pricing": "https://www.digitalocean.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/docker/hub-mcp": {
+    "summary": "Docker Hub MCP Server is Docker's official MCP server for the Docker Hub API. It gives an agent structured metadata about images so it can recommend base images, find the latest tags and compare versions from natural-language requests. With a Docker Hub username and personal access token it can also list namespaces, create and update repositories, list and inspect tags, and find mirrored Docker Hardened Images. It runs locally over stdio by default, with an optional HTTP transport that binds to loopback and requires authentication. Docker distributes it through the Docker MCP Catalog in Docker Desktop's MCP Toolkit, and it can also be built from source.",
+    "pricing": "Free and open source.",
+    "requirements": "Docker, and either Docker Desktop with the MCP Toolkit or Node.js 22 or later to build from source. A Docker Hub personal access token is optional for public content and needed for your own repositories.",
+    "maker": "Docker",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Search across Docker Hub with architecture, OS and badge filters",
+      "Repository and tag listing, inspection and creation",
+      "Docker Hardened Images lookup for a namespace",
+      "Public content works without credentials",
+      "Available in the Docker MCP Catalog and Toolkit",
+      "HTTP transport is loopback-bound and requires auth"
+    ],
+    "useCases": [
+      "Picking a small or production-ready base image for a project",
+      "Finding the most recent tag of an image",
+      "Auditing which of your repositories are stale",
+      "Switching a Dockerfile to a Docker Hardened Image"
+    ],
+    "gettingStarted": [
+      "In Docker Desktop, open the MCP Toolkit and add Docker Hub from the Catalog tab to a profile.",
+      "Enter your Docker Hub username and personal access token in the server's configuration.",
+      "Connect your MCP client to the profile from the same screen.",
+      "Ask the agent to search for official images or list your repositories."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "VS Code",
+      "Docker Ask Gordon",
+      "Docker MCP Toolkit clients"
+    ],
+    "limitations": [
+      "There is no one-line install; setup goes through Docker Desktop's MCP Toolkit or a source build with a JSON config.",
+      "The tool set is limited to Docker Hub metadata and repository management; image pulls and pushes go through the Docker CLI.",
+      "Development is slower than many vendor servers, with the last commit in October 2026."
+    ],
+    "links": {
+      "website": "https://hub.docker.com/mcp/server/dockerhub/overview",
+      "github": "https://github.com/docker/hub-mcp",
+      "docs": "https://docs.docker.com/docker-hub/mcp-server/"
+    },
+    "checked": "2026-12-12"
   }
 }

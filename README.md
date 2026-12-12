@@ -367,6 +367,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add nixos -- uvx mcp-nixos`
   - Codex: `codex mcp add nixos -- uvx mcp-nixos`
   - uvx: `uvx mcp-nixos`
+- [Docker Hub MCP Server](https://github.com/docker/hub-mcp) - Docker's official server for searching Docker Hub images and managing repositories and tags. `OSS`
 
 ### Databases & Data
 
