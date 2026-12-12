@@ -701,6 +701,15 @@
         }
       ]
     },
+    "https://docs.safedep.io/ai-security/mcp-server": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @safedep/cli setup mcp install",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

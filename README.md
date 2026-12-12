@@ -361,6 +361,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - pip: `pip install git+https://github.com/LaurieWired/GhidraMCP`
 - [Octocode](https://github.com/bgauryy/octocode) - MCP server and CLI for code research across GitHub and local code, with PR history, package lookups and LSP navigation. `OSS`
   - npx: `npx -y octocode-mcp install --enable-local true`
+- [SafeDep MCP](https://docs.safedep.io/ai-security/mcp-server) - SafeDep's hosted server that lets coding agents check packages for malware before installing them. `Freemium`
+  - npx: `npx @safedep/cli setup mcp install`
 
 ### Databases & Data
 

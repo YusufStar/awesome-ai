@@ -4099,5 +4099,54 @@
       "github": "https://github.com/tufantunc/ssh-mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.safedep.io/ai-security/mcp-server": {
+    "summary": "SafeDep MCP is SafeDep's hosted MCP server that lets a coding agent check an open source package against SafeDep threat intelligence before installing it. When an agent tries to add a package that SafeDep flags as malicious, the agent is warned and does not install it. A setup command in the SafeDep CLI signs you in, creates an API key and configures the server in each supported agent on the machine, and SafeDep Cloud shows which packages your agents checked. SafeDep also makes vet, an open-source scanner for malicious packages, vulnerabilities and risky CI workflows; vet v1 included a local MCP server, which the v2 rewrite removes in favor of this hosted one.",
+    "pricing": "The free plan covers up to 3 SDLC endpoints with real-time malicious package protection. The Team plan costs $16 per endpoint a month billed yearly, and Enterprise pricing is custom.",
+    "requirements": "A SafeDep Cloud account, an API key and your tenant domain. Node.js to run the setup command.",
+    "maker": "SafeDep",
+    "highlights": [
+      "Hosted HTTP endpoint with API key authentication",
+      "Checks packages against SafeDep threat intelligence",
+      "One setup command configures detected agents",
+      "Harmless test package to verify the setup",
+      "MCP Advisor in SafeDep Cloud lists agent checks",
+      "Free tier for up to three endpoints"
+    ],
+    "useCases": [
+      "Blocking malicious packages suggested by an AI agent",
+      "Catching look-alike or hallucinated package names",
+      "Reviewing which packages agents tried to install",
+      "Adding supply-chain checks to agent workflows"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page; it signs you in and configures supported agents.",
+      "For Codex, Windsurf or Zed, add the server by hand with your API key and tenant domain, as the docs show.",
+      "Ask the agent to install the safedep-test-pkg npm package.",
+      "Check that the agent reports the package as malicious and does not install it."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Gemini CLI",
+      "OpenCode",
+      "Antigravity",
+      "Codex",
+      "Windsurf",
+      "Zed"
+    ],
+    "limitations": [
+      "It needs a SafeDep account and API key, and the project config written by setup holds that key, so it should not be committed.",
+      "The hosted server is not open source; the open-source local vet MCP server exists only in vet v1 and is removed in v2.",
+      "The free plan keeps 7 days of findings history."
+    ],
+    "links": {
+      "website": "https://safedep.io",
+      "docs": "https://docs.safedep.io/ai-security/mcp-server",
+      "github": "https://github.com/safedep/vet",
+      "pricing": "https://safedep.io/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
