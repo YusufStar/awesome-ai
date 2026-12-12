@@ -5105,5 +5105,50 @@
       "pricing": "https://www.netlify.com/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.newrelic.com/docs/agentic-ai/mcp/overview": {
+    "summary": "The New Relic MCP Server is New Relic's own hosted MCP server that lets AI agents query, investigate and act on New Relic observability data. Its tools cover entity and account lookup, NRQL queries, alert policies and incidents, change tracking, golden metrics, logs and performance analysis. Some AI-backed tools turn natural language into NRQL, summarize alerts and user impact, and assess the impact of a deployment. Clients sign in with OAuth, which unlocks all tools, or with a user API key for core tools. Admins control access, including preview tools, through feature toggles.",
+    "pricing": "MCP is not available on New Relic's Free plan; accounts on a paid data or compute plan get the core tools, and accounts with Advanced Compute get all tools. Paid full platform users start at $10 for the first Standard user and $99 for each additional one, and data ingest beyond the free 100 GB costs $0.40 per GB.",
+    "requirements": "A paid New Relic account, a role with MCP read permission, MCP enabled by an admin in feature control, and an MCP client that supports remote HTTP servers. Node.js is needed for some client setups. EU and JP accounts use regional endpoints.",
+    "maker": "New Relic",
+    "highlights": [
+      "Hosted server with US, EU and JP endpoints",
+      "OAuth sign-in, or user API keys for core tools",
+      "NRQL queries and natural-language-to-NRQL",
+      "Alert, incident and deployment impact analysis",
+      "Admin toggles for API keys, preview tools and integrations"
+    ],
+    "useCases": [
+      "Investigating an alert from inside a coding agent",
+      "Checking whether a deployment changed error rates or latency",
+      "Writing NRQL queries in plain language",
+      "Pulling logs for a failing service while fixing it"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code or Codex command on this page; switch the host to the EU or JP endpoint if your account is in that region.",
+      "Sign in with New Relic in the browser; in Claude Code, New Relic's docs use the MCP login command to start OAuth.",
+      "Ask the agent about recent alerts or incidents for one of your services.",
+      "Ask an admin to enable preview tools if you need trace analysis."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Kiro CLI",
+      "Antigravity CLI"
+    ],
+    "limitations": [
+      "Not available on the Free plan, and the advanced AI tools need Advanced Compute.",
+      "API key connections cannot use the OAuth-only AI analysis and preview tools.",
+      "OAuth tokens act as the signed-in user, and permission changes can take up to about 20 minutes to apply."
+    ],
+    "links": {
+      "website": "https://newrelic.com",
+      "docs": "https://docs.newrelic.com/docs/agentic-ai/mcp/overview",
+      "pricing": "https://newrelic.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -444,6 +444,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http netlify https://mcp.netlify.com/mcp`
   - Codex: `codex mcp add netlify --url https://mcp.netlify.com/mcp`
   - Claude Code: `claude mcp add netlify -- npx -y @netlify/mcp`
+- [New Relic MCP Server](https://docs.newrelic.com/docs/agentic-ai/mcp/overview) - New Relic's official hosted server for NRQL queries, alerts, incidents, logs and deployment analysis from AI agents. `Paid`
+  - Claude Code: `claude mcp add --transport http --scope user newrelic https://mcp.newrelic.com/mcp/`
+  - Codex: `codex mcp add newrelic --url https://mcp.newrelic.com/mcp/`
 
 ### Productivity & Knowledge
 

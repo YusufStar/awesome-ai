@@ -1028,6 +1028,20 @@
         }
       ]
     },
+    "https://docs.newrelic.com/docs/agentic-ai/mcp/overview": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http --scope user newrelic https://mcp.newrelic.com/mcp/",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add newrelic --url https://mcp.newrelic.com/mcp/",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {
