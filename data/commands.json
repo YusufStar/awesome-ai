@@ -1160,6 +1160,23 @@
         }
       ]
     },
+    "https://github.com/mondaycom/mcp": {
+      "hosts": [
+        "monday.com"
+      ],
+      "commands": [
+        {
+          "label": "Gemini CLI",
+          "command": "gemini mcp add -t http monday https://mcp.monday.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Gemini CLI",
+          "command": "gemini extensions install https://github.com/mondaycom/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

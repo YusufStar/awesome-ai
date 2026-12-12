@@ -4959,5 +4959,54 @@
       "pricing": "https://miro.com/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/mondaycom/mcp": {
+    "summary": "monday.com MCP is the official MCP server from monday.com's AI team, available as a hosted service and as an open-source npm package. Its tools create and update items, add updates, build boards, groups and columns, look up users and teams, and create forms. The hosted server signs in with OAuth and can be limited to specific workspaces, while the local package runs with a personal API token. A beta set of dynamic API tools lets an agent query monday.com's GraphQL API directly. The repository also contains an agent toolkit for building agents on the monday.com API.",
+    "pricing": "The server is free and the local package is MIT-licensed. monday work management has a free plan for up to 2 seats; paid plans start at €9 per seat a month billed annually, with a 3-seat minimum.",
+    "requirements": "A monday.com account. The hosted server needs an MCP client with Streamable HTTP and OAuth support; the local server needs Node.js and a monday.com API token.",
+    "maker": "monday.com",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with OAuth and workspace limits",
+      "Local open-source server via npm",
+      "Item, board, column, group, user and form tools",
+      "Beta dynamic API tools for GraphQL queries",
+      "Gemini CLI extension with custom commands",
+      "Agent toolkit for building custom agents"
+    ],
+    "useCases": [
+      "Creating and updating board items from an agent",
+      "Building a project board from a plan",
+      "Summarizing a sprint or board status",
+      "Querying monday.com data for reports"
+    ],
+    "gettingStarted": [
+      "Add the hosted server URL to your MCP client, or run the Gemini CLI command on this page.",
+      "Sign in to monday.com when the client starts the OAuth flow.",
+      "Install the monday MCP app from the marketplace if you want workspace controls.",
+      "Ask the agent what items are on one of your boards."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "ChatGPT",
+      "Cursor",
+      "Gemini CLI",
+      "VS Code",
+      "Windsurf",
+      "Microsoft Copilot Studio"
+    ],
+    "limitations": [
+      "The hosted server supports only Streamable HTTP; SSE is deprecated and not supported.",
+      "Tools can delete items and columns, so write access should be granted with care.",
+      "Dynamic API tools are in beta."
+    ],
+    "links": {
+      "website": "https://monday.com/w/mcp",
+      "github": "https://github.com/mondaycom/mcp",
+      "docs": "https://developer.monday.com/api-reference/docs/monday-mcp-overview",
+      "pricing": "https://monday.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
