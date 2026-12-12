@@ -1104,6 +1104,20 @@
         }
       ]
     },
+    "https://help.dropbox.com/integrations/connect-dropbox-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http DropboxMCP https://mcp.dropbox.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add DropboxMCP --url https://mcp.dropbox.com/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

@@ -4553,5 +4553,48 @@
       "docs": "https://docs.docker.com/docker-hub/mcp-server/"
     },
     "checked": "2026-12-12"
+  },
+  "https://help.dropbox.com/integrations/connect-dropbox-mcp-server": {
+    "summary": "Dropbox MCP Server is Dropbox's official remote MCP server, currently in beta. It gives an agent tools to list, search, read, create, copy, move and delete files and folders, create shared links and file requests, and restore earlier file versions. It can also return transcripts and Markdown versions of files, work with Dropbox Paper docs, and send and track Dropbox Sign signature requests. Trusted clients sign in with Dropbox OAuth through dynamic client registration, while other clients need a Dropbox app for API credentials. Dropbox also maintains a separate open-source server for Dropbox Dash search.",
+    "pricing": "Dropbox Basic is free with 2 GB of storage; Plus costs $9.99 a month with 2,000 GB, and team plans start at $15 per user a month. The help page does not list plan restrictions for the MCP server itself.",
+    "requirements": "A Dropbox account and a supported MCP client with OAuth. Clients outside Dropbox's trusted list need a Dropbox app and API credentials, which an admin may restrict.",
+    "maker": "Dropbox",
+    "highlights": [
+      "Hosted remote server with OAuth",
+      "File and folder operations including search and move",
+      "Shared links, file requests and version recovery",
+      "Transcripts and Markdown conversion of files",
+      "Dropbox Paper and Dropbox Sign tools"
+    ],
+    "useCases": [
+      "Finding and reading documents stored in Dropbox",
+      "Organizing folders and sharing files from an agent",
+      "Restoring an earlier version of a file",
+      "Sending a document for signature"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code or Codex command on this page.",
+      "Sign in to Dropbox when the client opens the OAuth flow.",
+      "Ask the agent to list a folder or search for a file.",
+      "Reconnect the server whenever you change app settings or scopes."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "Codex",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "limitations": [
+      "The server is in beta and subject to additional beta terms.",
+      "Folder listings return up to 100 items per call, and file reads and writes are limited to 5 MB.",
+      "Paper tools only work in Claude Code, Cursor and Codex."
+    ],
+    "links": {
+      "website": "https://www.dropbox.com",
+      "docs": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+      "pricing": "https://www.dropbox.com/plans"
+    },
+    "checked": "2026-12-12"
   }
 }
