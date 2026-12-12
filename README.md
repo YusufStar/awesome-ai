@@ -385,6 +385,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude plugin install convex@convex`
 - [dbt MCP](https://github.com/dbt-labs/dbt-mcp) - dbt Labs' official server that gives agents dbt project context, lineage, Semantic Layer queries and dbt commands. `OSS`
   - uvx: `uvx dbt-mcp`
+- [Vizro MCP](https://vizro.readthedocs.io/projects/vizro-mcp/) - McKinsey's MCP server that helps an LLM build Vizro dashboards and charts from local or remote data. `OSS`
 
 ### Cloud & Infrastructure
 

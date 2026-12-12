@@ -4015,5 +4015,47 @@
       "pricing": "https://screenpipe.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://vizro.readthedocs.io/projects/vizro-mcp/": {
+    "summary": "Vizro MCP is McKinsey's MCP server for Vizro, its open-source low-code toolkit for data visualization apps. It works alongside an LLM to create full Vizro dashboards or single charts: tools load and analyze a data file from a local path or URL, validate a dashboard configuration and produce the Python code. When only public data is used, a validated dashboard opens as a live preview on PyCafe. The server only reads data and never writes, deletes or modifies anything on your machine, and it includes prompt templates for common charts and dashboards.",
+    "pricing": "Free and open source.",
+    "requirements": "uv or Docker, and an MCP host such as Claude Desktop, Cursor or VS Code. Vizro itself does not need to be installed. The docs recommend a strong model such as Claude Sonnet rather than an automatic model choice.",
+    "maker": "McKinsey & Company",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Creates full Vizro dashboards or single charts",
+      "Loads and analyzes data from local paths or URLs",
+      "Validates dashboard configs before producing code",
+      "Live preview on PyCafe for public data",
+      "Read-only access to your data",
+      "Prompt templates for common tasks"
+    ],
+    "useCases": [
+      "Prototyping a dashboard from a CSV file",
+      "Generating chart code for a report",
+      "Exploring a public dataset visually",
+      "Starting a Vizro app without learning its API first"
+    ],
+    "gettingStarted": [
+      "Install uv or Docker.",
+      "Add the uvx or Docker configuration from the Vizro MCP docs to your client's MCP settings.",
+      "Pick a high-performing model, as the docs recommend.",
+      "Ask for a dashboard based on a public CSV URL and open the preview link."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "There is no one-line install; setup is a JSON entry in the client configuration.",
+      "It has no authentication, so it should run locally rather than as a hosted server.",
+      "Custom CSS and bespoke Dash components are out of scope."
+    ],
+    "links": {
+      "docs": "https://vizro.readthedocs.io/projects/vizro-mcp/",
+      "github": "https://github.com/mckinsey/vizro/tree/main/vizro-mcp"
+    },
+    "checked": "2026-12-12"
   }
 }
