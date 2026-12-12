@@ -1317,6 +1317,20 @@
         }
       ]
     },
+    "https://github.com/firecrawl/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add firecrawl/skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx -y firecrawl-cli@latest init",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

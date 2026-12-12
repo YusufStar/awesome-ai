@@ -522,6 +522,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add https://github.com/angular/skills`
 - [Better Auth Skills](https://github.com/better-auth/skills) - Better Auth's Agent Skills for setting up authentication in TypeScript projects, covering best practices, email and password, two-factor, organizations and security. `Free`
   - npx: `npx skills add better-auth/skills`
+- [Firecrawl Skills](https://github.com/firecrawl/skills) - Firecrawl's full catalog of Agent Skills for web search, scraping, crawling and browser interaction, plus skills for integrating the Firecrawl API and ready-made workflows. `OSS`
+  - npx: `npx skills add firecrawl/skills`
+  - npx: `npx -y firecrawl-cli@latest init`
 
 ### Skill Managers & Directories
 

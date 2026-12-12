@@ -2758,5 +2758,48 @@
       "docs": "https://www.better-auth.com/docs/ai-resources/skills"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/firecrawl/skills": {
+    "summary": "Firecrawl Skills is the distribution catalog of Firecrawl's Agent Skills for coding agents. Core skills teach an agent to use the Firecrawl CLI or MCP server for live web work such as search, scrape, crawl, map, interact and monitor, plus index skills for research papers and developer docs. Build skills help integrate the Firecrawl API into application code, and workflow skills package end-to-end tasks such as lead generation, deep research and SEO audits. A fourth set mirrors ready-made data workflows from Firecrawl Alexandria. The repository is also a plugin for Claude Code, Cursor and Codex that bundles the core and build skills with the Firecrawl MCP configuration.",
+    "pricing": "The skills are free and open source. Firecrawl's hosted API is a paid service with a free tier, or it can be self-hosted.",
+    "requirements": "A Firecrawl account and API key, or a self-hosted Firecrawl deployment. The core skills use the Firecrawl CLI or MCP server.",
+    "maker": "Firecrawl",
+    "license": "ISC",
+    "highlights": [
+      "Core skills for search, scrape, crawl and browser interaction",
+      "Build skills for adding Firecrawl to app code",
+      "Workflow skills for research, lead gen and SEO audits",
+      "Alexandria data workflow skills",
+      "Plugin manifests for Claude Code, Cursor and Codex",
+      "CI-synced from Firecrawl's source repositories"
+    ],
+    "useCases": [
+      "Letting an agent search and scrape the web during a session",
+      "Integrating the Firecrawl API into a product",
+      "Running a deep research or competitive analysis workflow",
+      "Building prospect lists from web data"
+    ],
+    "gettingStarted": [
+      "Run the first setup command on this page to pick skills from the catalog.",
+      "Or run the CLI onboarding command to install the Firecrawl CLI together with the core skills.",
+      "Store your Firecrawl API key in the FIRECRAWL_API_KEY environment variable.",
+      "Ask the agent to search or scrape a site and it will use the core skills."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Most skills need a Firecrawl API key and use paid Firecrawl credits beyond the free tier.",
+      "The repository is a mirror, so skill changes must be contributed to the source repositories."
+    ],
+    "links": {
+      "website": "https://www.firecrawl.dev",
+      "github": "https://github.com/firecrawl/skills",
+      "docs": "https://docs.firecrawl.dev",
+      "pricing": "https://www.firecrawl.dev/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
