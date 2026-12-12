@@ -393,6 +393,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - uvx: `uvx dbt-mcp`
 - [Vizro MCP](https://vizro.readthedocs.io/projects/vizro-mcp/) - McKinsey's MCP server that helps an LLM build Vizro dashboards and charts from local or remote data. `OSS`
 - [BigQuery MCP Server](https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp) - Google's official remote server for listing BigQuery datasets and tables, reading metadata and running SQL. `Freemium`
+- [ClickHouse MCP Server](https://github.com/ClickHouse/mcp-clickhouse) - ClickHouse's official server for listing databases and tables and running read-only SQL on ClickHouse or embedded chDB. `OSS`
+  - pip: `python3 -m pip install mcp-clickhouse`
 
 ### Cloud & Infrastructure
 

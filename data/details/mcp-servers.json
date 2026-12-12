@@ -4322,5 +4322,49 @@
       "pricing": "https://cloud.google.com/bigquery/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/ClickHouse/mcp-clickhouse": {
+    "summary": "ClickHouse MCP Server is ClickHouse's own open-source MCP server, written in Python and published on PyPI. It gives agents tools to list databases, list tables with their columns and run SQL queries against a ClickHouse server or ClickHouse Cloud. Queries run in read-only mode by default; write access and destructive statements must each be enabled explicitly. It can also run queries through chDB, ClickHouse's embedded engine, against local files without a server. The server runs over stdio or HTTP, and the HTTP transports support token or OAuth authentication.",
+    "pricing": "Free and open source.",
+    "requirements": "Python 3.10 or later (uv recommended), and the host, user and password for a ClickHouse server or ClickHouse Cloud service. The public ClickHouse SQL Playground works for trying it out.",
+    "maker": "ClickHouse",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Read-only queries by default, with opt-in write and drop protection",
+      "Paginated table listing with column metadata",
+      "Query parameters bound separately from SQL",
+      "Optional result size cap that cancels oversized queries",
+      "chDB backend for querying local files without a server",
+      "stdio and HTTP transports with token or OAuth auth"
+    ],
+    "useCases": [
+      "Exploring a ClickHouse schema from a coding agent",
+      "Answering analytics questions over large event tables",
+      "Checking a query's cost before running it",
+      "Querying local Parquet or CSV files through chDB"
+    ],
+    "gettingStarted": [
+      "Install the package with the pip command on this page, or let your client launch it with uv as the README shows.",
+      "Add the server to your client's MCP configuration with the ClickHouse host, port, user and password as environment variables.",
+      "Use the README's SQL Playground settings if you want to try it without your own database.",
+      "Ask the agent to list databases and describe a table."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Setup is through a JSON client config; the README gives no one-line client command.",
+      "Read-only mode rejects SETTINGS clauses, and limiting result size needs extra grants to cancel queries cleanly.",
+      "chDB support is not installed on Python 3.15."
+    ],
+    "links": {
+      "website": "https://clickhouse.com",
+      "github": "https://github.com/ClickHouse/mcp-clickhouse",
+      "pricing": "https://clickhouse.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

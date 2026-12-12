@@ -823,6 +823,15 @@
         }
       ]
     },
+    "https://github.com/ClickHouse/mcp-clickhouse": {
+      "commands": [
+        {
+          "label": "pip",
+          "command": "python3 -m pip install mcp-clickhouse",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {
