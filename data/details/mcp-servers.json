@@ -5330,5 +5330,51 @@
       "pricing": "https://www.postman.com/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://www.prisma.io/docs/ai/tools/mcp-server": {
+    "summary": "Prisma MCP Server is Prisma's official MCP server, hosted by Prisma as a Streamable HTTP endpoint. You sign in with a Prisma account and pick a workspace when you connect. It lets an agent create and delete Prisma Postgres databases, manage connection strings, list backups and restore to a point in time, introspect schemas, run SQL and apply schema updates. It also manages existing Prisma Compute apps and deployments (logs, promote, rollback, environment variables), Object Storage buckets and keys, and searches the Prisma documentation. It does not build or upload application code.",
+    "pricing": "The MCP server is free to connect; resources it manages are billed on your Prisma plan. Plans are Free ($0 a month), Starter ($10), Pro ($49) and Business ($129), with usage-based charges for operations, storage and compute above the included amounts.",
+    "requirements": "A Prisma account with access to a workspace, and an MCP client that supports remote Streamable HTTP servers with OAuth sign-in.",
+    "maker": "Prisma",
+    "highlights": [
+      "Hosted server at mcp.prisma.io with Prisma account sign-in",
+      "Creates and deletes Prisma Postgres databases and connection strings",
+      "Backups and point-in-time recovery into a new database",
+      "Runs SQL and schema updates against Prisma Postgres",
+      "Manages Prisma Compute deployments, logs and environment variables",
+      "Searches the Prisma docs with cited answers"
+    ],
+    "useCases": [
+      "Creating a new Postgres database for a project from the editor",
+      "Restoring a database from a backup after a mistake",
+      "Reading runtime logs of a failing Compute deployment",
+      "Rolling back a Compute app to an earlier deployment"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page to add the hosted server.",
+      "Sign in with your Prisma account, select a workspace and approve access.",
+      "Ask the agent to list your Prisma databases to check the connection.",
+      "In Codex, add the Prisma plugin marketplace and install the Prisma plugin, which bundles the server with Prisma skills."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Claude Desktop",
+      "Gemini CLI",
+      "Warp"
+    ],
+    "limitations": [
+      "It only manages Prisma's hosted products (Prisma Postgres, Compute, Object Storage), not other databases.",
+      "Tools can delete databases, buckets and deployments, which Prisma warns can cause data loss or interrupt live traffic.",
+      "The local server that shipped with the Prisma ORM CLI is not part of Prisma 8, and the hosted server is not open source."
+    ],
+    "links": {
+      "website": "https://www.prisma.io",
+      "docs": "https://www.prisma.io/docs/ai/tools/mcp-server",
+      "pricing": "https://www.prisma.io/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

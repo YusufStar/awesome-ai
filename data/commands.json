@@ -902,6 +902,20 @@
         }
       ]
     },
+    "https://www.prisma.io/docs/ai/tools/mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http prisma https://mcp.prisma.io/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add prisma/codex-plugin",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {
