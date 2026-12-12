@@ -5924,5 +5924,49 @@
       "pricing": "https://auth0.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://developers.webflow.com/mcp/reference/overview": {
+    "summary": "Webflow MCP is Webflow's own hosted MCP server, built on Webflow's APIs. It lets an agent create and edit elements, classes, components, variables and GSAP-based interactions, manage CMS collections and items, pages, assets, forms, sitemaps, SEO metadata and comments, and read traffic data from Webflow Analyze. Clients connect with OAuth, which also installs a companion Bridge App that syncs the live Designer canvas with the agent for tasks such as snapshots and image uploads. Agents work within existing Webflow roles, and each site can provide its own agent instructions. A separate documentation server and a beta server are also offered.",
+    "pricing": "The MCP server is included on every site plan, including the free Starter plan (webflow.io domain, 2 static pages, 50 CMS items). Paid site plans start at $15 a month billed yearly for Basic.",
+    "requirements": "A Webflow account with at least one site and an MCP client that supports remote HTTP servers with OAuth. Some design tasks need the Webflow Designer open with the Bridge App connected.",
+    "maker": "Webflow",
+    "highlights": [
+      "Hosted server with OAuth and an EU-hosted endpoint",
+      "Designer tools for elements, styles, components and variables",
+      "CMS, pages, assets, forms, SEO and sitemap management",
+      "Site analytics from Webflow Analyze",
+      "Bridge App syncs the live canvas with the agent"
+    ],
+    "useCases": [
+      "Building a responsive section from a text prompt",
+      "Filling missing CMS fields and SEO metadata in bulk",
+      "Auditing a site for broken links and missing alt text",
+      "Checking top pages and traffic after a launch"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page.",
+      "Open Claude Code's MCP menu, select Webflow and authorize the sites you want the agent to reach.",
+      "Keep the Designer open with the Bridge App connected for canvas tasks.",
+      "Ask the agent to list your CMS collections and their fields."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "ChatGPT",
+      "Codex",
+      "Grok Build",
+      "Postman"
+    ],
+    "limitations": [
+      "Each authorization covers one workspace, and new site projects must be created in the Webflow dashboard first.",
+      "Classic interactions and new localized CMS items are not supported.",
+      "The hosted server is closed source; Webflow archived its open-source MCP repository."
+    ],
+    "links": {
+      "website": "https://webflow.com",
+      "docs": "https://developers.webflow.com/mcp/reference/overview",
+      "pricing": "https://webflow.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

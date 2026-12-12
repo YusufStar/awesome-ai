@@ -1600,6 +1600,15 @@
         }
       ]
     },
+    "https://developers.webflow.com/mcp/reference/overview": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http webflow https://mcp.webflow.com/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {

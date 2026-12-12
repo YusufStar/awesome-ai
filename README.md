@@ -574,6 +574,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http miro https://mcp.miro.com`
   - Claude Code: `/plugin marketplace add miroapp/miro-ai`
   - Claude Code: `/plugin install miro@miro-ai`
+- [Webflow MCP](https://developers.webflow.com/mcp/reference/overview) - Webflow's official hosted server for designing pages and managing CMS, SEO and analytics on Webflow sites. `Freemium`
+  - Claude Code: `claude mcp add --transport http webflow https://mcp.webflow.com/mcp`
 
 ### MCP Tooling
 
