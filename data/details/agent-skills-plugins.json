@@ -2889,5 +2889,46 @@
       "docs": "https://ai.google.dev/gemini-api/docs"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/hashicorp/agent-skills": {
+    "summary": "HashiCorp Agent Skills is HashiCorp's official collection of 20 Agent Skills for Terraform and Packer. The Terraform plugin has 16 skills covering the style guide, tests, Stacks, policy, module refactoring, search and import, and a full set for Terraform provider development such as resources, ephemeral resources, actions, documentation and acceptance tests. The Packer plugin has four skills for building AWS, Azure and Windows images and pushing them to the HCP registry. Skills are grouped into two product bundles that install as plugins, or can be installed one at a time from their paths. Each skill carries a lifecycle status, and contributions are limited to HashiCorp staff.",
+    "pricing": "Free and open source.",
+    "requirements": "A coding agent that supports Agent Skills or plugins, and Terraform or Packer installed for the generated configurations.",
+    "maker": "HashiCorp (an IBM company)",
+    "license": "MPL-2.0",
+    "highlights": [
+      "16 Terraform skills and 4 Packer skills",
+      "Terraform provider development skills",
+      "Product bundles as Claude Code and Codex plugins",
+      "Kiro Power support through Agent Plugins manifests",
+      "Lifecycle status for every skill",
+      "Supported model matrix for Anthropic and OpenAI"
+    ],
+    "useCases": [
+      "Writing Terraform that follows HashiCorp's style guide",
+      "Building or migrating a Terraform provider",
+      "Writing Terraform tests and policies",
+      "Building machine images with Packer"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the Terraform bundle in Claude Code.",
+      "Install the Packer bundle the same way if you build images.",
+      "To pick single skills, list them with the skills CLI and install by path.",
+      "Ask the agent for a Terraform task and the matching skill loads."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot",
+      "Cursor",
+      "OpenCode",
+      "Kiro"
+    ],
+    "limitations": [
+      "Only Terraform and Packer are covered; other HashiCorp products such as Vault are not.",
+      "External contributions are not accepted for now.",
+      "Older plugin IDs were replaced, so earlier installs need to switch to the new bundles."
+    ],
+    "checked": "2026-12-12"
   }
 }

@@ -1369,6 +1369,25 @@
         }
       ]
     },
+    "https://github.com/hashicorp/agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add hashicorp/agent-skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install terraform@hashicorp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add hashicorp/agent-skills",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

@@ -533,6 +533,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add google-gemini/gemini-skills`
   - Claude Code: `/plugin install gemini-skills@gemini-skills`
   - npx: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`
+- [HashiCorp Agent Skills](https://github.com/hashicorp/agent-skills) - HashiCorp's Agent Skills and Claude Code plugins for Terraform and Packer, covering provider development, modules, tests, policy and image builds. `OSS`
+  - Claude Code: `claude plugin marketplace add hashicorp/agent-skills`
+  - Claude Code: `claude plugin install terraform@hashicorp`
+  - npx: `npx skills add hashicorp/agent-skills`
 
 ### Skill Managers & Directories
 
