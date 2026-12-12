@@ -5648,5 +5648,53 @@
       "docs": "https://jupyter-mcp-server.datalayer.tech"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.railway.com/ai/mcp-server": {
+    "summary": "Railway MCP Server is Railway's official MCP server, hosted by Railway at mcp.railway.com. Clients connect either through the Railway CLI, which reuses your existing CLI login and forwards requests over stdio, or directly over Streamable HTTP with OAuth. Its tools create projects, deploy templates, redeploy services, manage feature flags, automations and Observability dashboards, run RailQL queries and handle database backups, extensions, indexes and upgrades. It can also hand multi-step work to Railway's own AI agent or to cloud agents. For networks that cannot reach the hosted server, the CLI includes a separate local server that calls the Railway API directly.",
+    "pricing": "The MCP server is free to connect; usage is billed on your Railway plan. The Free plan costs $0 with $5 of monthly usage credits, Hobby has a $5 monthly minimum and Pro a $20 monthly minimum, each including that amount in usage credits.",
+    "requirements": "A Railway account. The default CLI connection needs Railway CLI 5.44.0 or later and a logged-in session; the OAuth connection only needs an MCP client that supports remote HTTP servers.",
+    "maker": "Railway",
+    "highlights": [
+      "Hosted server at mcp.railway.com with CLI or OAuth sign-in",
+      "CLI connection keeps tokens out of editor config",
+      "One CLI command writes configs for Claude Code, Codex, Cursor and others",
+      "Database tools for backups, point-in-time restore, indexes and upgrades",
+      "Hands multi-step debugging to the Railway Agent",
+      "Local server mode for egress-restricted networks"
+    ],
+    "useCases": [
+      "Creating and deploying a new app with a domain",
+      "Deploying a Postgres database from a template",
+      "Pulling a project's environment variables into a local file",
+      "Diagnosing a failing deployment with the Railway Agent"
+    ],
+    "gettingStarted": [
+      "Install the Railway plugin in Claude Code with the command on this page, which bundles the hosted server with Railway's agent skill.",
+      "Or install the Railway CLI, log in, and run the Railway CLI command on this page to configure detected agents.",
+      "Ask the agent to list your Railway projects to check the connection.",
+      "Review destructive actions such as redeploys before approving them."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "OpenCode",
+      "Factory Droid",
+      "Antigravity",
+      "Claude Desktop"
+    ],
+    "limitations": [
+      "Project tokens are not accepted; the server needs a user identity.",
+      "The local server exposes a different tool set from the hosted one.",
+      "Starting cloud agent tasks is billed, and the hosted server's source is not public."
+    ],
+    "links": {
+      "website": "https://railway.com",
+      "github": "https://github.com/railwayapp/cli",
+      "docs": "https://docs.railway.com/ai/mcp-server",
+      "pricing": "https://railway.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

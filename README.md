@@ -471,6 +471,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Pulumi MCP Server](https://www.pulumi.com/docs/ai/guides/set-up-mcp-server/) - Pulumi's official hosted server for querying stacks, searching resources and Registry schemas. `Freemium`
   - Claude Code: `claude mcp add --transport http pulumi https://mcp.ai.pulumi.com/mcp`
   - Codex: `codex mcp add pulumi --url https://mcp.ai.pulumi.com/mcp`
+- [Railway MCP Server](https://docs.railway.com/ai/mcp-server) - Railway's official hosted server for projects, deploys, databases and automations on Railway. `Freemium`
+  - Claude Code: `/plugin install railway@claude-plugins-official`
+  - Codex: `codex plugin marketplace add railwayapp/railway-skills`
 
 ### Productivity & Knowledge
 

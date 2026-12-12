@@ -1158,6 +1158,20 @@
         }
       ]
     },
+    "https://docs.railway.com/ai/mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install railway@claude-plugins-official",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add railwayapp/railway-skills",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {
