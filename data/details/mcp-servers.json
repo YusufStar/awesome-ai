@@ -3827,5 +3827,50 @@
       "github": "https://github.com/LaurieWired/GhidraMCP"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/blazickjp/arxiv-mcp-server": {
+    "summary": "arXiv MCP Server is a local MCP server by Joe Blazick for working with arXiv papers from an AI client. It searches arXiv, downloads papers and converts them to Markdown, and reads them in bounded chunks or one section at a time, including the author-submitted LaTeX source. It exports BibTeX from arXiv metadata, fetches references and citing papers through Semantic Scholar, and keeps topic watches on disk that report new papers. Papers stay in a local folder and the server runs over stdio; an optional pro extra adds semantic search over downloaded papers.",
+    "pricing": "Free and open source.",
+    "requirements": "uv (which provides uvx) and an MCP client. The citation graph tool calls the Semantic Scholar API, where an optional free key improves reliability.",
+    "maker": "Joe Blazick",
+    "license": "Apache-2.0",
+    "highlights": [
+      "19 tools for search, download, reading and citations",
+      "Section-level reads of the original LaTeX",
+      "BibTeX export from arXiv metadata",
+      "Topic watches with new-paper alerts",
+      "Reads capped at 12,000 characters by default to protect context",
+      "Claude Code and Codex plugins with a research skill"
+    ],
+    "useCases": [
+      "Literature reviews inside a coding agent",
+      "Pulling citations into a paper draft",
+      "Tracking new papers on a topic",
+      "Reading one section of a long paper"
+    ],
+    "gettingStarted": [
+      "Install uv, then run the Claude Code command on this page.",
+      "Ask the agent to search arXiv for a topic and list a few papers.",
+      "Have it open one paper's outline and read a single section.",
+      "Save a topic watch to get new papers on later checks."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Claude Desktop",
+      "VS Code",
+      "Cursor",
+      "Kiro",
+      "Hermes Agent"
+    ],
+    "limitations": [
+      "Search, downloads and citations call arXiv and Semantic Scholar, and arXiv allows about one request every three seconds.",
+      "An unrelated npm package uses the same name; this server installs from PyPI only.",
+      "Semantic search over downloaded papers needs the optional pro extra."
+    ],
+    "links": {
+      "github": "https://github.com/blazickjp/arxiv-mcp-server"
+    },
+    "checked": "2026-12-12"
   }
 }

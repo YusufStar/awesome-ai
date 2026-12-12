@@ -960,6 +960,25 @@
         }
       ]
     },
+    "https://github.com/blazickjp/arxiv-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport stdio --scope user arxiv -- uvx arxiv-mcp-server",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add arxiv -- uvx arxiv-mcp-server",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "uvx",
+          "command": "uvx arxiv-mcp-server",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

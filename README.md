@@ -428,6 +428,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Excel MCP Server](https://github.com/haris-musa/excel-mcp-server) - Community server that edits Excel workbooks, including formulas, charts and PivotTables, without Excel installed. `OSS`
   - Claude Code: `claude mcp add excel --scope user -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks`
   - Codex: `codex mcp add excel -- uvx excel-mcp-server stdio --allow-dir /path/to/workbooks`
+- [arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) - Local server for searching arXiv, reading papers section by section, exporting BibTeX and watching topics. `OSS`
+  - Claude Code: `claude mcp add --transport stdio --scope user arxiv -- uvx arxiv-mcp-server`
+  - Codex: `codex mcp add arxiv -- uvx arxiv-mcp-server`
+  - uvx: `uvx arxiv-mcp-server`
 
 ### Design & Creative
 
