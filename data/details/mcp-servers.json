@@ -4057,5 +4057,47 @@
       "github": "https://github.com/mckinsey/vizro/tree/main/vizro-mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/tufantunc/ssh-mcp": {
+    "summary": "SSH MCP Server by Tufan Tunç gives AI agents controlled SSH access to remote Linux servers. Version 2 is built around safety: it classifies each command before running it, authorizes it against a role and host-group policy matrix, asks for human approval on destructive work and records every decision in an audit log. Its 16 tools run read-only or arbitrary commands, manage interactive and background sessions, transfer files over SFTP and signal remote processes. Hosts are defined as profiles in a TOML config file, with support for the SSH agent, ProxyJump bastions, the SSH config file, SSH CA certificates and an optional external OPA policy engine.",
+    "pricing": "Free and open source.",
+    "requirements": "Node.js, a non-root SSH account on each target host and a config file that defines host profiles. Credentials come from the SSH agent, environment variables, the config file or the OS keychain.",
+    "maker": "Tufan Tunç",
+    "license": "MIT",
+    "highlights": [
+      "Command classification before execution",
+      "Role and host-group authorization matrix",
+      "Approval modes for destructive or all commands",
+      "Interactive and background sessions",
+      "SFTP uploads, downloads and streaming transfers",
+      "Audit logging with secret redaction"
+    ],
+    "useCases": [
+      "Diagnosing a server from an AI client",
+      "Running maintenance with human approval",
+      "Reading logs on remote hosts",
+      "Moving files to and from servers"
+    ],
+    "gettingStarted": [
+      "Install the package with the npm command on this page.",
+      "Create the config file with a host profile for a non-root user and restrict its permissions as the README describes.",
+      "Load your key into the SSH agent or set credentials through environment variables.",
+      "Run the Claude Code command on this page and ask the agent to list connections."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "limitations": [
+      "Shell access for an agent stays risky; the project says its controls narrow the blast radius of prompt injection but do not remove it.",
+      "Every tool call is refused until a config file exists.",
+      "Version 2 changed tools and flags from version 1, so older setups need migration."
+    ],
+    "links": {
+      "github": "https://github.com/tufantunc/ssh-mcp"
+    },
+    "checked": "2026-12-12"
   }
 }

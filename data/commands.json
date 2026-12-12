@@ -876,6 +876,20 @@
         }
       ]
     },
+    "https://github.com/tufantunc/ssh-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport stdio ssh-mcp -- ssh-mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npm",
+          "command": "npm install -g ssh-mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {
