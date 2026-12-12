@@ -4280,5 +4280,47 @@
       "pricing": "https://asana.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp": {
+    "summary": "The BigQuery MCP server is a remote MCP server that Google manages as part of the BigQuery API, so there is nothing to install or host. It gives AI agents tools to list datasets and tables, read dataset and table metadata, and run SQL, with a separate read-only SQL tool. Clients connect over Streamable HTTP and authenticate with OAuth 2.0, and access is controlled with Google Cloud IAM roles. Administrators can block the read-write SQL tool with an IAM deny policy and can add Model Armor screening of prompts and responses.",
+    "pricing": "The server has no charge or quota of its own; queries are billed as normal BigQuery usage. BigQuery's free tier includes 1 TiB of queries and 10 GiB of storage a month, and on-demand queries then cost $6.25 per TiB.",
+    "requirements": "A Google Cloud project with the BigQuery API enabled, an identity with the MCP Tool User, BigQuery Job User and BigQuery Data Viewer roles, and an MCP client that supports remote Streamable HTTP servers with OAuth.",
+    "maker": "Google Cloud",
+    "highlights": [
+      "Google-managed remote server, enabled with the BigQuery API",
+      "Tools to list datasets and tables and read their metadata",
+      "Separate read-only and read-write SQL tools",
+      "OAuth 2.0 with IAM-based access control",
+      "Optional Model Armor screening of prompts and responses",
+      "Works with the BigQuery sandbox, without billing"
+    ],
+    "useCases": [
+      "Asking analytics questions over BigQuery data in plain language",
+      "Exploring an unfamiliar dataset's tables and schemas",
+      "Drafting and testing SQL from a coding agent",
+      "Giving a data agent read-only access to a warehouse"
+    ],
+    "gettingStarted": [
+      "Make sure the BigQuery API is enabled in your Google Cloud project; it is on by default for new projects.",
+      "Grant the identity your agent uses the MCP Tool User, BigQuery Job User and BigQuery Data Viewer roles.",
+      "Add the BigQuery MCP endpoint to your client as a remote server and sign in with Google.",
+      "Ask the agent to list the datasets in your project."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Queries time out after three minutes by default and results are capped at 3,000 rows.",
+      "The read-only SQL tool rejects DML, DDL, Python UDFs and graph queries, and neither SQL tool reads Google Drive external tables.",
+      "Google's docs give no one-line install command for coding agents."
+    ],
+    "links": {
+      "website": "https://cloud.google.com/bigquery",
+      "docs": "https://docs.cloud.google.com/bigquery/docs/use-bigquery-mcp",
+      "pricing": "https://cloud.google.com/bigquery/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
