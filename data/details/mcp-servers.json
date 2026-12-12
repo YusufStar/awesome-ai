@@ -5236,5 +5236,51 @@
       "pricing": "https://www.pagerduty.com/pricing/incident-management/"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/pinecone-io/pinecone-mcp": {
+    "summary": "The Pinecone Developer MCP Server is Pinecone's own MCP server for developers who use the Pinecone vector database. It runs locally through npx and lets a coding assistant search the Pinecone documentation, list and describe indexes, create indexes with integrated embedding, upsert documents and records, run searches with metadata filters and reranking, and search across several indexes at once. Without an API key it still answers documentation questions; with one it can work with the indexes in your project. Pinecone also publishes a separate Assistant MCP for retrieving context from a Pinecone Assistant knowledge base.",
+    "pricing": "The server is free and open source. Pinecone's free Starter plan includes 2 GB of storage, 2 million write units and 1 million read units a month; the Standard plan has a $50 monthly minimum.",
+    "requirements": "Node.js 22 or later with npx on the PATH, and a Pinecone API key for anything beyond documentation search.",
+    "maker": "Pinecone",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Searches the official Pinecone documentation",
+      "Creates and describes indexes, and reports index statistics",
+      "Upserts and searches documents with filters and reranking",
+      "Cascading search across several indexes",
+      "Works without an API key for documentation only",
+      "Available as a Gemini CLI extension"
+    ],
+    "useCases": [
+      "Configuring a new index from inside the editor",
+      "Generating code informed by an existing index's configuration",
+      "Testing queries and reranking against real data while developing",
+      "Answering Pinecone API questions from the docs"
+    ],
+    "gettingStarted": [
+      "Create an API key in the Pinecone console.",
+      "Add the server to your client's MCP configuration with npx and set the API key as an environment variable, as the README shows for Cursor and Claude Desktop.",
+      "For Gemini CLI, run the extension install command on this page.",
+      "Ask the agent to list your indexes and describe their configuration."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Gemini CLI",
+      "Antigravity"
+    ],
+    "limitations": [
+      "It supports only indexes with integrated embedding, not indexes that store vectors from external embedding models.",
+      "It is aimed at development work in coding assistants rather than production retrieval.",
+      "The Claude Code setup in Pinecone's docs is a multi-line command, so no one-line Claude Code command is listed."
+    ],
+    "links": {
+      "website": "https://www.pinecone.io",
+      "github": "https://github.com/pinecone-io/pinecone-mcp",
+      "docs": "https://docs.pinecone.io/guides/operations/mcp-server",
+      "pricing": "https://www.pinecone.io/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }

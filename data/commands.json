@@ -871,6 +871,15 @@
         }
       ]
     },
+    "https://github.com/pinecone-io/pinecone-mcp": {
+      "commands": [
+        {
+          "label": "Gemini CLI",
+          "command": "gemini extensions install https://github.com/pinecone-io/pinecone-mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {

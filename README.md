@@ -404,6 +404,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Neon MCP Server](https://neon.com/docs/ai/neon-mcp-server) - Neon's official hosted server for managing Neon Postgres projects and branches and running SQL. `Freemium`
   - Claude Code: `claude mcp add --transport http neon https://mcp.neon.tech/mcp`
   - npx: `npx neon@latest mcp`
+- [Pinecone Developer MCP Server](https://github.com/pinecone-io/pinecone-mcp) - Pinecone's official server for searching Pinecone docs and creating, upserting into and querying indexes from coding agents. `OSS`
+  - Gemini CLI: `gemini extensions install https://github.com/pinecone-io/pinecone-mcp`
 
 ### Cloud & Infrastructure
 
