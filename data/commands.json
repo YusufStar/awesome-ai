@@ -973,6 +973,25 @@
         }
       ]
     },
+    "https://docs.honeycomb.io/integrations/mcp/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add honeycomb --transport http https://mcp.honeycomb.io/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add honeycombio/agent-skill",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install honeycomb",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {

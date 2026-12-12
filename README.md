@@ -433,6 +433,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add firebase -- npx -y firebase-tools@latest mcp`
   - Codex: `codex mcp add firebase -- npx -y firebase-tools@latest mcp`
 - [Heroku MCP Server](https://github.com/heroku/heroku-mcp-server) - Heroku's official server for deploying and scaling apps, add-ons, logs and Postgres via the Heroku CLI. `Paid`
+- [Honeycomb MCP](https://docs.honeycomb.io/integrations/mcp/) - Honeycomb's official hosted server for querying traces and events, running BubbleUp and managing boards, triggers and SLOs from AI agents. `Freemium`
+  - Claude Code: `claude mcp add honeycomb --transport http https://mcp.honeycomb.io/mcp`
+  - Claude Code: `claude plugin marketplace add honeycombio/agent-skill`
+  - Claude Code: `claude plugin install honeycomb`
 
 ### Productivity & Knowledge
 

@@ -4777,5 +4777,53 @@
       "pricing": "https://www.heroku.com/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.honeycomb.io/integrations/mcp/": {
+    "summary": "Honeycomb MCP is Honeycomb's own hosted MCP server that lets AI agents query and explore telemetry the way an engineer would in the Honeycomb UI. Tools run queries, fetch traces, run BubbleUp, find columns and semantic conventions, and create boards, triggers, SLOs and Canvas investigations. The server also ships prompts that you run on purpose as slash commands. Clients sign in with OAuth, choosing read-only, read-write or per-resource access, or use an API key for non-interactive agents. A Claude Code plugin installs the server together with Honeycomb's agent skills.",
+    "pricing": "Honeycomb MCP is included on every plan at no extra charge, including the Free plan with up to 20 million events a month. Pro starts at $150 a month.",
+    "requirements": "A Honeycomb account with Honeycomb Intelligence enabled for the team, and an MCP client that supports remote HTTP servers with OAuth or an API key. EU teams use the EU endpoint.",
+    "maker": "Honeycomb",
+    "highlights": [
+      "Hosted server with US and EU endpoints",
+      "OAuth with read-only, read-write or per-resource scopes",
+      "Runs queries, BubbleUp and trace lookups",
+      "Creates boards, triggers, SLOs and Canvas investigations",
+      "Built-in prompts for common investigation workflows",
+      "Plugins for Claude Code, Codex, Copilot and Auggie"
+    ],
+    "useCases": [
+      "Investigating a latency or error spike from a coding agent",
+      "Finding performance outliers with BubbleUp",
+      "Cross-checking production behavior against the code being changed",
+      "Turning a dashboard or alert idea into a Honeycomb query"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or the two plugin commands to also get Honeycomb's agent skills; EU teams use the EU endpoint instead.",
+      "Sign in to Honeycomb in the browser and choose read-only or read-write access.",
+      "Ask the agent which endpoints had the highest error rate in the last hour.",
+      "Use an API key only for agents that cannot complete an interactive sign-in."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "GitHub Copilot",
+      "Claude Desktop",
+      "ChatGPT",
+      "Amazon Q"
+    ],
+    "limitations": [
+      "Your team must have Honeycomb Intelligence enabled, and your plan and scopes decide which tools appear.",
+      "Some tools that return stored data do not yet enforce dataset restrictions.",
+      "API keys can only be created by team owners."
+    ],
+    "links": {
+      "website": "https://www.honeycomb.io",
+      "github": "https://github.com/honeycombio/agent-skill",
+      "docs": "https://docs.honeycomb.io/integrations/mcp/",
+      "pricing": "https://www.honeycomb.io/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
