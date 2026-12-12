@@ -389,6 +389,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Square MCP](https://developer.squareup.com/docs/mcp) - Square's official server for the Square API, hosted with OAuth sign-in or run locally with an access token. `OSS`
   - npx: `npx mcp-remote https://mcp.squareup.com/mcp`
   - npx: `npx square-mcp-server start`
+- [Twilio Docs MCP](https://www.twilio.com/docs/ai/mcp) - Twilio's official hosted, read-only server for searching Twilio, SendGrid and Segment API docs and retrieving endpoint schemas. `Free`
+  - Claude Code: `claude mcp add --transport http twilio-docs https://mcp.twilio.com/docs`
+  - Codex: `codex mcp add twilio-docs --url https://mcp.twilio.com/docs`
 
 ### Databases & Data
 

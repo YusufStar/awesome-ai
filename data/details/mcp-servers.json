@@ -5831,5 +5831,50 @@
       "pricing": "https://squareup.com/us/en/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://www.twilio.com/docs/ai/mcp": {
+    "summary": "Twilio Docs MCP is Twilio's own hosted MCP server that gives coding agents structured access to Twilio's API documentation, covering more than 1,800 endpoints across 30+ products. It uses a search-then-retrieve design with two tools: one returns ranked API operations and articles for a natural-language query, the other returns full request and response schemas for chosen operations. It indexes Twilio's public OpenAPI specs, Twilio and SendGrid docs and support articles, and Segment docs. The server is read-only and needs no Twilio account or credentials; it does not call Twilio APIs.",
+    "pricing": "Free; the server needs no Twilio account or API key.",
+    "requirements": "An MCP client that supports remote HTTP servers and network access to Twilio's MCP endpoint.",
+    "maker": "Twilio",
+    "highlights": [
+      "Hosted server with no authentication",
+      "Search-then-retrieve tools keep context small",
+      "Covers 1,800+ endpoints across 30+ Twilio products",
+      "Indexes SendGrid and Segment docs as well",
+      "Version filter for APIs with several versions"
+    ],
+    "useCases": [
+      "Writing code against Twilio Messaging, Voice or Verify APIs",
+      "Getting exact parameter schemas for newer products such as Conversation Memory",
+      "Looking up SendGrid email API details",
+      "Checking which API version an endpoint belongs to"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code or Codex command on this page.",
+      "No sign-in is needed, since the server only reads public documentation.",
+      "Ask the agent how to send an SMS with Twilio and check that it calls the Twilio search tool.",
+      "Install Twilio's plugin instead if you also want Twilio Skills."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude.ai",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "Figma Make",
+      "Replit"
+    ],
+    "limitations": [
+      "Twilio MCP is a Public Beta and is not covered by Twilio's support terms or SLA.",
+      "It is read-only and cannot execute Twilio API calls; execute-ready OAuth tools are only planned.",
+      "Only APIs in Twilio's public OpenAPI specs are indexed."
+    ],
+    "links": {
+      "website": "https://www.twilio.com",
+      "docs": "https://www.twilio.com/docs/ai/mcp",
+      "github": "https://github.com/twilio/ai"
+    },
+    "checked": "2026-12-12"
   }
 }

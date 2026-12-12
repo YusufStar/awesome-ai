@@ -834,6 +834,20 @@
         }
       ]
     },
+    "https://www.twilio.com/docs/ai/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http twilio-docs https://mcp.twilio.com/docs",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add twilio-docs --url https://mcp.twilio.com/docs",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
