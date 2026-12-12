@@ -1331,6 +1331,25 @@
         }
       ]
     },
+    "https://github.com/flutter/agent-plugins": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install dart-and-flutter@anthropic-plugin-directory",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add flutter/agent-plugins",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add flutter/agent-plugins --skill '*' --agent universal --yes",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

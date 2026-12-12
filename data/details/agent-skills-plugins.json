@@ -2801,5 +2801,50 @@
       "pricing": "https://www.firecrawl.dev/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/flutter/agent-plugins": {
+    "summary": "Flutter Agent Plugins is the Flutter team's official plugin collection for AI coding agents working on Flutter apps. The plugin bundles Agent Skills, persistent rules such as triggering hot reload after widget edits, the Dart and Flutter MCP server for analyzer diagnostics, tests and runtime inspection, and specialized agents such as an accessibility agent. Skills cover integration, widget and preview tests, layered app architecture, responsive layouts, fixing layout errors, JSON serialization, declarative routing, localization and HTTP requests. Companion skills for plain Dart tasks come from the Dart team's dart-lang/skills repository. The repository was previously named flutter/skills.",
+    "pricing": "Free and open source.",
+    "requirements": "The Flutter and Dart SDKs, since the bundled MCP server runs through the dart command, and a supported coding agent.",
+    "maker": "Google (Flutter team)",
+    "license": "BSD-3-Clause",
+    "highlights": [
+      "Ten Flutter skills with example prompts",
+      "Bundles the Dart and Flutter MCP server",
+      "Persistent rules such as hot reload after edits",
+      "Accessibility agent for audits and fixes",
+      "Listed in Claude, Antigravity, Cursor and Codex plugin directories",
+      "Pairs with the Dart team's Dart skills"
+    ],
+    "useCases": [
+      "Fixing RenderFlex overflow and other layout errors",
+      "Adding widget and integration tests",
+      "Setting up routing and localization",
+      "Structuring an app with the recommended layered architecture"
+    ],
+    "gettingStarted": [
+      "Run the setup command for your agent on this page; Codex also needs the plugin add step from the Flutter docs.",
+      "Make sure the dart command is on your path so the MCP server can start.",
+      "In Claude Code and Codex, add the plugin's rules to your project instructions file, since they are not loaded automatically.",
+      "Ask the agent to fix a layout issue or add a test in your Flutter project."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Antigravity",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "The skills cover common happy-path tasks rather than every part of Flutter.",
+      "Claude Code and Codex do not load the plugin's rules automatically.",
+      "The repository does not accept pull requests at this time."
+    ],
+    "links": {
+      "website": "https://flutter.dev",
+      "github": "https://github.com/flutter/agent-plugins",
+      "docs": "https://docs.flutter.dev/ai/get-started"
+    },
+    "checked": "2026-12-12"
   }
 }

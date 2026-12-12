@@ -525,6 +525,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Firecrawl Skills](https://github.com/firecrawl/skills) - Firecrawl's full catalog of Agent Skills for web search, scraping, crawling and browser interaction, plus skills for integrating the Firecrawl API and ready-made workflows. `OSS`
   - npx: `npx skills add firecrawl/skills`
   - npx: `npx -y firecrawl-cli@latest init`
+- [Flutter Agent Plugins](https://github.com/flutter/agent-plugins) - The Flutter team's agent plugin with Flutter skills, rules and the Dart and Flutter MCP server, for testing, layouts, routing, localization and architecture. `OSS`
+  - Claude Code: `claude plugin install dart-and-flutter@anthropic-plugin-directory`
+  - Codex: `codex plugin marketplace add flutter/agent-plugins`
+  - npx: `npx skills add flutter/agent-plugins --skill '*' --agent universal --yes`
 
 ### Skill Managers & Directories
 
