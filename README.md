@@ -368,6 +368,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Codex: `codex mcp add nixos -- uvx mcp-nixos`
   - uvx: `uvx mcp-nixos`
 - [Docker Hub MCP Server](https://github.com/docker/hub-mcp) - Docker's official server for searching Docker Hub images and managing repositories and tags. `OSS`
+- [Opik MCP Server](https://github.com/comet-ml/opik-mcp) - Comet's official server for reading Opik LLM traces, logging scores and managing prompts from coding agents. `OSS`
+  - Claude Code: `claude mcp add --scope user --transport http opik-mcp https://www.comet.com/opik/api/v1/mcp`
+  - Codex: `codex mcp add opik-mcp --url https://www.comet.com/opik/api/v1/mcp`
+  - uvx: `uvx opik@latest mcp configure`
 
 ### Databases & Data
 

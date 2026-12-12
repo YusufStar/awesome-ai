@@ -5150,5 +5150,50 @@
       "pricing": "https://newrelic.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/comet-ml/opik-mcp": {
+    "summary": "Opik MCP Server is Comet's official MCP server for Opik, its open-source LLM observability and evaluation platform. It lets a coding agent read traces, spans and projects, log feedback scores and save prompt versions in an Opik workspace through a small set of generic read, list, write and schema tools. For Opik Cloud, Comet hosts the server and clients sign in through the browser with no API key. For self-hosted or open-source Opik, the same Python package runs locally over stdio. A one-command installer detects your Opik, registers the server in several clients and installs Opik's agent skills.",
+    "pricing": "Free and open source. Opik Cloud has a free tier with up to 10 team members and 25,000 spans a month, and the Pro Cloud plan costs $19 a month for 100,000 spans.",
+    "requirements": "An Opik Cloud account, or a self-hosted or open-source Opik instance. The local server and installer need uv; the hosted server only needs an MCP client that supports remote HTTP servers with OAuth.",
+    "maker": "Comet",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Hosted server for Opik Cloud with browser sign-in",
+      "Local stdio server for self-hosted and open-source Opik",
+      "Reads traces and spans, logs scores and saves prompt versions",
+      "Installer configures Claude Code, Codex, Cursor, VS Code and opencode",
+      "Claude Code plugin bundles the server with Opik skills"
+    ],
+    "useCases": [
+      "Finding failed LLM traces in a project from the editor",
+      "Scoring traces while reviewing agent behavior",
+      "Saving a new prompt version after editing it in code",
+      "Debugging an LLM app with its traces next to the source"
+    ],
+    "gettingStarted": [
+      "Run the uvx installer command on this page to detect your Opik and set up your clients with the skill pack.",
+      "Or add the hosted Opik Cloud server to Claude Code or Codex with the commands on this page.",
+      "Start a new session and sign in to Comet in the browser when prompted.",
+      "Ask the agent to list your Opik projects."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "opencode"
+    ],
+    "limitations": [
+      "The hosted server only covers Opik Cloud; self-hosted Comet or open-source Opik needs the local server.",
+      "Self-hosted Comet deployments need workspace and API key settings, and a missing workspace silently falls back to the default one.",
+      "Codex may miss the tools on the first turn if the local server starts slowly."
+    ],
+    "links": {
+      "website": "https://www.comet.com/site/products/opik/",
+      "github": "https://github.com/comet-ml/opik-mcp",
+      "docs": "https://www.comet.com/docs/opik/mcp-server",
+      "pricing": "https://www.comet.com/site/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -729,6 +729,28 @@
         }
       ]
     },
+    "https://github.com/comet-ml/opik-mcp": {
+      "hosts": [
+        "comet.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --scope user --transport http opik-mcp https://www.comet.com/opik/api/v1/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add opik-mcp --url https://www.comet.com/opik/api/v1/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "uvx",
+          "command": "uvx opik@latest mcp configure",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
