@@ -372,6 +372,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --scope user --transport http opik-mcp https://www.comet.com/opik/api/v1/mcp`
   - Codex: `codex mcp add opik-mcp --url https://www.comet.com/opik/api/v1/mcp`
   - uvx: `uvx opik@latest mcp configure`
+- [Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server) - Postman's official server that connects agents to Postman workspaces, collections, specs and environments. `Freemium`
+  - Claude Code: `claude mcp add --transport http postman https://mcp.postman.com/minimal`
+  - Codex: `codex mcp add postman --url https://mcp.postman.com/minimal`
+  - npx: `npx @postman/postman-mcp-server`
 
 ### Databases & Data
 

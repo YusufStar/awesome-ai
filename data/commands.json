@@ -751,6 +751,28 @@
         }
       ]
     },
+    "https://github.com/postmanlabs/postman-mcp-server": {
+      "hosts": [
+        "postman.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http postman https://mcp.postman.com/minimal",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add postman --url https://mcp.postman.com/minimal",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx @postman/postman-mcp-server",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

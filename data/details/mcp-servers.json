@@ -5282,5 +5282,53 @@
       "pricing": "https://www.pinecone.io/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/postmanlabs/postman-mcp-server": {
+    "summary": "Postman MCP Server is Postman's official MCP server for its API platform. It lets coding agents work with Postman workspaces, collections, specifications and environments, for example to keep code in sync with collections, create specs from code or generate client code from API definitions. It comes in four tool configurations: Minimal (default), Code, Full with more than 100 Postman API tools, and Learn, which searches Postman's documentation. Postman hosts a remote server with OAuth in the US, an API-key-only EU endpoint, and a local stdio package on npm that can test APIs on your own machine.",
+    "pricing": "The server is free to use with any Postman plan, including the Free plan (1 user, 10,000 Postman API calls a month). Solo costs $9 a month and Team $19 per user a month, billed annually.",
+    "requirements": "A Postman account. The remote US server signs in with OAuth; the EU server and the local server need a Postman API key, and the local server needs Node.js.",
+    "maker": "Postman",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Hosted server with OAuth sign-in",
+      "Minimal, Code, Full and Learn tool sets",
+      "More than 100 Postman API tools in Full mode",
+      "Local stdio server and Docker image for testing local APIs",
+      "EU region support"
+    ],
+    "useCases": [
+      "Keeping code in sync with Postman collections and specs",
+      "Generating client code from an API definition",
+      "Creating collections, environments and workspaces from the editor",
+      "Testing a local API with a Postman collection"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code or Codex command on this page to add the remote server in Minimal mode.",
+      "Sign in to Postman when the client starts the OAuth flow.",
+      "Switch the URL path to the Code or Full configuration if you need more tools.",
+      "Use the local npm server with an API key when the agent must reach APIs on your machine."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Codex",
+      "GitHub Copilot CLI",
+      "Antigravity CLI",
+      "Kiro"
+    ],
+    "limitations": [
+      "The remote server cannot reach APIs running on your workstation; use the local server for that.",
+      "OAuth is not available for the EU server, which requires an API key.",
+      "Source changes are synced from Postman's internal codebase, so code pull requests are not merged in the repository."
+    ],
+    "links": {
+      "website": "https://www.postman.com/product/mcp-server/",
+      "github": "https://github.com/postmanlabs/postman-mcp-server",
+      "docs": "https://learning.postman.com/docs/reference/postman-api/postman-mcp-server/overview",
+      "pricing": "https://www.postman.com/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }
