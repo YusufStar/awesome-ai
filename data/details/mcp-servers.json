@@ -3965,5 +3965,55 @@
       "docs": "https://github.com/bgauryy/octocode/blob/main/docs/README.md"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/screenpipe/screenpipe": {
+    "summary": "Screenpipe is a desktop app and CLI from Screenpipe (Negentropy Labs) that continuously records screen and audio on your computer and keeps the history on your device by default. It captures the accessibility tree with OCR as a fallback, transcribes audio with local Whisper or a cloud service, and indexes everything for natural-language search. Its MCP server lets Claude, Cursor, Codex and other clients search that history, pull recent context and read meeting transcripts; a local REST API, a JavaScript SDK and scheduled agents called pipes are also available. Recent releases focus on finding recurring workflows in the recordings and handing them to agents.",
+    "pricing": "The app has a free plan; Personal costs $21 a month ($250 a year) and Business $42 per seat a month ($500 per seat a year), with custom Enterprise pricing. Source builds are free only for personal, non-commercial, nonprofit, educational or research use.",
+    "requirements": "macOS, Windows 10 or 11, or Linux, with 8 GB of RAM recommended. Node.js for the npx CLI and MCP server, plus screen and audio recording permissions.",
+    "maker": "Screenpipe (Negentropy Labs, Inc.)",
+    "highlights": [
+      "Event-driven screen capture with accessibility text and OCR fallback",
+      "Local Whisper transcription with speaker identification",
+      "MCP server for searching screen and audio history",
+      "REST API and JavaScript SDK on localhost",
+      "Pipes: scheduled agents defined in markdown",
+      "Per-pipe data permissions"
+    ],
+    "useCases": [
+      "Asking an assistant what you worked on today",
+      "Summarizing meetings from recorded audio",
+      "Giving a coding agent context about recent work",
+      "Finding repeated workflows worth automating"
+    ],
+    "gettingStarted": [
+      "Download the desktop app, or start recording with the CLI command on this page.",
+      "Grant the screen and audio recording permissions your OS asks for.",
+      "Run the Claude Code command on this page to connect the MCP server.",
+      "Ask the assistant what you saw in the last five minutes."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Cline",
+      "Continue",
+      "Gemini CLI",
+      "OpenCode",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "It is source-available under the Screenpipe Commercial License, not open source; commercial use of source builds needs a paid Enterprise license.",
+      "The pricing page lists connecting Claude or Codex over MCP as a feature of the paid Personal plan in the official app.",
+      "Product analytics and crash reporting are on by default and can be turned off in settings."
+    ],
+    "links": {
+      "website": "https://screenpi.pe",
+      "github": "https://github.com/screenpipe/screenpipe",
+      "docs": "https://docs.screenpi.pe",
+      "pricing": "https://screenpipe.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

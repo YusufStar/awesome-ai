@@ -1002,6 +1002,25 @@
         }
       ]
     },
+    "https://github.com/screenpipe/screenpipe": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add screenpipe -- npx -y screenpipe-mcp@latest",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx screenpipe record",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx screenpipe setup",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

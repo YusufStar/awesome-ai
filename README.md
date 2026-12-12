@@ -437,6 +437,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport stdio --scope user arxiv -- uvx arxiv-mcp-server`
   - Codex: `codex mcp add arxiv -- uvx arxiv-mcp-server`
   - uvx: `uvx arxiv-mcp-server`
+- [Screenpipe](https://github.com/screenpipe/screenpipe) - Records screen and audio locally into a searchable history that AI clients can query over MCP. `Freemium` `NC`
+  - Claude Code: `claude mcp add screenpipe -- npx -y screenpipe-mcp@latest`
+  - npx: `npx screenpipe record`
+  - npx: `npx screenpipe setup`
 
 ### Design & Creative
 
