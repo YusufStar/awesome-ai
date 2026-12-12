@@ -4639,5 +4639,46 @@
       "pricing": "https://www.dynatrace.com/pricing/"
     },
     "checked": "2026-12-12"
+  },
+  "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server": {
+    "summary": "The Elastic Agent Builder MCP server is an MCP endpoint built into Kibana that lets external MCP clients use Elastic Agent Builder tools. Agents can run ES|QL queries, search indices and call built-in or custom Agent Builder tools, including Elastic Workflows, without opening Kibana. Each deployment or Serverless project serves its own endpoint, optionally per Kibana space. Clients authenticate with an Elasticsearch API key, or with OAuth 2.1 on Serverless projects. It supersedes Elastic's earlier standalone Elasticsearch MCP Server, which now receives only critical security fixes.",
+    "pricing": "On Elasticsearch Serverless, Agent Builder includes 1,000 free executions, then costs from $0.025 per execution on top of usage-based project pricing. On Elastic Cloud Hosted and self-managed clusters, Agent Builder is part of the Enterprise tier.",
+    "requirements": "An Elasticsearch Serverless project or an Elastic Stack 9.2 or later deployment with the matching subscription, Kibana, and an API key or (on Serverless) OAuth. An MCP client that supports remote HTTP servers.",
+    "maker": "Elastic",
+    "highlights": [
+      "Built into Kibana, no separate server to run",
+      "Exposes built-in and custom Agent Builder tools, including ES|QL",
+      "Per-space endpoints for scoping tools and data",
+      "API key auth, or per-user OAuth 2.1 on Serverless",
+      "Generally available on Serverless and on Elastic Stack 9.3 and later"
+    ],
+    "useCases": [
+      "Querying logs or business data in Elasticsearch from a coding agent",
+      "Giving Claude or Cursor governed access to custom Agent Builder tools",
+      "Running ES|QL analytics in plain language",
+      "Triggering Elastic Workflows from an external agent"
+    ],
+    "gettingStarted": [
+      "Open Agent Builder in Kibana and copy the MCP server URL for your deployment or space.",
+      "Create an Elasticsearch API key with the permissions the agent should have, or set up an OAuth client on Serverless.",
+      "Add the URL to your MCP client as a remote server with the API key in the authorization header.",
+      "Ask the agent to list your indices or run a simple ES|QL query."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "The endpoint is specific to each deployment, so there is no single install command.",
+      "OAuth is only available on Serverless; Elastic Stack deployments use API keys, which give every caller the same identity.",
+      "Some built-in tools that only work inside Agent Builder chat, such as visualization and most cases tools, are not exposed."
+    ],
+    "links": {
+      "website": "https://www.elastic.co/elasticsearch/agent-builder",
+      "docs": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server",
+      "pricing": "https://www.elastic.co/pricing/serverless-search"
+    },
+    "checked": "2026-12-12"
   }
 }
