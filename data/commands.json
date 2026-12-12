@@ -1609,6 +1609,25 @@
         }
       ]
     },
+    "https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http wix-mcp-remote https://mcp.wix.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add wix/skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install wix@wix",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {

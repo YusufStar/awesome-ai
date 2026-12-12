@@ -576,6 +576,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `/plugin install miro@miro-ai`
 - [Webflow MCP](https://developers.webflow.com/mcp/reference/overview) - Webflow's official hosted server for designing pages and managing CMS, SEO and analytics on Webflow sites. `Freemium`
   - Claude Code: `claude mcp add --transport http webflow https://mcp.webflow.com/mcp`
+- [Wix MCP](https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp) - Wix's official hosted server for searching Wix docs, writing Wix code and building and managing Wix sites. `Freemium`
+  - Claude Code: `claude mcp add --transport http wix-mcp-remote https://mcp.wix.com/mcp`
+  - Claude Code: `/plugin marketplace add wix/skills`
+  - Claude Code: `/plugin install wix@wix`
 
 ### MCP Tooling
 

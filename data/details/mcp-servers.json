@@ -5968,5 +5968,53 @@
       "pricing": "https://webflow.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp": {
+    "summary": "Wix MCP is Wix's own MCP server that connects an AI agent to the Wix platform. It searches Wix's developer documentation across REST, SDK, headless, app-building and design-system docs, reads full articles and API method schemas, and calls APIs on your Wix sites. Account-level tools can create and publish sites, install business solutions and scaffold headless projects. Wix hosts the server and clients sign in with a Wix account, with an API key option for non-interactive tools such as n8n. A Wix plugin bundles the server with Wix Skills.",
+    "pricing": "Connecting is free with a Wix account, and Wix has a free site plan; Premium plans start at $17 a month billed yearly for Light.",
+    "requirements": "A Wix account and an MCP client that supports remote HTTP servers, or Node.js 19.9.0 or higher for the local proxy used by other clients.",
+    "maker": "Wix",
+    "highlights": [
+      "Hosted server with Wix account sign-in",
+      "Search across Wix REST, SDK, headless and app docs",
+      "API calls on sites, such as store discounts or bookings staff",
+      "Account-level actions such as creating and publishing sites",
+      "API key option for automation tools",
+      "Claude Code plugin bundles the server with Wix Skills"
+    ],
+    "useCases": [
+      "Writing Wix SDK or REST code from the docs",
+      "Applying bulk changes to a store's products",
+      "Scaffolding a Wix headless project",
+      "Building a Wix app with docs lookup in the editor"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or add the Wix plugin from Wix's marketplace instead.",
+      "Sign in to your Wix account in the browser when the client first connects.",
+      "Ask the agent to list your Wix sites.",
+      "Try one of Wix's sample prompts for sites, headless projects or apps."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "Cursor",
+      "GitHub Copilot",
+      "ChatGPT",
+      "Codex",
+      "Gemini CLI",
+      "VS Code"
+    ],
+    "limitations": [
+      "The connection can drop after long inactivity or when switching Wix accounts, which requires clearing local auth data and reconnecting.",
+      "The server is not open source, and the public repository carries no license.",
+      "Agents can make real changes to live sites, so review actions before approving them."
+    ],
+    "links": {
+      "website": "https://www.wix.com",
+      "docs": "https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp",
+      "github": "https://github.com/wix/skills",
+      "pricing": "https://www.wix.com/plans"
+    },
+    "checked": "2026-12-12"
   }
 }
