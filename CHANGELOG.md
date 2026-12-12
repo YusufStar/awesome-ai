@@ -13,6 +13,12 @@ New tools, removals and fixes, newest first. Watch the repo (Custom → Releases
 - Agent Skills, Official Collections: Remotion Skills, Obsidian Skills, Trail of Bits Skills, Elephant-Goldfish Model.
 - Agent Skills, Community Skill Packs: Scientific Agent Skills, Emil Kowalski Skills, Humanizer, Planning with Files, PM Skills, last30days, Archify, Diagram Design, HyperFrames.
 - Agent Skills, Plugins and tools: Ponytail, Understand Anything, Skill Seekers, SkillSpector.
+- Second batch, 62 more entries: official MCP servers from the platforms developers use most, plus official skill collections.
+- MCP Servers, Developer Tools & Git: Stripe MCP, Shopify Dev MCP, Square MCP, Twilio Docs MCP, Auth0 MCP, Postman MCP Server, Opik MCP Server, Docker Hub MCP Server, Xcode MCP, GhidraMCP, Octocode, SafeDep MCP, MCP-NixOS.
+- MCP Servers, Cloud & Infrastructure: Netlify, Railway, DigitalOcean, Heroku, Pulumi and Firebase MCP servers, Datadog, New Relic, Dynatrace, Honeycomb and PagerDuty MCP servers, Kubernetes MCP Server (containers), SSH MCP Server.
+- MCP Servers, Databases & Data: Neon, Prisma, ClickHouse, BigQuery, Snowflake-managed, Pinecone Developer and Elastic Agent Builder MCP servers, Jupyter MCP Server, Vizro MCP.
+- MCP Servers, Productivity & Knowledge: Zapier, Asana, monday.com, HubSpot, Intercom, ClickUp, Dropbox, Mintlify Docs, GitBook and Zotero MCP servers, arXiv MCP Server, Screenpipe. Browser & Web: SearXNG MCP Server. Design & Creative: Miro, Webflow and Wix MCP servers.
+- Agent Skills, Official Collections: Gemini Skills, Sentry Skills, HashiCorp Agent Skills, Neon Agent Skills, Prisma Skills, Firecrawl Skills, Better Auth Skills, MongoDB Agent Skills, Angular Skills, LangChain Skills, Flutter Agent Plugins.
 
 ## 2026-12-11
 
