@@ -4366,5 +4366,52 @@
       "pricing": "https://clickhouse.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server": {
+    "summary": "ClickUp MCP Server is ClickUp's official hosted MCP server. It lets an agent orchestrate task workflows, track time, search tasks, docs and comments to answer questions about work, and post or summarize comments and chat. It can also produce reports such as release notes, status updates and portfolio summaries. Authentication is OAuth 2.1 with PKCE only; personal API keys are not accepted. ClickUp deliberately ships no deletion tools as a safety measure.",
+    "pricing": "The server is available on all ClickUp plans; without the Everything AI add-on, tool calls are capped per 24 hours from 100 on Free Forever to 25,000 on Enterprise Plus. Paid plans start at $9 per user a month billed yearly for Core and $17 for Business.",
+    "requirements": "A ClickUp account and an MCP client that supports remote HTTP servers with OAuth 2.1 and PKCE.",
+    "maker": "ClickUp",
+    "highlights": [
+      "Hosted server with OAuth 2.1 sign-in",
+      "Task, doc, comment, chat and time-tracking tools",
+      "Report generation such as release notes and status updates",
+      "No deletion tools by design",
+      "Available on every ClickUp plan"
+    ],
+    "useCases": [
+      "Creating and updating tasks from a coding session",
+      "Answering questions by searching tasks, docs and comments",
+      "Summarizing a comment thread and extracting action items",
+      "Drafting weekly status updates"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page.",
+      "Open the MCP list in Claude Code and complete the ClickUp OAuth sign-in.",
+      "Pick the workspace the agent may access.",
+      "Ask the agent to list your tasks due this week."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "ChatGPT",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Devin",
+      "Antigravity",
+      "Microsoft Copilot Studio"
+    ],
+    "limitations": [
+      "Daily tool-call limits apply per person across all clients, starting at 100 calls on the Free Forever plan.",
+      "Connected apps cannot be searched, and there are no delete operations.",
+      "ClickUp applies a fair use policy and says limits may change."
+    ],
+    "links": {
+      "website": "https://clickup.com",
+      "docs": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server",
+      "pricing": "https://clickup.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

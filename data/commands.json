@@ -1072,6 +1072,15 @@
         }
       ]
     },
+    "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http clickup https://mcp.clickup.com/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"
