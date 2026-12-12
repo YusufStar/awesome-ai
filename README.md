@@ -479,6 +479,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http DropboxMCP https://mcp.dropbox.com/mcp`
   - Codex: `codex mcp add DropboxMCP --url https://mcp.dropbox.com/mcp`
 - [HubSpot MCP Server](https://developers.hubspot.com/mcp) - HubSpot's hosted server for reading and writing CRM records, activities, marketing content and campaigns. `Freemium`
+- [Intercom MCP Server](https://developers.intercom.com/docs/guides/mcp) - Intercom's hosted server for searching conversations and contacts, adding notes and managing Help Center articles. `Paid`
 
 ### Design & Creative
 

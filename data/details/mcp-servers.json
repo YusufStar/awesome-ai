@@ -4868,5 +4868,47 @@
       "pricing": "https://www.hubspot.com/pricing/crm"
     },
     "checked": "2026-12-12"
+  },
+  "https://developers.intercom.com/docs/guides/mcp": {
+    "summary": "Intercom MCP Server is Intercom's official hosted MCP server for its customer service platform. It has 19 core tools to search and fetch conversations, contacts and companies, add internal notes, update conversations, list teams and admins, and search, create or update Help Center articles. Workspaces with Fin Operator get five more tools for sending messages to Operator and reviewing its proposals. It runs over Streamable HTTP with separate US and EU endpoints, and signs in with OAuth or an Intercom API bearer token.",
+    "pricing": "Intercom plans cost $29 per seat a month for Essential (shown as $19 for new customers), $85 for Advanced and $132 for Expert, billed annually, with a 14-day free trial. The Fin AI Agent costs $0.99 per outcome.",
+    "requirements": "An Intercom workspace hosted in the US or EU and an MCP client with Streamable HTTP and OAuth, or an Intercom access token with the right scopes.",
+    "maker": "Intercom",
+    "highlights": [
+      "Hosted server with US and EU endpoints",
+      "OAuth or bearer-token authentication",
+      "Conversation, contact and company search",
+      "Help Center article search, creation and editing",
+      "Fin Operator tools for eligible workspaces"
+    ],
+    "useCases": [
+      "Researching a customer's conversation history",
+      "Adding internal notes to a conversation from an agent",
+      "Drafting and updating Help Center articles",
+      "Finding feedback trends across support conversations"
+    ],
+    "gettingStarted": [
+      "Choose the US or EU endpoint that matches your Intercom workspace region.",
+      "Add the endpoint to your MCP client and complete the OAuth consent in the browser.",
+      "Alternatively, connect with an Intercom access token sent as a bearer header.",
+      "Ask the agent to search recent conversations about a topic."
+    ],
+    "worksWith": [
+      "Claude",
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Workspaces hosted in Australia are not supported yet.",
+      "Internal notes cannot send customer-visible replies, and bearer tokens do not get Fin Operator tools.",
+      "Intercom API rate limits apply."
+    ],
+    "links": {
+      "website": "https://www.intercom.com",
+      "docs": "https://developers.intercom.com/docs/guides/mcp",
+      "pricing": "https://www.intercom.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
