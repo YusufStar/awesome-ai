@@ -3098,5 +3098,43 @@
       "The repository publishes no plugin manifest, so installation goes through the skills CLI or a manual copy."
     ],
     "checked": "2026-12-12"
+  },
+  "https://github.com/getsentry/skills": {
+    "summary": "Sentry Skills is the collection of Agent Skills that Sentry's engineers use in their own development work. It contains around 30 skills for everyday engineering tasks: code review, commits and branch naming, PR descriptions and screenshots, iterating on a PR until CI passes, bug finding, Django performance and access-control reviews, GitHub Actions security review and secret leakage checks. It also includes meta skills for writing and scanning other skills, a Claude Code settings audit, and two subagents, a code simplifier and a mentor for new hires. Several skills follow Sentry-specific conventions, while the general ones can be used in any repository. The repository is a Claude Code marketplace and also installs through the skills CLI.",
+    "pricing": "Free and open source.",
+    "requirements": "Claude Code or another agent that supports Agent Skills. Some skills expect the GitHub CLI or a Python/Django codebase.",
+    "maker": "Sentry",
+    "license": "Apache-2.0",
+    "highlights": [
+      "About 30 skills plus two subagents",
+      "Code review, find-bugs and security review skills",
+      "PR writing and PR iteration workflows",
+      "Skill writer and skill security scanner",
+      "Django performance and access-control reviews",
+      "Vendored skills keep attribution to their sources"
+    ],
+    "useCases": [
+      "Reviewing a local branch for bugs and security issues",
+      "Writing commit messages and PR descriptions to a set convention",
+      "Auditing GitHub Actions workflows",
+      "Writing and checking new Agent Skills"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the plugin in Claude Code.",
+      "Restart Claude Code so the skills load.",
+      "Ask for a task such as a code review or a commit, and the matching skill activates.",
+      "Use the plugin menu later to update or remove the plugin."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Cline",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "The skills are written for Sentry employees, so some follow Sentry's internal conventions, tools and repositories.",
+      "For setting up Sentry in your own project, Sentry points to a separate repository, sentry-for-ai."
+    ],
+    "checked": "2026-12-12"
   }
 }

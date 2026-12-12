@@ -550,6 +550,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add neondatabase/agent-skills`
 - [Prisma Skills](https://github.com/prisma/skills) - Prisma's Agent Skills for Prisma ORM, Prisma Postgres and Prisma Compute, covering the CLI, Client API, version upgrades, setup and deployment. `OSS`
   - npx: `npx skills add prisma/skills`
+- [Sentry Skills](https://github.com/getsentry/skills) - Sentry's engineering team's own skills for code review, commits, PR writing, security review and skill authoring, published as a Claude Code plugin marketplace. `OSS`
+  - Claude Code: `claude plugin marketplace add getsentry/skills`
+  - Claude Code: `claude plugin install sentry-skills@sentry-skills`
+  - npx: `npx skills add getsentry/skills`
 
 ### Skill Managers & Directories
 
