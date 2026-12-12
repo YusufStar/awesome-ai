@@ -3060,5 +3060,43 @@
       "pricing": "https://neon.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/prisma/skills": {
+    "summary": "Prisma Skills is Prisma's collection of Agent Skills for coding agents working with Prisma ORM, Prisma Postgres and Prisma Compute. It includes references for the Prisma 7 CLI and the Prisma Client API, upgrade guides from Prisma 6 to 7 and from 6 or 7 to Prisma 8, a decision guide for MongoDB projects that cannot move to Prisma 7, and setup skills for Prisma ORM and Prisma Postgres. A deployment skill covers running apps on Prisma Compute, and another guides contributors writing SQL driver adapters. Newer Prisma 8 details come from version-matched skills that ship inside the Prisma packages, which these skills hand off to.",
+    "pricing": "Free and open source. Prisma Postgres and Prisma Compute are billed separately by Prisma.",
+    "requirements": "A coding agent that supports Agent Skills and a Node.js project using or adopting Prisma.",
+    "maker": "Prisma",
+    "license": "MIT",
+    "highlights": [
+      "Nine skills across ORM, Postgres and Compute",
+      "Upgrade guides for Prisma 7 and Prisma 8",
+      "Prisma Client API and CLI references",
+      "Database provisioning and connection checks",
+      "Deployment workflow for Prisma Compute",
+      "Installable one skill at a time"
+    ],
+    "useCases": [
+      "Upgrading a project to a new major Prisma version",
+      "Writing Prisma Client queries and transactions",
+      "Provisioning and connecting a Prisma Postgres database",
+      "Deploying an app to Prisma Compute"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install all Prisma skills.",
+      "Or install only the skills you need by name with the skills CLI.",
+      "Ask the agent a Prisma task, such as running migrations in production.",
+      "For Prisma 8 projects, let the agent sync the version-matched skills that ship with the Prisma packages."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Several skills target specific Prisma versions, so the right skill depends on the version in your project.",
+      "The repository publishes no plugin manifest, so installation goes through the skills CLI or a manual copy."
+    ],
+    "checked": "2026-12-12"
   }
 }

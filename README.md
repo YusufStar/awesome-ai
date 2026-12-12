@@ -548,6 +548,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add neondatabase/agent-skills`
   - Claude Code: `/plugin install neon-postgres@neon`
   - npx: `npx skills add neondatabase/agent-skills`
+- [Prisma Skills](https://github.com/prisma/skills) - Prisma's Agent Skills for Prisma ORM, Prisma Postgres and Prisma Compute, covering the CLI, Client API, version upgrades, setup and deployment. `OSS`
+  - npx: `npx skills add prisma/skills`
 
 ### Skill Managers & Directories
 

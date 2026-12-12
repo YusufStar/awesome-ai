@@ -1440,6 +1440,15 @@
         }
       ]
     },
+    "https://github.com/prisma/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add prisma/skills",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
