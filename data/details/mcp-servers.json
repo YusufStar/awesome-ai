@@ -4413,5 +4413,54 @@
       "pricing": "https://clickup.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.datadoghq.com/mcp_server/": {
+    "summary": "The Datadog MCP Server is Datadog's own managed MCP server that connects AI agents to Datadog observability data. Agents can query logs, metrics, traces, incidents and other data, and with the right permissions can perform write actions such as managing monitors. Datadog hosts the server per Datadog site, and clients sign in with OAuth or a personal or service access token. Tools are grouped into toolsets: only the core toolset is on by default, and others are enabled with a query parameter. A Claude Code plugin packages the server with Datadog skills.",
+    "pricing": "Datadog does not list a separate price for the MCP Server, and its docs state there is no monthly limit on tool calls. Data the agent reads comes from Datadog products billed under their normal plans; Datadog offers a 14-day free trial.",
+    "requirements": "A Datadog account on a supported commercial site, an admin who has enabled MCP Access for the organization, and a role with the MCP read permission (plus MCP write for write tools). An MCP client that supports remote HTTP servers.",
+    "maker": "Datadog",
+    "highlights": [
+      "Hosted remote server per Datadog region",
+      "OAuth sign-in, or personal and service access tokens for CI",
+      "Toolsets enabled per connection, with core on by default",
+      "Write tools gated by a separate organization setting",
+      "Claude Code plugin bundles the server with Datadog skills",
+      "Generally available since March 2026"
+    ],
+    "useCases": [
+      "Pulling logs and traces for a failing service into a coding agent",
+      "Investigating an incident from the editor",
+      "Creating or adjusting monitors in plain language",
+      "Checking dashboards and metrics after a deploy"
+    ],
+    "gettingStarted": [
+      "Run one of the Claude Code setup commands on this page; the manual command uses the US1 endpoint, so switch the host if your account is on another Datadog site.",
+      "Sign in to Datadog in the browser when the server first connects.",
+      "Ask the agent for recent error logs for one of your services.",
+      "Enable extra toolsets only when you need them to keep the tool list small."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "GitHub Copilot CLI",
+      "JetBrains IDEs",
+      "Kiro",
+      "Goose",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Not available on the US1-FED and US2-FED government sites.",
+      "A fair-use burst limit of 50 tool calls per 10 seconds applies, and long responses are truncated.",
+      "Some tools use Datadog-hosted AI models, and several toolsets are still in preview."
+    ],
+    "links": {
+      "website": "https://www.datadoghq.com",
+      "github": "https://github.com/datadog-labs/mcp-server",
+      "docs": "https://docs.datadoghq.com/mcp_server/",
+      "pricing": "https://www.datadoghq.com/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }
