@@ -407,6 +407,20 @@
         }
       ]
     },
+    "https://github.com/ihor-sokoliuk/mcp-searxng": {
+      "commands": [
+        {
+          "label": "npm",
+          "command": "npm install -g mcp-searxng",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Docker",
+          "command": "docker pull isokoliuk/mcp-searxng:latest",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"

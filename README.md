@@ -292,6 +292,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) - Bright Data's official server for web search, page scraping, pre-built scrapers and remote browser automation. `OSS`
   - Claude Code: `claude mcp add --transport http brightdata "https://mcp.brightdata.com/mcp?token=YOUR_API_TOKEN"`
   - npx: `npx @brightdata/mcp`
+- [SearXNG MCP Server](https://github.com/ihor-sokoliuk/mcp-searxng) - Web search and URL reading for AI clients through a SearXNG instance you run or trust, with no search API key. `OSS`
+  - npm: `npm install -g mcp-searxng`
+  - Docker: `docker pull isokoliuk/mcp-searxng:latest`
 
 ### Developer Tools & Git
 

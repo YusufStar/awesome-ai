@@ -3872,5 +3872,50 @@
       "github": "https://github.com/blazickjp/arxiv-mcp-server"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/ihor-sokoliuk/mcp-searxng": {
+    "summary": "SearXNG MCP Server by Ihor Sokoliuk connects AI clients to a SearXNG metasearch instance for web search. It does not install SearXNG; you point it at an instance you operate or trust. Its tools search the web with pagination and filters, suggest queries, report what the instance supports, run reverse image searches and read a URL as text or Markdown, including bounded PDF text. It runs locally over stdio or as a Streamable HTTP service with bearer token or OAuth protection, and supports replica failover and caching.",
+    "pricing": "Free and open source.",
+    "requirements": "A SearXNG instance with JSON search enabled, given through the SEARXNG_URL variable. Node.js 22 or later for npm and npx installs, or Docker.",
+    "maker": "Ihor Sokoliuk",
+    "license": "MIT",
+    "highlights": [
+      "No search-vendor API key required",
+      "Web search with pagination, filters and JSON output",
+      "URL reader for HTML and PDF text",
+      "Reverse image search",
+      "Stdio or Streamable HTTP with bearer token or OAuth",
+      "Replica failover and caching"
+    ],
+    "useCases": [
+      "Private web search for a coding agent",
+      "Self-hosted search for a team",
+      "Reading and citing web pages during research",
+      "Avoiding paid search APIs"
+    ],
+    "gettingStarted": [
+      "Set up or choose a SearXNG instance with JSON search enabled.",
+      "Install the package or pull the Docker image with a command on this page.",
+      "Add the server to your client with SEARXNG_URL set to the instance address, following the project's client recipes.",
+      "Ask the agent to search for SearXNG documentation to test the connection."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Cline",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Privacy depends on the SearXNG instance; a public instance receives your queries and may log them.",
+      "You must run or choose a SearXNG instance yourself; the server does not provide one."
+    ],
+    "links": {
+      "github": "https://github.com/ihor-sokoliuk/mcp-searxng"
+    },
+    "checked": "2026-12-12"
   }
 }
