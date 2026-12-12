@@ -405,6 +405,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http notion https://mcp.notion.com/mcp`
 - [Atlassian MCP Server](https://github.com/atlassian/atlassian-mcp-server) - Official cloud-hosted server for Jira, Confluence, Jira Service Management, Bitbucket and Compass. `Freemium`
   - Claude Code: `claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp`
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connects an AI agent to a Lead Scorer workspace to monitor conversations, schedule approved LinkedIn posts, qualify prospects and track sales opportunities. `Freemium`
+  - Claude Code: `claude mcp add --transport http --scope user lead-scorer https://mcp.lead-scorer.com/mcp`
 - [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) - Community server covering Gmail, Drive, Calendar, Docs, Sheets and other Workspace services. `OSS`
   - uvx: `uvx workspace-mcp --tool-tier core`
 - [Slack MCP Server](https://docs.slack.dev/ai/slack-mcp-server/) - Slack's hosted server that lets approved apps search channels, send messages and perform other Slack actions. `Freemium`
