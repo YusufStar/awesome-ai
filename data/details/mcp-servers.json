@@ -3788,5 +3788,44 @@
       "github": "https://github.com/DeusData/codebase-memory-mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/LaurieWired/GhidraMCP": {
+    "summary": "GhidraMCP is an MCP server by LaurieWired that lets language models reverse engineer applications with the Ghidra framework. It has two parts: a Ghidra plugin that exposes core Ghidra functions over a local HTTP server, and a Python MCP server that the client launches and that talks to the plugin. Its tools decompile and analyze binaries, list methods, classes, imports and exports, and rename methods and data. A headless mode imports and analyzes a binary through PyGhidra with no Ghidra window open.",
+    "pricing": "Free and open source.",
+    "requirements": "Ghidra 12.1.4 with the GhidraMCP extension installed from a project release, and uv or Python 3.10 or later. Headless mode needs Python 3.10 to 3.13 and the GHIDRA_INSTALL_DIR variable pointing at Ghidra.",
+    "maker": "LaurieWired",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Ghidra plugin plus Python MCP server",
+      "Decompiles functions and lists methods, classes, imports and exports",
+      "Renames methods and data",
+      "Headless mode through PyGhidra",
+      "Stdio or streamable HTTP transport",
+      "Configurable Ghidra host and port"
+    ],
+    "useCases": [
+      "Malware analysis with an AI assistant",
+      "Crackme and CTF reversing",
+      "Renaming and annotating a decompiled binary",
+      "Analyzing binaries without the Ghidra GUI"
+    ],
+    "gettingStarted": [
+      "Download the latest release and install its extension zip in Ghidra through File, Install Extensions, then restart Ghidra.",
+      "Make sure GhidraMCPPlugin is enabled under File, Configure, Developer.",
+      "Run the Claude Code command on this page; it points at Ghidra on localhost port 8080 by default.",
+      "Open a binary in Ghidra and ask the agent to decompile and explain a function."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "VS Code"
+    ],
+    "limitations": [
+      "Each release targets one Ghidra version (12.1.4 at the time of writing), so the plugin must match your Ghidra install.",
+      "The default mode needs Ghidra running with the plugin enabled; headless mode on macOS needs Ghidra's decompiler built once first."
+    ],
+    "links": {
+      "github": "https://github.com/LaurieWired/GhidraMCP"
+    },
+    "checked": "2026-12-12"
   }
 }

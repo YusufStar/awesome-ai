@@ -353,6 +353,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add taskmaster-ai -- npx -y task-master-ai`
   - npm: `npm install -g task-master-ai`
 - [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) - Local server that indexes code, docs and infrastructure into a persistent knowledge graph for agents. `OSS`
+- [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) - Ghidra plugin and MCP server that let AI clients decompile, analyze and annotate binaries for reverse engineering. `OSS`
+  - Claude Code: `claude mcp add ghidra -- uvx --from git+https://github.com/LaurieWired/GhidraMCP ghidra-mcp --ghidra-server http://127.0.0.1:8080/`
+  - pip: `pip install git+https://github.com/LaurieWired/GhidraMCP`
 
 ### Databases & Data
 
