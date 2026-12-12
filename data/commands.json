@@ -1009,6 +1009,25 @@
         }
       ]
     },
+    "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http netlify https://mcp.netlify.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add netlify --url https://mcp.netlify.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add netlify -- npx -y @netlify/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {

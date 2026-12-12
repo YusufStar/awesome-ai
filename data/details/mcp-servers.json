@@ -5057,5 +5057,53 @@
       "pricing": "https://neon.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/": {
+    "summary": "Netlify MCP Server is Netlify's official MCP server, which lets coding agents use the Netlify API and CLI through natural language. An agent can create and deploy projects, manage environment variables and secrets, change access controls, install extensions, handle form submissions and read user and team information. Netlify hosts a remote server with OAuth sign-in and recommends it, and the same server is published as an npm package for local stdio use when remote servers are blocked. The hosted server can also start Netlify Agent Runner runs and show deploy and run progress as interactive cards in clients that support MCP Apps.",
+    "pricing": "The MCP server itself is free; it acts on your Netlify account. Netlify's Free plan costs $0, the Personal plan $9 a month and the Pro plan $20 a month with unlimited members, each with a monthly credit allowance for builds, compute and bandwidth.",
+    "requirements": "A Netlify account and an MCP client. The local server needs Node.js 22 or later (the agent setup guides list Node 24 or later); the Netlify CLI is recommended.",
+    "maker": "Netlify",
+    "license": "ISC",
+    "highlights": [
+      "Hosted remote server with OAuth sign-in",
+      "Local stdio package for locked-down environments",
+      "Creates, builds and deploys Netlify projects",
+      "Manages environment variables, secrets, forms and extensions",
+      "Starts and follows Agent Runner runs",
+      "Deploy and run status cards for MCP Apps clients"
+    ],
+    "useCases": [
+      "Deploying a draft or production build from a coding agent",
+      "Setting environment variables and secrets for a project",
+      "Creating a new Netlify project from the editor",
+      "Checking the status of recent deploys"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page to add the remote server.",
+      "Sign in to Netlify in the browser when the agent first connects.",
+      "Ask the agent to make a test call that fetches your Netlify user.",
+      "Use the local npx variant only if remote MCP servers are blocked in your environment."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Claude Desktop",
+      "Goose"
+    ],
+    "limitations": [
+      "Actions run against your real Netlify account, so deploys and setting changes take effect immediately.",
+      "If OAuth fails, the documented workaround is a personal access token in the MCP config, which Netlify says to remove afterwards.",
+      "The deploy card does not include build logs or multi-project lookup."
+    ],
+    "links": {
+      "website": "https://www.netlify.com",
+      "github": "https://github.com/netlify/netlify-mcp",
+      "docs": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/",
+      "pricing": "https://www.netlify.com/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }

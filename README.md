@@ -440,6 +440,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add honeycomb --transport http https://mcp.honeycomb.io/mcp`
   - Claude Code: `claude plugin marketplace add honeycombio/agent-skill`
   - Claude Code: `claude plugin install honeycomb`
+- [Netlify MCP Server](https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/) - Netlify's official server for creating, deploying and managing Netlify projects and settings. `Freemium`
+  - Claude Code: `claude mcp add --transport http netlify https://mcp.netlify.com/mcp`
+  - Codex: `codex mcp add netlify --url https://mcp.netlify.com/mcp`
+  - Claude Code: `claude mcp add netlify -- npx -y @netlify/mcp`
 
 ### Productivity & Knowledge
 
