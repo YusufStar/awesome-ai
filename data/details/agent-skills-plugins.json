@@ -2846,5 +2846,48 @@
       "docs": "https://docs.flutter.dev/ai/get-started"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/google-gemini/gemini-skills": {
+    "summary": "Gemini Skills is a library of Agent Skills from the Google Gemini team that gives coding agents current knowledge of the Gemini API. Models are trained at a fixed point in time and miss recent SDK changes and best practices, so the skills fill that gap with up-to-date guidance. The collection covers the main Gemini API (Interactions and Decisions APIs, function calling, structured output, image, speech and Deep Research), the gemini-api command-line tool, the Live API for real-time streaming, Gemini Omni video generation and Genie world generation. Google reports that adding the skill raised correct, best-practice API code to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro in its evaluations. The repository is packaged as a plugin for several agents and also installs through skills CLIs.",
+    "pricing": "Free and open source. Calls to the Gemini API are billed separately by Google.",
+    "requirements": "A coding agent that supports Agent Skills or plugins, and a Gemini API key to run the generated code.",
+    "maker": "Google (Gemini team)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Five skills covering the Gemini API, CLI, Live API, Omni video and Genie worlds",
+      "Python and TypeScript SDK guidance",
+      "Guardrails against deprecated models",
+      "Plugin manifests for Claude Code, Codex, Cursor and Antigravity",
+      "Bundled with Antigravity",
+      "Published evaluation results"
+    ],
+    "useCases": [
+      "Writing Gemini API code that follows current SDK patterns",
+      "Building real-time voice or video apps on the Live API",
+      "Generating images, speech or video with Gemini models",
+      "Calling the Gemini API from shell scripts"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the plugin in Claude Code.",
+      "Alternatively, install a single skill such as gemini-api-dev with the skills CLI.",
+      "Set a Gemini API key in your environment for the code the agent writes.",
+      "Ask the agent to build a feature with the Gemini API and it will load the matching skill."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Antigravity",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "The repository states it is not an officially supported Google product.",
+      "The Vertex AI skill has moved to the google/skills repository, so Vertex AI users need that collection instead."
+    ],
+    "links": {
+      "github": "https://github.com/google-gemini/gemini-skills",
+      "docs": "https://ai.google.dev/gemini-api/docs"
+    },
+    "checked": "2026-12-12"
   }
 }

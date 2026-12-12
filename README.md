@@ -529,6 +529,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin install dart-and-flutter@anthropic-plugin-directory`
   - Codex: `codex plugin marketplace add flutter/agent-plugins`
   - npx: `npx skills add flutter/agent-plugins --skill '*' --agent universal --yes`
+- [Gemini Skills](https://github.com/google-gemini/gemini-skills) - Google's Agent Skills for building with the Gemini API, Live API and Gemini SDKs, packaged as a plugin for Claude Code, Codex, Cursor and Antigravity. `OSS`
+  - Claude Code: `/plugin marketplace add google-gemini/gemini-skills`
+  - Claude Code: `/plugin install gemini-skills@gemini-skills`
+  - npx: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`
 
 ### Skill Managers & Directories
 

@@ -1350,6 +1350,25 @@
         }
       ]
     },
+    "https://github.com/google-gemini/gemini-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add google-gemini/gemini-skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install gemini-skills@gemini-skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add google-gemini/gemini-skills --skill gemini-api-dev",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
