@@ -2718,5 +2718,45 @@
       "Changes must be contributed to the angular/angular repository rather than this one."
     ],
     "checked": "2026-12-12"
+  },
+  "https://github.com/better-auth/skills": {
+    "summary": "Better Auth Skills is the official skill pack from the Better Auth team, the makers of the TypeScript authentication library. It gives coding agents the library's standards and safe patterns so they write auth code the way the library expects. Skills cover creating an auth layer from scratch, general best practices including database adapters and migrations, email and password sign-in, two-factor authentication, organizations, and security hardening such as rate limiting, CSRF protection, trusted origins, session and cookie security and audit logging. The repository also has a Claude Code marketplace manifest, and Better Auth's documentation links to it as its skills resource.",
+    "pricing": "Free. Better Auth is an open-source library.",
+    "requirements": "A coding agent that supports Agent Skills and a JavaScript or TypeScript project.",
+    "maker": "Better Auth",
+    "highlights": [
+      "Skill for creating a new auth layer",
+      "Best practices for adapters and migrations, including Drizzle",
+      "Email and password, two-factor and organization skills",
+      "Security hardening skill",
+      "Linked from Better Auth's official docs"
+    ],
+    "useCases": [
+      "Adding authentication to a new TypeScript app",
+      "Enabling two-factor authentication",
+      "Setting up multi-tenant organizations",
+      "Hardening an existing Better Auth deployment"
+    ],
+    "gettingStarted": [
+      "Run the setup command on this page to install the skill pack.",
+      "Restart or reload your agent so it picks up the new skills.",
+      "Ask the agent to add authentication to your project with Better Auth.",
+      "Use the documentation MCP server or llms.txt from Better Auth's AI resources for extra context."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "The repository has no README or license file, so reuse terms are not stated.",
+      "Only six skills are included, and the last commit was in September 2026."
+    ],
+    "links": {
+      "website": "https://www.better-auth.com",
+      "github": "https://github.com/better-auth/skills",
+      "docs": "https://www.better-auth.com/docs/ai-resources/skills"
+    },
+    "checked": "2026-12-12"
   }
 }

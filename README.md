@@ -520,6 +520,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Codex: `codex plugin marketplace add google/elephant-goldfish-model`
 - [Angular Skills](https://github.com/angular/skills) - The Angular team's Agent Skills for generating idiomatic modern Angular code and scaffolding new Angular apps with the Angular CLI. `OSS`
   - npx: `npx skills add https://github.com/angular/skills`
+- [Better Auth Skills](https://github.com/better-auth/skills) - Better Auth's Agent Skills for setting up authentication in TypeScript projects, covering best practices, email and password, two-factor, organizations and security. `Free`
+  - npx: `npx skills add better-auth/skills`
 
 ### Skill Managers & Directories
 

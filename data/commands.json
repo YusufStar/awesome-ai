@@ -1308,6 +1308,15 @@
         }
       ]
     },
+    "https://github.com/better-auth/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add better-auth/skills",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
