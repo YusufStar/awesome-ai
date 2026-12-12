@@ -547,6 +547,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [GitBook MCP](https://gitbook.com/docs/docs-as-code/gitbook-mcp) - GitBook's official hosted server for creating sites, opening change requests and editing pages in GitBook. `Freemium`
   - Claude Code: `claude mcp add --transport http gitbook https://mcp.gitbook.com/mcp`
   - Codex: `codex mcp add gitbook --url https://mcp.gitbook.com/mcp`
+- [OpenTV](https://theopentv.com/claude) - Remote MCP server for the OpenTV TV and movie tracker that searches your library, marks episodes watched, rates titles and reads your stats. `Freemium`
 
 ### Design & Creative
 
