@@ -1460,6 +1460,15 @@
         }
       ]
     },
+    "https://www.mintlify.com/docs/ai/model-context-protocol": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http Mintlify https://mintlify.com/docs/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

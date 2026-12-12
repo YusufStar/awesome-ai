@@ -6016,5 +6016,51 @@
       "pricing": "https://www.wix.com/plans"
     },
     "checked": "2026-12-12"
+  },
+  "https://www.mintlify.com/docs/ai/model-context-protocol": {
+    "summary": "Mintlify Docs MCP is a feature of the Mintlify documentation platform that generates and hosts an MCP server for each docs site at the site's own MCP path. Readers connect it to their AI tools so agents can search the docs, browse and read pages through a virtual filesystem, and report problems with a page back to the docs team as feedback. Search can be filtered by docs version and language, and the site's skill files are exposed as MCP resources. Sites with authentication get a separate authenticated endpoint that returns only the content each user's groups can see, with OAuth or client credentials. Mintlify's own documentation uses the same feature.",
+    "pricing": "The docs MCP server is included on every plan, including the Free plan ($0, 5 editors). Pro costs $450 a month billed annually or $540 billed monthly.",
+    "requirements": "Site owners need a docs site hosted on Mintlify. Readers need an MCP client that supports remote HTTP servers; public content needs no account.",
+    "maker": "Mintlify",
+    "highlights": [
+      "Generated and hosted automatically for every Mintlify site",
+      "Search, filesystem-style reading and feedback tools",
+      "Version and language filters on search",
+      "Authenticated endpoint scoped to user groups",
+      "Skill files exposed as MCP resources",
+      "Contextual menu can show install options to readers"
+    ],
+    "useCases": [
+      "Letting users' coding agents answer questions from your product docs",
+      "Serving private docs to signed-in customers' agents",
+      "Collecting agent-reported issues with docs pages",
+      "Querying Mintlify's own docs while setting up a site"
+    ],
+    "gettingStarted": [
+      "Publish a docs site on Mintlify; its MCP server is available at the site's MCP path without extra setup.",
+      "Add connection steps for your users' tools to your docs, or turn on the MCP options in the contextual menu.",
+      "To try it, run the Claude Code command on this page, which connects Mintlify's own docs.",
+      "Control what is indexed with your navigation, ignore patterns and page frontmatter."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "ChatGPT",
+      "Goose"
+    ],
+    "limitations": [
+      "It is read-only and only covers content indexed from the site's project; hidden pages are excluded unless all pages are indexed.",
+      "It only works for docs sites hosted on Mintlify.",
+      "Editing content from an agent needs the separate Mintlify MCP server, not the docs MCP."
+    ],
+    "links": {
+      "website": "https://www.mintlify.com",
+      "docs": "https://www.mintlify.com/docs/ai/model-context-protocol",
+      "pricing": "https://www.mintlify.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

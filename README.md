@@ -542,6 +542,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Zotero MCP](https://github.com/54yyyu/zotero-mcp) - Community server and CLI for searching, reading, annotating and adding items to a Zotero research library. `OSS`
   - uv: `uv tool install zotero-mcp-server`
   - pip: `pip install zotero-mcp-server`
+- [Mintlify Docs MCP](https://www.mintlify.com/docs/ai/model-context-protocol) - Mintlify's built-in feature that gives every Mintlify docs site a hosted MCP server for searching its pages. `Freemium`
+  - Claude Code: `claude mcp add --transport http Mintlify https://mintlify.com/docs/mcp`
 
 ### Design & Creative
 
