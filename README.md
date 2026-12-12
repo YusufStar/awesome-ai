@@ -541,6 +541,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin install langchain-skills --marketplace langchain-ai/langchain-skills`
   - Codex: `codex plugin marketplace add langchain-ai/langchain-skills`
   - npx: `npx skills add langchain-ai/langchain-skills --skill '*' --yes`
+- [MongoDB Agent Skills](https://github.com/mongodb/agent-skills) - MongoDB's official Agent Skills for queries, schema design, query optimization, Atlas Search and Vector Search, with plugins that add the MongoDB MCP server. `OSS`
+  - Claude Code: `/plugin install mongodb-atlas`
+  - npx: `npx skills add mongodb/agent-skills`
 
 ### Skill Managers & Directories
 

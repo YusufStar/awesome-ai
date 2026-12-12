@@ -2971,5 +2971,50 @@
       "The one-step Claude Code command needs Claude Code v2.1.292 or later."
     ],
     "checked": "2026-12-12"
+  },
+  "https://github.com/mongodb/agent-skills": {
+    "summary": "MongoDB Agent Skills is MongoDB's official collection of Agent Skills for coding agents. The skills cover connecting to MongoDB, MCP setup, natural-language querying, schema design, query optimization, Atlas Search and Vector Search, Atlas Stream Processing and Queryable Encryption size estimates. Two plugins bundle the same skills with an MCP server: mongodb-atlas connects to the MongoDB-hosted Atlas MCP server over OAuth, while mongodb runs the MCP server locally for Community and Enterprise Advanced deployments. The plugins are listed in the Claude, Cursor, Codex, GitHub Copilot and Grok marketplaces, and the skills alone install through the skills CLI. MongoDB scans its skills with its own security scanner.",
+    "pricing": "Free and open source. MongoDB Atlas has a free tier, and paid clusters are billed by MongoDB.",
+    "requirements": "A coding agent that supports plugins or Agent Skills. The Atlas plugin needs a MongoDB Atlas account; the local plugin needs a self-managed MongoDB deployment.",
+    "maker": "MongoDB",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Eight skills for querying, schema design and optimization",
+      "Atlas Search and Vector Search guidance",
+      "Hosted Atlas MCP server with OAuth in the Atlas plugin",
+      "Separate plugin for self-managed deployments",
+      "Listed in Claude, Cursor, Codex, Copilot and Grok marketplaces"
+    ],
+    "useCases": [
+      "Designing a document schema for a new app",
+      "Optimizing slow MongoDB queries",
+      "Adding vector search to an AI app",
+      "Querying a database in plain language"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page from a Claude session to install the Atlas plugin.",
+      "Follow the prompts, then reload plugins to activate it.",
+      "Sign in to MongoDB Atlas in the browser the first time the agent uses the MCP server.",
+      "Use the skills CLI command instead if you only want the skills without an MCP server."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "GitHub Copilot",
+      "VS Code",
+      "Grok Build"
+    ],
+    "limitations": [
+      "The skills CLI install does not configure an MCP server, so live database actions need a separate setup.",
+      "The Atlas plugin targets MongoDB Atlas; self-managed users need the other plugin."
+    ],
+    "links": {
+      "website": "https://www.mongodb.com",
+      "github": "https://github.com/mongodb/agent-skills",
+      "docs": "https://www.mongodb.com/docs/agent-skills/",
+      "pricing": "https://www.mongodb.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }
