@@ -5463,5 +5463,47 @@
       "docs": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
     },
     "checked": "2026-12-12"
+  },
+  "https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode": {
+    "summary": "Xcode MCP is Apple's own MCP server built into Xcode, introduced in Xcode 26.3. It lets coding agents that you launch outside Xcode, such as Claude Code or Codex in a terminal, modify the project that is open in Xcode and use Xcode capabilities such as building the app. Agents connect through a stdio bridge that Xcode provides, which forwards their requests to the running Xcode. Access is off until you allow it in Xcode's Intelligence settings, and Xcode shows when an external agent connects and while it is active. It complements the Claude Agent and Codex integrations that run inside Xcode itself.",
+    "pricing": "Free; Xcode is a free download from Apple.",
+    "requirements": "A Mac with Xcode 26.3 or later, the project open in Xcode, and external agent access turned on in Xcode's Intelligence settings. An MCP client that can launch a local stdio server.",
+    "maker": "Apple",
+    "highlights": [
+      "Built into Xcode, no separate install",
+      "Agents connect through a stdio bridge provided by Xcode",
+      "Off by default, enabled per user in Intelligence settings",
+      "Can be allowed always or only while Xcode is open",
+      "Xcode shows when an external agent is connected and active",
+      "Documented one-line setup for Claude Code and Codex"
+    ],
+    "useCases": [
+      "Letting a terminal coding agent build an iOS or macOS app and read the results",
+      "Having an external agent modify an open Xcode project",
+      "Using a preferred agent with Xcode instead of the built-in assistant",
+      "Combining Xcode actions with other MCP servers in one agent session"
+    ],
+    "gettingStarted": [
+      "In Xcode, open Settings, select Intelligence and set the option that allows external agents to use Xcode tools to Always or While Xcode is Open.",
+      "Run the Claude Code or Codex command on this page in Terminal.",
+      "Open your project in Xcode before prompting the agent.",
+      "Optionally add notes about the project to the agent's CLAUDE.md or AGENTS.md file."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Only works on macOS with Xcode running and the project open.",
+      "Apple's article does not list the individual tools the server exposes.",
+      "Xcode 26.3 release notes list known issues, such as blocked clients still showing as connections in Xcode's UI."
+    ],
+    "links": {
+      "website": "https://developer.apple.com/xcode/",
+      "docs": "https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -773,6 +773,20 @@
         }
       ]
     },
+    "https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport stdio xcode -- xcrun mcpbridge",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add xcode -- xcrun mcpbridge",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

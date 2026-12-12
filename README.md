@@ -376,6 +376,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http postman https://mcp.postman.com/minimal`
   - Codex: `codex mcp add postman --url https://mcp.postman.com/minimal`
   - npx: `npx @postman/postman-mcp-server`
+- [Xcode MCP](https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode) - Apple's built-in Xcode server that lets external coding agents work on the open project and build it. `Free`
+  - Claude Code: `claude mcp add --transport stdio xcode -- xcrun mcpbridge`
+  - Codex: `codex mcp add xcode -- xcrun mcpbridge`
 
 ### Databases & Data
 
