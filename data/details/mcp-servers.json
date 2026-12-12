@@ -4825,5 +4825,48 @@
       "pricing": "https://www.honeycomb.io/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://developers.hubspot.com/mcp": {
+    "summary": "HubSpot MCP Server is HubSpot's official hosted MCP server and the same server behind its connectors for Claude, ChatGPT, Gemini and Microsoft Copilot. It reads and writes CRM records including custom objects, activities such as calls, notes and tasks, landing pages, blog posts, campaigns, marketing email drafts, pipelines and segments. Conversations, analytics and user data are available read-only. Requests act as the signed-in user with that user's HubSpot permissions, and HubSpot says writes are logged. HubSpot separately offers a Developer MCP server through its CLI for building HubSpot apps.",
+    "pricing": "Access from AI tools such as Claude and ChatGPT is included with every HubSpot seat at no extra cost, and HubSpot's free tools cover up to 2 users. Starter costs $20 per seat a month at list price, currently discounted for new customers to $10 monthly or $7 billed annually.",
+    "requirements": "A HubSpot account and an MCP client that supports OAuth with PKCE. Custom clients such as Claude Code need a custom MCP connector created in the HubSpot account for OAuth credentials.",
+    "maker": "HubSpot",
+    "highlights": [
+      "Hosted server at a single HubSpot endpoint",
+      "Read and write access to CRM records and custom objects",
+      "Marketing content, campaigns and email drafts",
+      "Acts within the user's HubSpot permissions",
+      "Powers HubSpot's Claude, ChatGPT, Gemini and Copilot connectors"
+    ],
+    "useCases": [
+      "Looking up contacts, companies and deals in plain language",
+      "Logging calls, notes and tasks from an agent",
+      "Drafting marketing emails or blog posts in HubSpot",
+      "Updating deal pipelines after a meeting"
+    ],
+    "gettingStarted": [
+      "In Claude, ChatGPT, Gemini or Copilot, enable HubSpot's built-in connector.",
+      "For a custom client, create a custom MCP connector under Development in your HubSpot account to get OAuth credentials.",
+      "Add the HubSpot server URL to your client and sign in to HubSpot when prompted.",
+      "Ask the agent to find a contact or summarize open deals."
+    ],
+    "worksWith": [
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "Microsoft Copilot",
+      "Claude Code"
+    ],
+    "limitations": [
+      "There are no bulk import or export tools, and search is limited to the CRM search API without vector search.",
+      "Sensitive Data properties are never exposed, and some tools depend on specific HubSpot subscriptions.",
+      "It is designed for interactive use as a signed-in user, not for unattended integrations."
+    ],
+    "links": {
+      "website": "https://www.hubspot.com",
+      "docs": "https://developers.hubspot.com/docs/build-with-ai/remote-mcp-server",
+      "pricing": "https://www.hubspot.com/pricing/crm"
+    },
+    "checked": "2026-12-12"
   }
 }

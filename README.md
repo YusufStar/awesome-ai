@@ -478,6 +478,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Dropbox MCP Server](https://help.dropbox.com/integrations/connect-dropbox-mcp-server) - Dropbox's hosted beta server for file search, reading, sharing, Paper docs and Sign requests. `Freemium`
   - Claude Code: `claude mcp add --transport http DropboxMCP https://mcp.dropbox.com/mcp`
   - Codex: `codex mcp add DropboxMCP --url https://mcp.dropbox.com/mcp`
+- [HubSpot MCP Server](https://developers.hubspot.com/mcp) - HubSpot's hosted server for reading and writing CRM records, activities, marketing content and campaigns. `Freemium`
 
 ### Design & Creative
 
