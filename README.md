@@ -518,6 +518,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Zapier MCP](https://docs.zapier.com/mcp/home) - Zapier's hosted server that lets an agent run actions across thousands of apps connected to a Zapier account. `Freemium`
   - Claude Code: `claude mcp add --transport http "Zapier-MCP" https://mcp.zapier.com/api/v1/connect`
   - Claude Code: `/plugin install zapier@claude-plugins-official`
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp) - Community server and CLI for searching, reading, annotating and adding items to a Zotero research library. `OSS`
+  - uv: `uv tool install zotero-mcp-server`
+  - pip: `pip install zotero-mcp-server`
 
 ### Design & Creative
 

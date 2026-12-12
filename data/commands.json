@@ -1345,6 +1345,20 @@
         }
       ]
     },
+    "https://github.com/54yyyu/zotero-mcp": {
+      "commands": [
+        {
+          "label": "uv",
+          "command": "uv tool install zotero-mcp-server",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "pip",
+          "command": "pip install zotero-mcp-server",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

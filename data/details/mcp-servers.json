@@ -5554,5 +5554,53 @@
       "pricing": "https://zapier.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/54yyyu/zotero-mcp": {
+    "summary": "Zotero MCP is a community-built MCP server that connects a Zotero research library to AI assistants. It searches by title, author, tag, collection, full text or meaning, reads metadata, BibTeX and PDF page ranges, places highlights and notes on PDFs, and adds papers by DOI, URL, ISBN or BibTeX. In local mode it reads straight from Zotero's database and writes through the running Zotero app, or it can use the Zotero web API instead. The same package ships a zotero-cli with an agent skill for shell-based agents, which uses far less context than the MCP tools, and a Zotero Agent chat panel plugin.",
+    "pricing": "Free and open source.",
+    "requirements": "Python 3.10 or newer and Zotero 7 or newer with the local API enabled; local writes need Zotero 10, otherwise a Zotero web API key. Semantic search can use local, OpenAI, Gemini or Ollama embeddings.",
+    "maker": "Steven Yu (54yyyu)",
+    "license": "MIT",
+    "highlights": [
+      "Keyword, full-text and semantic search of a Zotero library",
+      "Reads PDFs by page, with page images for math and figures",
+      "Highlights and notes placed on exact PDF text",
+      "Adds items by DOI, URL, ISBN or BibTeX",
+      "CLI and agent skill for shell-based agents",
+      "Optional Scite citation and retraction data"
+    ],
+    "useCases": [
+      "Finding papers in your library on a topic",
+      "Summarizing a paper and citing pages",
+      "Annotating key claims in a PDF",
+      "Adding and organizing new references"
+    ],
+    "gettingStarted": [
+      "Install the package with uv or pip using a command on this page.",
+      "In Zotero, enable the local API under Settings, Advanced.",
+      "Run the package's setup command for Claude Desktop, or install the agent skill for Claude Code, Codex or Cursor.",
+      "Ask the assistant to find papers in your library on a topic."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "Claude Code",
+      "ChatGPT",
+      "Codex",
+      "Cursor",
+      "Windsurf",
+      "Gemini CLI",
+      "Cherry Studio"
+    ],
+    "limitations": [
+      "Writing in local mode needs Zotero 10; older versions need a Zotero web API key and library ID.",
+      "The default MCP profile adds about 7,900 tokens of tool definitions to every request.",
+      "The PDF and semantic extras pull in PyMuPDF, which is AGPL-licensed, and the Zotero Agent plugin is AGPL-3.0."
+    ],
+    "links": {
+      "website": "https://stevenyuyy.com/zotero-mcp/",
+      "github": "https://github.com/54yyyu/zotero-mcp",
+      "docs": "https://github.com/54yyyu/zotero-mcp/blob/main/docs/getting-started.md"
+    },
+    "checked": "2026-12-12"
   }
 }
