@@ -5376,5 +5376,50 @@
       "pricing": "https://www.prisma.io/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://www.pulumi.com/docs/ai/guides/set-up-mcp-server/": {
+    "summary": "Pulumi MCP Server is Pulumi's official MCP server, hosted by Pulumi as a Streamable HTTP endpoint. It connects a coding agent to Pulumi Cloud and the Pulumi Registry. Cloud tools list stacks and organization members, search resources across all stacks and report policy-as-code violations, while Registry tools return resource, function and type schemas for any provider so the agent writes correct infrastructure code. A neo-bridge tool can also start and steer tasks for Pulumi's own cloud agents, and a deploy-to-aws tool returns step-by-step instructions for writing Pulumi code that deploys an application to AWS. Sign-in uses a Pulumi access token entered in a browser page, or sent as a header for headless use.",
+    "pricing": "Registry tools, stack listing and policy results are free with any Pulumi account; the Free plan costs $0. Resource search and agent tasks need Essentials ($40 a month, includes 40 credits) or a higher edition such as Pro ($400 a month), and agent task usage is billed to the organization.",
+    "requirements": "A Pulumi account and a Pulumi access token (user or organization token), plus an MCP client that supports remote HTTP servers, or Node.js to bridge through mcp-remote for stdio-only clients.",
+    "maker": "Pulumi",
+    "highlights": [
+      "Hosted server at mcp.ai.pulumi.com",
+      "Provider schemas from the Pulumi Registry for writing IaC",
+      "Resource search across all stacks in an organization",
+      "Policy-as-code violation reports",
+      "Delegates long tasks to Pulumi's cloud agents",
+      "Header-based auth for CI and headless agents"
+    ],
+    "useCases": [
+      "Looking up a cloud provider resource's properties while writing Pulumi code",
+      "Finding untagged or misconfigured resources across stacks",
+      "Reviewing policy violations before a deploy",
+      "Generating Pulumi code to deploy an application to AWS"
+    ],
+    "gettingStarted": [
+      "Create a separate Pulumi access token for the MCP server.",
+      "Run the Claude Code command on this page, then open the MCP menu in Claude Code and authenticate in the browser.",
+      "Paste the token, pick a default organization and authorize the connection.",
+      "Ask the agent to list the stacks in your organization, naming the organization."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf",
+      "Kiro"
+    ],
+    "limitations": [
+      "Resource search and agent tasks need a paid Pulumi edition, and agent tasks incur usage charges.",
+      "With header auth, a wrong or missing organization header silently falls back to the first organization the token can access.",
+      "The hosted server's source is not public, and browser sessions expire after 30 days."
+    ],
+    "links": {
+      "website": "https://www.pulumi.com",
+      "docs": "https://www.pulumi.com/docs/ai/guides/set-up-mcp-server/",
+      "pricing": "https://www.pulumi.com/pricing/"
+    },
+    "checked": "2026-12-12"
   }
 }

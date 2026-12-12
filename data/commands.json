@@ -1118,6 +1118,20 @@
         }
       ]
     },
+    "https://www.pulumi.com/docs/ai/guides/set-up-mcp-server/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http pulumi https://mcp.ai.pulumi.com/mcp",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add pulumi --url https://mcp.ai.pulumi.com/mcp",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {
