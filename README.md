@@ -544,6 +544,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [MongoDB Agent Skills](https://github.com/mongodb/agent-skills) - MongoDB's official Agent Skills for queries, schema design, query optimization, Atlas Search and Vector Search, with plugins that add the MongoDB MCP server. `OSS`
   - Claude Code: `/plugin install mongodb-atlas`
   - npx: `npx skills add mongodb/agent-skills`
+- [Neon Agent Skills](https://github.com/neondatabase/agent-skills) - Neon's Agent Skills for its Postgres platform, covering branching, Neon Auth, object storage, functions and AI Gateway, with a plugin that adds the Neon MCP server. `OSS`
+  - Claude Code: `/plugin marketplace add neondatabase/agent-skills`
+  - Claude Code: `/plugin install neon-postgres@neon`
+  - npx: `npx skills add neondatabase/agent-skills`
 
 ### Skill Managers & Directories
 

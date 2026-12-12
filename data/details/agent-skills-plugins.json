@@ -3016,5 +3016,49 @@
       "pricing": "https://www.mongodb.com/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/neondatabase/agent-skills": {
+    "summary": "Neon Agent Skills is Neon's collection of Agent Skills for building on Neon, the serverless Postgres platform from Databricks. It includes an overview skill and dedicated skills for Lakebase Postgres (with branching and egress optimization), Neon Auth (managed Better Auth), object storage, AI Gateway, Functions and Realtime live queries. A related Postgres best-practices skill is maintained in a sister repository. The Claude Code and Cursor plugins bundle the skills with the Neon MCP server, which signs in over OAuth, and the repository root is also a portable Agent Plugins package. The skills are published on npm as well.",
+    "pricing": "Free and open source. Neon itself has a free plan, and paid usage is billed by Neon.",
+    "requirements": "A coding agent that supports Agent Skills or plugins. A Neon account is needed for the MCP tools, though one skill can create a temporary database without an account.",
+    "maker": "Neon (Databricks)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Seven Neon skills plus a separate Postgres best-practices skill",
+      "Plugin bundles the Neon MCP server with OAuth",
+      "Covers Neon Auth, object storage, functions and AI Gateway",
+      "Agent Plugins package at the repository root",
+      "Plugins for Claude Code, Cursor, Antigravity and Kimi Code",
+      "Published on npm"
+    ],
+    "useCases": [
+      "Setting up a Neon database and connection in a new app",
+      "Adding Neon Auth to a Next.js app",
+      "Working with database branches for previews",
+      "Investigating a high Neon bill"
+    ],
+    "gettingStarted": [
+      "Run the setup commands on this page to add the marketplace and install the plugin in Claude Code.",
+      "Authenticate with Neon over OAuth the first time the agent uses an MCP tool.",
+      "Ask the agent to get started with Neon or set up an ORM against your database.",
+      "Install only the skills with the skills CLI if you do not want the MCP server."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Antigravity",
+      "Kimi Code",
+      "Pi"
+    ],
+    "limitations": [
+      "The skills are specific to Neon's platform and services.",
+      "The skills CLI installs only the skills, not the MCP server or the Postgres best-practices skill."
+    ],
+    "links": {
+      "website": "https://neon.com",
+      "github": "https://github.com/neondatabase/agent-skills",
+      "pricing": "https://neon.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

@@ -1421,6 +1421,25 @@
         }
       ]
     },
+    "https://github.com/neondatabase/agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add neondatabase/agent-skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install neon-postgres@neon",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add neondatabase/agent-skills",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
