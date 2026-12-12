@@ -392,6 +392,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Twilio Docs MCP](https://www.twilio.com/docs/ai/mcp) - Twilio's official hosted, read-only server for searching Twilio, SendGrid and Segment API docs and retrieving endpoint schemas. `Free`
   - Claude Code: `claude mcp add --transport http twilio-docs https://mcp.twilio.com/docs`
   - Codex: `codex mcp add twilio-docs --url https://mcp.twilio.com/docs`
+- [Auth0 MCP](https://auth0.com/docs/get-started/auth0-mcp-server/configure-auth0-mcp) - Auth0's official server for managing apps, APIs, Actions, logs, users and roles in an Auth0 tenant. `Freemium`
+  - Claude Code: `claude mcp add --transport http -s user auth0-management https://mcp.auth0.com/mcp/management`
+  - npx: `npx @auth0/auth0-mcp-server init --client claude-code`
 
 ### Databases & Data
 

@@ -5876,5 +5876,53 @@
       "github": "https://github.com/twilio/ai"
     },
     "checked": "2026-12-12"
+  },
+  "https://auth0.com/docs/get-started/auth0-mcp-server/configure-auth0-mcp": {
+    "summary": "Auth0 MCP is Auth0's own MCP server for the Auth0 Management API. It lets an agent list and create applications, inspect resource servers, write and deploy Actions, read tenant logs, work with Forms and, on the hosted server, manage users, roles and Action trigger bindings. Auth0 offers two versions: a hosted server on Auth0 infrastructure, where you sign in with OAuth, every call runs as you and a Team Owner sets a Viewer, Editor or Admin ceiling per tenant; and an open-source self-hosted server that runs locally and stores Management API tokens in the system keychain. Neither server has tools that delete applications, APIs, Actions, Forms, users or roles.",
+    "pricing": "Auth0's Free plan covers up to 25,000 monthly active users, and the Essentials plan starts at $35 a month. The hosted MCP server is in Early Access under Okta's free trial terms.",
+    "requirements": "An Auth0 account with at least one tenant and MCP turned on for the team by a Team Owner. The hosted server works only with supported clients; the self-hosted server needs Node.js 18 or higher.",
+    "maker": "Auth0 (Okta)",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with per-user OAuth and no stored credentials",
+      "Viewer, Editor and Admin access tiers set per tenant",
+      "Self-hosted server with keychain-stored tokens and read-only mode",
+      "Tools for applications, APIs, Actions, logs, Forms, users and roles",
+      "No delete tools on either server"
+    ],
+    "useCases": [
+      "Creating an Auth0 application and fetching its client ID",
+      "Writing and deploying an Auth0 Action",
+      "Searching tenant logs while debugging a login problem",
+      "Reviewing users and roles without opening the dashboard"
+    ],
+    "gettingStarted": [
+      "Ask a Team Owner to enable MCP for your Auth0 team and set an access level for the tenant.",
+      "Run the Claude Code command on this page to add the hosted server, then sign in and pick a tenant at consent.",
+      "Use the self-hosted setup command instead if your client is not supported by the hosted server or you need everything local.",
+      "Ask the agent to list your applications to confirm the connection."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude.ai",
+      "VS Code",
+      "GitHub Copilot CLI",
+      "OpenCode",
+      "Lovable",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "The hosted server is in Early Access and the self-hosted server is in Beta; Auth0 says not to use the self-hosted server in production.",
+      "The hosted server accepts only clients on Auth0's supported list, so clients such as Cursor need the self-hosted server.",
+      "During Early Access, Admin-tier tools run only on tenants tagged as Development."
+    ],
+    "links": {
+      "website": "https://auth0.com",
+      "docs": "https://auth0.com/docs/get-started/auth0-mcp-server",
+      "github": "https://github.com/auth0/auth0-mcp-server",
+      "pricing": "https://auth0.com/pricing"
+    },
+    "checked": "2026-12-12"
   }
 }

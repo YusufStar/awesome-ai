@@ -848,6 +848,20 @@
         }
       ]
     },
+    "https://auth0.com/docs/get-started/auth0-mcp-server/configure-auth0-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http -s user auth0-management https://mcp.auth0.com/mcp/management",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx @auth0/auth0-mcp-server init --client claude-code",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
