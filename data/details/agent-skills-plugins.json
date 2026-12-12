@@ -2930,5 +2930,46 @@
       "Older plugin IDs were replaced, so earlier installs need to switch to the new bundles."
     ],
     "checked": "2026-12-12"
+  },
+  "https://github.com/langchain-ai/langchain-skills": {
+    "summary": "LangChain Skills is LangChain's official plugin of opinionated skills for building applications with Deep Agents, LangGraph and LangChain, and for evaluating them with LangSmith. Current skills cover building agents, managed Deep Agents, tracing, monitoring, experiments and eval engineering, and Harbor benchmarks. The plugin also registers two MCP servers for LangChain's documentation and API reference, while the skills still work without them. It replaces an earlier set of many small skills and the separate langsmith-skills repository, and keeps redirect stubs for the old names. Releases are versioned and the plugin can auto-update.",
+    "pricing": "Free and open source. LangSmith is a separate service with free and paid plans.",
+    "requirements": "Claude Code, Codex, Deep Agents Code or another agent that supports Agent Skills. The optional LangSmith CLI and an account are needed to work with a LangSmith workspace.",
+    "maker": "LangChain",
+    "license": "MIT",
+    "highlights": [
+      "Skills for Deep Agents, LangGraph and LangChain",
+      "LangSmith tracing, monitoring and evaluation skills",
+      "Docs and API reference MCP servers bundled",
+      "Plugins for Claude Code, Codex and Deep Agents Code",
+      "Versioned releases with auto-update",
+      "Redirects for retired skill names"
+    ],
+    "useCases": [
+      "Building an agent with LangGraph or Deep Agents",
+      "Adding LangSmith tracing to an app",
+      "Designing evaluations and experiments for an agent",
+      "Looking up current LangChain APIs from the editor"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page to install the plugin in one step.",
+      "Turn on auto-update for the marketplace in the plugin menu.",
+      "Remove any older standalone LangChain or LangSmith skills first so guidance does not overlap.",
+      "Ask the agent to build or evaluate a LangChain agent."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Deep Agents Code",
+      "Cursor",
+      "Windsurf",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "The project is in early development and skill content may change.",
+      "The skills-only install does not register the documentation MCP servers.",
+      "The one-step Claude Code command needs Claude Code v2.1.292 or later."
+    ],
+    "checked": "2026-12-12"
   }
 }

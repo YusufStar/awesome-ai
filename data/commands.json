@@ -1388,6 +1388,25 @@
         }
       ]
     },
+    "https://github.com/langchain-ai/langchain-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install langchain-skills --marketplace langchain-ai/langchain-skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add langchain-ai/langchain-skills",
+          "approved": "2026-12-12"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add langchain-ai/langchain-skills --skill '*' --yes",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

@@ -537,6 +537,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin marketplace add hashicorp/agent-skills`
   - Claude Code: `claude plugin install terraform@hashicorp`
   - npx: `npx skills add hashicorp/agent-skills`
+- [LangChain Skills](https://github.com/langchain-ai/langchain-skills) - LangChain's plugin of skills for building agents with Deep Agents, LangGraph and LangChain and evaluating them with LangSmith, bundled with LangChain docs MCP servers. `OSS`
+  - Claude Code: `claude plugin install langchain-skills --marketplace langchain-ai/langchain-skills`
+  - Codex: `codex plugin marketplace add langchain-ai/langchain-skills`
+  - npx: `npx skills add langchain-ai/langchain-skills --skill '*' --yes`
 
 ### Skill Managers & Directories
 
