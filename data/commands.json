@@ -692,6 +692,15 @@
         }
       ]
     },
+    "https://github.com/bgauryy/octocode": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx -y octocode-mcp install --enable-local true",
+          "approved": "2026-12-12"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

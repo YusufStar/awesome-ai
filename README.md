@@ -359,6 +359,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) - Ghidra plugin and MCP server that let AI clients decompile, analyze and annotate binaries for reverse engineering. `OSS`
   - Claude Code: `claude mcp add ghidra -- uvx --from git+https://github.com/LaurieWired/GhidraMCP ghidra-mcp --ghidra-server http://127.0.0.1:8080/`
   - pip: `pip install git+https://github.com/LaurieWired/GhidraMCP`
+- [Octocode](https://github.com/bgauryy/octocode) - MCP server and CLI for code research across GitHub and local code, with PR history, package lookups and LSP navigation. `OSS`
+  - npx: `npx -y octocode-mcp install --enable-local true`
 
 ### Databases & Data
 

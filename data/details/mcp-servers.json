@@ -3917,5 +3917,53 @@
       "github": "https://github.com/ihor-sokoliuk/mcp-searxng"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/bgauryy/octocode": {
+    "summary": "Octocode is a code research tool by Guy Bary that works as both an MCP server and a CLI from one npm package. It lets an agent search and read GitHub repositories, trace commits, pull requests and issues, and look up package metadata; with local tools enabled it also searches the local codebase with text and AST matching and follows definitions and references through LSP. Optional tools check package versions against security advisories, clone repositories for local search, query dependency graphs and classify files by meaning with your own model key. It ships with agent skills for research, debugging, PR review and planning.",
+    "pricing": "Free and open source. The optional classification tool uses your own model provider key, which can incur charges.",
+    "requirements": "Node.js 24.15 or later. A GitHub sign-in for code search and private repositories; without one, GitHub tools run anonymously. Git for repository cloning.",
+    "maker": "Guy Bary",
+    "license": "MIT",
+    "highlights": [
+      "One npm package for MCP server and CLI",
+      "GitHub code, commit and pull request research",
+      "Local text, AST and LSP code navigation",
+      "Package and advisory lookups",
+      "Dependency graph queries",
+      "Bundled agent skills"
+    ],
+    "useCases": [
+      "Finding who calls a function",
+      "Tracing which change introduced a behavior",
+      "Checking whether an advisory affects a locked version",
+      "Studying how other repositories implement something"
+    ],
+    "gettingStarted": [
+      "Run the install command on this page and choose your client.",
+      "Run the sign-in command on this page to connect GitHub.",
+      "Restart the client and ask it to read the first line of your README with Octocode.",
+      "Turn on cloning, advisory or graph tools in the settings when you need them."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Windsurf",
+      "Kiro",
+      "Goose",
+      "LM Studio"
+    ],
+    "limitations": [
+      "Without a GitHub sign-in, code search and private repositories are unavailable.",
+      "Local tools are off by default over MCP and must be enabled.",
+      "It needs a recent Node.js release (24.15 or later)."
+    ],
+    "links": {
+      "website": "https://octocode.ai",
+      "github": "https://github.com/bgauryy/octocode",
+      "docs": "https://github.com/bgauryy/octocode/blob/main/docs/README.md"
+    },
+    "checked": "2026-12-12"
   }
 }
