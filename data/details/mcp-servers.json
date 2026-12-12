@@ -4148,5 +4148,47 @@
       "pricing": "https://safedep.io/pricing"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/utensils/mcp-nixos": {
+    "summary": "MCP-NixOS is an MCP server created by James Brink and maintained under the utensils organization that gives AI clients current data about the Nix ecosystem. It queries public APIs for NixOS packages and options, Home Manager, nix-darwin, Nixvim and NVF options, FlakeHub flakes, Noogle functions, the NixOS Wiki and nix.dev, package version history with nixpkgs commits, and binary cache status. It exposes only two tools to keep the context window small. Nix is not needed to run it, though reading local flake inputs and store paths needs the nix CLI or a local store.",
+    "pricing": "Free and open source.",
+    "requirements": "uv, pip, Nix or Docker, plus an MCP client. Python 3.11 or later for a pip install.",
+    "maker": "James Brink (utensils)",
+    "license": "MIT",
+    "highlights": [
+      "130K+ NixOS packages and 23K+ options",
+      "Home Manager, nix-darwin, Nixvim and NVF options",
+      "Package version history with nixpkgs commits",
+      "Binary cache status checks",
+      "Two tools for a small context footprint",
+      "Runs without Nix installed"
+    ],
+    "useCases": [
+      "Writing NixOS configurations with correct option names",
+      "Finding which nixpkgs commit has a package version",
+      "Configuring Home Manager or nix-darwin",
+      "Checking whether a package is in the binary cache"
+    ],
+    "gettingStarted": [
+      "Install uv, then run the Claude Code command on this page.",
+      "Restart or reload the client so it picks up the server.",
+      "Ask the agent to search for a package or explain a NixOS option.",
+      "Switch to the HTTP transport through an environment variable if your client needs a URL."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Antigravity"
+    ],
+    "limitations": [
+      "It relies on outside services such as the NixOS package search, NixHub and FlakeHub, so results depend on their availability.",
+      "Local flake input and store path features need Nix on the machine."
+    ],
+    "links": {
+      "website": "https://mcp-nixos.io",
+      "github": "https://github.com/utensils/mcp-nixos",
+      "docs": "https://mcp-nixos.io/usage"
+    },
+    "checked": "2026-12-12"
   }
 }

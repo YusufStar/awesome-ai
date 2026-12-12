@@ -363,6 +363,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npx: `npx -y octocode-mcp install --enable-local true`
 - [SafeDep MCP](https://docs.safedep.io/ai-security/mcp-server) - SafeDep's hosted server that lets coding agents check packages for malware before installing them. `Freemium`
   - npx: `npx @safedep/cli setup mcp install`
+- [MCP-NixOS](https://github.com/utensils/mcp-nixos) - Server that gives AI clients current data on NixOS packages and options, Home Manager, nix-darwin, flakes and Nix docs. `OSS`
+  - Claude Code: `claude mcp add nixos -- uvx mcp-nixos`
+  - Codex: `codex mcp add nixos -- uvx mcp-nixos`
+  - uvx: `uvx mcp-nixos`
 
 ### Databases & Data
 
