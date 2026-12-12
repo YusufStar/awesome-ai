@@ -4190,5 +4190,49 @@
       "docs": "https://mcp-nixos.io/usage"
     },
     "checked": "2026-12-12"
+  },
+  "https://github.com/containers/kubernetes-mcp-server": {
+    "summary": "This Kubernetes MCP Server is a Go implementation for Kubernetes and OpenShift, started by Marc Nuri and maintained in the containers GitHub organization. Instead of wrapping kubectl or helm, it talks to the Kubernetes API server directly and ships as a single native binary, as npm and PyPI packages, as a container image and as a Helm chart. It can create, read, update and delete any resource, work with pods (logs, exec, top, run), list events and namespaces, manage Helm releases and reach several clusters from your kubeconfig. Optional toolsets add Tekton, KubeVirt, Kiali, kcp, NetObserv and observability tools for Prometheus, Loki, Tempo and alerts.",
+    "pricing": "Free and open source.",
+    "requirements": "Access to a Kubernetes or OpenShift cluster through a kubeconfig or in-cluster config. Node.js for npx or uv for uvx; the native binary needs nothing else.",
+    "maker": "Marc Nuri and contributors (containers organization)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Native Go binary with no kubectl or helm dependency",
+      "Create, read, update and delete any Kubernetes or OpenShift resource",
+      "Pod logs, exec, top and run",
+      "Multi-cluster support from kubeconfig",
+      "Optional toolsets for Helm, Tekton, KubeVirt and observability",
+      "Read-only setting and a Helm chart for in-cluster deployment"
+    ],
+    "useCases": [
+      "Diagnosing failing deployments",
+      "Inspecting pods and events from an editor",
+      "Managing Helm releases",
+      "Operating OpenShift clusters with an agent"
+    ],
+    "gettingStarted": [
+      "Create a dedicated ServiceAccount and kubeconfig as the project's Kubernetes setup guide shows.",
+      "Add the server with the VS Code command on this page, or follow the Claude Code guide in the project docs.",
+      "Set read_only in a TOML config file for a safer first run.",
+      "Ask the agent to list the pods in a namespace."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "VS Code",
+      "Cursor",
+      "Goose"
+    ],
+    "limitations": [
+      "The read-only setting is a best-effort guardrail; the real limits come from the cluster permissions of the identity the server uses.",
+      "Runtime settings moved from command-line flags to TOML config files, so older setups may need changes.",
+      "Most toolsets beyond config and core are off by default and must be enabled."
+    ],
+    "links": {
+      "github": "https://github.com/containers/kubernetes-mcp-server",
+      "docs": "https://github.com/containers/kubernetes-mcp-server/tree/main/docs"
+    },
+    "checked": "2026-12-12"
   }
 }

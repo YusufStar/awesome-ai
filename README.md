@@ -416,6 +416,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [SSH MCP Server](https://github.com/tufantunc/ssh-mcp) - Server that gives agents SSH access to remote hosts with command classification, role-based policy, approvals and audit logs. `OSS`
   - Claude Code: `claude mcp add --transport stdio ssh-mcp -- ssh-mcp`
   - npm: `npm install -g ssh-mcp`
+- [Kubernetes MCP Server (containers)](https://github.com/containers/kubernetes-mcp-server) - Go server for Kubernetes and OpenShift that calls the API directly, with optional Helm and Tekton tools. `OSS`
 
 ### Productivity & Knowledge
 
