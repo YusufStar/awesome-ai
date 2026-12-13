@@ -3,9 +3,9 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, hand-checked list of AI tools, MCP servers, agent skills and open models.**
-557 entries in 15 categories, 528 with a copy-paste setup command.
+558 entries in 15 categories, 528 with a copy-paste setup command.
 
-[![Entries](https://img.shields.io/badge/entries-557-6366f1?style=flat-square)](#-contents)
+[![Entries](https://img.shields.io/badge/entries-558-6366f1?style=flat-square)](#-contents)
 [![Setup commands](https://img.shields.io/badge/setup%20commands-528-0ea5e9?style=flat-square)](SECURITY.md)
 [![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
 [![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
@@ -112,7 +112,7 @@ The server is read-only: it returns commands, and your agent shows them to you b
 | ✍️ | [Writing & Productivity](#writing--productivity) | 9 |
 | 🧑‍💻 | [Coding Agents & IDEs](#coding-agents--ides) | 25 |
 | 🔌 | [MCP Servers](#mcp-servers) | 145 |
-| 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 78 |
+| 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 79 |
 | 🤖 | [Agent Frameworks](#agent-frameworks) | 15 |
 | 🧠 | [Open Models & Local AI](#open-models--local-ai) | 19 |
 | 🛠️ | [LLM Developer Tools](#llm-developer-tools) | 20 |
@@ -854,6 +854,7 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add Egonex-AI/Understand-Anything`
   - Claude Code: `/plugin install understand-anything`
   - Copilot CLI: `copilot plugin install Egonex-AI/Understand-Anything:understand-anything-plugin`
+- [/call-me](https://callmemcp.com/?utm_source=gh-yusufstar-awesome-ai) - Plugin and skill that let Claude Code, Codex and other agents ring or text your own iPhone or Android phone for a decision or approval, and return your spoken answer as text. `Paid`
 
 ### Rules & Instruction Files
 
