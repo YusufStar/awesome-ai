@@ -1004,6 +1004,7 @@ Open-weight models and the tools to run them on your own hardware.
   - macOS/Linux: `curl -LsSf https://hf.co/cli/install.sh | bash`
   - Windows: `powershell -ExecutionPolicy ByPass -c "irm https://hf.co/cli/install.ps1 | iex"`
 - [OpenRouter](https://openrouter.ai) - Unified API and marketplace that routes requests to hundreds of open and proprietary models. `Paid`
+- [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304 models from 25 labs through one endpoint, with 21 keyless free models and pay-as-you-go pricing.
   - npm: `npm install @openrouter/sdk`
   - pip: `pip install openrouter`
 - [LiteLLM](https://docs.litellm.ai) - Python SDK and proxy that calls 100+ LLM APIs in the OpenAI format with budgets and fallbacks. `OSS`
