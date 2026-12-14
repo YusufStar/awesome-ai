@@ -639,6 +639,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http wix-mcp-remote https://mcp.wix.com/mcp`
   - Claude Code: `/plugin marketplace add wix/skills`
   - Claude Code: `/plugin install wix@wix`
+- [Kite (kite.new)](https://kite.new) - Hosted MCP server that lets Claude, ChatGPT, Cursor or Codex draw editable layers on a design canvas shared with the team. `Freemium`
 
 ### MCP Tooling
 
