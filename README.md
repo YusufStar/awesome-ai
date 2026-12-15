@@ -145,6 +145,7 @@ General-purpose AI assistants, agent workspaces that turn a goal into finished w
 
 - [Genspark](https://www.genspark.ai) - All-in-one AI workspace that produces slides, docs, sheets, images and research with agents. `Freemium`
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop workspace that coordinates specialist agents to produce reports, editable presentations and other project deliverables. `OSS`
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Answers questions about connected advertising, analytics, and CRM data. `Freemium`
 
 ### Open-Source Chat UIs
 
