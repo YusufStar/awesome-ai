@@ -618,6 +618,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Basecamp MCP](https://basecamp.com/ai) - Basecamp's hosted server for projects, to-dos, card tables, message boards, docs, schedules and Campfire chats. `Freemium`
   - Claude Code: `claude mcp add --transport http basecamp https://mcp.basecamp.com/mcp`
 - [Evernote MCP](https://dev.evernote.com/mcp) - Evernote's hosted server for searching, reading and creating notes, notebooks, tags, tasks and attachments, in beta. `Freemium`
+- [SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp) - Open-source Python 3.10+ stdio server (MIT) for Reddit subreddit rule lookup, zero-credit deletion-risk previews, logged-out visibility checks and post/comment order management, with an offline `--demo` mode. `Freemium`
+  - uvx: `uvx --from git+https://github.com/Pocketaigc/seedtopic-mcp@v0.2.0 seedtopic-mcp --demo --self-check`
 
 ### Design & Creative
 
