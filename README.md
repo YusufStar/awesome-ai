@@ -1205,6 +1205,7 @@ Text-to-video and image-to-video models, avatars and AI video editing.
 - [Pika](https://pika.art) - Video-first creative suite with its own Pika 2.5 models plus hosted third-party video and image models, and talking-head and audio tools. `Freemium`
 - [Seedance](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) - ByteDance Seed's audio-video model (Seedance 2.5) that generates up to 30 s per pass from many image, video and audio references; available in Jimeng/Doubao, with a BytePlus API announced. `Paid`
 - [Hailuo AI](https://hailuoai.video) - MiniMax's video and image generation platform, running its H3 model family. `Freemium`
+- [Magic Hour](https://magichour.ai/) - Browser studio for AI video, image and audio generation and editing (text-to-video, image-to-video, lip sync) with a developer API and SDKs. `Freemium`
 
 ### Open Video Models
 
