@@ -1427,6 +1427,7 @@ Engine MCP servers, sprite and pixel-art tools, in-game AI, and generative world
   - Claude Code: `claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills`
   - Claude Code: `claude plugin install agent-sprite-forge@agent-sprite-forge`
 - [Sprite Sheet Creator](https://github.com/blendi-remade/sprite-sheet-creator) - Web app that generates pixel-art characters and consistent per-animation sprite sheets through fal.ai models; source is public but the repo has no license. `Free`
+- [SpriteAI.io](https://spriteai.io/sprite-sheet-generator) - Generates game character animations from a reference image or description and supports directional sprite sheets with PNG and timing metadata exports. `Freemium`
 - [PixelAI](https://red335.itch.io/pixelai-local-ai-directly-in-aseprite) - Free Aseprite extension that drives a local Stable Diffusion server for pixel-art generation. `Free`
 
 ### Pixel-Art Cleanup
