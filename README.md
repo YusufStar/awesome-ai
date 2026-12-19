@@ -185,6 +185,8 @@ AI for writing, meetings, notes, presentations and translation.
 - [Grammarly](https://www.grammarly.com) - Writing assistant (now part of Superhuman) for grammar, tone and AI text generation that works across apps and websites. `Freemium`
 - [Notion AI](https://www.notion.com/product/ai) - AI search, writing, analysis and agents built into the Notion workspace. `Paid`
 - [Gamma](https://gamma.app) - Generates presentations, documents and web pages from a text prompt. `Freemium`
+- [Editorial Doc MCP](https://github.com/taibaosen/editorial-doc-mcp) - MCP server and browser studio that generates 300 DPI CJK/Latin editorial charts, 16:9 PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks. `OSS`
+  - pip: `pip install git+https://github.com/taibaosen/editorial-doc-mcp.git`
 
 ### Meetings, Notes & Transcription
 
