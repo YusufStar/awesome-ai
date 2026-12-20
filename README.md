@@ -1325,6 +1325,7 @@ Text-to-3D and image-to-3D, AI texturing, rigging and motion generation.
 
 - [Meshy](https://www.meshy.ai/) - Text- and image-to-3D with PBR texturing, a low-poly/smart-topology mode with adjustable poly count, retexturing, auto-rigging and 600+ animation presets; has Unity, Unreal, Godot, Roblox and Blender plugins. `Freemium`
 - [Tripo](https://www.tripo3d.ai/) - Text- and image-to-3D with the H-series models for high-detail assets, Smart Mesh P1.0 for fast low-poly output, and P2.0 for native quad topology (up to 25k quads) with part regeneration. `Freemium`
+- [to3dmodel](https://to3dmodel.com/) - Convert a photo or drawing into a 3D model and export it as STL or GLB. `Freemium`
 - [Rodin (Hyper3D)](https://hyper3d.ai/) - Image- and text-to-3D generator (Gen-2.5) that outputs clean topology, UVs and PBR materials. `Freemium`
 - [Sloyd](https://www.sloyd.ai/) - Text- and image-to-3D aimed at game props, with refinement, texturing, rigging and export. `Freemium`
 - [Kaedim](https://www.kaedim3d.com/) - Production service that combines AI generation with artist cleanup to deliver game-ready assets for studios. `Paid`
