@@ -193,6 +193,7 @@ AI for writing, meetings, notes, presentations and translation.
 - [Fireflies.ai](https://fireflies.ai) - Meeting assistant that records, transcribes and summarizes calls across Zoom, Meet and Teams. `Freemium`
 - [Meetily](https://github.com/Zackriya-Solutions/meetily) - Privacy-first, self-hosted meeting assistant with local transcription and summarization. `OSS`
 - [MacWhisper](https://www.macwhisper.com) - Mac app that transcribes audio, video and meetings locally using Whisper and other models. `Freemium`
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. `Freemium`
 
 ### Translation
 
