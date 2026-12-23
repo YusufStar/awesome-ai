@@ -500,6 +500,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add appwrite-zero -- uvx mcp-server-appwrite`
 - [Couchbase MCP Server](https://github.com/Couchbase-Ecosystem/mcp-server-couchbase) - Couchbase's server for querying and inspecting Capella or self-managed clusters, with SQL++ queries, schema inference, cluster health tools and a read-only mode. `OSS`
 - [InfluxDB 3 MCP Server](https://github.com/influxdata/influxdb3_mcp_server) - InfluxData's server for InfluxDB 3 Core, Enterprise, Cloud, Dedicated and Clustered, exposing SQL queries, schema discovery, writes and health checks with tool profiles. `OSS`
+- [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) - Search LinkedIn and Meta ads by brand or keyword and review captured landing pages alongside the ads. `Free`
+  - Claude Code: `claude mcp add --transport http --scope user maestro-ad-library https://library.maestrogtm.com/mcp`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Improvado's hosted server that lets agents query and act on the advertising, analytics and CRM data connected to an Improvado workspace. `Freemium`
 - [Amplitude MCP Server](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) - Amplitude's hosted server for querying product analytics, running funnels and retention, reading experiments and managing charts, dashboards and the tracking plan. `Freemium`
   - Claude Code: `claude mcp add --transport http --scope user Amplitude https://mcp.amplitude.com/mcp`
