@@ -510,6 +510,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http --scope user Amplitude https://mcp.amplitude.com/mcp`
   - Codex: `codex mcp add amplitude --url https://mcp.amplitude.com/mcp`
 - [Neo4j MCP](https://github.com/neo4j/mcp) - Neo4j's official server for inspecting a graph database's schema and running read or write Cypher queries from an agent. `OSS`
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) - Read-only UK public procurement MCP server (`https://mcp.tenderline.uk/mcp`, Streamable HTTP, OAuth 2.1) for searching live Find a Tender and Contracts Finder tenders, researching buyers and suppliers, and reviewing lot-level competition. `Freemium`
   - pip: `pip install neo4j-mcp-server`
   - uvx: `uvx neo4j-mcp-server`
   - Homebrew: `brew install neo4j-mcp`
