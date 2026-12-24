@@ -458,6 +458,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Snyk Studio MCP](https://github.com/snyk/studio-mcp) - Snyk's local server, part of the Snyk CLI, that lets agents run code, dependency, IaC, container, secret and SBOM scans and check package health. `Freemium`
 - [Bitrise MCP Server](https://github.com/bitrise-io/bitrise-mcp) - Bitrise's server for its mobile CI/CD API, covering apps, builds, artifacts and workspace members, available hosted with OAuth sign-in or as a local server. `OSS`
   - Claude Code: `claude mcp add --transport http bitrise "https://mcp.bitrise.io/?toolset=all"`
+- [MartLLM](https://martllm.com/docs/mcp) - Hosted gateway exposing one key over 1,400 chat, image, video, speech and music models, with a `quote` tool that prices a call before it runs. `Paid`
+  - Claude Code: `claude mcp add --transport http martllm https://api.martllm.com/mcp/public`
+
 
 ### Databases & Data
 
