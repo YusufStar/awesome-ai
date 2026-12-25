@@ -325,6 +325,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http socialfetch https://api.socialfetch.dev/mcp`
 - [AgentQL MCP](https://github.com/tinyfish-io/agentql-mcp) - TinyFish's server that extracts structured data from a web page with AgentQL, given a URL and a description of the fields. `Freemium`
   - npm: `npm install -g agentql-mcp`
+- [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Keenable's hosted server that gives agents web search with citable URLs and page fetch as clean markdown, usable without an account or API key. `Freemium`
+  - Claude Code: `claude mcp add keenable --transport http https://api.keenable.ai/mcp --scope user`
 
 ### Developer Tools & Git
 

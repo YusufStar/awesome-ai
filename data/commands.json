@@ -448,6 +448,18 @@
         }
       ]
     },
+    "https://github.com/keenableai/keenable-mcp": {
+      "hosts": [
+        "keenable.ai"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add keenable --transport http https://api.keenable.ai/mcp --scope user",
+          "approved": "2026-12-25"
+        }
+      ]
+    },
     "https://github.com/github/github-mcp-server": {
       "hosts": [
         "githubcopilot.com"

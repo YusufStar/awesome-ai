@@ -7718,5 +7718,54 @@
       "pricing": "https://www.agentql.com/pricing"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/keenableai/keenable-mcp": {
+    "summary": "Keenable MCP is the official MCP server for Keenable, an independent web search API built for AI agents. Keenable runs the server as a hosted Streamable HTTP endpoint with two tools: one searches the web and returns ranked pages with excerpts and URLs to cite, the other reads any page and returns it as clean markdown. Both tools work without an account or API key within keyless rate limits, and an optional API key gives an organization its own rate limit. The repository also holds a small MIT-licensed npm wrapper for clients that can only start a local stdio command. Keenable is also listed in Claude's Connectors Directory.",
+    "pricing": "Search and fetch are free without a key, within the keyless rate limits. With an API key an organization gets 100,000 free requests a month, then pays $4 per 1,000 requests from a prepaid balance. Dedicated capacity for high-volume users costs $1 per 1,000 requests.",
+    "requirements": "An MCP client that supports remote HTTP servers, or Node.js for the stdio wrapper. An API key is optional.",
+    "maker": "Keenable",
+    "license": "MIT",
+    "highlights": [
+      "Hosted endpoint with no sign-up needed",
+      "Web search results with URLs to cite",
+      "Page fetch returned as clean markdown",
+      "Optional API key for a dedicated rate limit",
+      "Separate keyless endpoint for clients that fail on OAuth discovery",
+      "Stdio wrapper for local-only clients"
+    ],
+    "useCases": [
+      "Giving a coding agent current documentation and release notes",
+      "Grounding assistant answers with cited web sources",
+      "Reading a linked page as markdown during a task",
+      "Replacing a client's built-in web search with an external one"
+    ],
+    "gettingStarted": [
+      "Run the Claude Code command on this page, or add the endpoint address in your client's MCP settings.",
+      "Restart or reload the client so it loads the new server.",
+      "Ask the agent to search the web for a topic and check that it returns cited results.",
+      "Create an API key in the Keenable console if you need a higher rate limit."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Cursor",
+      "VS Code",
+      "Cline",
+      "Windsurf",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Keyless use is rate limited, and usage beyond the free monthly allowance is paid.",
+      "The search index and server run on Keenable's infrastructure; the repository only holds the wrapper and client setup.",
+      "Some clients need the separate keyless endpoint because of how they handle OAuth discovery."
+    ],
+    "links": {
+      "website": "https://keenable.ai",
+      "github": "https://github.com/keenableai/keenable-mcp",
+      "docs": "https://docs.keenable.ai/mcp-server",
+      "pricing": "https://keenable.ai/pricing"
+    },
+    "checked": "2026-12-25"
   }
 }
