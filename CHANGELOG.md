@@ -2,6 +2,12 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-25
+
+- 1 new entry from a suggestion, checked against its own docs.
+- MCP Servers, Browser & Web: Keenable MCP (#37).
+- Reviewed six other suggestions (#32, #33, #34, #35, #36, #38); none added.
+
 ## 2026-12-24
 
 - 11 new entries: the official MCP Apps extension and SDK, Snyk's and Bitrise's MCP servers, and official skill collections from Salesforce, AMD, Microsoft Dataverse, Redis, Qdrant, Sanity and Runway, each checked against its own docs.
