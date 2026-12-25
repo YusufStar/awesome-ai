@@ -660,6 +660,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Replicate MCP](https://replicate.com/docs/reference/mcp) - Replicate's server for searching hosted models, running predictions and fetching model metadata through its HTTP API. `Paid`
   - Claude Code: `claude mcp add replicate https://mcp.replicate.com/sse --transport sse --scope user`
   - npx: `npx -y replicate-mcp`
+- [MartLLM](https://martllm.com/docs/mcp) - Server for listing and pricing image, video, music and speech models and generating the result, with a price quoted before a call runs and a hard maximum cost per call. `Paid`
+  - Claude Code: `claude mcp add --transport http martllm https://api.martllm.com/mcp/connect`
 - [TwelveLabs Jockey MCP](https://docs.twelvelabs.io/docs/advanced/model-context-protocol) - TwelveLabs' hosted video-understanding server that indexes videos from URLs, searches across them and answers questions with cited clips. `Freemium`
   - Claude Code: `claude mcp add --transport http --scope user jockey https://mcp.twelvelabs.io/jockey/mcp`
 - [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io) - Web app and MCP server that let an AI draw and edit draw.io diagrams on a live canvas shared with the user. `OSS`
