@@ -513,6 +513,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - pip: `pip install neo4j-mcp-server`
   - uvx: `uvx neo4j-mcp-server`
   - Homebrew: `brew install neo4j-mcp`
+- [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) - Hosted read-only MCP server for comparing recorded house sales, budgets and home estimates across England and Wales. `Free`
 
 ### Cloud & Infrastructure
 
