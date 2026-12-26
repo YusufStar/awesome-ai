@@ -1301,6 +1301,7 @@ Text-to-video and image-to-video models, avatars and AI video editing.
 - [Descript](https://www.descript.com) - Video and podcast editor where you cut footage by editing the transcript, with the Underlord AI assistant, Studio Sound, filler-word removal and AI voices. `Freemium`
 - [CapCut](https://www.capcut.com) - ByteDance's video and photo editor with auto captions, background removal, AI generation (Seedance, Veo) and the EditPilot timeline assistant. `Freemium`
 - [Captions](https://captions.ai) - Mobile and web editor that auto-cuts talking videos, adds B-roll, captions and translations, and offers AI-twin avatars. `Freemium`
+- [VidTidy](https://vidtidy.cn) - AI-erase burned-in subtitles and watermarks from uploaded video, extract transcripts and restore quality in the browser. `Freemium`
 
 **[⬆ back to top](#-contents)**
 
