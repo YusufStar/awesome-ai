@@ -622,6 +622,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Dropbox MCP Server](https://help.dropbox.com/integrations/connect-dropbox-mcp-server) - Dropbox's hosted beta server for file search, reading, sharing, Paper docs and Sign requests. `Freemium`
   - Claude Code: `claude mcp add --transport http DropboxMCP https://mcp.dropbox.com/mcp`
   - Codex: `codex mcp add DropboxMCP --url https://mcp.dropbox.com/mcp`
+- [Shopblips MCP](https://shopblips.com/docs/mcp/) - Read-only hosted server that lets signed-in Shopblips users query verified Shopify storefront leads available to their account. `Freemium`
 - [HubSpot MCP Server](https://developers.hubspot.com/mcp) - HubSpot's hosted server for reading and writing CRM records, activities, marketing content and campaigns. `Freemium`
 - [Intercom MCP Server](https://developers.intercom.com/docs/guides/mcp) - Intercom's hosted server for searching conversations and contacts, adding notes and managing Help Center articles. `Paid`
 - [monday.com MCP](https://github.com/mondaycom/mcp) - monday.com's official server, hosted or local, for managing boards, items, columns, users and forms. `Freemium`
