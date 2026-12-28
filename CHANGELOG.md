@@ -8,6 +8,8 @@ New tools, removals and fixes, newest first. Watch the repo (Custom → Releases
 - Agent Skills, Official Collections: Twilio Skills, Netlify Skills, Confluent Agent Skills, You.com Agent Skills, WorkOS Skills, Together AI Skills, Falcon Foundry Skills, RevenueCat AI Toolkit, Base44 Skills, FiftyOne Skills.
 - MCP Servers, Cloud & Infrastructure: Fastly MCP Server, Alibaba Cloud Ops MCP Server. Developer Tools & Git: Quarkus Agent MCP.
 - Checked the last commit date of every listed GitHub repository; nothing removed. Reviewed suggestions #48, #49 and #51; none added.
+- MCP Servers, Productivity & Knowledge: Eventtia MCP (#52).
+- Declined suggestions #48 (Mergestorm), #49 (Sofia MCP), #50 (Enhanciar) and #51 (aiFetchly); replies on each.
 
 ## 2026-12-25
 
