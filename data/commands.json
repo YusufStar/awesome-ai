@@ -2920,6 +2920,28 @@
         }
       ]
     },
+    "https://github.com/twilio/ai": {
+      "hosts": [
+        "twilio.com"
+      ],
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add twilio/ai",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install twilio-developer-kit@twilio",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add twilio-docs --url https://mcp.twilio.com/docs",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

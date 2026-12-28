@@ -4364,5 +4364,43 @@
       "github": "https://github.com/runwayml/skills"
     },
     "checked": "2026-12-24"
+  },
+  "https://github.com/twilio/ai": {
+    "summary": "Twilio's official repository of Agent Skills and its documentation MCP server for coding agents. Skills are grouped into setup, planner, product and guardrail types, covering SMS, MMS, WhatsApp, RCS, Voice, Verify, Twilio Email, SendGrid and messaging compliance such as A2P 10DLC. Planner skills help an agent choose the right Twilio products for a use case before writing code, and guardrail skills cover security hardening and reliability. The hosted MCP server searches Twilio docs and API specifications. Both products are in public beta.",
+    "pricing": "The skills and docs MCP server are free; Twilio services are billed per use.",
+    "requirements": "An agent that supports Agent Skills or MCP, and a Twilio account to run the generated code.",
+    "maker": "Twilio",
+    "highlights": [
+      "Product-selection planner skills",
+      "SMS, WhatsApp, Voice and Verify",
+      "Compliance guardrails",
+      "Hosted docs MCP server",
+      "Claude Code plugin"
+    ],
+    "useCases": [
+      "Adding OTP verification to a sign-up flow",
+      "Building a voice agent on Twilio",
+      "Sending compliant SMS campaigns"
+    ],
+    "gettingStarted": [
+      "Add the Twilio marketplace and install the developer kit plugin in Claude Code, or copy the skills folder for other agents.",
+      "Ask the agent a Twilio question such as how to send an SMS.",
+      "Let the planner skill recommend products before implementation."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Twilio MCP and Twilio Skills are public beta products and not covered by Twilio's support terms or SLA."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://www.twilio.com/docs/ai/skills",
+      "github": "https://github.com/twilio/ai",
+      "docs": "https://www.twilio.com/docs/ai/mcp"
+    },
+    "checked": "2026-12-28"
   }
 }

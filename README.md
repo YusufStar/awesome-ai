@@ -902,6 +902,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Runway Dev Skills](https://github.com/runwayml/skills) - Runway's plugin of skills and an MCP server for building video, image and audio generation into apps with the Runway API, model routers, recipes and real-time avatars. `OSS`
   - Claude Code: `claude plugin marketplace add runwayml/skills`
   - Claude Code: `claude plugin install runway-api@runway-dev`
+- [Twilio Skills](https://github.com/twilio/ai) - Twilio's Agent Skills for messaging, voice, Verify, email and compliance, bundled in a Claude Code plugin with the Twilio docs MCP server. `OSS`
+  - Claude Code: `/plugin marketplace add twilio/ai`
+  - Claude Code: `/plugin install twilio-developer-kit@twilio`
+  - Codex: `codex mcp add twilio-docs --url https://mcp.twilio.com/docs`
 
 ### Skill Managers & Directories
 
