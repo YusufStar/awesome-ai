@@ -7767,5 +7767,43 @@
       "pricing": "https://keenable.ai/pricing"
     },
     "checked": "2026-12-25"
+  },
+  "https://github.com/fastly/mcp": {
+    "summary": "Fastly's official MCP server for the Fastly API. Instead of one tool per operation it exposes three: search finds API methods, inspect returns a method's documentation and parameters, and execute runs a short JavaScript snippet with an authenticated Fastly client. This covers every documented method while keeping the tool list small. It runs locally with Bun or Node.js, or as a remote HTTP service for several users, and encrypts stored secrets.",
+    "pricing": "Free and open source; Fastly services are billed by Fastly.",
+    "requirements": "Bun or Node.js 24.12 or newer, and a Fastly API token.",
+    "maker": "Fastly",
+    "highlights": [
+      "Full Fastly API coverage",
+      "Search, inspect and execute tools",
+      "Local or remote HTTP mode",
+      "Tier 1 Fastly open-source support"
+    ],
+    "useCases": [
+      "Checking a service's domains and TLS",
+      "Purging cached content",
+      "Reviewing traffic and usage"
+    ],
+    "gettingStarted": [
+      "Create a Fastly API token, read-only for investigation.",
+      "Add the server to your MCP client with bunx or npx.",
+      "Ask the assistant about your Fastly services."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Codex",
+      "Gemini CLI",
+      "Cline"
+    ],
+    "limitations": [
+      "The execute tool runs code with your token, so a write-capable token lets the agent change production configuration."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://www.fastly.com",
+      "github": "https://github.com/fastly/mcp"
+    },
+    "checked": "2026-12-28"
   }
 }

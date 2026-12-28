@@ -1531,6 +1531,15 @@
         }
       ]
     },
+    "https://github.com/fastly/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add fastly -- bunx -p @fastly/mcp fastly-mcp",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://developers.notion.com/docs/mcp": {
       "commands": [
         {
