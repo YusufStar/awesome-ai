@@ -4634,5 +4634,44 @@
       "github": "https://github.com/CrowdStrike/foundry-skills"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/RevenueCat/ai-toolkit": {
+    "summary": "RevenueCat's official toolkit for coding agents, shipped as a plugin marketplace. The main plugin bundles the hosted RevenueCat MCP server, which configures projects, apps, products, entitlements and offerings and reads revenue, conversion and experiment data, plus integration skills for iOS, Android, Kotlin Multiplatform, Flutter and React Native. A second plugin adds detailed Google Play Billing lifecycle skills for the RevenueCat Android SDK.",
+    "pricing": "Free; RevenueCat is free up to a revenue threshold, then paid.",
+    "requirements": "A RevenueCat account, signed in through OAuth.",
+    "maker": "RevenueCat",
+    "highlights": [
+      "Hosted RevenueCat MCP server",
+      "Product and offering setup",
+      "Revenue and experiment data",
+      "Cross-platform SDK skills",
+      "Google Play Billing depth"
+    ],
+    "useCases": [
+      "Setting up subscriptions in a new app",
+      "Checking conversion after a paywall change",
+      "Debugging Play Billing edge cases"
+    ],
+    "gettingStarted": [
+      "Add the RevenueCat marketplace and install the plugin.",
+      "Sign in to RevenueCat when the MCP server asks.",
+      "Ask the agent to configure products or report on revenue."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "VS Code",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "The MCP server can change live project configuration, so review its actions."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://www.revenuecat.com",
+      "github": "https://github.com/RevenueCat/ai-toolkit"
+    },
+    "checked": "2026-12-28"
   }
 }

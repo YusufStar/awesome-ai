@@ -3036,6 +3036,25 @@
         }
       ]
     },
+    "https://github.com/RevenueCat/ai-toolkit": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugins marketplace add RevenueCat/ai-toolkit",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugins install revenuecat",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add RevenueCat/ai-toolkit",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

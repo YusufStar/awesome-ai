@@ -926,6 +926,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Falcon Foundry Skills](https://github.com/CrowdStrike/foundry-skills) - CrowdStrike's plugin of skills and hooks for building Falcon Foundry apps with API integrations, workflows, UI extensions, functions and AI agents. `OSS`
   - Claude Code: `/plugin install crowdstrike-falcon-foundry`
   - Codex: `codex plugin add crowdstrike-falcon-foundry@openai-api-curated`
+- [RevenueCat AI Toolkit](https://github.com/RevenueCat/ai-toolkit) - RevenueCat's plugin with its MCP server and skills for configuring in-app purchase products, entitlements and offerings, and reading revenue and experiment data. `OSS`
+  - Claude Code: `claude plugins marketplace add RevenueCat/ai-toolkit`
+  - Claude Code: `claude plugins install revenuecat`
+  - Codex: `codex plugin marketplace add RevenueCat/ai-toolkit`
 
 ### Skill Managers & Directories
 
