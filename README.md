@@ -914,6 +914,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add confluentinc/agent-skills`
   - Claude Code: `/plugin install streaming-skills-plugin@confluent-agent-skills`
   - npx: `npx skills add confluentinc/agent-skills`
+- [You.com Agent Skills](https://github.com/youdotcom-oss/agent-skills) - You.com's plugin of skills and remote MCP servers for live web search, page extraction, cited multi-source research and financial data. `Freemium`
+  - Claude Code: `/plugin marketplace add youdotcom-oss/agent-skills`
+  - Claude Code: `/plugin install you@you-com`
+  - npx: `npx skills add youdotcom-oss/agent-skills`
 
 ### Skill Managers & Directories
 

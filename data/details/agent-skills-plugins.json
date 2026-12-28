@@ -4478,5 +4478,45 @@
       "github": "https://github.com/confluentinc/agent-skills"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/youdotcom-oss/agent-skills": {
+    "summary": "You.com's official skills and plugin for coding agents. The skills cover live web search with full-page reading, multi-source research with citations, stock and company financial questions, and finding the right You.com API or SDK for a project. They call You.com's hosted MCP servers; basic search works without an account through a free endpoint, and full search, extraction, research and finance need a sign-in or API key. On Claude Code a hook steers the built-in web tools to the You.com ones.",
+    "pricing": "Free keyless search endpoint; the full API is paid.",
+    "requirements": "An agent that supports Agent Skills or plugins.",
+    "maker": "You.com",
+    "highlights": [
+      "Live web search with citations",
+      "Full-page content extraction",
+      "Deep research",
+      "Finance data",
+      "Packages for many agents"
+    ],
+    "useCases": [
+      "Checking current library docs while coding",
+      "Researching vendors with sources",
+      "Pulling company financials"
+    ],
+    "gettingStarted": [
+      "Install the plugin in Claude Code or the skills with the skills CLI.",
+      "Sign in with OAuth or set an API key for full features.",
+      "Ask the agent to search or research a topic."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot CLI",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Queries and URLs are sent to You.com's servers.",
+      "Research and finance tools need an account."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://you.com",
+      "github": "https://github.com/youdotcom-oss/agent-skills"
+    },
+    "checked": "2026-12-28"
   }
 }
