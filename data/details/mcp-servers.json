@@ -7843,5 +7843,43 @@
       "github": "https://github.com/quarkusio/quarkus-agent-mcp"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/aliyun/alibaba-cloud-ops-mcp-server": {
+    "summary": "Alibaba Cloud's official MCP server for operating its resources from an AI assistant. It manages ECS instances, including running commands, starting, stopping and rebooting, lists VPCs and VSwitches, manages RDS instances and OSS buckets, and reads Cloud Monitor metrics. It can analyze a local project's stack and deploy it to ECS instances, and exposes dynamic tools for other Alibaba Cloud OpenAPI operations. It is listed in several MCP marketplaces, including Alibaba Cloud Model Studio.",
+    "pricing": "Free and open source; Alibaba Cloud resources are billed by Alibaba Cloud.",
+    "requirements": "uv, and an Alibaba Cloud AccessKey pair.",
+    "maker": "Alibaba Cloud",
+    "highlights": [
+      "ECS management and commands",
+      "RDS and OSS operations",
+      "Cloud Monitor metrics",
+      "Application deployment to ECS",
+      "Dynamic OpenAPI tools"
+    ],
+    "useCases": [
+      "Restarting an ECS instance",
+      "Checking CPU and memory on servers",
+      "Deploying a project to ECS"
+    ],
+    "gettingStarted": [
+      "Install uv.",
+      "Add the server's JSON configuration to your MCP client with your AccessKey in the environment.",
+      "Ask the assistant to list or manage resources."
+    ],
+    "worksWith": [
+      "Cursor",
+      "Cline",
+      "Qoder",
+      "Claude Desktop"
+    ],
+    "limitations": [
+      "The server can change live cloud resources; use a scoped RAM user."
+    ],
+    "license": "Apache-2.0",
+    "links": {
+      "website": "https://www.alibabacloud.com",
+      "github": "https://github.com/aliyun/alibaba-cloud-ops-mcp-server"
+    },
+    "checked": "2026-12-28"
   }
 }

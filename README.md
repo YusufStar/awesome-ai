@@ -587,6 +587,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Argo CD MCP Server](https://github.com/argoproj-labs/mcp-for-argocd) - Argo project server for listing, inspecting, creating and syncing Argo CD applications and reading their logs, events and resource trees. `OSS`
 - [Fastly MCP Server](https://github.com/fastly/mcp) - Fastly's server for its API that lets agents look up services, check traffic, manage dictionaries and ACLs, and purge or change configuration through search, inspect and execute tools. `OSS`
   - Claude Code: `claude mcp add fastly -- bunx -p @fastly/mcp fastly-mcp`
+- [Alibaba Cloud Ops MCP Server](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) - Alibaba Cloud's server for operating ECS, VPC, RDS, OSS and Cloud Monitor resources and deploying applications to ECS instances. `OSS`
 
 ### Productivity & Knowledge
 
