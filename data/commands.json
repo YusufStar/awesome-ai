@@ -1834,6 +1834,15 @@
         }
       ]
     },
+    "https://www.eventtia.com/mcp-server/": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

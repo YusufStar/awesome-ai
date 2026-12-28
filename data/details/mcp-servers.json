@@ -7881,5 +7881,49 @@
       "github": "https://github.com/aliyun/alibaba-cloud-ops-mcp-server"
     },
     "checked": "2026-12-28"
+  },
+  "https://www.eventtia.com/mcp-server/": {
+    "summary": "Eventtia MCP is the official remote server of Eventtia, an event management platform for companies, universities and associations. It lets an MCP client create events and sessions, register and confirm attendees, build attendee types and registration forms, manage speakers, workshops and check-in points, and record payments. It exposes 51 tools built on the Eventtia REST API, split into read, write and delete actions. Users sign in over OAuth with their own Eventtia account, and every call is limited to what that account's role allows.",
+    "pricing": "Included at no extra cost in every Eventtia plan. Eventtia itself is paid, with published annual plans and custom enterprise pricing, and has no free trial.",
+    "requirements": "An Eventtia account and an MCP client that supports remote Streamable HTTP servers with OAuth.",
+    "maker": "Eventtia",
+    "license": "Proprietary",
+    "highlights": [
+      "Hosted, nothing to install",
+      "OAuth sign-in with role-based permissions",
+      "51 tools across events, attendees and agendas",
+      "Check-in and payment records",
+      "Listed in the official MCP Registry"
+    ],
+    "useCases": [
+      "Setting up a new event and its sessions from a short description",
+      "Finding attendees who registered but are not yet confirmed",
+      "Checking how many people have checked in at an entrance",
+      "Comparing registration numbers across past events"
+    ],
+    "gettingStarted": [
+      "Add the Eventtia server to the MCP client as a remote HTTP server, or pick Eventtia from the client's connector directory where it is listed.",
+      "Sign in with an Eventtia account when the client asks.",
+      "Ask the assistant to list upcoming events to confirm the connection.",
+      "Connect with a more limited Eventtia user when the assistant should have narrower access."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "ChatGPT",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Requires a paid Eventtia plan.",
+      "Write and delete tools act on live event data, so actions should be reviewed before they run."
+    ],
+    "links": {
+      "website": "https://www.eventtia.com",
+      "github": "https://github.com/Eventtia/connect-mcp-server",
+      "docs": "https://www.eventtia.com/mcp-server/",
+      "pricing": "https://eventtia.com/pricing"
+    },
+    "checked": "2026-12-28"
   }
 }
