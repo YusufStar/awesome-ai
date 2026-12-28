@@ -1049,6 +1049,25 @@
         }
       ]
     },
+    "https://github.com/quarkusio/quarkus-agent-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add quarkusio/quarkus-agent-mcp",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install quarkus-agent@quarkus-tools",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add -s user quarkus-agent -- jbang quarkus-agent-mcp@quarkusio",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {

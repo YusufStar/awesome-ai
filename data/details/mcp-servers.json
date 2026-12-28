@@ -7805,5 +7805,43 @@
       "github": "https://github.com/fastly/mcp"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/quarkusio/quarkus-agent-mcp": {
+    "summary": "An MCP server from the Quarkus project that gives coding agents control over Quarkus applications. It runs as a separate process that survives app crashes, so the agent can create projects, check for updates, start and stop the app, read skills shipped by extensions and proxy the running app's Dev MCP tools. It also searches the Quarkus documentation, using a container for the index. It is part of the Quarkus DevStar working group.",
+    "pricing": "Free and open source.",
+    "requirements": "Java 21 or newer, JBang, and Docker or Podman for documentation search.",
+    "maker": "Quarkus project",
+    "highlights": [
+      "Creates Quarkus projects",
+      "App lifecycle control",
+      "Extension skills",
+      "Dev MCP proxy",
+      "Documentation search"
+    ],
+    "useCases": [
+      "Starting a new Quarkus service from a prompt",
+      "Letting an agent restart and test an app",
+      "Looking up Quarkus extension usage"
+    ],
+    "gettingStarted": [
+      "Install JBang and Java 21.",
+      "Add the server with the Claude Code plugin or the JBang command.",
+      "Ask the agent to create or run a Quarkus app."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "VS Code",
+      "GitHub Copilot",
+      "IBM Bob"
+    ],
+    "limitations": [
+      "Documentation search needs Docker or Podman."
+    ],
+    "license": "Apache-2.0",
+    "links": {
+      "website": "https://quarkus.io",
+      "github": "https://github.com/quarkusio/quarkus-agent-mcp"
+    },
+    "checked": "2026-12-28"
   }
 }

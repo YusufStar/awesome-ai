@@ -460,6 +460,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Snyk Studio MCP](https://github.com/snyk/studio-mcp) - Snyk's local server, part of the Snyk CLI, that lets agents run code, dependency, IaC, container, secret and SBOM scans and check package health. `Freemium`
 - [Bitrise MCP Server](https://github.com/bitrise-io/bitrise-mcp) - Bitrise's server for its mobile CI/CD API, covering apps, builds, artifacts and workspace members, available hosted with OAuth sign-in or as a local server. `OSS`
   - Claude Code: `claude mcp add --transport http bitrise "https://mcp.bitrise.io/?toolset=all"`
+- [Quarkus Agent MCP](https://github.com/quarkusio/quarkus-agent-mcp) - Quarkus project's standalone server that lets agents create Quarkus apps, control their lifecycle, read extension skills, proxy Dev MCP tools and search the docs. `OSS`
+  - Claude Code: `claude plugin marketplace add quarkusio/quarkus-agent-mcp`
+  - Claude Code: `claude plugin install quarkus-agent@quarkus-tools`
+  - Claude Code: `claude mcp add -s user quarkus-agent -- jbang quarkus-agent-mcp@quarkusio`
 
 ### Databases & Data
 
