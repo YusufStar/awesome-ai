@@ -4713,5 +4713,43 @@
       "docs": "https://docs.base44.com"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/voxel51/fiftyone-skills": {
+    "summary": "Voxel51's official skills that teach AI assistants FiftyOne workflows for computer vision. Paired with the FiftyOne MCP server, they import datasets in many label formats, export to COCO, YOLO and others, find duplicate images, run zoo models, evaluate detections, visualize embeddings and curate datasets end to end. Developer skills cover building FiftyOne plugins, notebooks, code style and troubleshooting.",
+    "pricing": "Free and open source; Voxel51's enterprise platform is paid.",
+    "requirements": "FiftyOne 1.10 or newer and the FiftyOne MCP server for the workflow skills.",
+    "maker": "Voxel51",
+    "highlights": [
+      "Dataset import and export",
+      "Duplicate detection",
+      "Model evaluation metrics",
+      "Embeddings visualization",
+      "Plugin development"
+    ],
+    "useCases": [
+      "Cleaning duplicates from an image dataset",
+      "Evaluating a detector on a test split",
+      "Importing a COCO dataset and running inference"
+    ],
+    "gettingStarted": [
+      "Install FiftyOne and the FiftyOne MCP server.",
+      "Add the skills marketplace and install the skills you need.",
+      "Ask the assistant to run a dataset task in plain language."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Most workflow skills need the FiftyOne MCP server running."
+    ],
+    "license": "Apache-2.0",
+    "links": {
+      "website": "https://voxel51.com",
+      "github": "https://github.com/voxel51/fiftyone-skills",
+      "docs": "https://docs.voxel51.com"
+    },
+    "checked": "2026-12-28"
   }
 }

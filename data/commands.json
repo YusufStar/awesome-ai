@@ -3074,6 +3074,15 @@
         }
       ]
     },
+    "https://github.com/voxel51/fiftyone-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add voxel51/fiftyone-skills",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
