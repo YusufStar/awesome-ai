@@ -4518,5 +4518,43 @@
       "github": "https://github.com/youdotcom-oss/agent-skills"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/workos/skills": {
+    "summary": "WorkOS's official skills for AI coding agents: a router skill and a widgets skill backed by more than 40 reference files. The router loads the right reference for the task, covering AuthKit for Next.js, React, SvelteKit and other frameworks, backend SDKs in nine languages, SSO, Directory Sync, RBAC, Vault, events, audit logs, MFA and the admin portal. Migration guides cover moving from Auth0, Firebase Auth, Clerk and others. The content is also published as an npm package for programmatic use.",
+    "pricing": "Free; WorkOS AuthKit is free up to a monthly user limit and enterprise features are paid.",
+    "requirements": "An agent that supports Agent Skills.",
+    "maker": "WorkOS",
+    "highlights": [
+      "Router skill with progressive loading",
+      "AuthKit for many frameworks",
+      "Enterprise SSO and directory sync",
+      "Auth provider migration guides",
+      "npm package"
+    ],
+    "useCases": [
+      "Adding AuthKit to a Next.js app",
+      "Setting up SAML SSO for a customer",
+      "Migrating users off another auth provider"
+    ],
+    "gettingStarted": [
+      "Install the skills with the skills CLI or the Cursor marketplace.",
+      "Open the app that needs authentication.",
+      "Ask the agent to add WorkOS sign-in or SSO."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Goose"
+    ],
+    "limitations": [
+      "The references are written for WorkOS and do not apply to other identity providers."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://workos.com",
+      "github": "https://github.com/workos/skills"
+    },
+    "checked": "2026-12-28"
   }
 }

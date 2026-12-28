@@ -918,6 +918,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add youdotcom-oss/agent-skills`
   - Claude Code: `/plugin install you@you-com`
   - npx: `npx skills add youdotcom-oss/agent-skills`
+- [WorkOS Skills](https://github.com/workos/skills) - WorkOS's Agent Skills and reference files for AuthKit, SSO, Directory Sync, RBAC, Vault, audit logs and migrations from other auth providers. `OSS`
+  - npx: `npx skills add workos/skills`
 
 ### Skill Managers & Directories
 
