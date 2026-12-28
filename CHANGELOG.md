@@ -2,6 +2,13 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-28
+
+- 13 new entries: official skill collections from Twilio, Netlify, Confluent, You.com, WorkOS, Together AI, CrowdStrike, RevenueCat, Base44 and Voxel51, plus official MCP servers from Fastly, Quarkus and Alibaba Cloud, each checked against its own docs.
+- Agent Skills, Official Collections: Twilio Skills, Netlify Skills, Confluent Agent Skills, You.com Agent Skills, WorkOS Skills, Together AI Skills, Falcon Foundry Skills, RevenueCat AI Toolkit, Base44 Skills, FiftyOne Skills.
+- MCP Servers, Cloud & Infrastructure: Fastly MCP Server, Alibaba Cloud Ops MCP Server. Developer Tools & Git: Quarkus Agent MCP.
+- Checked the last commit date of every listed GitHub repository; nothing removed. Reviewed suggestions #48, #49 and #51; none added.
+
 ## 2026-12-25
 
 - 1 new entry from a suggestion, checked against its own docs.
