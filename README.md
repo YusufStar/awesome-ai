@@ -910,6 +910,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx @netlify/skills@latest add --all`
   - Claude Code: `/plugin marketplace add netlify/context-and-tools`
   - Claude Code: `/plugin install netlify-skills@netlify-context-and-tools`
+- [Confluent Agent Skills](https://github.com/confluentinc/agent-skills) - Confluent's Agent Skills for Kafka clients, Kafka Streams, Flink SQL and UDFs, Schema Registry, CDC pipelines with Tableflow and MSK migrations. `OSS`
+  - Claude Code: `/plugin marketplace add confluentinc/agent-skills`
+  - Claude Code: `/plugin install streaming-skills-plugin@confluent-agent-skills`
+  - npx: `npx skills add confluentinc/agent-skills`
 
 ### Skill Managers & Directories
 

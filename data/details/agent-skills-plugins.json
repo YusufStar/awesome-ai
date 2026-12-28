@@ -4441,5 +4441,42 @@
       "github": "https://github.com/netlify/context-and-tools"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/confluentinc/agent-skills": {
+    "summary": "Confluent's collection of Agent Skills for building data streaming applications. Skills scaffold Java and Python Kafka producers and consumers with Schema Registry serialization, design and debug Kafka Streams topologies, write Flink SQL for Confluent Cloud and build Flink UDFs. Others migrate unmanaged schemas to Schema Registry, set up change data capture pipelines into Iceberg or Delta Lake with Tableflow, plan migrations from AWS MSK and give read-only tuning advice. Each skill ships with evaluations.",
+    "pricing": "Free; Confluent Cloud is a paid service with a free trial, and Apache Kafka is open source.",
+    "requirements": "An agent that supports Agent Skills.",
+    "maker": "Confluent",
+    "highlights": [
+      "Kafka client scaffolding",
+      "Flink SQL dialect checks",
+      "Schema Registry migration",
+      "CDC to Iceberg and Delta Lake",
+      "Skills tested with evals"
+    ],
+    "useCases": [
+      "Creating a Kafka producer for Confluent Cloud",
+      "Writing a Flink SQL job",
+      "Planning a move from MSK"
+    ],
+    "gettingStarted": [
+      "Install the plugin from the Confluent marketplace or with the skills CLI.",
+      "Open a project that uses Kafka or Flink.",
+      "Ask the agent for a producer, pipeline or review."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "IBM Bob"
+    ],
+    "limitations": [
+      "Several skills target Confluent Cloud specifically rather than self-managed Kafka."
+    ],
+    "license": "Apache-2.0",
+    "links": {
+      "website": "https://www.confluent.io",
+      "github": "https://github.com/confluentinc/agent-skills"
+    },
+    "checked": "2026-12-28"
   }
 }

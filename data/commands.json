@@ -2961,6 +2961,25 @@
         }
       ]
     },
+    "https://github.com/confluentinc/agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add confluentinc/agent-skills",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install streaming-skills-plugin@confluent-agent-skills",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add confluentinc/agent-skills",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
