@@ -923,6 +923,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Together AI Skills](https://github.com/togethercomputer/skills) - Together AI's Agent Skill for its platform, covering chat and batch inference, fine-tuning, images, video, audio, sandboxes, dedicated endpoints and GPU clusters. `OSS`
   - npx: `npx skills add togethercomputer/skills`
   - Gemini CLI: `gemini extensions install https://github.com/togethercomputer/skills.git --consent`
+- [Falcon Foundry Skills](https://github.com/CrowdStrike/foundry-skills) - CrowdStrike's plugin of skills and hooks for building Falcon Foundry apps with API integrations, workflows, UI extensions, functions and AI agents. `OSS`
+  - Claude Code: `/plugin install crowdstrike-falcon-foundry`
+  - Codex: `codex plugin add crowdstrike-falcon-foundry@openai-api-curated`
 
 ### Skill Managers & Directories
 

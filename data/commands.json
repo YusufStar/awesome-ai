@@ -3022,6 +3022,20 @@
         }
       ]
     },
+    "https://github.com/CrowdStrike/foundry-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install crowdstrike-falcon-foundry",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin add crowdstrike-falcon-foundry@openai-api-curated",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

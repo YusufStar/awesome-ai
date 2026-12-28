@@ -4594,5 +4594,45 @@
       "github": "https://github.com/togethercomputer/skills"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/CrowdStrike/foundry-skills": {
+    "summary": "CrowdStrike's official skills for building apps on Falcon Foundry, its low-code platform inside the Falcon console. From a natural language prompt the agent scaffolds API integrations, Fusion SOAR workflows, UI pages, functions, collections, AI agents and knowledge bases with the Foundry CLI and deploys them. Plugin hooks route Foundry requests to the right skill and flag CLI mistakes. CrowdStrike verified it end to end in five coding agents.",
+    "pricing": "Free; Falcon Foundry requires a CrowdStrike Falcon subscription.",
+    "requirements": "The Foundry CLI, a CrowdStrike account with Foundry access, and Python 3.11 or newer.",
+    "maker": "CrowdStrike",
+    "highlights": [
+      "Scaffolds full Foundry apps",
+      "Fusion SOAR workflows",
+      "UI extensions",
+      "Routing and CLI guard hooks",
+      "Five agents supported"
+    ],
+    "useCases": [
+      "Building an Okta integration for Falcon",
+      "Automating a SOAR workflow",
+      "Adding a UI page to the Falcon console"
+    ],
+    "gettingStarted": [
+      "Install the Foundry CLI and log in.",
+      "Install the plugin from your agent's marketplace.",
+      "Describe the Foundry app you want to build."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot CLI",
+      "Cursor",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Only useful with a CrowdStrike Falcon tenant that has Foundry.",
+      "Cursor does not always run plugin hooks."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://www.crowdstrike.com/en-us/platform/next-gen-siem/falcon-foundry/",
+      "github": "https://github.com/CrowdStrike/foundry-skills"
+    },
+    "checked": "2026-12-28"
   }
 }
