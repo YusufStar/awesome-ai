@@ -930,6 +930,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugins marketplace add RevenueCat/ai-toolkit`
   - Claude Code: `claude plugins install revenuecat`
   - Codex: `codex plugin marketplace add RevenueCat/ai-toolkit`
+- [Base44 Skills](https://github.com/base44/skills) - Base44's Agent Skills for creating and deploying Base44 apps with its CLI and JavaScript SDK, and for troubleshooting them from logs. `OSS`
+  - Claude Code: `/plugin marketplace add base44/skills`
+  - Claude Code: `/plugin install base44@base44-skills`
+  - npx: `npx skills add base44/skills`
 
 ### Skill Managers & Directories
 

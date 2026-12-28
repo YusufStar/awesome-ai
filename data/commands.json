@@ -3055,6 +3055,25 @@
         }
       ]
     },
+    "https://github.com/base44/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add base44/skills",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install base44@base44-skills",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add base44/skills",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

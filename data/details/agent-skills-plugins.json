@@ -4673,5 +4673,45 @@
       "github": "https://github.com/RevenueCat/ai-toolkit"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/base44/skills": {
+    "summary": "Base44's official skills that let coding agents work on Base44 full-stack apps. The CLI skill creates projects and configures entities, backend functions, realtime actors and AI agents, then deploys them. The SDK skill builds frontends against those resources, and a troubleshooter reads backend function logs and workflow run history. A separate sandbox plugin targets apps developed inside Base44's cloud sandbox. The project is in beta.",
+    "pricing": "Free; Base44 has a free plan and paid plans.",
+    "requirements": "An agent that supports Agent Skills, and a Base44 account.",
+    "maker": "Base44",
+    "highlights": [
+      "Base44 CLI workflows",
+      "JavaScript SDK guidance",
+      "Log-based troubleshooting",
+      "Cloud sandbox plugin",
+      "Claude Code, Codex and Antigravity"
+    ],
+    "useCases": [
+      "Scaffolding a Base44 app from a local repo",
+      "Adding a backend function",
+      "Diagnosing a failed scheduled job"
+    ],
+    "gettingStarted": [
+      "Install the plugin from the Base44 marketplace or with the skills CLI.",
+      "Log in to Base44 from the CLI.",
+      "Ask the agent to create or change a Base44 app."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode",
+      "Antigravity"
+    ],
+    "limitations": [
+      "The skills are in beta."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://base44.com",
+      "github": "https://github.com/base44/skills",
+      "docs": "https://docs.base44.com"
+    },
+    "checked": "2026-12-28"
   }
 }
