@@ -920,6 +920,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add youdotcom-oss/agent-skills`
 - [WorkOS Skills](https://github.com/workos/skills) - WorkOS's Agent Skills and reference files for AuthKit, SSO, Directory Sync, RBAC, Vault, audit logs and migrations from other auth providers. `OSS`
   - npx: `npx skills add workos/skills`
+- [Together AI Skills](https://github.com/togethercomputer/skills) - Together AI's Agent Skill for its platform, covering chat and batch inference, fine-tuning, images, video, audio, sandboxes, dedicated endpoints and GPU clusters. `OSS`
+  - npx: `npx skills add togethercomputer/skills`
+  - Gemini CLI: `gemini extensions install https://github.com/togethercomputer/skills.git --consent`
 
 ### Skill Managers & Directories
 

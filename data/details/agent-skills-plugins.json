@@ -4556,5 +4556,43 @@
       "github": "https://github.com/workos/skills"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/togethercomputer/skills": {
+    "summary": "A single Agent Skill from Together AI that teaches coding agents to use its platform. A compact router sends the agent to one of 14 domain guides: chat completions, batch inference, fine-tuning, images, video, audio, code sandboxes, dedicated model inference, dedicated containers, GPU clusters and Kubernetes schedulers. Guides include runnable Python and TypeScript scripts built on the current Together SDK, model selection notes and CLI workflows.",
+    "pricing": "Free; Together AI services are billed per use.",
+    "requirements": "An agent that supports Agent Skills, and a Together AI API key to run the scripts.",
+    "maker": "Together AI",
+    "highlights": [
+      "14 domain guides",
+      "Runnable Python and TypeScript scripts",
+      "Fine-tuning workflows",
+      "GPU cluster management",
+      "Progressive disclosure"
+    ],
+    "useCases": [
+      "Building a chatbot on open models",
+      "Fine-tuning a model with LoRA",
+      "Running batch inference over a dataset"
+    ],
+    "gettingStarted": [
+      "Install the skill with the skills CLI or as a Gemini CLI extension.",
+      "Set a Together AI API key in the environment.",
+      "Ask the agent to build something with Together AI."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "A Claude Code marketplace plugin is not yet published; the skill is installed with the skills CLI or by copying."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://www.together.ai",
+      "github": "https://github.com/togethercomputer/skills"
+    },
+    "checked": "2026-12-28"
   }
 }
