@@ -4402,5 +4402,44 @@
       "docs": "https://www.twilio.com/docs/ai/mcp"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/netlify/context-and-tools": {
+    "summary": "Netlify's public skills for AI coding agents, each a focused reference for one Netlify platform primitive. They cover serverless and edge functions, Blobs storage, the managed Postgres database, Image CDN, forms, netlify.toml configuration, framework adapters, caching, the AI Gateway, Identity, access control, deploys and hosting MCP servers on Netlify Functions. An npm installer writes the skills into the agent directory already in a project and can check and update them. The plugin versions bundle the Netlify MCP server.",
+    "pricing": "Free; Netlify has a free plan and paid plans.",
+    "requirements": "An agent that supports Agent Skills, and Node.js for the installer.",
+    "maker": "Netlify",
+    "highlights": [
+      "16 platform skills",
+      "Installer with update checks",
+      "Framework adapter references",
+      "Bundled Netlify MCP server",
+      "Claude Code, Codex and Cursor plugins"
+    ],
+    "useCases": [
+      "Writing Netlify Functions with current syntax",
+      "Configuring redirects and headers",
+      "Deploying a site from the agent"
+    ],
+    "gettingStarted": [
+      "Run the Netlify skills installer in a project, or install the plugin from the Netlify marketplace.",
+      "Open a project that deploys to Netlify.",
+      "Ask the agent to build a feature; it reads the matching skill."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Skills describe Netlify's platform and are of little use for other hosts."
+    ],
+    "license": "MIT",
+    "links": {
+      "website": "https://www.netlify.com",
+      "github": "https://github.com/netlify/context-and-tools"
+    },
+    "checked": "2026-12-28"
   }
 }

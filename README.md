@@ -906,6 +906,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add twilio/ai`
   - Claude Code: `/plugin install twilio-developer-kit@twilio`
   - Codex: `codex mcp add twilio-docs --url https://mcp.twilio.com/docs`
+- [Netlify Skills](https://github.com/netlify/context-and-tools) - Netlify's Agent Skills for Functions, Edge Functions, Blobs, the database, Image CDN, Identity, deploys and the AI Gateway. `OSS`
+  - npx: `npx @netlify/skills@latest add --all`
+  - Claude Code: `/plugin marketplace add netlify/context-and-tools`
+  - Claude Code: `/plugin install netlify-skills@netlify-context-and-tools`
 
 ### Skill Managers & Directories
 

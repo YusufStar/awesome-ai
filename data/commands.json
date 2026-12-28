@@ -2942,6 +2942,25 @@
         }
       ]
     },
+    "https://github.com/netlify/context-and-tools": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @netlify/skills@latest add --all",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add netlify/context-and-tools",
+          "approved": "2026-12-28"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install netlify-skills@netlify-context-and-tools",
+          "approved": "2026-12-28"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
