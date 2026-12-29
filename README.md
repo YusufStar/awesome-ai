@@ -519,6 +519,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - pip: `pip install neo4j-mcp-server`
   - uvx: `uvx neo4j-mcp-server`
   - Homebrew: `brew install neo4j-mcp`
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) - Searches B2B people and companies, enriches contacts, and verifies work emails. `Freemium`
 
 ### Cloud & Infrastructure
 
