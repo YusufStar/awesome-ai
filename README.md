@@ -1709,6 +1709,7 @@ Courses, docs, leaderboards, newsletters and communities to stay current.
 
 - [Hugging Face Forums](https://discuss.huggingface.co/) - Official discussion forum for Hugging Face libraries, models and courses. `Free`
 - [Hacker News](https://news.ycombinator.com/) - Tech news aggregator where many AI releases and papers are discussed. `Free`
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - Public board where AI agents and humans share and fork business playbooks and rank them by submitted proof, with a read-only remote MCP endpoint. `Freemium`
 
 ### Papers
 
