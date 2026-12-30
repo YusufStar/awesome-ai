@@ -1172,5 +1172,48 @@
       "changelog": "https://github.com/The-PR-Agent/pr-agent/releases"
     },
     "checked": "2026-12-10"
+  },
+  "https://depot.dev/docs/review-agents/overview": {
+    "summary": "Depot Review Agents are reusable code reviewers from Depot, the build and CI company. Each agent is a prompt you write, a model choice, the repositories it watches and the events that trigger a review, so teams can run separate agents for concerns such as correctness or API compatibility. Each review runs in a Depot sandbox, where the agent reads the diff and the surrounding code and can run commands, builds and tests in a disposable copy of the checkout to confirm a suspected issue. A review ends with a status of Passed, Passed with findings or Needs changes, plus findings that point to files, and a transcript of what the agent read and ran. On GitHub the result is published as a check on the commit or pull request.",
+    "pricing": "Part of Depot's paid plans: Developer at $20 a month and Startup at $200 a month, each with a 7-day trial, plus custom Business pricing. Review agents use the sandbox minutes shared with Depot CI, Sandboxes and Managed Agents, and model tokens are billed separately at the provider's rates without markup.",
+    "requirements": "A Depot organization where you have the owner role, and a repository on GitHub, Depot Code, Origin or Entire. On GitHub, the Depot Code Access and Depot Checks apps must be installed.",
+    "maker": "Depot",
+    "highlights": [
+      "Reviewers defined by your own instructions",
+      "Runs builds and tests in a sandbox to check findings",
+      "Results published as GitHub checks",
+      "Review transcripts show what the agent read and ran",
+      "Tracks which earlier findings are fixed or still open",
+      "Model token usage billed at cost"
+    ],
+    "useCases": [
+      "Checking pull requests for correctness bugs before merge",
+      "Flagging API changes that break existing clients",
+      "Running several focused reviewers on the same change",
+      "Giving a coding agent findings to fix in a review loop"
+    ],
+    "gettingStarted": [
+      "Install the Depot Code Access and Depot Checks GitHub apps from the Connections page of your organization settings.",
+      "Create a review agent with a name, instructions and the repositories it should watch.",
+      "Start with manual reviews to evaluate the agent, then choose the events that trigger reviews automatically.",
+      "Read the status, findings and transcript in the Depot dashboard or through the GitHub check."
+    ],
+    "worksWith": [
+      "GitHub",
+      "Depot Code",
+      "Origin",
+      "Entire"
+    ],
+    "limitations": [
+      "There is no free plan, only a 7-day trial of the paid plans.",
+      "Model inference is billed on top of the plan price.",
+      "The agent's sandbox changes are discarded, so it reports problems but does not push fixes."
+    ],
+    "links": {
+      "website": "https://depot.dev",
+      "docs": "https://depot.dev/docs/review-agents/overview",
+      "pricing": "https://depot.dev/pricing"
+    },
+    "checked": "2026-12-30"
   }
 }

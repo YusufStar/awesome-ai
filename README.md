@@ -270,6 +270,7 @@ AI coding agents, editors and app builders that write, run and review code.
 - [Cursor Bugbot](https://cursor.com/bugbot) - Cursor's PR review agent focused on catching logic bugs and security issues. `Paid`
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - Open-source AI PR reviewer for GitHub, GitLab and Bitbucket (moved from qodo-ai/pr-agent). `OSS`
   - pip: `pip install "pr-agent[github]"`
+- [Depot Review Agents](https://depot.dev/docs/review-agents/overview) - Depot's code review agents that follow instructions you write, can run builds and tests in a sandbox to confirm a finding, and post results as GitHub checks. `Paid`
 
 **[⬆ back to top](#-contents)**
 
