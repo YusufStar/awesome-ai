@@ -3,10 +3,10 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, hand-checked list of AI tools, MCP servers, agent skills and open models.**
-630 entries in 15 categories, 649 with a copy-paste setup command.
+631 entries in 15 categories, 651 with a copy-paste setup command.
 
-[![Entries](https://img.shields.io/badge/entries-630-6366f1?style=flat-square)](#-contents)
-[![Setup commands](https://img.shields.io/badge/setup%20commands-649-0ea5e9?style=flat-square)](SECURITY.md)
+[![Entries](https://img.shields.io/badge/entries-631-6366f1?style=flat-square)](#-contents)
+[![Setup commands](https://img.shields.io/badge/setup%20commands-651-0ea5e9?style=flat-square)](SECURITY.md)
 [![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
 [![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
 [![Stars](https://img.shields.io/github/stars/YusufStar/awesome-ai?style=flat-square&color=f59e0b)](https://github.com/YusufStar/awesome-ai)
@@ -111,7 +111,7 @@ The server is read-only: it returns commands, and your agent shows them to you b
 | 🔎 | [Search & Research](#search--research) | 7 |
 | ✍️ | [Writing & Productivity](#writing--productivity) | 9 |
 | 🧑‍💻 | [Coding Agents & IDEs](#coding-agents--ides) | 25 |
-| 🔌 | [MCP Servers](#mcp-servers) | 180 |
+| 🔌 | [MCP Servers](#mcp-servers) | 181 |
 | 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 114 |
 | 🤖 | [Agent Frameworks](#agent-frameworks) | 15 |
 | 🧠 | [Open Models & Local AI](#open-models--local-ai) | 19 |
@@ -597,6 +597,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp`
 - [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) - Community server covering Gmail, Drive, Calendar, Docs, Sheets and other Workspace services. `OSS`
   - uvx: `uvx workspace-mcp --tool-tier core`
+- [Altworthy MCP](https://altworthy.com/agents) - Finds alternatives to Big Tech apps and compares ownership, pricing and licenses using dated sources. `Free`
+  - Claude Code: `claude mcp add --transport http altworthy https://altworthy.com/mcp`
+  - Codex: `codex mcp add altworthy --url https://altworthy.com/mcp`
 - [Slack MCP Server](https://docs.slack.dev/ai/slack-mcp-server/) - Slack's hosted server that lets approved apps search channels, send messages and perform other Slack actions. `Freemium`
 - [Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian) - Community server that reads, searches and edits an Obsidian vault through the Local REST API plugin. `OSS`
 - [Todoist MCP](https://github.com/todoist/todoist-mcp) - Official server that lets agents read and modify a Todoist account. `OSS`
