@@ -2,6 +2,12 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-30
+
+- 1 new entry from a suggestion, checked against its own docs.
+- Coding Agents & IDEs, Code Review: Depot Review Agents (#57).
+- Declined suggestions #56 (WorldMoney Board), #58 (Altworthy MCP) and #59 (LinkedCamp MCP); replies on each.
+
 ## 2026-12-28
 
 - 13 new entries: official skill collections from Twilio, Netlify, Confluent, You.com, WorkOS, Together AI, CrowdStrike, RevenueCat, Base44 and Voxel51, plus official MCP servers from Fastly, Quarkus and Alibaba Cloud, each checked against its own docs.
