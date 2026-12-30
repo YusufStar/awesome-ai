@@ -656,6 +656,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Evernote MCP](https://dev.evernote.com/mcp) - Evernote's hosted server for searching, reading and creating notes, notebooks, tags, tasks and attachments, in beta. `Freemium`
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Eventtia's hosted server for managing events, attendees, registrations, agendas, check-ins and payments on the event platform. `Paid`
   - Claude Code: `claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp`
+- [LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview) - LinkedCamp's official hosted server for running LinkedIn and email outreach campaigns, leads, unified inbox replies and reports from AI agents. `Paid`
 
 ### Design & Creative
 
