@@ -4947,5 +4947,41 @@
       "github": "https://github.com/postmanlabs/postman-plugin"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/jfrog/claude-plugin": {
+    "summary": "JFrog's official Claude Code plugin connects agents to the JFrog Platform. It attaches the remote JFrog MCP server with OAuth and adds skills for Artifactory repositories, builds, permissions and release bundles, security audits and CVE lookups. A package curation skill checks whether npm, Maven, PyPI, Go and other packages are allowed, and preview hooks route agent package installs through Artifactory and evaluate skills against an organization's governance policies. An Agent Guard skill manages MCP servers from the JFrog AI Catalog.",
+    "pricing": "Free and open source plugin; the JFrog Platform is a paid service.",
+    "requirements": "A JFrog Platform instance and Claude Code.",
+    "maker": "JFrog",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Remote JFrog MCP server",
+      "Artifactory administration",
+      "Package curation checks",
+      "Agent install routing",
+      "Skill governance hooks"
+    ],
+    "useCases": [
+      "Checking whether a dependency is approved",
+      "Querying CVE exposure for a build",
+      "Keeping agent installs inside Artifactory"
+    ],
+    "gettingStarted": [
+      "Add the marketplace and install the plugin.",
+      "Run the init command to set your JFrog host.",
+      "Sign in through OAuth when the MCP server connects."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "Some hooks are in preview.",
+      "Most features need a JFrog Platform subscription."
+    ],
+    "links": {
+      "website": "https://jfrog.com",
+      "github": "https://github.com/jfrog/claude-plugin"
+    },
+    "checked": "2026-12-31"
   }
 }

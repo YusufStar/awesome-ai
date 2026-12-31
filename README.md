@@ -955,6 +955,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Postman Plugin](https://github.com/postmanlabs/postman-plugin) - Postman's plugin for coding agents that designs, mocks, tests, documents and monitors APIs as files in the repository, with Postman's organization-wide API context. `OSS`
   - npx: `npx @postman/postman-plugin@latest`
   - Claude Code: `claude plugin install postman@claude-plugins-official`
+- [JFrog Plugin](https://github.com/jfrog/claude-plugin) - JFrog's Claude Code plugin with the JFrog MCP server and skills for Artifactory, package curation checks, security scanning and governing agent package installs. `OSS`
+  - Claude Code: `claude plugin marketplace add jfrog/claude-plugin`
+  - Claude Code: `claude plugin install jfrog@jfrog-claude-plugin`
 
 ### Skill Managers & Directories
 

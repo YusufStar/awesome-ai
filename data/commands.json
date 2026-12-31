@@ -3167,6 +3167,20 @@
         }
       ]
     },
+    "https://github.com/jfrog/claude-plugin": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add jfrog/claude-plugin",
+          "approved": "2026-12-31"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install jfrog@jfrog-claude-plugin",
+          "approved": "2026-12-31"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
