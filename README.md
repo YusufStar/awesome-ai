@@ -945,6 +945,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add greptileai/skills -g`
   - Claude Code: `/plugin marketplace add greptileai/skills`
   - Claude Code: `/plugin install greptile@greptile-plugin`
+- [CodeRabbit Skills](https://github.com/coderabbitai/skills) - CodeRabbit's Agent Skills and plugin that run CodeRabbit code reviews from coding agents, through its CLI for local changes and its hosted MCP server. `OSS`
+  - npx: `npx skills add coderabbitai/skills`
+  - Claude Code: `/plugin install coderabbit@claude-plugins-official`
 
 ### Skill Managers & Directories
 

@@ -4829,5 +4829,44 @@
       "docs": "https://www.greptile.com/docs"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/coderabbitai/skills": {
+    "summary": "CodeRabbit's official repository of agent skills and plugin packaging brings its AI code review into more than 35 coding agents. Local reviews run through the standalone CodeRabbit CLI, so an agent can review uncommitted changes and show findings in chat. The Claude, Antigravity and other packages also connect CodeRabbit's hosted MCP server with a browser sign-in, with separate US and EU endpoints. A configuration skill checks that the hosted connection and the local CLI are ready.",
+    "pricing": "The skills are free and open source; CodeRabbit has a free tier and paid plans.",
+    "requirements": "The CodeRabbit CLI for local reviews and a CodeRabbit account.",
+    "maker": "CodeRabbit",
+    "license": "MIT",
+    "highlights": [
+      "Local reviews via the CLI",
+      "Hosted MCP connection",
+      "US and EU regions",
+      "Setup readiness check",
+      "35+ supported agents"
+    ],
+    "useCases": [
+      "Reviewing uncommitted changes before a commit",
+      "Asking an agent to fix review findings",
+      "Connecting CodeRabbit to a new agent"
+    ],
+    "gettingStarted": [
+      "Install and sign in to the CodeRabbit CLI.",
+      "Install the skills or the Claude plugin.",
+      "Ask the agent to review your code."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI",
+      "Codex"
+    ],
+    "limitations": [
+      "MCP and CLI sign-ins are separate and both may be needed."
+    ],
+    "links": {
+      "website": "https://www.coderabbit.ai",
+      "github": "https://github.com/coderabbitai/skills",
+      "docs": "https://docs.coderabbit.ai/cli/skills"
+    },
+    "checked": "2026-12-31"
   }
 }
