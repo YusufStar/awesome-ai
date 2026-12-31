@@ -960,6 +960,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin install jfrog@jfrog-claude-plugin`
 - [Box Skills](https://github.com/box/skills) - Box's Agent Skills for cited answers, folder briefs, document comparison and legal, financial services and life sciences workflows on Box content, plus Box SDK and CLI development. `OSS`
   - npx: `npx skills add box/skills`
+- [Nimble Web Search Skills](https://github.com/Nimbleway/agent-skills) - Nimble's plugin of Agent Skills and its hosted MCP server for live web search, scraping and structured extraction, with research workflows for companies, markets, legal, healthcare and recruiting. `OSS`
+  - Claude Code: `/plugin install nimble`
+  - Claude Code: `claude mcp add --transport http nimble https://mcp.nimbleway.com/mcp`
 
 ### Skill Managers & Directories
 

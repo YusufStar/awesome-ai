@@ -5021,5 +5021,43 @@
       "docs": "https://developer.box.com"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/Nimbleway/agent-skills": {
+    "summary": "Nimble's official plugin gives agents live web data through Nimble's web data infrastructure. Core skills search, scrape, map and crawl sites, run site-specific Extract Templates and run Web Search Agents for open-ended research. Workflow skills spawn parallel sub-agents for competitor intelligence, company deep dives, meeting prep, SEO and use cases in legal, healthcare, insurance, real estate and recruiting, and return reports with dated sources. Results build up in a local knowledge wiki across sessions.",
+    "pricing": "Free and open source skills; search and extract work up to a daily free limit, and other tools need a Nimble account with paid plans.",
+    "requirements": "The Nimble CLI and a Nimble sign-in for most tools.",
+    "maker": "Nimble",
+    "license": "MIT",
+    "highlights": [
+      "Search, scrape and crawl",
+      "Extract Templates",
+      "Parallel research sub-agents",
+      "Cited, dated reports",
+      "Local knowledge wiki"
+    ],
+    "useCases": [
+      "Briefing for a meeting with a new company",
+      "Tracking competitor launches each week",
+      "Scraping structured data from a pricing page"
+    ],
+    "gettingStarted": [
+      "Install the Nimble CLI and sign in.",
+      "Install the plugin or add the MCP server.",
+      "Ask the agent a research question in plain language."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Most workflow skills need a signed-in Nimble account."
+    ],
+    "links": {
+      "website": "https://nimbleway.com",
+      "github": "https://github.com/Nimbleway/agent-skills",
+      "docs": "https://docs.nimbleway.com"
+    },
+    "checked": "2026-12-31"
   }
 }
