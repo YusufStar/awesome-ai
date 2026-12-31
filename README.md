@@ -1730,6 +1730,7 @@ Courses, docs, leaderboards, newsletters and communities to stay current.
 
 ### Newsletters, Blogs & Podcasts
 
+- [AI Tools Radar Daily Brief](https://aitoolsradar.com/en/newsletter) - Daily AI news, model releases, and tool updates with original source links and a public archive. `Free`
 - [Latent Space](https://latent.space/) - Newsletter and podcast for AI engineers, now also home to the daily AINews digest. `Freemium`
 - [The Batch](https://www.deeplearning.ai/the-batch/) - DeepLearning.AI's weekly AI news newsletter with commentary by Andrew Ng. `Free`
 - [Import AI](https://importai.substack.com/) - Jack Clark's weekly newsletter on AI research and policy. `Free`
