@@ -1723,6 +1723,7 @@ Courses, docs, leaderboards, newsletters and communities to stay current.
 
 - [Arena](https://arena.ai/leaderboard) - Crowdsourced leaderboard (formerly LMArena) that ranks text, coding, vision, image and video models by human preference votes. `Free`
 - [Artificial Analysis](https://artificialanalysis.ai/) - Independent comparisons of model quality, price, speed and API providers. `Free`
+- [MeetNewAI](https://meetnewai.com/models) - Compares model benchmarks and estimates monthly API costs from input, output and cached token usage. `Free`
 - [SWE-bench](https://www.swebench.com/) - Leaderboards that score models and agents on fixing real GitHub issues. `Free`
 - [LiveBench](https://livebench.ai/) - Regularly refreshed benchmark built to resist test-set contamination. `Free`
 - [Terminal-Bench](https://www.tbench.ai/) - Benchmark that measures how well AI agents complete tasks in a real terminal. `Free`
