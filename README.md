@@ -966,6 +966,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [PlanetScale Plugin](https://github.com/planetscale/claude-plugin) - PlanetScale's Claude Code plugin that installs the PlanetScale MCP server with its database skills for MySQL, Postgres and PlanetScale workflows. `OSS`
   - Claude Code: `/plugin marketplace add planetscale/claude-plugin`
   - Claude Code: `/plugin install planetscale@planetscale`
+- [CockroachDB Plugin](https://github.com/cockroachdb/claude-plugin) - CockroachDB's Claude Code plugin with MCP backends, DBA, developer and operator agents, operational skills and safety hooks for working with CockroachDB clusters. `OSS`
+  - Claude Code: `/plugin install cockroachdb@claude-plugins-official`
+  - Claude Code: `/plugin marketplace add cockroachdb/claude-plugin`
 
 ### Skill Managers & Directories
 

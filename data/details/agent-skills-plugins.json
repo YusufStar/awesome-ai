@@ -5094,5 +5094,39 @@
       "docs": "https://planetscale.com/docs/connect/mcp"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/cockroachdb/claude-plugin": {
+    "summary": "Cockroach Labs' official Claude Code plugin connects agents to CockroachDB clusters for schema exploration, SQL writing, query debugging and cluster management. It offers two MCP backends, the self-hosted MCP Toolbox for any cluster and the managed CockroachDB Cloud MCP server. Specialized DBA, developer and operator agents, skills across operational domains and built-in safety hooks are included, and the skills and agents work without any MCP setup.",
+    "pricing": "Free and open source plugin; CockroachDB Cloud has free and paid tiers.",
+    "requirements": "MCP Toolbox for Databases and a reachable cluster, or a CockroachDB Cloud account.",
+    "maker": "Cockroach Labs",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Self-hosted and Cloud MCP backends",
+      "DBA, developer and operator agents",
+      "Operational skills",
+      "Safety hooks"
+    ],
+    "useCases": [
+      "Debugging a slow query",
+      "Exploring a cluster's schema",
+      "Reviewing cluster health"
+    ],
+    "gettingStarted": [
+      "Install the plugin from the official marketplace.",
+      "Install MCP Toolbox or sign in to CockroachDB Cloud.",
+      "Ask an agent to inspect or query the cluster."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "The Toolbox server fails to start without a reachable cluster unless turned off."
+    ],
+    "links": {
+      "website": "https://www.cockroachlabs.com",
+      "github": "https://github.com/cockroachdb/claude-plugin"
+    },
+    "checked": "2026-12-31"
   }
 }

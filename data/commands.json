@@ -3221,6 +3221,20 @@
         }
       ]
     },
+    "https://github.com/cockroachdb/claude-plugin": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin install cockroachdb@claude-plugins-official",
+          "approved": "2026-12-31"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add cockroachdb/claude-plugin",
+          "approved": "2026-12-31"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
