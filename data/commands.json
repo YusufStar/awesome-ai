@@ -3101,6 +3101,25 @@
         }
       ]
     },
+    "https://github.com/greptileai/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add greptileai/skills -g",
+          "approved": "2026-12-31"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add greptileai/skills",
+          "approved": "2026-12-31"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install greptile@greptile-plugin",
+          "approved": "2026-12-31"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

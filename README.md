@@ -941,6 +941,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add voxel51/fiftyone-skills`
 - [Langfuse Skills](https://github.com/langfuse/skills) - Langfuse's Agent Skills for querying and managing traces, prompts, datasets and scores, setting up tracing, and migrating from other LLM observability platforms. `OSS`
   - npx: `npx skills add langfuse/skills --skill "langfuse"`
+- [Greptile Skills](https://github.com/greptileai/skills) - Greptile's Agent Skills and plugin for PR review loops on GitHub, GitLab and Perforce: check a PR, fix review comments and re-review until clean, or review locally with its CLI. `OSS`
+  - npx: `npx skills add greptileai/skills -g`
+  - Claude Code: `/plugin marketplace add greptileai/skills`
+  - Claude Code: `/plugin install greptile@greptile-plugin`
 
 ### Skill Managers & Directories
 

@@ -4790,5 +4790,44 @@
       "docs": "https://langfuse.com/docs"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/greptileai/skills": {
+    "summary": "Greptile's official Agent Skills automate pull request review workflows. check-pr looks for unresolved comments, failing checks and an incomplete description, then fixes and resolves them. greploop triggers a Greptile review, fixes the comments and repeats until the review is clean, and cli-review runs a local review with the Greptile CLI. The skills detect GitHub, GitLab or Perforce from the environment, and a separate plugin for Claude Code, Codex and Devin bundles the Greptile MCP server and CLI.",
+    "pricing": "The skills are free and open source; Greptile reviews need a Greptile account, which is a paid service with a free trial.",
+    "requirements": "git with the gh, glab or p4 CLI for the target platform, or the Greptile CLI for local reviews.",
+    "maker": "Greptile",
+    "license": "MIT",
+    "highlights": [
+      "Review, fix, re-review loop",
+      "Unresolved comment and check triage",
+      "GitHub, GitLab and Perforce",
+      "Local CLI reviews",
+      "Plugin with MCP server"
+    ],
+    "useCases": [
+      "Clearing review comments on a PR before merge",
+      "Running a review on uncommitted changes",
+      "Iterating until the reviewer has no comments"
+    ],
+    "gettingStarted": [
+      "Sign in to the CLI for your code host.",
+      "Install the skills with the skills CLI or the plugin.",
+      "Invoke check-pr, greploop or cli-review by name."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Devin",
+      "Cursor"
+    ],
+    "limitations": [
+      "The review loop depends on Greptile being installed on the repository."
+    ],
+    "links": {
+      "website": "https://www.greptile.com",
+      "github": "https://github.com/greptileai/skills",
+      "docs": "https://www.greptile.com/docs"
+    },
+    "checked": "2026-12-31"
   }
 }
