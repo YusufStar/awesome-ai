@@ -963,6 +963,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Nimble Web Search Skills](https://github.com/Nimbleway/agent-skills) - Nimble's plugin of Agent Skills and its hosted MCP server for live web search, scraping and structured extraction, with research workflows for companies, markets, legal, healthcare and recruiting. `OSS`
   - Claude Code: `/plugin install nimble`
   - Claude Code: `claude mcp add --transport http nimble https://mcp.nimbleway.com/mcp`
+- [PlanetScale Plugin](https://github.com/planetscale/claude-plugin) - PlanetScale's Claude Code plugin that installs the PlanetScale MCP server with its database skills for MySQL, Postgres and PlanetScale workflows. `OSS`
+  - Claude Code: `/plugin marketplace add planetscale/claude-plugin`
+  - Claude Code: `/plugin install planetscale@planetscale`
 
 ### Skill Managers & Directories
 

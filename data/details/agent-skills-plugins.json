@@ -5059,5 +5059,40 @@
       "docs": "https://docs.nimbleway.com"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/planetscale/claude-plugin": {
+    "summary": "PlanetScale's official Claude Code plugin installs the PlanetScale MCP server together with its Database Skills and PlanetScale-specific skills. The skills are vendored from PlanetScale's upstream skill repositories and updated weekly by an automated workflow. After installation the MCP server appears in Claude Code and authenticates with a PlanetScale account.",
+    "pricing": "Free and open source plugin; PlanetScale databases are paid.",
+    "requirements": "Claude Code with plugin support and a PlanetScale account for authenticated MCP features.",
+    "maker": "PlanetScale",
+    "license": "Apache-2.0",
+    "highlights": [
+      "PlanetScale MCP server",
+      "Database Skills",
+      "Weekly skill sync",
+      "One-step install"
+    ],
+    "useCases": [
+      "Inspecting a PlanetScale database schema from Claude Code",
+      "Getting guidance on query and schema design",
+      "Managing PlanetScale branches with an agent"
+    ],
+    "gettingStarted": [
+      "Add the marketplace in Claude Code.",
+      "Install the plugin.",
+      "Restart Claude Code and authenticate the MCP server."
+    ],
+    "worksWith": [
+      "Claude Code"
+    ],
+    "limitations": [
+      "MCP changes apply only after restarting Claude Code."
+    ],
+    "links": {
+      "website": "https://planetscale.com",
+      "github": "https://github.com/planetscale/claude-plugin",
+      "docs": "https://planetscale.com/docs/connect/mcp"
+    },
+    "checked": "2026-12-31"
   }
 }
