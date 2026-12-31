@@ -939,6 +939,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add base44/skills`
 - [FiftyOne Skills](https://github.com/voxel51/fiftyone-skills) - Voxel51's Agent Skills for computer vision datasets in FiftyOne, covering import and export, duplicates, model inference and evaluation, embeddings and curation. `OSS`
   - Claude Code: `/plugin marketplace add voxel51/fiftyone-skills`
+- [Langfuse Skills](https://github.com/langfuse/skills) - Langfuse's Agent Skills for querying and managing traces, prompts, datasets and scores, setting up tracing, and migrating from other LLM observability platforms. `OSS`
+  - npx: `npx skills add langfuse/skills --skill "langfuse"`
 
 ### Skill Managers & Directories
 

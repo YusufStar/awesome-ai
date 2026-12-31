@@ -4751,5 +4751,44 @@
       "docs": "https://docs.voxel51.com"
     },
     "checked": "2026-12-28"
+  },
+  "https://github.com/langfuse/skills": {
+    "summary": "Langfuse's official Agent Skills teach coding assistants to work with Langfuse, the open-source LLM engineering platform. The main skill queries and manages traces, prompts, datasets and scores through the Langfuse API, looks up documentation and applies Langfuse best practices. A second skill migrates a project from another observability or evals platform such as LangSmith, Arize or Braintrust, covering the tracing cutover and the transfer of historical data. The skills also help set up tracing, audit instrumentation and move prompts into Langfuse prompt management.",
+    "pricing": "Free and open source; Langfuse Cloud has a free tier and paid plans, and Langfuse can be self-hosted.",
+    "requirements": "A Langfuse Cloud or self-hosted project and its API keys.",
+    "maker": "Langfuse",
+    "license": "MIT",
+    "highlights": [
+      "Trace, prompt and dataset queries",
+      "Tracing setup and audits",
+      "Prompt management migration",
+      "Migration from LangSmith, Arize or Braintrust",
+      "Cursor plugin"
+    ],
+    "useCases": [
+      "Adding Langfuse tracing to an LLM app",
+      "Finding failing traces from the terminal",
+      "Moving an app from LangSmith to Langfuse"
+    ],
+    "gettingStarted": [
+      "Create a Langfuse project and API keys.",
+      "Set the keys as environment variables.",
+      "Install the skills with the skills CLI or the Cursor plugin.",
+      "Ask the assistant to set up tracing or query traces."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Needs Langfuse API keys in the environment for API work."
+    ],
+    "links": {
+      "website": "https://langfuse.com",
+      "github": "https://github.com/langfuse/skills",
+      "docs": "https://langfuse.com/docs"
+    },
+    "checked": "2026-12-31"
   }
 }
