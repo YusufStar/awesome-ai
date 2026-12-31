@@ -2,6 +2,12 @@
 
 New tools, removals and fixes, newest first. Watch the repo (Custom → Releases) or star it to follow along.
 
+## 2026-12-31
+
+- 10 new entries: official skill collections and Claude Code plugins from Langfuse, Greptile, CodeRabbit, Tavily, Postman, JFrog, Box, Nimble, PlanetScale and CockroachDB, each checked against its own README.
+- Agent Skills, Official Collections: Langfuse Skills, Postman Plugin, Tavily Skills, Greptile Skills, CodeRabbit Skills, JFrog Plugin, Box Skills, Nimble Web Search Skills, PlanetScale Plugin, CockroachDB Plugin.
+- Checked the last commit date of every listed GitHub repository and the README of the least recently updated MCP and skill entries; nothing removed.
+
 ## 2026-12-30
 
 - 1 new entry from a suggestion, checked against its own docs.
