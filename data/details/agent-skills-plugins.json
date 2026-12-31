@@ -4983,5 +4983,43 @@
       "github": "https://github.com/jfrog/claude-plugin"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/box/skills": {
+    "summary": "Box's official Agent Skills help assistants work with content stored in Box. General skills answer questions with citations, brief what changed in a folder, compare documents, turn a folder into a table, tidy folders and share with least privilege. Industry skills cover contract review, legal intake, deal rooms, credit memos, insurance claims and clinical trial site documents. Developer skills cover the Box CLI, the hosted Box MCP server, the official SDKs and integration best practices.",
+    "pricing": "Free and open source skills; Box has free and paid plans.",
+    "requirements": "A Box account and a Box MCP connection for content skills.",
+    "maker": "Box",
+    "license": "MIT",
+    "highlights": [
+      "Cited answers from files",
+      "Folder-to-table extraction",
+      "Legal and financial workflows",
+      "Life sciences document checks",
+      "SDK and CLI guidance"
+    ],
+    "useCases": [
+      "Comparing two versions of a contract",
+      "Building a table of fields from a folder of documents",
+      "Preparing a clinical site visit"
+    ],
+    "gettingStarted": [
+      "Install the skills you need with the skills CLI.",
+      "Connect the assistant to Box's MCP server.",
+      "Ask a question about a folder or file."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex"
+    ],
+    "limitations": [
+      "Installing the skills does not connect to Box; access must be authorized separately."
+    ],
+    "links": {
+      "website": "https://www.box.com",
+      "github": "https://github.com/box/skills",
+      "docs": "https://developer.box.com"
+    },
+    "checked": "2026-12-31"
   }
 }

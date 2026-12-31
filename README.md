@@ -958,6 +958,8 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [JFrog Plugin](https://github.com/jfrog/claude-plugin) - JFrog's Claude Code plugin with the JFrog MCP server and skills for Artifactory, package curation checks, security scanning and governing agent package installs. `OSS`
   - Claude Code: `claude plugin marketplace add jfrog/claude-plugin`
   - Claude Code: `claude plugin install jfrog@jfrog-claude-plugin`
+- [Box Skills](https://github.com/box/skills) - Box's Agent Skills for cited answers, folder briefs, document comparison and legal, financial services and life sciences workflows on Box content, plus Box SDK and CLI development. `OSS`
+  - npx: `npx skills add box/skills`
 
 ### Skill Managers & Directories
 

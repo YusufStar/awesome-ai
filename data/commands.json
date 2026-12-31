@@ -3181,6 +3181,15 @@
         }
       ]
     },
+    "https://github.com/box/skills": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx skills add box/skills",
+          "approved": "2026-12-31"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
