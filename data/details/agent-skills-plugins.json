@@ -4908,5 +4908,44 @@
       "docs": "https://docs.tavily.com"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/postmanlabs/postman-plugin": {
+    "summary": "Postman's official plugin brings filesystem-first API development to coding agents. Every Postman resource, including specifications, collections, environments, mocks, documentation and Flows, has a file representation that lives beside the application code, using the git-native v3 collection schema. Agents can design, mock, test, document, monitor and ship APIs, and the Postman Context Graph adds dependencies, ownership and runtime behavior across an organization's APIs. One installer configures Claude Code, Codex, Cursor, GitHub Copilot CLI, OpenCode and other agents.",
+    "pricing": "Free and open source plugin; Postman has a free plan and paid team plans.",
+    "requirements": "Node.js for the installer and a Postman account for workspace features.",
+    "maker": "Postman",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Collections as YAML files",
+      "Mocks, tests and monitors",
+      "Postman Context Graph",
+      "One installer for many agents",
+      "Git and CI friendly"
+    ],
+    "useCases": [
+      "Generating a collection and tests for a new endpoint",
+      "Mocking an API before it exists",
+      "Checking which services a change affects"
+    ],
+    "gettingStarted": [
+      "Run the installer, which detects your coding agents.",
+      "Sign in to Postman when the agent asks.",
+      "Ask the agent to create or test a collection."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot CLI",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Organization-wide context needs a Postman workspace."
+    ],
+    "links": {
+      "website": "https://www.postman.com",
+      "github": "https://github.com/postmanlabs/postman-plugin"
+    },
+    "checked": "2026-12-31"
   }
 }

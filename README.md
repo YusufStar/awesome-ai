@@ -952,6 +952,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - npx: `npx skills add https://github.com/tavily-ai/skills`
   - Claude Code: `/plugin install tavily --marketplace tavily-ai/skills`
   - Gemini CLI: `gemini extensions install https://github.com/tavily-ai/skills`
+- [Postman Plugin](https://github.com/postmanlabs/postman-plugin) - Postman's plugin for coding agents that designs, mocks, tests, documents and monitors APIs as files in the repository, with Postman's organization-wide API context. `OSS`
+  - npx: `npx @postman/postman-plugin@latest`
+  - Claude Code: `claude plugin install postman@claude-plugins-official`
 
 ### Skill Managers & Directories
 

@@ -3153,6 +3153,20 @@
         }
       ]
     },
+    "https://github.com/postmanlabs/postman-plugin": {
+      "commands": [
+        {
+          "label": "npx",
+          "command": "npx @postman/postman-plugin@latest",
+          "approved": "2026-12-31"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install postman@claude-plugins-official",
+          "approved": "2026-12-31"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
