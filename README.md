@@ -948,6 +948,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [CodeRabbit Skills](https://github.com/coderabbitai/skills) - CodeRabbit's Agent Skills and plugin that run CodeRabbit code reviews from coding agents, through its CLI for local changes and its hosted MCP server. `OSS`
   - npx: `npx skills add coderabbitai/skills`
   - Claude Code: `/plugin install coderabbit@claude-plugins-official`
+- [Tavily Skills](https://github.com/tavily-ai/skills) - Tavily's Agent Skills and plugin for web search, extraction, crawling, cited research reports, entity lookups and recurring monitors through the Tavily CLI. `OSS`
+  - npx: `npx skills add https://github.com/tavily-ai/skills`
+  - Claude Code: `/plugin install tavily --marketplace tavily-ai/skills`
+  - Gemini CLI: `gemini extensions install https://github.com/tavily-ai/skills`
 
 ### Skill Managers & Directories
 

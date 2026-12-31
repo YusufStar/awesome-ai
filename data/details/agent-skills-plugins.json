@@ -4868,5 +4868,45 @@
       "docs": "https://docs.coderabbit.ai/cli/skills"
     },
     "checked": "2026-12-31"
+  },
+  "https://github.com/tavily-ai/skills": {
+    "summary": "Tavily's official Agent Skills give coding agents web search, content extraction, site mapping, crawling and deep research powered by the Tavily CLI. Task skills build cited research reports, enrich a company or person for a CRM, compile deduplicated lists and set up recurring monitors, and a developer skill documents the Tavily SDK. Plugins for Claude Code, Codex, Cursor, Gemini CLI, Antigravity and OpenCode add the skills and, for most, the hosted Tavily MCP server. Search and extract work without signing in under a rate limit.",
+    "pricing": "Free and open source skills; the Tavily API has a free monthly credit allowance and paid plans.",
+    "requirements": "Node.js 20.1 or newer for the Tavily CLI; a Tavily account for map, crawl and research.",
+    "maker": "Tavily",
+    "license": "MIT",
+    "highlights": [
+      "Search, extract, map and crawl",
+      "Cited research reports",
+      "Entity and list building",
+      "Scheduled monitors",
+      "Plugins for many agents"
+    ],
+    "useCases": [
+      "Researching a topic with cited sources",
+      "Enriching a CSV of companies",
+      "Monitoring a site for changes"
+    ],
+    "gettingStarted": [
+      "Install the Tavily CLI and run its guided setup, or add the skills directly.",
+      "Sign in for map, crawl and research.",
+      "Ask the agent to search or research a topic."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI",
+      "OpenCode"
+    ],
+    "limitations": [
+      "Keyless use is rate-limited and covers only search and extract."
+    ],
+    "links": {
+      "website": "https://www.tavily.com",
+      "github": "https://github.com/tavily-ai/skills",
+      "docs": "https://docs.tavily.com"
+    },
+    "checked": "2026-12-31"
   }
 }
