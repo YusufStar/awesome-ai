@@ -329,7 +329,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Keenable's hosted server that gives agents web search with citable URLs and page fetch as clean markdown, usable without an account or API key. `Freemium`
   - Claude Code: `claude mcp add keenable --transport http https://api.keenable.ai/mcp --scope user`
 - [FieldGrid MCP](https://github.com/fieldgridapi/fieldgrid-mcp) - Hosted key-free Streamable HTTP server with 20 read-only tools for Google Ads Transparency, Apple App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN and Bluesky. `Freemium`
-  - Claude Code: `claude mcp add --transport http fieldgrid https://fg-api.viewcourier.com/mcp`
+  - Skills CLI: `npx skills add fieldgridapi/fieldgrid-mcp`
 
 ### Developer Tools & Git
 
