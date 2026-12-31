@@ -3,10 +3,10 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, hand-checked list of AI tools, MCP servers, agent skills and open models.**
-631 entries in 15 categories, 649 with a copy-paste setup command.
+632 entries in 15 categories, 650 with a copy-paste setup command.
 
-[![Entries](https://img.shields.io/badge/entries-631-6366f1?style=flat-square)](#-contents)
-[![Setup commands](https://img.shields.io/badge/setup%20commands-649-0ea5e9?style=flat-square)](SECURITY.md)
+[![Entries](https://img.shields.io/badge/entries-632-6366f1?style=flat-square)](#-contents)
+[![Setup commands](https://img.shields.io/badge/setup%20commands-650-0ea5e9?style=flat-square)](SECURITY.md)
 [![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
 [![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
 [![Stars](https://img.shields.io/github/stars/YusufStar/awesome-ai?style=flat-square&color=f59e0b)](https://github.com/YusufStar/awesome-ai)
@@ -111,7 +111,7 @@ The server is read-only: it returns commands, and your agent shows them to you b
 | 🔎 | [Search & Research](#search--research) | 7 |
 | ✍️ | [Writing & Productivity](#writing--productivity) | 9 |
 | 🧑‍💻 | [Coding Agents & IDEs](#coding-agents--ides) | 26 |
-| 🔌 | [MCP Servers](#mcp-servers) | 180 |
+| 🔌 | [MCP Servers](#mcp-servers) | 181 |
 | 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 114 |
 | 🤖 | [Agent Frameworks](#agent-frameworks) | 15 |
 | 🧠 | [Open Models & Local AI](#open-models--local-ai) | 19 |
@@ -328,6 +328,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npm: `npm install -g agentql-mcp`
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Keenable's hosted server that gives agents web search with citable URLs and page fetch as clean markdown, usable without an account or API key. `Freemium`
   - Claude Code: `claude mcp add keenable --transport http https://api.keenable.ai/mcp --scope user`
+- [Jobs API MCP Server](https://github.com/thejobsapi/mcp-server) - Searches job postings by location and title with a free US sample and optional account access. `OSS`
+  - Claude Code: `claude mcp add --transport stdio thejobsapi -- npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp`
 
 ### Developer Tools & Git
 
