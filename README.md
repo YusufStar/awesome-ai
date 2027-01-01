@@ -366,7 +366,6 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [iOS Simulator MCP](https://github.com/joshuayoes/ios-simulator-mcp) - Lets agents inspect and control iOS simulators: tap, type, swipe, take screenshots, record video and manage apps. `OSS`
   - Claude Code: `claude mcp add ios-simulator npx ios-simulator-mcp`
 - [TestMu Embody](https://github.com/LambdaTest/embody) - TestMu AI's hosted server that lets agents lease Macs, Linux VMs, iOS Simulators, Android emulators and real phones, operate them and read device logs. `Freemium`
-  - Claude Code: `claude mcp add --transport http embody https://embody-mcp.lambdatest.com/mcp`
 - [agent-device](https://github.com/callstack/agent-device) - Callstack's CLI and MCP server for agents to inspect, control and verify apps on mobile, TV, web and desktop devices. `OSS`
   - npm: `npm install -g agent-device@latest`
   - Claude Code: `claude mcp add --transport stdio --scope user agent-device -- agent-device mcp`
