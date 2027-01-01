@@ -520,6 +520,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - pip: `pip install neo4j-mcp-server`
   - uvx: `uvx neo4j-mcp-server`
   - Homebrew: `brew install neo4j-mcp`
+- [AI K-Stock Data](https://aikstockdata.com) - Official hosted server for Korean listed companies on KOSPI, KOSDAQ and KONEX: prior-day settled closing prices, DART disclosures with filing times (HH:MM), earnings and daily price history, with no key or sign-up. `Free` `NC`
+  - Claude Code: `claude mcp add --transport http aikstockdata https://mcp.aikstockdata.com/mcp`
 
 ### Cloud & Infrastructure
 
