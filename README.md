@@ -3,9 +3,9 @@
 # Awesome AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated, hand-checked list of AI tools, MCP servers, agent skills and open models.**
-641 entries in 15 categories, 669 with a copy-paste setup command.
+642 entries in 15 categories, 669 with a copy-paste setup command.
 
-[![Entries](https://img.shields.io/badge/entries-641-6366f1?style=flat-square)](#-contents)
+[![Entries](https://img.shields.io/badge/entries-642-6366f1?style=flat-square)](#-contents)
 [![Setup commands](https://img.shields.io/badge/setup%20commands-669-0ea5e9?style=flat-square)](SECURITY.md)
 [![MCP server](https://img.shields.io/badge/MCP-server-84cc16?style=flat-square)](#-use-this-list-from-your-ai)
 [![Updated twice a week](https://img.shields.io/github/last-commit/YusufStar/awesome-ai?style=flat-square&label=updated)](CHANGELOG.md)
@@ -111,7 +111,7 @@ The server is read-only: it returns commands, and your agent shows them to you b
 | 🔎 | [Search & Research](#search--research) | 7 |
 | ✍️ | [Writing & Productivity](#writing--productivity) | 9 |
 | 🧑‍💻 | [Coding Agents & IDEs](#coding-agents--ides) | 26 |
-| 🔌 | [MCP Servers](#mcp-servers) | 180 |
+| 🔌 | [MCP Servers](#mcp-servers) | 181 |
 | 🧩 | [Agent Skills & Plugins](#agent-skills--plugins) | 124 |
 | 🤖 | [Agent Frameworks](#agent-frameworks) | 15 |
 | 🧠 | [Open Models & Local AI](#open-models--local-ai) | 19 |
@@ -465,6 +465,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude plugin marketplace add quarkusio/quarkus-agent-mcp`
   - Claude Code: `claude plugin install quarkus-agent@quarkus-tools`
   - Claude Code: `claude mcp add -s user quarkus-agent -- jbang quarkus-agent-mcp@quarkusio`
+- [Kunavo Prices MCP](https://github.com/cooldk/kunavo-prices-mcp) - A local stdio server that compares public model rates and long-context price tiers without an API key or access to generation tools. `OSS`
 
 ### Databases & Data
 
