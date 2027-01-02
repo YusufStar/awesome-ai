@@ -329,6 +329,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Keenable's hosted server that gives agents web search with citable URLs and page fetch as clean markdown, usable without an account or API key. `Freemium`
   - Claude Code: `claude mcp add keenable --transport http https://api.keenable.ai/mcp --scope user`
 
+- [Mooncatcher Wire](https://www.mooncatcherwire.com) - Hosted read-only MCP server for crypto news ranked by market impact, with no API key required. `Free`
+
 ### Developer Tools & Git
 
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official server for repositories, issues, pull requests, Actions and code security. `OSS`
