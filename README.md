@@ -1356,6 +1356,7 @@ Text-to-video and image-to-video models, avatars and AI video editing.
 - [Seedance](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) - ByteDance Seed's audio-video model (Seedance 2.5) that generates up to 30 s per pass from many image, video and audio references; available in Jimeng/Doubao, with a BytePlus API announced. `Paid`
 - [Hailuo AI](https://hailuoai.video) - MiniMax's video and image generation platform, running its H3 model family. `Freemium`
 - [Magic Hour](https://magichour.ai) - Browser studio and API for AI video, image and audio work (text-to-video, image-to-video, lip sync, face swap, upscaling) that runs third-party models such as Kling, Veo and Seedance. `Freemium`
+- [GenPlenty](https://genplenty.com) - Generates video from a prompt or a still image and shows the estimated credit cost for the selected model before generation. `Paid`
 
 ### Open Video Models
 
