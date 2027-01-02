@@ -1696,6 +1696,7 @@ Engine MCP servers, sprite and pixel-art tools, in-game AI, and generative world
 - [AI Town](https://github.com/a16z-infra/ai-town) - Deployable town simulation where LLM agents live and chat, running locally on Ollama by default (Convex + PixiJS). `OSS`
 - [Generative Agents](https://github.com/joonspk-research/generative_agents) - Stanford's original "Smallville" generative-agents simulation code that inspired AI Town and many NPC systems. `OSS`
 - [Interactive LLM Powered NPCs](https://github.com/AkshitIreddy/Interactive-LLM-Powered-NPCs) - Mod layer that adds voice/LLM conversations to NPCs in existing games without modifying the game. `OSS`
+- [DSH Explore](https://dshapp.ai/gallery?channel=games&lang=en) - Play AI-built browser games and use short design exercises to test how player input and feedback work. `Free`
 
 **[⬆ back to top](#-contents)**
 
